@@ -272,6 +272,21 @@
     document.head.appendChild(sc);
   }
 
+  function smartYgQuery(example, formula) {
+    const clean = (s) => String(s || "").replace(/\[.*?\]/g, " ").replace(/[?!.,;:"“”()]+/g, " ").replace(/\s+/g, " ").trim();
+    const exClean = clean(example);
+    const fmClean = clean(formula);
+    const exWords = exClean ? exClean.split(" ") : [];
+    const fmWords = fmClean ? fmClean.split(" ") : [];
+    if (exWords.length <= 4) {
+      return { q: exClean, fallback: fmWords.length >= 2 && fmClean.toLowerCase() !== exClean.toLowerCase() ? fmClean : "" };
+    }
+    if (fmWords.length >= 2) {
+      return { q: fmClean, fallback: "" };
+    }
+    return { q: exWords.slice(0, 4).join(" "), fallback: fmClean };
+  }
+
   function openYouGlish(query, fallback = "") {
     const q = String(query || "").trim();
     if (!q) return;
@@ -1210,11 +1225,11 @@
                     ` : ""}
                   </div>` : ""}
                   ${(c.examples || []).map((ex) => {
-                    const formulaClean = c.chunk.replace(/\[.*?\]/g, "").trim();
+                    const smart = smartYgQuery(ex, c.chunk);
                     return `
                     <div class="pat-ex-row">
                       <span>💼 ${esc(ex)}</span>
-                      <button class="btn sm" type="button" data-yg-query="${esc(ex)}" data-yg-fallback="${esc(formulaClean)}" title="Nghe người thật nói câu này ngay tại chỗ (YouGlish)">🎬 Nghe thật</button>
+                      <button class="btn sm" type="button" data-yg-query="${esc(smart.q)}" data-yg-fallback="${esc(smart.fallback)}" title="Nghe người thật nói cụm '${esc(smart.q)}' ngay tại chỗ (YouGlish)">🎬 Nghe thật</button>
                     </div>`;
                   }).join("")}
                   <div style="display:flex;gap:8px;flex-wrap:wrap">
