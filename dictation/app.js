@@ -855,6 +855,19 @@
       </div>`;
   }
 
+  function refAudioAttrs(item, lesson, activeScope) {
+    const lid = item._lessonId || lesson.id;
+    const sec = item.time ?? 0;
+    const cross = activeScope === "all" && lid !== lesson.id;
+    const playAttr = cross ? `data-jump-lesson="${esc(lid)}" data-jump-sec="${sec}"` : `data-jump-sec="${sec}"`;
+    const loopAttr = cross ? `data-loop-lesson="${esc(lid)}" data-loop-sec="${sec}"` : `data-loop-sec="${sec}"`;
+    const isThisLooping = Boolean(
+      refRepeat && refLoopRange && refLoopRange.lessonId === lid
+      && sec >= refLoopRange.start - 0.2 && sec <= refLoopRange.end + 0.2,
+    );
+    return { playAttr, loopAttr, isThisLooping };
+  }
+
   // ---------- Tab 3: Từ vựng & Cụm từ (chia 2 bảng: Từ đơn & Cụm từ + nhãn & lọc CEFR + gộp trùng) ----------
   function renderVocabOnlyTab(body, lesson) {
     const activeLvl = cefrFilterByTab.vocab || "all";
@@ -883,14 +896,7 @@
       const lvl = v.level || "A1";
       const cnt = v._count || 1;
       const moreOccs = activeScope === "all" && v._lessons && v._lessons.length > 1 ? v._lessons.slice(1) : [];
-      const playAttr = activeScope === "all" && v._lessonId !== lesson.id
-        ? `data-jump-lesson="${esc(v._lessonId)}" data-jump-sec="${v.time ?? 0}"`
-        : `data-jump-sec="${v.time ?? 0}"`;
-      const loopAttr = activeScope === "all" && v._lessonId !== lesson.id
-        ? `data-loop-lesson="${esc(v._lessonId)}" data-loop-sec="${v.time ?? 0}"`
-        : `data-loop-sec="${v.time ?? 0}"`;
-      const isThisLooping = refRepeat && refLoopRange && refLoopRange.lessonId === (v._lessonId || lesson.id)
-        && (v.time ?? 0) >= refLoopRange.start - 0.2 && (v.time ?? 0) <= refLoopRange.end + 0.2;
+      const { playAttr, loopAttr, isThisLooping } = refAudioAttrs(v, lesson, activeScope);
       return `
       <tr>
         <td>
@@ -1007,9 +1013,7 @@
                   ${linkingList.map((t) => {
                     const lvl = t.level || "A1";
                     const cnt = t._count || 1;
-                    const playAttr = activeScope === "all" && t._lessonId !== lesson.id
-                      ? `data-jump-lesson="${esc(t._lessonId)}" data-jump-sec="${t.time ?? 0}"`
-                      : `data-jump-sec="${t.time ?? 0}"`;
+                    const { playAttr, loopAttr, isThisLooping } = refAudioAttrs(t, lesson, activeScope);
                     return `
                     <tr>
                       <td>
@@ -1022,7 +1026,12 @@
                       </td>
                       <td><span class="ipa">${esc(t.pronounced)}</span></td>
                       <td>${esc(t.explain)}</td>
-                      <td><button class="btn sm" type="button" ${playAttr}>▶ ${fmt(t.time)}</button></td>
+                      <td>
+                        <div style="display:flex;gap:5px">
+                          <button class="btn sm" type="button" ${playAttr} title="${refRepeat ? "Nghe lặp câu này trong bài (.mp3)" : "Nghe từ câu này trong bài (.mp3)"}">▶ ${fmt(t.time)}</button>
+                          <button class="btn sm ${isThisLooping ? "active" : ""}" type="button" ${loopAttr} title="Nghe lặp đúng 1 câu này trong bài (.mp3)">🔁</button>
+                        </div>
+                      </td>
                     </tr>`;
                   }).join("")}
                 </tbody>
@@ -1065,9 +1074,7 @@
                 const lvl = c.level || "A1";
                 const mastered = c._mastered;
                 const ygUrl = `https://youglish.com/pronounce/${encodeURIComponent(c.chunk.replace(/\[.*?\]/g, "").trim())}/english`;
-                const playAttr = activeScope === "all" && c._lessonId !== lesson.id
-                  ? `data-jump-lesson="${esc(c._lessonId)}" data-jump-sec="${c.time ?? 0}"`
-                  : `data-jump-sec="${c.time ?? 0}"`;
+                const { playAttr, loopAttr, isThisLooping } = refAudioAttrs(c, lesson, activeScope);
                 return `<div class="pattern-card ${mastered ? "mastered" : ""}">
                   <div class="pat-head">
                     <div>
@@ -1086,7 +1093,12 @@
                   ${c.nuance ? `<div class="pat-nuance">📌 ${esc(c.nuance)}</div>` : ""}
                   ${c.quote ? `<div class="pat-quote">
                     <span>🎬 <em>“${esc(c.quote)}”</em></span>
-                    ${c.time !== undefined ? `<button class="btn sm" type="button" ${playAttr}>▶ Nghe gốc (${fmt(c.time)})</button>` : ""}
+                    ${c.time !== undefined ? `
+                      <div style="display:flex;gap:6px;flex-wrap:wrap">
+                        <button class="btn sm" type="button" ${playAttr} title="${refRepeat ? "Nghe lặp câu này trong bài (.mp3)" : "Nghe từ câu này trong bài (.mp3)"}">▶ Nghe gốc (${fmt(c.time)})</button>
+                        <button class="btn sm ${isThisLooping ? "active" : ""}" type="button" ${loopAttr} title="Nghe lặp đúng 1 câu này trong bài (.mp3)">🔁 Lặp câu</button>
+                      </div>
+                    ` : ""}
                   </div>` : ""}
                   ${(c.examples || []).map((ex) => `
                     <div class="pat-ex-row">
