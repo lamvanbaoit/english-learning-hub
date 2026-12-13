@@ -348,7 +348,7 @@
     const b1 = document.getElementById("ddPlayBtn");
     if (b1) b1.textContent = isPlaying ? "⏸" : "▶";
     const b2 = document.getElementById("ftPlayBtn");
-    if (b2) b2.textContent = isPlaying ? "⏸ Tạm dừng" : "▶ Nghe";
+    if (b2) b2.textContent = isPlaying ? "⏸ Tạm dừng" : (ftRepeat ? "▶ Lặp câu đang chọn" : "▶ Nghe từ câu đang chọn");
   }
 
   function startTick() {
@@ -724,8 +724,8 @@
       <div style="display:grid;gap:14px">
         <div class="ft-toolbar">
           <div class="ss-controls">
-            <button class="btn primary sm" type="button" id="ftPlayBtn">${isPlaying ? "⏸ Tạm dừng" : "▶ Nghe từ câu đang chọn"}</button>
-            <button class="btn sm ${ftRepeat ? "active" : ""}" type="button" id="ftRepeatBtn">🔁 Lặp câu: ${ftRepeat ? "BẬT" : "TẮT"}</button>
+            <button class="btn primary sm" type="button" id="ftPlayBtn">${isPlaying ? "⏸ Tạm dừng" : (ftRepeat ? "▶ Lặp câu đang chọn" : "▶ Nghe từ câu đang chọn")}</button>
+            <button class="btn sm ${ftRepeat ? "active" : ""}" type="button" id="ftRepeatBtn">🔁 Lặp 1 câu: ${ftRepeat ? "BẬT" : "TẮT"}</button>
             <select class="dd-speed-sel" id="ftSpeedSel">
               ${[0.75, 0.85, 1, 1.15].map((r) => `<option value="${r}" ${currentRate === r ? "selected" : ""}>${r === 1 ? "1x" : r + "x"}</option>`).join("")}
             </select>
@@ -746,7 +746,10 @@
             <div class="ft-row ${i === lineIdx ? "active" : ""} ${st.dictationDone[l.id] ? "done" : ""}" data-ft-idx="${i}" data-ft-id="${esc(l.id)}">
               <div class="ft-top">
                 <span>#${i + 1} · ${fmt(l.start)} · ${esc(l.speaker)}</span>
-                <span>${st.dictationDone[l.id] ? "✅ Đã chép" : "▶ Bấm để nghe"}</span>
+                <span style="display:flex;align-items:center;gap:8px">
+                  <span>${st.dictationDone[l.id] ? "✅ Đã chép" : (ftRepeat && i === lineIdx ? "🔁 Đang lặp câu này" : "▶ Bấm để nghe")}</span>
+                  <button class="btn sm ${ftRepeat && i === lineIdx ? "active" : ""}" type="button" data-ft-loop="${i}" title="Nghe lặp đúng câu này">🔁 Lặp câu này</button>
+                </span>
               </div>
               <div class="ft-en">${esc(l.text)}</div>
               ${ftShowVi ? `<div class="ft-vi">${esc(l.vi)}</div>` : ""}
@@ -1211,7 +1214,27 @@
       else playSentence(lineIdx, ftRepeat ? "sentence" : "full");
       return;
     }
-    if (e.target.closest("#ftRepeatBtn")) { ftRepeat = !ftRepeat; renderTabBody(); return; }
+    if (e.target.closest("#ftRepeatBtn")) {
+      ftRepeat = !ftRepeat;
+      playMode = ftRepeat ? "sentence" : "full";
+      if (ftRepeat && isPlaying) {
+        const curLine = currentLine(lesson);
+        const t = getMediaTime(lesson);
+        if (curLine && (t === null || t < curLine.start || t > curLine.end)) {
+          seekMedia(lesson, curLine.start);
+        }
+      }
+      renderTabBody();
+      return;
+    }
+    const ftLoopBtn = e.target.closest("[data-ft-loop]");
+    if (ftLoopBtn) {
+      lineIdx = Number(ftLoopBtn.dataset.ftLoop);
+      ftRepeat = true;
+      playSentence(lineIdx, "sentence");
+      renderTabBody();
+      return;
+    }
     const ftRow = e.target.closest("[data-ft-idx]");
     if (ftRow) {
       lineIdx = Number(ftRow.dataset.ftIdx);
