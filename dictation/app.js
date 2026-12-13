@@ -132,8 +132,7 @@
   localAudio.addEventListener("pause", () => { isPlaying = false; syncPlayButtons(); });
   localAudio.addEventListener("ended", () => { isPlaying = false; syncPlayButtons(); });
 
-  // TTS / Beep Audio Helper
-  let ttsTimer = null;
+  // Beep Audio Helper
   let beepAudioCtx = null;
 
   function currentLesson() {
@@ -176,11 +175,8 @@
     return lesson.lines[lineIdx];
   }
 
-  // ---------- Audio / Chime / TTS ----------
-  function clearAudioTimers() {
-    if (ttsTimer) { clearTimeout(ttsTimer); ttsTimer = null; }
-    if ("speechSynthesis" in window) speechSynthesis.cancel();
-  }
+  // ---------- Audio / Chime ----------
+  function clearAudioTimers() {}
 
   function playBeep(freq = 660, dur = 0.15) {
     try {
@@ -199,30 +195,6 @@
       osc.start();
       osc.stop(beepAudioCtx.currentTime + dur + 0.01);
     } catch {}
-  }
-
-  function speakText(text, lang, rate, onDone) {
-    const clean = String(text || "").trim();
-    if (!clean) { if (onDone) onDone(); return; }
-    if (!("speechSynthesis" in window)) {
-      if (onDone) ttsTimer = setTimeout(onDone, 1100);
-      return;
-    }
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(clean);
-    u.lang = lang === "vi" ? "vi-VN" : lang === "en-GB" ? "en-GB" : "en-US";
-    u.rate = rate || 1;
-    let settled = false;
-    const finish = () => {
-      if (settled) return;
-      settled = true;
-      if (ttsTimer) { clearTimeout(ttsTimer); ttsTimer = null; }
-      if (onDone) onDone();
-    };
-    u.onend = finish;
-    u.onerror = finish;
-    speechSynthesis.speak(u);
-    ttsTimer = setTimeout(finish, Math.max(2500, clean.length * 110));
   }
 
   // ---------- YouTube & Local Audio Players ----------
@@ -912,8 +884,8 @@
             ${activeScope === "all" && cnt > 1 ? `<span class="freq-badge" title="Xuất hiện trong ${cnt} bài">×${cnt} bài</span>` : ""}
           </div>
           <div class="ipa-pair">
-            ${v.ipaUk ? `<button class="ipa-pill ipa-uk" type="button" data-say-uk="${esc(v[textKey])}" title="Nghe giọng Anh–Anh (Oxford UK)"><span class="acc">UK</span><span class="ipa">${esc(v.ipaUk)}</span></button>` : ""}
-            ${v.ipa ? `<button class="ipa-pill ipa-us" type="button" data-say-en="${esc(v[textKey])}" title="Nghe giọng Anh–Mỹ (Oxford US)"><span class="acc">US</span><span class="ipa">${esc(v.ipa)}</span></button>` : ""}
+            ${v.ipaUk ? `<span class="ipa-pill ipa-uk" title="Phiên âm Anh–Anh (Oxford UK)"><span class="acc">UK</span><span class="ipa">${esc(v.ipaUk)}</span></span>` : ""}
+            ${v.ipa ? `<span class="ipa-pill ipa-us" title="Phiên âm Anh–Mỹ (Oxford US)"><span class="acc">US</span><span class="ipa">${esc(v.ipa)}</span></span>` : ""}
           </div>
         </td>
         <td>${esc(v.meaning)}</td>
@@ -940,7 +912,6 @@
         </td>
         <td>
           <div style="display:flex;gap:5px">
-            <button class="btn sm" type="button" data-say-en="${esc(v[textKey])}" title="Nghe phát âm">🔊</button>
             ${v.time !== undefined ? `<button class="btn sm" type="button" ${playAttr} title="${refRepeat ? "Nghe lặp câu này trong bài (.mp3)" : "Nghe từ câu này trong bài (.mp3)"}">▶</button>` : ""}
             ${v.time !== undefined ? `<button class="btn sm ${isThisLooping ? "active" : ""}" type="button" ${loopAttr} title="Nghe lặp đúng 1 câu này trong bài (.mp3)">🔁</button>` : ""}
             <a class="btn sm" href="${oxUrl}" target="_blank" rel="noopener" title="Mở trên Oxford Learner's Dictionaries để nghe giọng chuẩn UK/US">Ox ↗</a>
@@ -1109,7 +1080,6 @@
                   ${(c.examples || []).map((ex) => `
                     <div class="pat-ex-row">
                       <span>💼 ${esc(ex)}</span>
-                      <button class="btn sm" type="button" data-say-en="${esc(ex)}" title="Nghe câu áp dụng">🔊</button>
                     </div>
                   `).join("")}
                   <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -1371,10 +1341,6 @@
       if (refRepeat) renderTabBody();
       return;
     }
-    const sayUk = e.target.closest("[data-say-uk]");
-    if (sayUk) { clearAudioTimers(); speakText(sayUk.dataset.sayUk, "en-GB", 1); return; }
-    const sayEn = e.target.closest("[data-say-en]");
-    if (sayEn) { clearAudioTimers(); speakText(sayEn.dataset.sayEn, "en", 1); return; }
   });
 
   document.getElementById("tabBody").addEventListener("input", (e) => {
