@@ -74,6 +74,20 @@
   let currentTab = VALID_TABS.has(lastSaved.tab) ? lastSaved.tab : "dictation";
   let searchQuery = "";
   let filterMode = "all";
+  let levelMode = "all";
+
+  // Pre-build normalized search index per lesson (title, topic, lines, vocab+meaning, phrases+meaning, chunks+meaning)
+  const SEARCH_INDEX = new Map(LESSONS.map((l) => [
+    l.id,
+    norm([
+      l.title, l.subtitle, l.topic, l.level,
+      ...(l.lines || []).flatMap((ln) => [ln.text, ln.vi]),
+      ...(l.vocab || []).flatMap((v) => [v.word, v.meaning]),
+      ...(l.phrases || []).flatMap((p) => [p.phrase, p.meaning]),
+      ...(l.troubleSpots || []).map((t) => t.phrase),
+      ...(l.chunks || []).flatMap((c) => [c.chunk, c.meaning]),
+    ].join(" ")),
+  ]));
 
   // Dictation state (DailyDictation style)
   let lineIdx = 0;
@@ -488,16 +502,19 @@
     const doneLessons = LESSONS.filter((l) => getLessonState(l).completed).length;
     document.getElementById("lessonBadge").textContent = `${LESSONS.length} bài`;
     document.getElementById("overallFill").style.width = LESSONS.length ? `${(doneLessons / LESSONS.length) * 100}%` : "0%";
-    document.getElementById("overallText").textContent = `${doneLessons}/${LESSONS.length} xong`;
 
     const visible = LESSONS.filter((l) => {
       const st = getLessonState(l);
       if (filterMode === "done" && !st.completed) return false;
       if (filterMode === "todo" && st.completed) return false;
+      if (levelMode !== "all" && (l.level || "A1").toUpperCase() !== levelMode) return false;
       if (!q) return true;
-      const hay = norm([l.title, l.subtitle, l.topic, ...(l.vocab || []).map((v) => v.word), ...(l.phrases || []).map((p) => p.phrase), ...l.chunks.map((c) => c.chunk)].join(" "));
-      return hay.includes(q);
+      return (SEARCH_INDEX.get(l.id) || "").includes(q);
     });
+
+    document.getElementById("overallText").textContent = (q || filterMode !== "all" || levelMode !== "all")
+      ? `${visible.length}/${LESSONS.length} khớp`
+      : `${doneLessons}/${LESSONS.length} xong`;
 
     const listEl = document.getElementById("lessonList");
     listEl.innerHTML = visible.length ? visible.map((l) => {
@@ -515,12 +532,18 @@
           <span class="lvl-pill">${esc(l.level || "B2")}</span>
         </div>
       </button>`;
-    }).join("") : `<div style="padding:16px;text-align:center;color:var(--text-muted);font-size:13px">Không tìm thấy clip nào.</div>`;
+    }).join("") : `<div style="padding:16px;text-align:center;color:var(--text-muted);font-size:13px;display:grid;gap:8px;justify-items:center">
+      <span>Không tìm thấy bài nào.</span>
+      <button class="btn sm" type="button" id="clearSearchBtn">↺ Xóa bộ lọc</button>
+    </div>`;
   }
 
   function renderHeader() {
     const lesson = currentLesson();
     if (!lesson) return;
+    const idx = LESSONS.findIndex((l) => l.id === lesson.id);
+    const prevL = idx > 0 ? LESSONS[idx - 1] : null;
+    const nextL = idx >= 0 && idx < LESSONS.length - 1 ? LESSONS[idx + 1] : null;
     document.getElementById("topbar-breadcrumb").textContent = lesson.title;
     document.getElementById("lessonHeader").innerHTML = `
       <div>
@@ -535,6 +558,8 @@
           : lesson.sourceUrl
             ? `<a class="lh-pill" href="${esc(lesson.sourceUrl)}" target="_blank" rel="noopener" style="text-decoration:none">🎧 Nguồn bài ↗</a>`
             : ""}
+        <button class="btn sm" type="button" id="prevLessonBtn" ${prevL ? `data-nav-lesson="${esc(prevL.id)}"` : "disabled"} title="${prevL ? esc(prevL.title) : ""}">← Bài trước</button>
+        <button class="btn sm" type="button" id="nextLessonBtn" ${nextL ? `data-nav-lesson="${esc(nextL.id)}"` : "disabled"} title="${nextL ? esc(nextL.title) : ""}">Bài tiếp →</button>
       </div>`;
   }
 
@@ -1104,9 +1129,28 @@
     document.querySelectorAll("#filterChips .chip").forEach((c) => c.classList.toggle("active", c === btn));
     renderSidebar();
   });
+  document.getElementById("levelChips").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-level]");
+    if (!btn) return;
+    levelMode = btn.dataset.level;
+    document.querySelectorAll("#levelChips .chip").forEach((c) => c.classList.toggle("active", c === btn));
+    renderSidebar();
+  });
   document.getElementById("lessonList").addEventListener("click", (e) => {
+    if (e.target.closest("#clearSearchBtn")) {
+      searchQuery = ""; filterMode = "all"; levelMode = "all";
+      document.getElementById("searchInput").value = "";
+      document.querySelectorAll("#filterChips .chip").forEach((c) => c.classList.toggle("active", c.dataset.filter === "all"));
+      document.querySelectorAll("#levelChips .chip").forEach((c) => c.classList.toggle("active", c.dataset.level === "all"));
+      renderSidebar();
+      return;
+    }
     const btn = e.target.closest("[data-lesson]");
     if (btn) selectLesson(btn.dataset.lesson);
+  });
+  document.getElementById("lessonHeader").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-nav-lesson]");
+    if (btn) selectLesson(btn.dataset.navLesson);
   });
   document.getElementById("ddTabs").addEventListener("click", (e) => {
     const btn = e.target.closest("[data-tab]");
@@ -1281,6 +1325,12 @@
 
     const tag = (document.activeElement?.tagName || "").toLowerCase();
     if (tag === "input" || tag === "textarea" || tag === "select") return;
+    if (e.key === "/") {
+      e.preventDefault();
+      const si = document.getElementById("searchInput");
+      if (si) { si.focus(); si.select(); }
+      return;
+    }
     if (currentTab === "transcript") {
       if (e.code === "Space") {
         e.preventDefault();

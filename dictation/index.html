@@ -26,11 +26,17 @@
   <div class="layout">
     <aside class="sidebar" id="sidebar">
       <div class="side-head">
-        <input id="searchInput" type="search" placeholder="🔍 Tìm bài, từ vựng, mẫu câu..." autocomplete="off" />
+        <input id="searchInput" type="search" placeholder="🔍 Tìm số bài, tên, từ vựng, câu thoại... (phím /)" autocomplete="off" />
         <div class="filters" id="filterChips">
           <button class="chip active" type="button" data-filter="all">Tất cả</button>
           <button class="chip" type="button" data-filter="todo">⚪ Chưa xong</button>
           <button class="chip" type="button" data-filter="done">✅ Đã xong</button>
+        </div>
+        <div class="filters" id="levelChips">
+          <button class="chip active" type="button" data-level="all">Mọi level</button>
+          <button class="chip" type="button" data-level="A1">A1</button>
+          <button class="chip" type="button" data-level="A2">A2</button>
+          <button class="chip" type="button" data-level="B1">B1</button>
         </div>
         <div class="progress-wrap">
           <div class="progress-bar"><div class="progress-fill" id="overallFill"></div></div>
