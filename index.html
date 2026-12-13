@@ -51,9 +51,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tag { background: var(--surface-2); border: 1px solid var(--border); border-radius: 7px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: var(--muted); }
 .foot { display: flex; gap: 8px; align-items: center; margin-top: auto; }
 .open { flex: 1; text-align: center; text-decoration: none; background: var(--accent); color: #fff; font-weight: 700; font-size: 14px; padding: 10px 12px; border-radius: 10px; border: 0; }
-.top-go { text-decoration: none; background: var(--accent); color: #fff; border: 1px solid var(--accent); border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 700; }
-:root[data-theme="dark"] .open, :root[data-theme="dark"] .top-go { color: #0b1120; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .open, :root:not([data-theme="light"]) .top-go { color: #0b1120; } }
+:root[data-theme="dark"] .open { color: #0b1120; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .open { color: #0b1120; } }
 .open:hover { filter: brightness(1.08); }
 .status { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 9px 8px; font-size: 12.5px; font-weight: 700; color: var(--muted); white-space: nowrap; }
 .status[data-s="1"] { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 40%, var(--border)); }
@@ -123,7 +122,6 @@ mark { background: color-mix(in srgb, var(--warn) 30%, transparent); color: inhe
       <p>Toàn bộ khóa học, mẫu câu, flashcard và tài liệu 20/80 ở một nơi.</p>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-      <a class="top-go" href="dictation/index.html" data-open="dictation">🎧 Dictation (90 bài)</a>
       <span id="syncSlot"></span>
       <button class="icon-btn" id="themeBtn" title="Đổi giao diện sáng/tối">🌓 Giao diện</button>
     </div>
