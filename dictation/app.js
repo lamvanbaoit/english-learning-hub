@@ -901,6 +901,7 @@
       const cnt = v._count || 1;
       const moreOccs = activeScope === "all" && v._lessons && v._lessons.length > 1 ? v._lessons.slice(1) : [];
       const { playAttr, loopAttr, isThisLooping } = refAudioAttrs(v, lesson, activeScope);
+      const oxUrl = `https://www.oxfordlearnersdictionaries.com/search/english/?q=${encodeURIComponent(v[textKey])}`;
       return `
       <tr>
         <td>
@@ -942,6 +943,7 @@
             <button class="btn sm" type="button" data-say-en="${esc(v[textKey])}" title="Nghe phát âm">🔊</button>
             ${v.time !== undefined ? `<button class="btn sm" type="button" ${playAttr} title="${refRepeat ? "Nghe lặp câu này trong bài (.mp3)" : "Nghe từ câu này trong bài (.mp3)"}">▶</button>` : ""}
             ${v.time !== undefined ? `<button class="btn sm ${isThisLooping ? "active" : ""}" type="button" ${loopAttr} title="Nghe lặp đúng 1 câu này trong bài (.mp3)">🔁</button>` : ""}
+            <a class="btn sm" href="${oxUrl}" target="_blank" rel="noopener" title="Mở trên Oxford Learner's Dictionaries để nghe giọng chuẩn UK/US">Ox ↗</a>
           </div>
         </td>
       </tr>
