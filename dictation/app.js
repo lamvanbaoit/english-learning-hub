@@ -108,6 +108,8 @@
   let ftShowVi = false;
   let ftAutoScroll = true;
   let ftRepeat = false;
+  let refRepeat = false;
+  let refLoopRange = null;
   const cefrFilterByTab = { vocab: "all", linking: "all", patterns: "all" };
   const scopeByTab = { vocab: "lesson", linking: "lesson", patterns: "lesson" };
   const sortByTab = { vocab: "order", linking: "order" };
@@ -307,17 +309,32 @@
     ensureLoaded(lesson, true, line.start);
   }
 
-  function playAtSecond(sec) {
+  function findLineAtSec(lesson, sec) {
+    if (!lesson || !lesson.lines || !lesson.lines.length) return null;
+    return lesson.lines.find((l) => sec >= l.start - 0.2 && sec <= l.end + 0.2)
+      || lesson.lines.reduce((best, l) => (!best || Math.abs(l.start - sec) < Math.abs(best.start - sec) ? l : best), null);
+  }
+
+  function playAtSecond(sec, forceRepeat = false) {
     const lesson = currentLesson();
     if (!lesson) return;
-    playMode = "full";
+    const shouldRepeat = Boolean(forceRepeat || refRepeat);
+    const ln = shouldRepeat ? findLineAtSec(lesson, sec) : null;
+    if (shouldRepeat && ln) {
+      playMode = "sentence";
+      refLoopRange = { lessonId: lesson.id, start: ln.start, end: ln.end };
+    } else {
+      playMode = "full";
+      refLoopRange = null;
+    }
+    const targetSec = shouldRepeat && ln ? ln.start : sec;
     clearAudioTimers();
     if (isAudioLesson(lesson)) {
-      ensureAudioLoaded(lesson, true, Math.max(lesson.start, sec));
+      ensureAudioLoaded(lesson, true, Math.max(lesson.start, targetSec));
       return;
     }
     if (!ytPlayer || !ytReady) { showToast("Đang tải luồng âm thanh YouTube..."); return; }
-    ensureLoaded(lesson, true, Math.max(lesson.start, sec));
+    ensureLoaded(lesson, true, Math.max(lesson.start, targetSec));
   }
 
   function pauseClip() {
@@ -349,6 +366,8 @@
     if (b1) b1.textContent = isPlaying ? "⏸" : "▶";
     const b2 = document.getElementById("ftPlayBtn");
     if (b2) b2.textContent = isPlaying ? "⏸ Tạm dừng" : (ftRepeat ? "▶ Lặp câu đang chọn" : "▶ Nghe từ câu đang chọn");
+    const b3 = document.getElementById("refStopBtn");
+    if (b3) b3.hidden = !isPlaying;
   }
 
   function startTick() {
@@ -371,7 +390,14 @@
 
       if (!isPlaying) return;
 
-      // Single-sentence boundary (Dictation or Full Transcript with Repeat ON)
+      // Single-sentence boundary (Dictation, Full Transcript with Repeat ON, or Ref tabs with Repeat ON)
+      const isRefTab = currentTab === "vocab" || currentTab === "linking" || currentTab === "patterns";
+      if (isRefTab && refRepeat && playMode === "sentence" && refLoopRange && refLoopRange.lessonId === lesson.id) {
+        if (t >= refLoopRange.end + 0.12) {
+          seekMedia(lesson, refLoopRange.start);
+        }
+        return;
+      }
       if ((currentTab === "dictation" || (currentTab === "transcript" && ftRepeat)) && playMode === "sentence" && line) {
         if (t >= line.end + 0.12) {
           if ((currentTab === "dictation" && repeatLine) || (currentTab === "transcript" && ftRepeat)) {
@@ -822,6 +848,8 @@
               ${activeSort === "freq" ? "🔥 Gặp nhiều nhất" : "↕️ Xếp theo tần suất"}
             </button>
           ` : ""}
+          <button class="btn sm ${refRepeat ? "active" : ""}" type="button" id="refRepeatBtn" title="Khi BẬT, bấm ▶ hoặc 🔁 sẽ chỉ nghe lặp đúng 1 câu chứa từ đó trong file .mp3">🔁 Lặp 1 câu: ${refRepeat ? "BẬT" : "TẮT"}</button>
+          <button class="btn sm" type="button" id="refStopBtn" ${isPlaying ? "" : "hidden"} title="Dừng phát audio">⏸ Dừng</button>
           ${!isAudioLesson(lesson) && activeScope === "lesson" ? `<button class="btn sm ${showVideoBox ? "active" : ""}" type="button" id="ddToggleVideo">${showVideoBox ? "🙈 Ẩn video" : "📺 Hiện video"}</button>` : ""}
         </div>
       </div>`;
@@ -858,6 +886,11 @@
       const playAttr = activeScope === "all" && v._lessonId !== lesson.id
         ? `data-jump-lesson="${esc(v._lessonId)}" data-jump-sec="${v.time ?? 0}"`
         : `data-jump-sec="${v.time ?? 0}"`;
+      const loopAttr = activeScope === "all" && v._lessonId !== lesson.id
+        ? `data-loop-lesson="${esc(v._lessonId)}" data-loop-sec="${v.time ?? 0}"`
+        : `data-loop-sec="${v.time ?? 0}"`;
+      const isThisLooping = refRepeat && refLoopRange && refLoopRange.lessonId === (v._lessonId || lesson.id)
+        && (v.time ?? 0) >= refLoopRange.start - 0.2 && (v.time ?? 0) <= refLoopRange.end + 0.2;
       return `
       <tr>
         <td>
@@ -897,7 +930,8 @@
         <td>
           <div style="display:flex;gap:5px">
             <button class="btn sm" type="button" data-say-en="${esc(v[textKey])}" title="Nghe phát âm">🔊</button>
-            ${v.time !== undefined ? `<button class="btn sm" type="button" ${playAttr} title="Nghe trong bài">▶</button>` : ""}
+            ${v.time !== undefined ? `<button class="btn sm" type="button" ${playAttr} title="${refRepeat ? "Nghe lặp câu này trong bài (.mp3)" : "Nghe từ câu này trong bài (.mp3)"}">▶</button>` : ""}
+            ${v.time !== undefined ? `<button class="btn sm ${isThisLooping ? "active" : ""}" type="button" ${loopAttr} title="Nghe lặp đúng 1 câu này trong bài (.mp3)">🔁</button>` : ""}
           </div>
         </td>
       </tr>
@@ -1262,6 +1296,41 @@
       renderTabBody();
       return;
     }
+    if (e.target.closest("#refRepeatBtn")) {
+      refRepeat = !refRepeat;
+      if (refRepeat) {
+        playMode = "sentence";
+        const t = getMediaTime(lesson);
+        const ln = findLineAtSec(lesson, t ?? 0);
+        if (ln) refLoopRange = { lessonId: lesson.id, start: ln.start, end: ln.end };
+      } else {
+        playMode = "full";
+        refLoopRange = null;
+      }
+      renderTabBody();
+      return;
+    }
+    if (e.target.closest("#refStopBtn")) {
+      pauseClip();
+      return;
+    }
+    const loopSec = e.target.closest("[data-loop-sec]");
+    if (loopSec) {
+      const targetLessonId = loopSec.dataset.loopLesson;
+      const sec = Number(loopSec.dataset.loopSec);
+      if (targetLessonId && targetLessonId !== currentLessonId) {
+        selectLesson(targetLessonId);
+      }
+      refRepeat = true;
+      const activeLesson = currentLesson();
+      if (!isAudioLesson(activeLesson)) {
+        showVideoBox = true;
+        renderTabs();
+      }
+      playAtSecond(sec, true);
+      renderTabBody();
+      return;
+    }
     const jumpSec = e.target.closest("[data-jump-sec]");
     if (jumpSec) {
       const targetLessonId = jumpSec.dataset.jumpLesson;
@@ -1273,9 +1342,9 @@
       if (!isAudioLesson(activeLesson)) {
         showVideoBox = true;
         renderTabs();
-        renderTabBody();
       }
-      playAtSecond(sec);
+      playAtSecond(sec, false);
+      if (refRepeat) renderTabBody();
       return;
     }
     const sayUk = e.target.closest("[data-say-uk]");
