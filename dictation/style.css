@@ -363,21 +363,21 @@ a { color: inherit; }
 .dd-settings-box[hidden] { display: none; }
 .pick-label { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; cursor: pointer; }
 
-/* Audio player strip (DailyDictation look) */
+/* Audio player strip (sleek single-row bar on desktop & mobile) */
 .dd-audio-strip {
   display: flex;
   align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
+  gap: 8px;
+  flex-wrap: nowrap;
   background: var(--surface-alt);
   border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 7px 14px;
+  border-radius: 14px;
+  padding: 8px 12px;
   max-width: 620px;
 }
 .dd-play-circle {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 999px;
   border: 0;
   background: var(--primary);
@@ -389,7 +389,8 @@ a { color: inherit; }
 }
 .dd-play-circle:hover { background: var(--primary-hover); }
 .dd-prog-track {
-  flex: 1 1 160px;
+  flex: 1 1 40px;
+  min-width: 40px;
   height: 6px;
   background: var(--border-strong);
   border-radius: 999px;
@@ -401,15 +402,31 @@ a { color: inherit; }
   background: var(--primary);
   transition: width 0.15s linear;
 }
-.dd-time { font-size: 12.5px; font-variant-numeric: tabular-nums; color: var(--text-muted); font-weight: 700; }
+.dd-time {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
 .dd-speed-sel {
   border: 1px solid var(--border);
   background: var(--surface);
-  border-radius: 999px;
-  padding: 3px 9px;
+  border-radius: 8px;
+  padding: 4px 7px;
   font-size: 12.5px;
   font-weight: 700;
   cursor: pointer;
+  flex-shrink: 0;
+}
+#ddRepeatBtn {
+  width: 34px;
+  height: 34px;
+  min-height: 34px;
+  padding: 0;
+  border-radius: 8px;
+  flex-shrink: 0;
 }
 
 /* Dictation Input Area */
@@ -844,8 +861,8 @@ html[data-theme="dark"] {
   .btn.sm { min-height: 36px; padding: 6px 10px; font-size: 12.5px; }
   .btn.icon { min-height: 36px; padding: 6px 9px; }
 
-  /* Prevent iOS Safari auto-zoom on focus */
-  input, textarea, select, #ddInput, #searchInput, .dd-speed-sel {
+  /* Prevent iOS Safari auto-zoom on text inputs */
+  input, textarea, #ddInput, #searchInput {
     font-size: 16px !important;
   }
 
@@ -896,11 +913,15 @@ html[data-theme="dark"] {
   /* Tab 1: Dictation */
   .dd-nav-bar { flex-wrap: wrap; gap: 6px; }
   .dd-audio-strip {
-    border-radius: 14px;
-    padding: 10px 12px;
-    gap: 8px;
+    border-radius: 12px;
+    padding: 7px 9px;
+    gap: 7px;
   }
-  .dd-prog-track { flex: 1 1 120px; }
+  .dd-play-circle { width: 34px; height: 34px; }
+  .dd-time { font-size: 11.5px; }
+  .dd-speed-sel { font-size: 12.5px; padding: 4px 5px; height: 32px; }
+  #ddRepeatBtn { width: 32px; height: 32px; min-height: 32px; }
+  .dd-prog-track { flex: 1 1 32px; min-width: 32px; }
   .dd-textarea { resize: none; min-height: 84px; padding: 12px 46px 12px 12px; }
   .dd-mic-float { right: 8px; bottom: 8px; }
   .dd-controls-row { flex-direction: column; align-items: stretch; gap: 8px; }
