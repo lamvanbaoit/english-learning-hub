@@ -1,0 +1,765 @@
+{
+  "id": "dd-17-i-hate-to-get-up",
+  "order": 16,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/17-i-hate-to-get-up.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/17-i-hate-to-get-up.415/listen-and-type",
+  "title": "17. I Hate to Get Up — Tôi ghét phải dậy sớm",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Thói quen & Công việc",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 27.68,
+  "context": "Đoạn hội thoại ngắn (trình độ A2) rất gần gũi về thói quen buổi sáng và giờ giấc công việc: người A than phiền phải dậy từ 6 giờ để kịp có mặt ở chỗ làm trước 7 giờ, còn người B làm chủ hiệu sách mở cửa lúc 8:30 nên mãi đến 8 giờ mới thức dậy.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "I hate to get up in the morning.",
+      "vi": "Mình ghét phải thức dậy vào buổi sáng lắm.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "get up in the",
+          "detail": "Nối âm liên hoàn + Flap T: 'get up in' đọc rất mượt thành /ɡɛd‿ʌp‿ɪn ðə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "get up",
+          "detail": "Thức dậy, bước ra khỏi giường (còn 'wake up' chỉ là mở mắt tỉnh giấc)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 6.26,
+      "speaker": "B",
+      "text": "Me too! What time do you get up?",
+      "vi": "Mình cũng vậy! Bạn thường dậy lúc mấy giờ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What time do you",
+          "detail": "Âm /t/ cuối 'What' gộp vào âm /t/ đầu 'time' (/wʌt taɪm/), còn 'do you' lướt gọn thành /də jə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Me too!",
+          "detail": "Tôi cũng vậy! (dùng để đồng tình với một câu khẳng định)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.81,
+      "end": 8.68,
+      "speaker": "A",
+      "text": "At six o'clock.",
+      "vi": "Lúc sáu giờ đúng.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "At six o'clock",
+          "detail": "'At' đọc yếu thành /ət/; âm /s/ cuối 'six' nối thẳng sang 'o'clock' thành /sɪks‿əˈklɑːk/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "o'clock",
+          "detail": "Giờ đúng — chỉ dùng cho giờ chẵn từ 1 đến 12, không dùng kèm số phút (như 8:30)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.23,
+      "end": 11.78,
+      "speaker": "B",
+      "text": "Why do you get up so early?",
+      "vi": "Sao bạn phải dậy sớm thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "do you get up",
+          "detail": "'do you' đọc lướt /də jə/, nối Flap T ở 'get up' (/ɡɛd‿ʌp/), nhấn vào 'Why' và 'early' (/ˈɝː.li/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.33,
+      "end": 14.37,
+      "speaker": "A",
+      "text": "I have to be at work by seven.",
+      "vi": "Mình phải có mặt ở chỗ làm trước bảy giờ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "have to",
+          "detail": "Khi mang nghĩa 'phải', âm /v/ trong 'have' biến thành âm vô thanh /f/ trước 'to' → đọc là /ˈhæf.tə/ ('hafta')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "by seven",
+          "detail": "Trước 7 giờ / chậm nhất là 7 giờ (giới từ 'by' chỉ mốc hạn chót)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.92,
+      "end": 17.41,
+      "speaker": "B",
+      "text": "I don't get up until eight.",
+      "vi": "Mình thì đến tận tám giờ mới dậy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "get up until eight",
+          "detail": "Nối liên hoàn 4 từ: /ɡɛd‿ʌp‿ənˈtɪl‿eɪt/ — mẫu nối âm rất đặc trưng của tiếng Anh Mỹ."
+        },
+        {
+          "type": "vocab",
+          "phrase": "not ... until",
+          "detail": "Mãi cho đến tận [mốc giờ] mới... (cấu trúc tự nhiên để nhấn mạnh làm việc gì khá muộn)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.96,
+      "end": 20.15,
+      "speaker": "A",
+      "text": "You're lucky. What do you do?",
+      "vi": "Bạn sướng thật đấy. Bạn làm nghề gì vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What do you do",
+          "detail": "Đọc nối tự nhiên rất gọn thành /ˈwʌd.ə jə duː/, nhấn mạnh vào 'What' và chữ 'do' cuối câu."
+        },
+        {
+          "type": "vocab",
+          "phrase": "What do you do?",
+          "detail": "Bạn làm nghề gì? (khác với 'What are you doing?' = Bạn đang làm gì lúc này?)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 20.7,
+      "end": 22.79,
+      "speaker": "B",
+      "text": "I own a bookstore.",
+      "vi": "Mình làm chủ một hiệu sách.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "own a",
+          "detail": "Âm /n/ cuối 'own' nối sang mạo từ yếu 'a' thành /oʊn‿ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "bookstore",
+          "detail": "Hiệu sách, nhà sách (danh từ ghép, nhấn trọng âm ở âm đầu /ˈbʊk.stɔːr/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 23.34,
+      "end": 25.21,
+      "speaker": "A",
+      "text": "What time does your store open?",
+      "vi": "Cửa hàng của bạn mấy giờ mở cửa?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "does your / store open",
+          "detail": "'does your' hay hòa âm nghe như /dʌʒ‿ɚ/; âm /r/ cuối 'store' nối mượt sang 'open' thành /stɔːr‿ˈoʊ.pən/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 25.76,
+      "end": 27.68,
+      "speaker": "B",
+      "text": "At 8:30.",
+      "vi": "Lúc 8 giờ rưỡi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "At 8:30",
+          "detail": "Đọc nối Flap T 'At eight' thành /əd‿eɪt/, theo sau là 'thirty' /ˈθɝː.di/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "get up in the morning",
+      "pronounced": "ged-up-in-da morning /ɡɛd‿ʌp‿ɪn ðə ˈmɔːrnɪŋ/",
+      "explain": "Nối liên tiếp 3 từ 'get up in' với Flap T ở 'get' và nối /p/ sang 'in', tạo nhịp nói rất trôi chảy.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "What time do you get up?",
+      "pronounced": "wut time duh-ya ged-up",
+      "explain": "'do you' rút thành /də.jə/ và 'get up' nối qua flap T thành /ɡed‿ʌp/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.81,
+      "phrase": "At six o'clock",
+      "pronounced": "ut sik-suh-klok /ət sɪks‿əˈklɑːk/",
+      "explain": "Giới từ 'At' đọc yếu /ət/, âm /s/ cuối 'six' nối liền sang âm /ə/ đầu 'o'clock'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.23,
+      "phrase": "Why do you get up so early?",
+      "pronounced": "why duh-ya ged-up so-wur-ly",
+      "explain": "Nối âm lướt /w/ giữa 'so' và 'early' (/soʊ‿ˈwɜːr.li/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.33,
+      "phrase": "have to be at work",
+      "pronounced": "haf-tuh bee ut work /ˈhæf.tə biː ət wɝːk/",
+      "explain": "'have to' khi diễn tả sự bắt buộc luôn biến âm /v/ thành /f/ (/ˈhæf.tə/), không đọc tách thành /hæv tuː/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.92,
+      "phrase": "get up until eight",
+      "pronounced": "ged-up-un-til-ayt /ɡɛd‿ʌp‿ənˈtɪl‿eɪt/",
+      "explain": "Nối 4 từ không ngắt quãng: /t/→/d/ ('get up'), /p/→/ə/ ('up until') và /l/→/eɪ/ ('until eight').",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.96,
+      "phrase": "What do you do",
+      "pronounced": "whad-uh-ya do /ˈwʌd.ə jə duː/",
+      "explain": "Câu hỏi nghề nghiệp cực nhanh: 'What do you' rút gọn thành /ˈwʌd.ə jə/, dồn trọng âm cuối câu vào chữ 'do'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.7,
+      "phrase": "I own a bookstore",
+      "pronounced": "I-yown-uh bookstore /aɪ‿joʊn‿ə/",
+      "explain": "Nối liên hoàn 'I_own_a': /j/ nối I→own và /n/ nối own→a.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 23.34,
+      "phrase": "does your store open",
+      "pronounced": "duzh-er stor-oh-pen /dʌʒ‿ɚ stɔːr‿ˈoʊpən/",
+      "explain": "Hòa âm /z/ + /j/ ở 'does your' thành /ʒ/ và nối âm /r/ cuối 'store' sang nguyên âm /oʊ/ của 'open'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 25.76,
+      "phrase": "At 8:30",
+      "pronounced": "ad-eight thir-dy /æd‿eɪt ˈθɜːr.di/",
+      "explain": "Flap T xuất hiện tới 2 chỗ: 'At_eight' (/æd‿eɪt/) và 'thirty' (/ˈθɜːr.di/).",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "hate",
+      "ipa": "/heɪt/",
+      "pos": "v",
+      "meaning": "ghét, rất không thích",
+      "example": "I hate to get up in the morning.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/heɪt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi sáng",
+      "example": "I hate to get up in the morning.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian, giờ giấc",
+      "example": "Me too! What time do you get up?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "o'clock",
+      "ipa": "/əˈklɑːk/",
+      "pos": "adv",
+      "meaning": "giờ đúng (vd: six o'clock = 6 giờ đúng)",
+      "example": "At six o'clock.",
+      "time": 6.81,
+      "level": "A1",
+      "ipaUk": "/əˈklɒk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "early",
+      "ipa": "/ˈɜːrli/",
+      "pos": "adv",
+      "meaning": "sớm",
+      "example": "Why do you get up so early?",
+      "time": 9.23,
+      "level": "A1",
+      "ipaUk": "/ˈɜːli/"
+    },
+    {
+      "lineId": "l4",
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adv",
+      "meaning": "tại sao",
+      "example": "Why do you get up so early?",
+      "time": 9.23,
+      "level": "A1",
+      "ipaUk": "/waɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "work",
+      "ipa": "/wɜːrk/",
+      "pos": "n",
+      "meaning": "chỗ làm, nơi làm việc",
+      "example": "I have to be at work by seven.",
+      "time": 12.33,
+      "level": "A1",
+      "ipaUk": "/wɜːk/"
+    },
+    {
+      "lineId": "l5",
+      "word": "by",
+      "ipa": "/baɪ/",
+      "pos": "prep",
+      "meaning": "trước (một mốc thời gian, không muộn hơn)",
+      "example": "I have to be at work by seven.",
+      "time": 12.33,
+      "level": "A2",
+      "ipaUk": "/baɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "until",
+      "ipa": "/ənˈtɪl/",
+      "pos": "prep",
+      "meaning": "cho đến khi, mãi tới tận",
+      "example": "I don't get up until eight.",
+      "time": 14.92,
+      "level": "A1",
+      "ipaUk": "/ənˈtɪl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "lucky",
+      "ipa": "/ˈlʌki/",
+      "pos": "adj",
+      "meaning": "may mắn, sướng",
+      "example": "You're lucky. What do you do?",
+      "time": 17.96,
+      "level": "A2",
+      "ipaUk": "/ˈlʌki/"
+    },
+    {
+      "lineId": "l8",
+      "word": "own",
+      "ipa": "/əʊn/",
+      "pos": "v",
+      "meaning": "sở hữu, làm chủ",
+      "example": "I own a bookstore.",
+      "time": 20.7,
+      "level": "A2",
+      "ipaUk": "/əʊn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "bookstore",
+      "ipa": "/ˈbʊkstɔːr/",
+      "pos": "n",
+      "meaning": "hiệu sách, nhà sách",
+      "example": "I own a bookstore.",
+      "time": 20.7,
+      "level": "A2",
+      "ipaUk": "/ˈbʊkstɔː(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "store",
+      "ipa": "/stɔːr/",
+      "pos": "n",
+      "meaning": "cửa hàng, tiệm",
+      "example": "What time does your store open?",
+      "time": 23.34,
+      "level": "A1",
+      "ipaUk": "/stɔː(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "open",
+      "ipa": "/ˈəʊpən/",
+      "pos": "v",
+      "meaning": "mở cửa (bắt đầu hoạt động)",
+      "example": "What time does your store open?",
+      "time": 23.34,
+      "level": "A1",
+      "ipaUk": "/ˈəʊpən/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "get up",
+      "ipa": "/ɡet ʌp/",
+      "pos": "cụm động từ",
+      "meaning": "thức dậy, ra khỏi giường",
+      "example": "I hate to get up in the morning.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ɡet ʌp/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "in the morning",
+      "ipa": "/ɪn ðə ˈmɔːrnɪŋ/",
+      "pos": "cụm giới từ",
+      "meaning": "vào buổi sáng",
+      "example": "I hate to get up in the morning.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪn ðə ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "Me too",
+      "ipa": "/miː tuː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi cũng vậy",
+      "example": "Me too! What time do you get up?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/miː tuː/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "at work",
+      "ipa": "/ət wɜːrk/",
+      "pos": "cụm giới từ",
+      "meaning": "ở chỗ làm, đang đi làm",
+      "example": "I have to be at work by seven.",
+      "time": 12.33,
+      "level": "A2",
+      "ipaUk": "/ət wɜːk/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "have to be at work",
+      "ipa": "/hæv tə biː ət wɜːrk/",
+      "pos": "cụm động từ",
+      "meaning": "phải có mặt ở chỗ làm",
+      "example": "I have to be at work by seven.",
+      "time": 12.33,
+      "level": "A2",
+      "ipaUk": "/hæv tə biː ət wɜːk/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "What do you do",
+      "ipa": "/wʌt duː juː duː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "bạn làm nghề gì?",
+      "example": "You're lucky. What do you do?",
+      "time": 17.96,
+      "level": "A1",
+      "ipaUk": "/wɒt duː juː duː/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "own a bookstore",
+      "ipa": "/əʊn ə ˈbʊkstɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "làm chủ một hiệu sách",
+      "example": "I own a bookstore.",
+      "time": 20.7,
+      "level": "A2",
+      "ipaUk": "/əʊn ə ˈbʊkstɔː(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "I hate to [V] ...",
+      "meaning": "Tôi ghét phải [làm gì đó]...",
+      "nuance": "Cách nói cảm xúc rất tự nhiên về những việc mình không thích làm hằng ngày (cũng có thể dùng 'I hate + V-ing').",
+      "quote": "I hate to get up in the morning.",
+      "time": 0.0,
+      "examples": [
+        "I hate to sit in traffic after work.",
+        "I hate to bother you, but do you have a minute?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "What time do [you / they] [V]?",
+      "meaning": "[Bạn / Họ] thường [làm gì] lúc mấy giờ?",
+      "nuance": "Mẫu câu hỏi thói quen hàng ngày (hiện tại đơn). Với ngôi thứ 3 số ít dùng 'What time does ...?'.",
+      "quote": "Me too! What time do you get up?",
+      "time": 2.42,
+      "examples": [
+        "What time do you usually start work?",
+        "What time do you go to bed on weekdays?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l4",
+      "chunk": "Why do you [V] so [early / late / often]?",
+      "meaning": "Sao bạn lại [làm gì] [sớm / muộn / thường xuyên] thế?",
+      "nuance": "Mẫu hỏi lý do kèm cảm giác ngạc nhiên với 'so + adv'.",
+      "quote": "Why do you get up so early?",
+      "time": 9.23,
+      "examples": [
+        "Why do you work so late?",
+        "Why do you drink coffee so often?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "I have to be at [place] by [time].",
+      "meaning": "Tôi phải có mặt ở [địa điểm] trước [mốc giờ].",
+      "nuance": "Nhớ dùng 'be at' (có mặt ở) và 'by + mốc giờ' để diễn tả hạn chót phải tới nơi.",
+      "quote": "I have to be at work by seven.",
+      "time": 12.33,
+      "examples": [
+        "I have to be at the airport by six tomorrow morning.",
+        "I have to be at the office by nine for a stand-up meeting."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "I don't [V] until [time].",
+      "meaning": "Tôi mãi đến [mốc giờ] mới [làm gì].",
+      "nuance": "Rất hay dùng để nói về lịch trình muộn (mãi tới giờ đó mới dậy, mới ăn trưa, mới tan làm...).",
+      "quote": "I don't get up until eight.",
+      "time": 14.92,
+      "examples": [
+        "I don't finish work until seven most days.",
+        "I don't drink coffee until ten in the morning."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l7",
+      "chunk": "You're lucky. What do you do?",
+      "meaning": "Bạn sướng thật đấy. Bạn làm nghề gì vậy?",
+      "nuance": "Câu hỏi nghề nghiệp chuẩn giao tiếp ('What do you do?' thay vì hỏi cứng 'What is your job?').",
+      "quote": "You're lucky. What do you do?",
+      "time": 17.96,
+      "examples": [
+        "Nice to meet you! What do you do?",
+        "You work remotely? You're lucky. What do you do?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c8",
+      "lineId": "l8",
+      "chunk": "I own [a + business / item].",
+      "meaning": "Tôi làm chủ / sở hữu [một cửa hàng / thứ gì đó].",
+      "nuance": "Dùng động từ 'own' ngắn gọn và chuyên nghiệp khi nói về tài sản hoặc việc kinh doanh.",
+      "quote": "I own a bookstore.",
+      "time": 20.7,
+      "examples": [
+        "I own a small coffee shop.",
+        "We own the domain name."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l9",
+      "chunk": "What time does [the place / your store] open?",
+      "meaning": "[Địa điểm / Cửa hàng của bạn] mấy giờ mở cửa?",
+      "nuance": "Mẫu câu thiết yếu khi hỏi giờ mở/đóng cửa ('open' / 'close') của quán xá, ngân hàng, văn phòng.",
+      "quote": "What time does your store open?",
+      "time": 23.34,
+      "examples": [
+        "What time does the bank open on Saturdays?",
+        "What time does the coffee shop close tonight?"
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Mình ghét phải thức dậy vào buổi sáng.",
+      "en": "I hate to get up in the morning.",
+      "tip": "Nối liên hoàn get_up_in → /ɡɛd‿ʌp‿ɪn/.",
+      "backchain": [
+        "in the morning.",
+        "get up in the morning.",
+        "I hate to get up in the morning."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Mình cũng vậy! Bạn thường dậy lúc mấy giờ?",
+      "en": "Me too! What time do you get up?",
+      "tip": "Gộp /t/ ở What_time và lướt do_you → /də jə/.",
+      "backchain": [
+        "you get up?",
+        "What time do you get up?",
+        "Me too! What time do you get up?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Sao bạn phải dậy sớm thế?",
+      "en": "Why do you get up so early?",
+      "tip": "Nối get_up → /ɡɛd‿ʌp/, nhấn vào 'Why' và 'early'.",
+      "backchain": [
+        "so early?",
+        "get up so early?",
+        "Why do you get up so early?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Mình phải có mặt ở chỗ làm trước bảy giờ.",
+      "en": "I have to be at work by seven.",
+      "tip": "Đọc have_to thành /ˈhæf.tə/ ('hafta'), dùng 'by' cho hạn chót.",
+      "backchain": [
+        "by seven.",
+        "at work by seven.",
+        "I have to be at work by seven."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Mình mãi đến tám giờ mới dậy.",
+      "en": "I don't get up until eight.",
+      "tip": "Nối liên hoàn 4 từ get_up_until_eight → /ɡɛd‿ʌp‿ənˈtɪl‿eɪt/.",
+      "backchain": [
+        "until eight.",
+        "get up until eight.",
+        "I don't get up until eight."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Bạn sướng thật đấy. Bạn làm nghề gì vậy?",
+      "en": "You're lucky. What do you do?",
+      "tip": "Đọc gọn What_do_you_do → /ˈwʌd.ə jə duː/.",
+      "backchain": [
+        "What do you do?",
+        "You're lucky. What do you do?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Cửa hàng của bạn mấy giờ mở cửa?",
+      "en": "What time does your store open?",
+      "tip": "Nối store_open → /stɔːr‿ˈoʊ.pən/.",
+      "backchain": [
+        "store open?",
+        "does your store open?",
+        "What time does your store open?"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Ngày mai mình phải có mặt ở văn phòng trước chín giờ.",
+      "en": "I have to be at the office by nine tomorrow.",
+      "tip": "Áp dụng mẫu 'I have to be at [place] by [time]' vào công việc.",
+      "backchain": [
+        "by nine tomorrow.",
+        "at the office by nine tomorrow.",
+        "I have to be at the office by nine tomorrow."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn mới quen ở quán cà phê (New Friend)",
+      "scenario": "Hai người đang trò chuyện làm quen vào sáng sớm, người kia hỏi giờ dậy và nghề nghiệp của bạn.",
+      "question": "You're here so early! What time do you usually get up, and what do you do?",
+      "targetChunks": [
+        "I hate to [V]",
+        "I have to be at [place] by [time]"
+      ],
+      "sampleAnswer": "I actually hate to get up early, but I get up at 6:30 because I have to be at work by eight. I'm a software engineer."
+    },
+    {
+      "id": "rp2",
+      "role": "Đồng nghiệp làm việc từ xa (Remote Coworker)",
+      "scenario": "Đồng nghiệp hỏi lịch sinh hoạt cuối tuần của bạn và giờ mở cửa của quán cà phê quen.",
+      "question": "Do you sleep in on weekends? By the way, what time does that bookstore café near your house open?",
+      "targetChunks": [
+        "I don't [V] until [time]",
+        "What time does [the place] open"
+      ],
+      "sampleAnswer": "Yes! On weekends, I don't get up until nine. The bookstore café opens at 8:30, so we can meet there around ten."
+    },
+    {
+      "id": "rp3",
+      "role": "Chủ tiệm địa phương (Local Shop Owner)",
+      "scenario": "Bạn gặp một người quen mới mở tiệm bánh và muốn hỏi giờ giấc làm việc của họ.",
+      "question": "I finally opened my own bakery last month, and I love being my own boss!",
+      "targetChunks": [
+        "What time do [you] [V]",
+        "What time does [your store] open"
+      ],
+      "sampleAnswer": "That's awesome—you're lucky! What time does your store open, and what time do you have to get up in the morning?"
+    }
+  ],
+  "step5Prompts": [
+    "Chia sẻ thói quen buổi sáng thật của bạn bằng 'I hate to ...', 'I get up at ...' và 'I have to be at ... by ...'.",
+    "So sánh ngày thường và cuối tuần của bạn bằng cấu trúc 'I don't ... until ...'.",
+    "Đặt 2 câu hỏi lịch trình hoặc giờ mở cửa bằng 'What time do you ...?' và 'What time does ... open?'."
+  ]
+}

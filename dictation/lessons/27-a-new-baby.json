@@ -1,0 +1,940 @@
+{
+  "id": "dd-27-a-new-baby",
+  "order": 25,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/27-a-new-baby.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/27-a-new-baby.425/listen-and-type",
+  "title": "27. A New Baby — Đón em bé mới chào đời",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Gia đình & Tin vui",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 35.65,
+  "context": "Đoạn hội thoại vui vẻ, ấm áp (trình độ A2) khi người A gặp ông Wallace trông rạng rỡ lạ thường và được nghe tin vui ông vừa lên chức bố của một bé gái siêu đáng yêu. Qua bài, bạn học cách chúc mừng tin vui, mô tả cân nặng em bé theo hệ đo Mỹ (pounds, ounces), thành ngữ khen dễ thương ('as cute as a button') và nét văn hóa tặng xì gà ăn mừng truyền thống.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.35,
+      "speaker": "A",
+      "text": "Well, hello, Mr Wallace.",
+      "vi": "Ồ, chào ông Wallace.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Well, hello",
+          "detail": "Cách chào niềm nở, thân mật kèm chút bất ngờ vui vẻ khi bắt gặp ai đó."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.9,
+      "end": 5.13,
+      "speaker": "A",
+      "text": "You seem unusually happy today.",
+      "vi": "Hôm nay trông ông vui lạ thường nhỉ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "seem unusually happy",
+          "detail": "'seem + adj' = trông có vẻ...; 'unusually' = một cách khác thường, lạ thường."
+        },
+        {
+          "type": "speech",
+          "phrase": "unusually",
+          "detail": "Đọc 4 âm tiết /ʌnˈjuː.ʒu.ə.li/, chú ý âm /ʒ/ ở âm tiết thứ 3."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.68,
+      "end": 8.13,
+      "speaker": "B",
+      "text": "I just became a father!",
+      "vi": "Tôi vừa mới lên chức bố đấy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "just became",
+          "detail": "Trong tiếng Anh Mỹ, hay dùng 'just + quá khứ đơn' (I just became...) để báo việc vừa mới xảy ra."
+        },
+        {
+          "type": "speech",
+          "phrase": "just became a",
+          "detail": "Âm /t/ cuối 'just' nuốt nhẹ trước /b/ ('jus became'), nối /m/ cuối 'became' sang 'a' thành /bɪˈkeɪm‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.68,
+      "end": 11.9,
+      "speaker": "A",
+      "text": "Congratulations. A boy or a girl?",
+      "vi": "Xin chúc mừng ông nhé! Bé trai hay bé gái vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Congratulations",
+          "detail": "Nhấn âm tiết thứ 4 (/kənˌɡrætʃ.əˈleɪ.ʃənz/), chữ 't' đọc thành /tʃ/ và luôn có 's' ở cuối khi chúc mừng."
+        },
+        {
+          "type": "speech",
+          "phrase": "or a",
+          "detail": "Nối âm /r/ cuối 'or' sang 'a' đọc lướt thành /ɔːr‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.45,
+      "end": 15.26,
+      "speaker": "B",
+      "text": "You never saw such a cute girl.",
+      "vi": "Chưa bao giờ thấy cô bé nào đáng yêu đến thế đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "such a cute girl",
+          "detail": "Cấu trúc nhấn mạnh 'such + a/an + tính từ + danh từ số ít' = một ... thật là ...!"
+        },
+        {
+          "type": "speech",
+          "phrase": "such a",
+          "detail": "Âm /tʃ/ cuối 'such' nối mượt sang mạo từ 'a' thành /sʌtʃ‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.81,
+      "end": 20.08,
+      "speaker": "B",
+      "text": "Nine pounds, three ounces... and as cute as a button.",
+      "vi": "Chín pound, ba ounce... và dễ thương hết nấc luôn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Nine pounds, three ounces",
+          "detail": "Đơn vị đo cân nặng trẻ sơ sinh ở Mỹ: 1 pound ≈ 0,45 kg, 1 ounce ≈ 28 g (9 lb 3 oz ≈ 4,17 kg — bé rất bụ bẫm!)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "as cute as a button",
+          "detail": "Thành ngữ tiếng Anh rất phổ biến nghĩa là cực kỳ đáng yêu, xinh xắn (như cúc áo nhỏ xinh)."
+        },
+        {
+          "type": "speech",
+          "phrase": "button",
+          "detail": "Trong giọng Mỹ, chữ 'tt' trong 'button' thường đọc chặn họng (glottal stop): /ˈbʌʔ.ən/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 20.63,
+      "end": 22.57,
+      "speaker": "A",
+      "text": "Doesn't this call for cigars?",
+      "vi": "Chuyện vui thế này chẳng phải nên khao xì gà sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "call for",
+          "detail": "Cụm động từ nghĩa là đòi hỏi, xứng đáng có (thường dùng với dịp ăn mừng: 'This calls for a celebration!'). Ở Mỹ xưa có tục người bố mới sinh con tặng xì gà ăn mừng."
+        },
+        {
+          "type": "speech",
+          "phrase": "Doesn't this",
+          "detail": "Âm /t/ cuối 'Doesn't' nuốt nhẹ trước /ð/ của 'this', nghe mượt thành /ˈdʌz.ən ðɪs/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 23.12,
+      "end": 30.11,
+      "speaker": "B",
+      "text": "Oh, yes. I forgot about the cigars. Here, have one.",
+      "vi": "Ồ, đúng rồi. Tôi quên béng mất vụ xì gà. Này, cầm lấy một điếu đi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "forgot about",
+          "detail": "Âm /t/ cuối 'forgot' nối sang nguyên âm 'about' thành flap T (/d/): /fərˈɡɑːd‿əˈbaʊt/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Here, have one",
+          "detail": "Cách mời thân mật khi đưa cho ai đó một món đồ, đồ ăn hoặc đồ uống."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 30.66,
+      "end": 32.96,
+      "speaker": "A",
+      "text": "Thank you. How's your wife?",
+      "vi": "Cảm ơn ông. Vợ ông sức khỏe thế nào rồi?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "How's your",
+          "detail": "Trong văn nói tự nhiên, 'your' giảm âm thành /jər/, nối sau 'How's' nghe gọn thành /haʊz jər/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 33.51,
+      "end": 35.65,
+      "speaker": "B",
+      "text": "She's just fine.",
+      "vi": "Cô ấy hoàn toàn khỏe mạnh.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "just fine",
+          "detail": "Âm /t/ cuối 'just' thường nuốt nhẹ trước phụ âm /f/ của 'fine', đọc liền thành /dʒʌs faɪn/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Well, hello, Mr Wallace",
+      "pronounced": "wel huh-LOH MIS-ter WAH-lis /ˈmɪs.tər ˈwɑː.lɪs/",
+      "explain": "Giữ nhịp dừng ngắn sau 'Well' và 'hello' để tạo giọng chào thân thiện, nhấn mạnh âm tiết đầu của 'Wallace'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.9,
+      "phrase": "seem unusually happy",
+      "pronounced": "seem un-YOO-zhoo-uh-lee HA-pee /ʌnˈjuː.ʒu.ə.li/",
+      "explain": "'unusually' là từ 4 âm tiết khó vì có âm /ʒ/ (giống chữ 's' trong 'vision') và âm lướt /u.ə/; nhớ nhấn âm 2.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.68,
+      "phrase": "just became a father",
+      "pronounced": "jus bi-KAY-muh FAH-ther /dʒʌs bɪˈkeɪm‿ə/",
+      "explain": "Âm /t/ cuối 'just' bị nuốt trước /b/ của 'became', còn âm /m/ cuối 'became' nối thẳng sang mạo từ 'a'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.68,
+      "phrase": "Congratulations",
+      "pronounced": "kuhn-gra-chuh-LAY-shuhnz /kənˌɡrætʃ.əˈleɪ.ʃənz/",
+      "explain": "Chữ 't' không đọc là /t/ mà đọc thành /tʃ/ (ch), trọng âm chính rơi vào âm tiết thứ 4 '-la-' và luôn có âm /z/ cuối.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.68,
+      "phrase": "A boy or a girl?",
+      "pronounced": "uh boy er-uh girl /ɔːr‿ə/",
+      "explain": "'or' đọc yếu thành /ər/ rồi nối trực tiếp âm /r/ sang 'a' thành 'er-uh', ngữ điệu lên ở 'boy' và xuống ở 'girl'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.45,
+      "phrase": "such a cute girl",
+      "pronounced": "suh-chuh kyoo(t) girl /sʌtʃ‿ə kjuːt ɡɜːrl/",
+      "explain": "Âm /tʃ/ cuối 'such' nối mượt sang 'a' thành 'suh-chuh'; âm /t/ cuối 'cute' chặn hơi trước /ɡ/ của 'girl'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 15.81,
+      "phrase": "Nine pounds, three ounces",
+      "pronounced": "nine poundz three OUN-siz /paʊndz θriː ˈaʊn.sɪz/",
+      "explain": "Chú ý bật đuôi /z/ ở 'pounds' và phát âm 2 âm tiết rõ đuôi /ɪz/ ở 'ounces'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 15.81,
+      "phrase": "as cute as a button",
+      "pronounced": "uhz kyoo-duhz-uh BUH-ʔuhn /əz kjuːd‿əz‿ə ˈbʌʔ.ən/",
+      "explain": "Hai từ 'as' đều giảm âm thành /əz/, flap T nối 'cute as' thành /kjuːd‿əz/, và 'button' giọng Mỹ đọc chặn họng (glottal T) ở giữa.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l7",
+      "time": 20.63,
+      "phrase": "Doesn't this call for cigars?",
+      "pronounced": "DUH-zuhn this call fer sih-GARZ /ˈdʌz.ən ðɪs kɔːl fər sɪˈɡɑːrz/",
+      "explain": "Nuốt /t/ ở 'Doesn't' trước 'this', đọc lướt 'for' thành /fər/, và nhấn âm tiết thứ 2 ở 'cigars'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 23.12,
+      "phrase": "forgot about the cigars",
+      "pronounced": "fer-GAH-duh-bou(t) thuh sih-GARZ /fərˈɡɑːd‿əˈbaʊt ðə/",
+      "explain": "Âm /t/ cuối 'forgot' nằm giữa 2 nguyên âm nên biến thành flap T (/d/) nối thẳng sang 'about'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 30.66,
+      "phrase": "How's your wife?",
+      "pronounced": "howz-yer wife /haʊz jər waɪf/",
+      "explain": "'your' không nhấn nên giảm âm mạnh thành /jər/, nghe dính liền ngay sau 'How's'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 33.51,
+      "phrase": "She's just fine",
+      "pronounced": "sheez jus fine /ʃiːz dʒʌs faɪn/",
+      "explain": "Âm /t/ cuối 'just' đứng trước phụ âm /f/ thường được nuốt nhẹ giúp câu nói mềm mại và tự nhiên hơn.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "hello",
+      "ipa": "/həˈləʊ/",
+      "pos": "interj",
+      "meaning": "xin chào",
+      "example": "Well, hello, Mr Wallace.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/həˈləʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "seem",
+      "ipa": "/siːm/",
+      "pos": "v",
+      "meaning": "có vẻ, dường như",
+      "example": "You seem unusually happy today.",
+      "time": 2.9,
+      "level": "A2",
+      "ipaUk": "/siːm/"
+    },
+    {
+      "lineId": "l2",
+      "word": "unusually",
+      "ipa": "/ʌnˈjuːʒuəli/",
+      "pos": "adv",
+      "meaning": "một cách khác thường, lạ thường",
+      "example": "You seem unusually happy today.",
+      "time": 2.9,
+      "level": "B2",
+      "ipaUk": "/ʌnˈjuːʒuəli/"
+    },
+    {
+      "lineId": "l2",
+      "word": "happy",
+      "ipa": "/ˈhæpi/",
+      "pos": "adj",
+      "meaning": "vui vẻ, hạnh phúc",
+      "example": "You seem unusually happy today.",
+      "time": 2.9,
+      "level": "A1",
+      "ipaUk": "/ˈhæpi/"
+    },
+    {
+      "lineId": "l2",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm nay",
+      "example": "You seem unusually happy today.",
+      "time": 2.9,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "just",
+      "ipa": "/dʒʌst/",
+      "pos": "adv",
+      "meaning": "vừa mới (l3); hoàn toàn, rất (l10: just fine)",
+      "example": "I just became a father!",
+      "time": 5.68,
+      "level": "A1",
+      "ipaUk": "/dʒʌst/"
+    },
+    {
+      "lineId": "l3",
+      "word": "became",
+      "ipa": "/bɪˈkeɪm/",
+      "pos": "v",
+      "meaning": "đã trở thành (quá khứ của become)",
+      "example": "I just became a father!",
+      "time": 5.68,
+      "level": "A1",
+      "ipaUk": "/bɪˈkeɪm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "father",
+      "ipa": "/ˈfɑːðər/",
+      "pos": "n",
+      "meaning": "người cha, bố",
+      "example": "I just became a father!",
+      "time": 5.68,
+      "level": "A1",
+      "ipaUk": "/ˈfɑːðə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "congratulations",
+      "ipa": "/kənˌɡrætʃəˈleɪʃnz/",
+      "pos": "n",
+      "meaning": "lời chúc mừng",
+      "example": "Congratulations. A boy or a girl?",
+      "time": 8.68,
+      "level": "B1",
+      "ipaUk": "/kənˌɡrætʃəˈleɪʃnz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "boy",
+      "ipa": "/bɔɪ/",
+      "pos": "n",
+      "meaning": "bé trai, cậu bé",
+      "example": "Congratulations. A boy or a girl?",
+      "time": 8.68,
+      "level": "A1",
+      "ipaUk": "/bɔɪ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "girl",
+      "ipa": "/ɡɜːrl/",
+      "pos": "n",
+      "meaning": "bé gái, cô bé",
+      "example": "Congratulations. A boy or a girl?",
+      "time": 8.68,
+      "level": "A1",
+      "ipaUk": "/ɡɜːl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "never",
+      "ipa": "/ˈnevər/",
+      "pos": "adv",
+      "meaning": "chưa bao giờ, không bao giờ",
+      "example": "You never saw such a cute girl.",
+      "time": 12.45,
+      "level": "A1",
+      "ipaUk": "/ˈnevə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "saw",
+      "ipa": "/sɔː/",
+      "pos": "v",
+      "meaning": "đã nhìn thấy (quá khứ của see)",
+      "example": "You never saw such a cute girl.",
+      "time": 12.45,
+      "level": "A1",
+      "ipaUk": "/sɔː/"
+    },
+    {
+      "lineId": "l5",
+      "word": "such",
+      "ipa": "/sʌtʃ/",
+      "pos": "det",
+      "meaning": "như thế, đến vậy (dùng để nhấn mạnh trước danh từ)",
+      "example": "You never saw such a cute girl.",
+      "time": 12.45,
+      "level": "A2",
+      "ipaUk": "/sʌtʃ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "cute",
+      "ipa": "/kjuːt/",
+      "pos": "adj",
+      "meaning": "dễ thương, đáng yêu",
+      "example": "You never saw such a cute girl.",
+      "time": 12.45,
+      "level": "B1",
+      "ipaUk": "/kjuːt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "nine",
+      "ipa": "/naɪn/",
+      "pos": "num",
+      "meaning": "số chín (9)",
+      "example": "Nine pounds, three ounces... and as cute as a button.",
+      "time": 15.81,
+      "level": "A1",
+      "ipaUk": "/naɪn/"
+    },
+    {
+      "lineId": "l6",
+      "word": "pounds",
+      "ipa": "/paʊndz/",
+      "pos": "n",
+      "meaning": "pound — đơn vị cân nặng Mỹ (1 pound ≈ 0,45 kg)",
+      "example": "Nine pounds, three ounces... and as cute as a button.",
+      "time": 15.81,
+      "level": "A1",
+      "ipaUk": "/paʊndz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "three",
+      "ipa": "/θriː/",
+      "pos": "num",
+      "meaning": "số ba (3)",
+      "example": "Nine pounds, three ounces... and as cute as a button.",
+      "time": 15.81,
+      "level": "A1",
+      "ipaUk": "/θriː/"
+    },
+    {
+      "lineId": "l6",
+      "word": "ounces",
+      "ipa": "/aʊnsɪz/",
+      "pos": "n",
+      "meaning": "ounce — đơn vị trọng lượng nhỏ (1 ounce ≈ 28 gram)",
+      "example": "Nine pounds, three ounces... and as cute as a button.",
+      "time": 15.81,
+      "level": "B2",
+      "ipaUk": "/aʊnsɪz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "button",
+      "ipa": "/ˈbʌtn/",
+      "pos": "n",
+      "meaning": "cái cúc áo, nút bấm",
+      "example": "Nine pounds, three ounces... and as cute as a button.",
+      "time": 15.81,
+      "level": "A2",
+      "ipaUk": "/ˈbʌtn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "v",
+      "meaning": "kêu gọi, đòi hỏi (trong cụm 'call for')",
+      "example": "Doesn't this call for cigars?",
+      "time": 20.63,
+      "level": "A1",
+      "ipaUk": "/kɔːl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "cigars",
+      "ipa": "/sɪˈɡɑːrz/",
+      "pos": "n",
+      "meaning": "xì gà (số nhiều của cigar)",
+      "example": "Doesn't this call for cigars?",
+      "time": 20.63,
+      "level": "B2",
+      "ipaUk": "/sɪˈɡɑːz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "forgot",
+      "ipa": "/fərˈɡɑːt/",
+      "pos": "v",
+      "meaning": "đã quên mất (quá khứ của forget)",
+      "example": "Oh, yes. I forgot about the cigars. Here, have one.",
+      "time": 23.12,
+      "level": "A1",
+      "ipaUk": "/fəˈɡɒt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "này, ở đây (dùng khi đưa vật gì cho ai)",
+      "example": "Oh, yes. I forgot about the cigars. Here, have one.",
+      "time": 23.12,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "v",
+      "meaning": "dùng, lấy (một món đồ ăn / thức uống / điếu xì gà)",
+      "example": "Oh, yes. I forgot about the cigars. Here, have one.",
+      "time": 23.12,
+      "level": "A1",
+      "ipaUk": "/hæv/"
+    },
+    {
+      "lineId": "l9",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you. How's your wife?",
+      "time": 30.66,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    },
+    {
+      "lineId": "l9",
+      "word": "wife",
+      "ipa": "/waɪf/",
+      "pos": "n",
+      "meaning": "vợ",
+      "example": "Thank you. How's your wife?",
+      "time": 30.66,
+      "level": "A1",
+      "ipaUk": "/waɪf/"
+    },
+    {
+      "lineId": "l10",
+      "word": "fine",
+      "ipa": "/faɪn/",
+      "pos": "adj",
+      "meaning": "khỏe mạnh, ổn thỏa",
+      "example": "She's just fine.",
+      "time": 33.51,
+      "level": "A1",
+      "ipaUk": "/faɪn/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "become a father",
+      "ipa": "/bɪˈkʌm ə ˈfɑːðər/",
+      "pos": "cụm động từ",
+      "meaning": "lên chức bố, trở thành người cha",
+      "example": "I just became a father!",
+      "time": 5.68,
+      "level": "A2",
+      "ipaUk": "/bɪˈkʌm ə ˈfɑːðə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "a boy or a girl",
+      "ipa": "/ə bɔɪ ɔːr ə ɡɜːrl/",
+      "pos": "cụm danh từ",
+      "meaning": "bé trai hay bé gái",
+      "example": "Congratulations. A boy or a girl?",
+      "time": 8.68,
+      "level": "A1",
+      "ipaUk": "/ə bɔɪ ɔːr ə ɡɜːl/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "as cute as a button",
+      "ipa": "/əz kjuːt əz ə ˈbʌtn/",
+      "pos": "thành ngữ",
+      "meaning": "cực kỳ đáng yêu, dễ thương hết nấc",
+      "example": "Nine pounds, three ounces... and as cute as a button.",
+      "time": 15.81,
+      "level": "B2",
+      "ipaUk": "/əz kjuːt əz ə ˈbʌtn/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "call for",
+      "ipa": "/kɔːl fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "đòi hỏi, xứng đáng có (một dịp ăn mừng hay hành động gì)",
+      "example": "Doesn't this call for cigars?",
+      "time": 20.63,
+      "level": "B2",
+      "ipaUk": "/kɔːl fɔː(r)/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "forget about",
+      "ipa": "/fərˈɡet əˈbaʊt/",
+      "pos": "cụm động từ",
+      "meaning": "quên mất, quên bẵng về điều gì",
+      "example": "Oh, yes. I forgot about the cigars. Here, have one.",
+      "time": 23.12,
+      "level": "A2",
+      "ipaUk": "/fəˈɡet əˈbaʊt/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "Here, have one",
+      "ipa": "/hɪr hæv wʌn/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Này, lấy một cái đi / mời bạn một cái",
+      "example": "Oh, yes. I forgot about the cigars. Here, have one.",
+      "time": 23.12,
+      "level": "A2",
+      "ipaUk": "/hɪə hæv wʌn/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "just fine",
+      "ipa": "/dʒʌst faɪn/",
+      "pos": "cụm giao tiếp",
+      "meaning": "hoàn toàn ổn, rất khỏe mạnh",
+      "example": "She's just fine.",
+      "time": 33.51,
+      "level": "A2",
+      "ipaUk": "/dʒʌst faɪn/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "You seem [adv] [adj] today.",
+      "meaning": "Hôm nay trông bạn có vẻ [trạng từ] [tính từ] nhỉ.",
+      "nuance": "Câu mở lời tinh tế để nhận xét tâm trạng hoặc vẻ ngoài của đồng nghiệp, bạn bè mà vẫn rất lịch sự.",
+      "quote": "You seem unusually happy today.",
+      "time": 2.9,
+      "examples": [
+        "You seem really tired today. Did you stay up late?",
+        "You seem unusually quiet today. Is everything okay?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "I just became [a/an + noun]!",
+      "meaning": "Tôi vừa mới trở thành [vai trò / danh hiệu mới]!",
+      "nuance": "Cách thông báo cột mốc lớn đầy hào hứng (lên chức bố/mẹ, trở thành quản lý, thành công dân mới...).",
+      "quote": "I just became a father!",
+      "time": 5.68,
+      "examples": [
+        "I just became an uncle this morning!",
+        "I just became a team lead at my company."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "You never saw such a [adj] [noun].",
+      "meaning": "Chưa từng thấy [cái gì / ai] nào [tính từ] đến thế đâu.",
+      "nuance": "Cách nói nhấn mạnh giàu cảm xúc trong văn nói Mỹ, dùng để khen ngợi nhiệt tình hoặc kể chuyện hào hứng.",
+      "quote": "You never saw such a cute girl.",
+      "time": 12.45,
+      "examples": [
+        "You never saw such a big crowd at the concert.",
+        "You never saw such a beautiful sunset in your life."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "... as cute as a button.",
+      "meaning": "... đáng yêu hết sức / dễ thương như thiên thần.",
+      "nuance": "Thành ngữ cực tự nhiên khi khen trẻ nhỏ hoặc thú cưng; nhớ giảm âm hai từ 'as' thành /əz/.",
+      "quote": "Nine pounds, three ounces... and as cute as a button.",
+      "time": 15.81,
+      "examples": [
+        "Look at your new puppy—he's as cute as a button!",
+        "Her little daughter is two years old and as cute as a button."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "Doesn't this call for [noun / a celebration]?",
+      "meaning": "Chuyện này chẳng phải rất đáng để [ăn mừng bằng...] sao?",
+      "nuance": "Câu hỏi tu từ vui vẻ để gợi ý tổ chức tiệc, nâng ly hay khao bạn bè khi có tin vui lớn.",
+      "quote": "Doesn't this call for cigars?",
+      "time": 20.63,
+      "examples": [
+        "You got the promotion! Doesn't this call for a celebration?",
+        "We finally finished the project—doesn't this call for coffee?"
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "I forgot about [something].",
+      "meaning": "Tôi quên mất tiêu về [chuyện / món đồ gì đó].",
+      "nuance": "Dùng khi bạn sực nhớ ra một việc đã hẹn hoặc một món đồ mình chuẩn bị sẵn nhưng lỡ quên.",
+      "quote": "Oh, yes. I forgot about the cigars. Here, have one.",
+      "time": 23.12,
+      "examples": [
+        "Oh no, I completely forgot about the 3 p.m. meeting!",
+        "I forgot about the cookies I brought—here, have one."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l9",
+      "chunk": "How's your [family member]?",
+      "meaning": "[Người thân] của bạn dạo này thế nào?",
+      "nuance": "Câu hỏi thăm sức khỏe cực ấm áp, tự nhiên trong giao tiếp hàng ngày lẫn môi trường công sở.",
+      "quote": "Thank you. How's your wife?",
+      "time": 30.66,
+      "examples": [
+        "How's your mom doing after her surgery?",
+        "It's great to see you! How's your family?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c8",
+      "lineId": "l10",
+      "chunk": "[He / She]'s just fine.",
+      "meaning": "[Anh ấy / Cô ấy] hoàn toàn khỏe / rất ổn.",
+      "nuance": "Cách trả lời ngắn gọn, lịch sự để trấn an người hỏi thăm rằng mọi thứ đều tốt đẹp.",
+      "quote": "She's just fine.",
+      "time": 33.51,
+      "examples": [
+        "Don't worry about Dad—he's just fine.",
+        "Thanks for asking! The baby is doing just fine."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Hôm nay trông bạn vui lạ thường nhỉ.",
+      "en": "You seem unusually happy today.",
+      "tip": "Nhấn âm 2 ở 'unusually' (/ʌnˈjuː.ʒu.ə.li/) và đọc rõ âm /ʒ/.",
+      "backchain": [
+        "happy today.",
+        "unusually happy today.",
+        "You seem unusually happy today."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Tôi vừa mới lên chức bố đấy!",
+      "en": "I just became a father!",
+      "tip": "Nuốt nhẹ /t/ của 'just' trước 'became' và nối 'became_a' (/bɪˈkeɪm‿ə/).",
+      "backchain": [
+        "a father!",
+        "became a father!",
+        "I just became a father!"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Xin chúc mừng nhé! Bé trai hay bé gái vậy?",
+      "en": "Congratulations. A boy or a girl?",
+      "tip": "Nhấn âm 4 ở 'Congratulations' và nối 'or_a' thành /ɔːr‿ə/.",
+      "backchain": [
+        "A boy or a girl?",
+        "Congratulations. A boy or a girl?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Chưa bao giờ thấy cô bé nào đáng yêu đến thế đâu.",
+      "en": "You never saw such a cute girl.",
+      "tip": "Nối 'such_a' thành /sʌtʃ‿ə/ và nhấn vào 'cute'.",
+      "backchain": [
+        "such a cute girl.",
+        "never saw such a cute girl.",
+        "You never saw such a cute girl."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Bé dễ thương hết nấc luôn.",
+      "en": "She's as cute as a button.",
+      "tip": "Giảm âm cả hai từ 'as' thành /əz/ và đọc 'button' theo giọng Mỹ /ˈbʌʔ.ən/.",
+      "backchain": [
+        "as a button.",
+        "as cute as a button.",
+        "She's as cute as a button."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Chuyện này chẳng phải rất đáng để ăn mừng sao?",
+      "en": "Doesn't this call for a celebration?",
+      "tip": "Nuốt /t/ ở 'Doesn't' trước 'this', đọc lướt 'for' thành /fər/.",
+      "backchain": [
+        "for a celebration?",
+        "call for a celebration?",
+        "Doesn't this call for a celebration?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Ồ, tôi quên béng mất vụ xì gà. Này, cầm lấy một điếu đi.",
+      "en": "Oh, I forgot about the cigars. Here, have one.",
+      "tip": "Bật flap T nối 'forgot_about' thành /fərˈɡɑːd‿əˈbaʊt/.",
+      "backchain": [
+        "Here, have one.",
+        "about the cigars. Here, have one.",
+        "Oh, I forgot about the cigars. Here, have one."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Cảm ơn nhé. Vợ bạn khỏe không? — Cô ấy hoàn toàn ổn.",
+      "en": "Thank you. How's your wife? — She's just fine.",
+      "tip": "Đọc lướt 'How's your' (/haʊz jər/) và nuốt nhẹ /t/ trong 'just fine'.",
+      "backchain": [
+        "She's just fine.",
+        "How's your wife? — She's just fine.",
+        "Thank you. How's your wife? — She's just fine."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Đồng nghiệp ở văn phòng (Office Greeting)",
+      "scenario": "Đồng nghiệp thấy bạn đến công ty với nụ cười rạng rỡ và hỏi thăm xem có chuyện gì vui.",
+      "question": "Well, hello! You seem unusually happy today. What's the big news?",
+      "targetChunks": [
+        "I just became [a/an + noun]!",
+        "... as cute as a button."
+      ],
+      "sampleAnswer": "I just became a father last night! We had a baby girl, and she's as cute as a button!"
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn thân chúc mừng tin vui (Celebrating Good News)",
+      "scenario": "Người bạn thân vừa khoe mới đậu học bổng hoặc thăng chức và bạn muốn chúc mừng rồi rủ đi ăn mừng.",
+      "question": "Guess what? I finally got the promotion I've been working for all year!",
+      "targetChunks": [
+        "Doesn't this call for [noun / a celebration]?",
+        "You seem [adv] [adj] today."
+      ],
+      "sampleAnswer": "Congratulations! No wonder you seem unusually happy today. Doesn't this call for a celebration dinner tonight?"
+    },
+    {
+      "id": "rp3",
+      "role": "Người quen hỏi thăm gia đình (Checking In)",
+      "scenario": "Sau khi nghe tin gia đình bạn mới có em bé, hàng xóm mời bạn cốc cà phê và hỏi thăm sức khỏe vợ/chị gái bạn.",
+      "question": "Congratulations on the new baby! By the way, how's your wife doing?",
+      "targetChunks": [
+        "[He / She]'s just fine.",
+        "I forgot about [something]."
+      ],
+      "sampleAnswer": "Thank you so much! She's just fine and resting at home. Oh, I almost forgot about the sweets I brought for everyone—here, have one!"
+    }
+  ],
+  "step5Prompts": [
+    "Dùng mẫu 'You seem [adv] [adj] today.' để đặt 2 câu mở lời nhận xét tâm trạng của đồng nghiệp hoặc bạn bè.",
+    "Tự đặt một đoạn ngắn khoe tin vui vừa đạt cột mốc mới bằng 'I just became ...' và gợi ý ăn mừng bằng 'Doesn't this call for ...?'.",
+    "Thực hành khen một em bé hoặc thú cưng bằng hai mẫu trong bài: 'You never saw such a cute ...' và 'as cute as a button'."
+  ]
+}

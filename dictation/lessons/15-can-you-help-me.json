@@ -1,0 +1,768 @@
+{
+  "id": "dd-15-can-you-help-me",
+  "order": 14,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/15-can-you-help-me.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/15-can-you-help-me.413/listen-and-type",
+  "title": "15. Can You Help Me? — Bạn giúp tôi được không?",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Nhờ giúp đỡ & Tình huống khẩn",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 35.21,
+  "context": "Đoạn hội thoại ngắn (trình độ A2) xoay quanh sự cố để quên chìa khóa trong xe hơi: người A nhờ viên cảnh sát giúp mở cửa xe, và viên cảnh sát trấn an rằng có thể dùng móc treo áo trong xe tuần tra để mở một cách dễ dàng.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.94,
+      "speaker": "A",
+      "text": "Can you help me, officer?",
+      "vi": "Anh cảnh sát ơi, anh giúp tôi một tay được không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Can you",
+          "detail": "Trong câu nhờ vả tự nhiên, 'Can you' đọc lướt nhẹ thành /kən jə/ hoặc /kɪn jə/, nhấn vào 'help' và 'officer'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "officer",
+          "detail": "Cách gọi lịch sự dành cho nhân viên cảnh sát tại Mỹ (không cần biết tên)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.49,
+      "end": 6.14,
+      "speaker": "B",
+      "text": "I'll try. What's the problem?",
+      "vi": "Tôi sẽ cố thử xem. Có chuyện gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "I'll try",
+          "detail": "'I'll' đọc gọn thành /aɪl/ (nói nhanh gần như /ɑːl/), nối mượt sang 'try'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.69,
+      "end": 8.64,
+      "speaker": "A",
+      "text": "I can't get into my car.",
+      "vi": "Tôi không vào được trong xe của mình.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "can't get into",
+          "detail": "Âm /t/ cuối 'can't' bị chặn nhẹ (/kænt̚/) trước 'get'; nối Flap T 'get into' thành /ɡɛd‿ˈɪn.tə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "get into",
+          "detail": "Vào bên trong (xe hơi, phòng, tòa nhà hoặc tài khoản)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.19,
+      "end": 11.39,
+      "speaker": "B",
+      "text": "Where are your keys?",
+      "vi": "Chìa khóa của bạn đâu rồi?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where are your",
+          "detail": "Đọc nối liên hoàn 'Where are' thành /wɛər‿ɚ/, lướt nhẹ 'your' thành /jɚ/, nhấn rõ 'Where' và 'keys'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.94,
+      "end": 13.82,
+      "speaker": "A",
+      "text": "They're in the car.",
+      "vi": "Chúng ở bên trong xe rồi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "They're in the",
+          "detail": "Nối âm /r/ của 'They're' (/ðɛr/) sang 'in' thành /ðɛr‿ɪn ðə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.37,
+      "end": 18.01,
+      "speaker": "B",
+      "text": "Don't worry. I can open it.",
+      "vi": "Đừng lo. Tôi có thể mở được.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "can open it",
+          "detail": "'can' trong câu khẳng định đọc yếu thành /kən/; nối âm /n/ cuối 'open' sang 'it' thành /ˈoʊ.pən‿ɪt/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Don't worry.",
+          "detail": "Đừng lo lắng nhé (câu trấn an thông dụng bậc nhất trong giao tiếp)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.56,
+      "end": 20.44,
+      "speaker": "A",
+      "text": "How can you do that?",
+      "vi": "Anh làm thế nào được vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "can you",
+          "detail": "Đọc lướt 'can you' rất nhẹ /kən jə/, nhấn trọng âm vào 'How' và 'do that'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 20.99,
+      "end": 24.83,
+      "speaker": "B",
+      "text": "With a coat hanger. It's easy.",
+      "vi": "Bằng một cái móc treo áo. Dễ lắm.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "With a / It's easy",
+          "detail": "Nối 'With a' thành /wɪð‿ə/ và nối /s/ của 'It's' sang 'easy' thành /ɪts‿ˈiː.zi/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "coat hanger",
+          "detail": "Móc treo áo / móc quần áo (danh từ ghép, nhấn trọng âm ở 'coat')."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 25.38,
+      "end": 27.25,
+      "speaker": "A",
+      "text": "Where can we get a coat hanger?",
+      "vi": "Chúng ta kiếm móc treo áo ở đâu bây giờ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "can we get a",
+          "detail": "'can we' đọc yếu /kən wi/; Flap T nối 'get a' thành /ɡɛd‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 27.8,
+      "end": 32.02,
+      "speaker": "B",
+      "text": "There's one in the police car. Wait here.",
+      "vi": "Có một cái ở trong xe cảnh sát. Đợi ở đây nhé.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "one in the / police",
+          "detail": "Nối /n/ của 'one' sang 'in' (/wʌn‿ɪn ðə/); chú ý 'police' nhấn âm tiết 2 /pəˈliːs/ (không nhấn âm 1)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "one",
+          "detail": "Đại từ thay cho 'a coat hanger' vừa nhắc ở câu trước để tránh lặp từ."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 32.57,
+      "end": 35.21,
+      "speaker": "A",
+      "text": "Thanks a lot! You're very kind.",
+      "vi": "Cảm ơn rất nhiều! Anh thật tốt bụng.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Thanks a lot",
+          "detail": "Nối âm /s/ cuối 'Thanks' sang 'a' thành /θæŋks‿ə lɑːt/, chặn nhẹ /t/ cuối 'lot'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "You're very kind.",
+          "detail": "Bạn thật tốt bụng (lời cảm ơn lịch sự, chân thành khi được ai đó giúp đỡ)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Can you help me",
+      "pronounced": "kin-ya help me /kən jə hɛlp miː/",
+      "explain": "'Can' ở dạng yếu đọc là /kən/ và 'you' lướt thành /jə/ để giữ nhịp tự nhiên khi nhờ vả.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.49,
+      "phrase": "I'll try. What's the problem?",
+      "pronounced": "all try. wuts-da problem",
+      "explain": "'I'll' nói nhanh thường giảm âm nhẹ gần như /ɑːl/ trước phụ âm.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.69,
+      "phrase": "can't get into",
+      "pronounced": "kan(t) ged-intuh /kænt̚ ɡɛd‿ˈɪntə/",
+      "explain": "Giữ nguyên âm rõ /æ/ trong 'can't' để phân biệt với 'can', chặn /t/ cuối 'can't' và nối Flap T giữa 'get' và 'into'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.19,
+      "phrase": "Where are your keys",
+      "pronounced": "whair-er-yer keys /wɛər‿ɚ jɚ kiːz/",
+      "explain": "Nối âm /r/ của 'Where' sang 'are' (/ɚ/) rồi lướt nhẹ 'your' (/jɚ/), dồn lực vào 'Where' và 'keys'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.94,
+      "phrase": "They're in the car",
+      "pronounced": "ther-in-da car /ðer‿ɪn ðə/",
+      "explain": "Âm /r/ cuối 'They're' nối trực tiếp sang 'in'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.37,
+      "phrase": "I can open it",
+      "pronounced": "I kin oh-puh-nit /aɪ kən ˈoʊpən‿ɪt/",
+      "explain": "Câu khẳng định đọc 'can' rất ngắn (/kən/) — trái ngược với 'can't' đọc rõ; đồng thời nối đuôi /n/ của 'open' sang 'it'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.56,
+      "phrase": "How can you do that?",
+      "pronounced": "how kən-yoo do that",
+      "explain": "'can' trong câu hỏi không nhấn đọc yếu thành /kən/ (khác với 'can't' nhấn mạnh /kænt/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.99,
+      "phrase": "It's easy",
+      "pronounced": "it-see-zee /ɪts‿ˈiːzi/",
+      "explain": "Âm /s/ cuối 'It's' nối thẳng sang nguyên âm dài /iː/ của 'easy', nghe liền mạch như một cụm.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.99,
+      "phrase": "With a coat hanger",
+      "pronounced": "with-uh coat hang-er /wɪð‿ə/",
+      "explain": "Âm /ð/ cuối 'With' nối sang 'a' (/wɪð‿ə/); 'coat' chặn hơi /t/ trước /h/ của 'hanger'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 25.38,
+      "phrase": "Where can we get a coat hanger?",
+      "pronounced": "where kən we ged-uh coat hanger",
+      "explain": "'get a' nối qua flap T thành /ɡed‿ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 27.8,
+      "phrase": "There's one in the police car",
+      "pronounced": "therz wun-in-da puh-LEES car /wʌn‿ɪn/",
+      "explain": "Nối /n/ của 'one' sang 'in' (/wʌn‿ɪn/); 'police' nhấn âm 2 /pəˈliːs/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 32.57,
+      "phrase": "Thanks a lot",
+      "pronounced": "thank-suh lot /θæŋks‿ə lɑːt/",
+      "explain": "Nối âm /s/ cuối 'Thanks' sang mạo từ yếu 'a' (/ə/), nhấn mạnh trọng âm vào 'Thanks' và 'lot'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "officer",
+      "ipa": "/ˈɑːfɪsər/",
+      "pos": "n",
+      "meaning": "sĩ quan, nhân viên cảnh sát (cách gọi lịch sự)",
+      "example": "Can you help me, officer?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈɒfɪsə(r)/"
+    },
+    {
+      "lineId": "l1",
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "v",
+      "meaning": "giúp đỡ, có ích / có tác dụng",
+      "example": "Can you help me, officer?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/help/"
+    },
+    {
+      "lineId": "l2",
+      "word": "try",
+      "ipa": "/traɪ/",
+      "pos": "v",
+      "meaning": "thử, cố gắng",
+      "example": "I'll try. What's the problem?",
+      "time": 2.49,
+      "level": "A1",
+      "ipaUk": "/traɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "problem",
+      "ipa": "/ˈprɑːbləm/",
+      "pos": "n",
+      "meaning": "vấn đề, rắc rối",
+      "example": "I'll try. What's the problem?",
+      "time": 2.49,
+      "level": "A1",
+      "ipaUk": "/ˈprɒbləm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "keys",
+      "ipa": "/kiːz/",
+      "pos": "n",
+      "meaning": "chìa khóa (số nhiều của key)",
+      "example": "Where are your keys?",
+      "time": 9.19,
+      "level": "A1",
+      "ipaUk": "/kiːz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "where",
+      "ipa": "/wer/",
+      "pos": "adv",
+      "meaning": "ở đâu (từ để hỏi vị trí)",
+      "example": "Where are your keys?",
+      "time": 9.19,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "worry",
+      "ipa": "/ˈwɜːri/",
+      "pos": "v",
+      "meaning": "lo lắng",
+      "example": "Don't worry. I can open it.",
+      "time": 14.37,
+      "level": "A2",
+      "ipaUk": "/ˈwʌri/"
+    },
+    {
+      "lineId": "l6",
+      "word": "open",
+      "ipa": "/ˈəʊpən/",
+      "pos": "v",
+      "meaning": "mở (cửa, khóa, hộp...)",
+      "example": "Don't worry. I can open it.",
+      "time": 14.37,
+      "level": "A1",
+      "ipaUk": "/ˈəʊpən/"
+    },
+    {
+      "lineId": "l7",
+      "word": "how",
+      "ipa": "/haʊ/",
+      "pos": "adv",
+      "meaning": "như thế nào, bằng cách nào",
+      "example": "How can you do that?",
+      "time": 18.56,
+      "level": "A1",
+      "ipaUk": "/haʊ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "easy",
+      "ipa": "/ˈiːzi/",
+      "pos": "adj",
+      "meaning": "dễ dàng",
+      "example": "With a coat hanger. It's easy.",
+      "time": 20.99,
+      "level": "A1",
+      "ipaUk": "/ˈiːzi/"
+    },
+    {
+      "lineId": "l9",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "lấy, kiếm, mua được",
+      "example": "Where can we get a coat hanger?",
+      "time": 25.38,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l10",
+      "word": "police",
+      "ipa": "/pəˈliːs/",
+      "pos": "n",
+      "meaning": "cảnh sát (nhấn âm tiết thứ 2)",
+      "example": "There's one in the police car. Wait here.",
+      "time": 27.8,
+      "level": "A1",
+      "ipaUk": "/pəˈliːs/"
+    },
+    {
+      "lineId": "l10",
+      "word": "wait",
+      "ipa": "/weɪt/",
+      "pos": "v",
+      "meaning": "chờ, đợi",
+      "example": "There's one in the police car. Wait here.",
+      "time": 27.8,
+      "level": "A1",
+      "ipaUk": "/weɪt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "kind",
+      "ipa": "/kaɪnd/",
+      "pos": "adj",
+      "meaning": "tốt bụng, tử tế",
+      "example": "Thanks a lot! You're very kind.",
+      "time": 32.57,
+      "level": "A2",
+      "ipaUk": "/kaɪnd/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "get into",
+      "ipa": "/ɡet ˈɪntə/",
+      "pos": "cụm động từ",
+      "meaning": "vào bên trong (xe hơi, phòng, tòa nhà)",
+      "example": "I can't get into my car.",
+      "time": 6.69,
+      "level": "A2",
+      "ipaUk": "/ɡet ˈɪntə/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "Don't worry",
+      "ipa": "/dəʊnt ˈwɜːri/",
+      "pos": "cụm giao tiếp",
+      "meaning": "đừng lo lắng nhé",
+      "example": "Don't worry. I can open it.",
+      "time": 14.37,
+      "level": "A1",
+      "ipaUk": "/dəʊnt ˈwʌri/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "coat hanger",
+      "ipa": "/kəʊt ˈhæŋər/",
+      "pos": "cụm danh từ",
+      "meaning": "móc treo áo / móc quần áo",
+      "example": "With a coat hanger. It's easy.",
+      "time": 20.99,
+      "level": "B1",
+      "ipaUk": "/kəʊt ˈhæŋə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "police car",
+      "ipa": "/pəˈliːs kɑːr/",
+      "pos": "cụm danh từ",
+      "meaning": "xe cảnh sát, xe tuần tra",
+      "example": "There's one in the police car. Wait here.",
+      "time": 27.8,
+      "level": "A2",
+      "ipaUk": "/pəˈliːs kɑː(r)/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "Thanks a lot",
+      "ipa": "/θæŋks ə lɑːt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "cảm ơn rất nhiều",
+      "example": "Thanks a lot! You're very kind.",
+      "time": 32.57,
+      "level": "A1",
+      "ipaUk": "/θæŋks ə lɒt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Can you help me (with [something])?",
+      "meaning": "Bạn có thể giúp tôi (việc [gì đó]) được không?",
+      "nuance": "Câu mở đầu nhờ giúp đỡ phổ biến nhất. Muốn trang trọng hơn có thể đổi 'Can' thành 'Could'.",
+      "quote": "Can you help me, officer?",
+      "time": 0.0,
+      "examples": [
+        "Can you help me with these heavy bags?",
+        "Can you help me check this spreadsheet for a second?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l2",
+      "chunk": "I'll try. What's the problem?",
+      "meaning": "Để tôi thử xem. Có chuyện gì thế?",
+      "nuance": "Cách nhận lời giúp đỡ khiêm tốn và chuyên nghiệp trong công việc lẫn đời sống.",
+      "quote": "I'll try. What's the problem?",
+      "time": 2.49,
+      "examples": [
+        "Sure, I'll try to fix it. What's the problem?",
+        "I'll try my best. Tell me what happened."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "I can't get into [my car / the room / my account].",
+      "meaning": "Tôi không vào được [xe / phòng / tài khoản].",
+      "nuance": "Rất hữu ích khi bị kẹt cửa, quên chìa khóa hoặc quên mật khẩu đăng nhập hệ thống.",
+      "quote": "I can't get into my car.",
+      "time": 6.69,
+      "examples": [
+        "I can't get into my hotel room—the key card isn't working.",
+        "I can't get into my email account after changing the password."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "Don't worry. I can [V] ...",
+      "meaning": "Đừng lo. Tôi có thể [giải quyết / làm gì đó]...",
+      "nuance": "Mẫu câu tạo cảm giác an tâm và chủ động nhận hỗ trợ trong cả cuộc sống lẫn công việc.",
+      "quote": "Don't worry. I can open it.",
+      "time": 14.37,
+      "examples": [
+        "Don't worry. I can fix that bug before the demo.",
+        "Don't worry. I can drive you to the station."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l7",
+      "chunk": "How can you [do that / fix it]?",
+      "meaning": "Sao bạn làm được điều đó hay vậy?",
+      "nuance": "Câu hỏi tò mò/ngạc nhiên về cách thực hiện một việc tưởng chừng khó.",
+      "quote": "How can you do that?",
+      "time": 18.56,
+      "examples": [
+        "How can you deploy it so fast?",
+        "How can you remember all those commands?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l9",
+      "chunk": "Where can [we / I] get [a / some + thing]?",
+      "meaning": "[Chúng ta / Tôi] có thể lấy hoặc kiếm [thứ gì] ở đâu?",
+      "nuance": "Dùng 'get' cực gọn thay vì phân vân giữa 'buy', 'find', hay 'borrow'.",
+      "quote": "Where can we get a coat hanger?",
+      "time": 25.38,
+      "examples": [
+        "Where can I get a SIM card near the airport?",
+        "Where can we get some good coffee around here?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l10",
+      "chunk": "There's one in [the place].",
+      "meaning": "Có một cái ở trong [vị trí].",
+      "nuance": "Dùng 'one' thay cho danh từ đếm được số ít vừa nhắc tới trước đó giúp câu tự nhiên và không lặp từ.",
+      "quote": "There's one in the police car. Wait here.",
+      "time": 27.8,
+      "examples": [
+        "Need a spare charger? There's one in my backpack.",
+        "If you need an umbrella, there's one in the closet."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l11",
+      "chunk": "Thanks a lot! You're very kind.",
+      "meaning": "Cảm ơn rất nhiều! Bạn thật tốt bụng.",
+      "nuance": "Cụm cảm ơn ấm áp, lịch sự khi ai đó ra tay giúp đỡ nhiệt tình.",
+      "quote": "Thanks a lot! You're very kind.",
+      "time": 32.57,
+      "examples": [
+        "Thanks a lot for driving me home! You're very kind.",
+        "Thanks a lot for covering my shift!"
+      ],
+      "level": "A1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Anh cảnh sát ơi, anh giúp tôi được không?",
+      "en": "Can you help me, officer?",
+      "tip": "Đọc lướt Can_you → /kən jə/, nhấn vào 'help' và 'officer'.",
+      "backchain": [
+        "officer?",
+        "help me, officer?",
+        "Can you help me, officer?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Tôi sẽ thử xem. Có chuyện gì thế?",
+      "en": "I'll try. What's the problem?",
+      "tip": "Đọc gọn I'll → /aɪl/, nhấn vào 'try' và 'problem'.",
+      "backchain": [
+        "What's the problem?",
+        "I'll try. What's the problem?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Tôi không vào được trong xe của mình.",
+      "en": "I can't get into my car.",
+      "tip": "Nối Flap T get_into → /ɡɛd‿ˈɪntə/.",
+      "backchain": [
+        "into my car.",
+        "get into my car.",
+        "I can't get into my car."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Đừng lo. Tôi có thể mở được.",
+      "en": "Don't worry. I can open it.",
+      "tip": "Nối open_it → /ˈoʊpən‿ɪt/, đọc yếu 'can' thành /kən/.",
+      "backchain": [
+        "open it.",
+        "I can open it.",
+        "Don't worry. I can open it."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Chúng ta kiếm móc treo áo ở đâu bây giờ?",
+      "en": "Where can we get a coat hanger?",
+      "tip": "Nối Flap T get_a → /ɡɛd‿ə/, nhấn 'coat' trong 'coat hanger'.",
+      "backchain": [
+        "a coat hanger?",
+        "get a coat hanger?",
+        "Where can we get a coat hanger?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Có một cái ở trong xe cảnh sát. Đợi ở đây nhé.",
+      "en": "There's one in the police car. Wait here.",
+      "tip": "Nối one_in → /wʌn‿ɪn/, nhấn âm 2 ở police /pəˈliːs/.",
+      "backchain": [
+        "police car. Wait here.",
+        "one in the police car. Wait here.",
+        "There's one in the police car. Wait here."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Cảm ơn rất nhiều! Anh thật tốt bụng.",
+      "en": "Thanks a lot! You're very kind.",
+      "tip": "Nối Thanks_a → /θæŋks‿ə/.",
+      "backchain": [
+        "You're very kind.",
+        "Thanks a lot! You're very kind."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Tôi không vào được tài khoản công ty, bạn giúp tôi được không?",
+      "en": "I can't get into my work account; can you help me?",
+      "tip": "Áp dụng mẫu 'I can't get into ...' và 'Can you help me?' vào tình huống công sở.",
+      "backchain": [
+        "can you help me?",
+        "into my work account; can you help me?",
+        "I can't get into my work account; can you help me?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Lễ tân khách sạn (Hotel Receptionist)",
+      "scenario": "Bạn để quên thẻ từ bên trong phòng khách sạn và xuống quầy lễ tân nhờ hỗ trợ.",
+      "question": "Good evening! How can I help you? What's the problem?",
+      "targetChunks": [
+        "Can you help me",
+        "I can't get into [the room]"
+      ],
+      "sampleAnswer": "Can you help me, please? I can't get into my room because my key card is inside. Thanks a lot—you're very kind!"
+    },
+    {
+      "id": "rp2",
+      "role": "Nhân viên hỗ trợ IT (IT Support)",
+      "scenario": "Đồng nghiệp nhờ bạn giúp vì không đăng nhập được máy tính, bạn trấn an và chỉ nơi lấy dây cáp dự phòng.",
+      "question": "Hey, I can't get into the test server, and where can I get an extra USB cable?",
+      "targetChunks": [
+        "Don't worry. I can [V]",
+        "There's one in [the place]"
+      ],
+      "sampleAnswer": "Don't worry. I can reset your access right now. And for the USB cable, there's one in the supply drawer next to my desk."
+    },
+    {
+      "id": "rp3",
+      "role": "Người đi đường (Passerby)",
+      "scenario": "Bạn đang du lịch nước ngoài và cần hỏi người bản địa chỗ mua ô hoặc áo mưa gấp vì trời sắp mưa.",
+      "question": "It looks like it's going to rain heavily soon. Do you need anything?",
+      "targetChunks": [
+        "Where can [I] get [something]",
+        "Thanks a lot"
+      ],
+      "sampleAnswer": "Yes! Where can I get an umbrella around here? Is there a convenience store nearby? Thanks a lot, you're very kind!"
+    }
+  ],
+  "step5Prompts": [
+    "Đặt 2 câu nhờ giúp đỡ khi gặp sự cố bằng mẫu 'Can you help me ...?' và 'I can't get into ...'.",
+    "Tưởng tượng đồng nghiệp đang lo lắng về một lỗi nhỏ: nói 1 câu trấn an bằng 'Don't worry. I can ...'.",
+    "Hỏi nơi mua/lấy một món đồ cần thiết bằng 'Where can I get ...?' rồi tự trả lời bằng 'There's one in ...'."
+  ]
+}

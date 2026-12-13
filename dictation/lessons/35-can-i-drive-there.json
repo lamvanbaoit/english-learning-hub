@@ -1,0 +1,955 @@
+{
+  "id": "dd-35-can-i-drive-there",
+  "order": 32,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/35-can-i-drive-there.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/35-can-i-drive-there.433/listen-and-type",
+  "title": "35. Can I Drive There? — Để mình chở cậu đi nhé?",
+  "subtitle": "DailyDictation • Hội thoại A1 (13 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Sức khỏe & Di chuyển",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 38.64,
+  "context": "Đoạn hội thoại thực tế trình độ A1 khi người A chợt nhận ra đã 3 giờ và sắp trễ hẹn khám nha sĩ vì bị đau răng nặng suốt nhiều tuần liền. Người B tốt bụng đề nghị lái xe chở đi và động viên vui rằng nha sĩ luôn kín lịch chứng tỏ rất nhiều người tin tưởng bác sĩ đó.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "What time is it?",
+      "vi": "Mấy giờ rồi?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "time is it",
+          "detail": "Nối âm liên hoàn 3 từ /m/→/ɪz/→/ɪt/ nghe mượt như 'tai-mi-zit' (/taɪm‿ɪz‿ɪt/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.51,
+      "speaker": "B",
+      "text": "It's three o'clock.",
+      "vi": "Ba giờ đúng rồi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "three o'clock",
+          "detail": "Giữa /iː/ của 'three' và /ə/ của 'o'clock' có âm đệm nhẹ /j/: /θriː‿jəˈklɑːk/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.06,
+      "end": 6.93,
+      "speaker": "A",
+      "text": "Oh no, I'm late.",
+      "vi": "Ôi không, mình trễ rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm late",
+          "detail": "Nhớ dùng động từ to be ('I'm late'), tránh dịch word-by-word thành 'I late'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.48,
+      "end": 9.55,
+      "speaker": "B",
+      "text": "Where are you going?",
+      "vi": "Cậu định đi đâu thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where are you",
+          "detail": "Khi nói nhanh, 'Where are you' nối /r/ và đọc lướt nhẹ thành /wer‿ər jə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.1,
+      "end": 11.97,
+      "speaker": "A",
+      "text": "To the dentist.",
+      "vi": "Đến phòng khám nha sĩ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "to the dentist",
+          "detail": "Trong tiếng Anh luôn có mạo từ 'the' khi nói đi khám bác sĩ / nha sĩ (go to the doctor / go to the dentist)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 12.52,
+      "end": 14.58,
+      "speaker": "B",
+      "text": "Can I drive you there?",
+      "vi": "Để mình lái xe chở cậu tới đó nhé?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "drive you there",
+          "detail": "Lái xe chở bạn tới đó ('drive + người + nơi chốn', không cần 'to' trước 'there')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Can I",
+          "detail": "'Can' không nhấn giảm thành /kən/ và nối /n/ sang 'I' thành /kən‿aɪ/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 15.13,
+      "end": 17.17,
+      "speaker": "A",
+      "text": "Sure! That will help.",
+      "vi": "Được chứ! Vậy thì đỡ quá.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That will help",
+          "detail": "Cách cảm ơn và nhận lời giúp đỡ cực tự nhiên ('Thế thì giúp ích lắm / đỡ cho mình quá')."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 17.72,
+      "end": 19.86,
+      "speaker": "B",
+      "text": "Do you have a toothache?",
+      "vi": "Cậu bị đau răng à?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have a toothache",
+          "detail": "Trong tiếng Anh Mỹ, 'toothache' đi với mạo từ 'a' (have a toothache / a headache / a stomachache); chú ý 'ch' đọc là /k/: /ˈtuːθ.eɪk/."
+        },
+        {
+          "type": "speech",
+          "phrase": "have a",
+          "detail": "Nối /v/ cuối 'have' sang 'a' thành /hæv‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 20.41,
+      "end": 22.66,
+      "speaker": "A",
+      "text": "Yes, and it's very bad.",
+      "vi": "Ừ, mà đau nặng lắm luôn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "very bad",
+          "detail": "Khi nói về cơn đau hay bệnh tật, 'bad' mang nghĩa 'nặng, nghiêm trọng' (a bad toothache / a bad cold)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 23.21,
+      "end": 25.57,
+      "speaker": "B",
+      "text": "I'm sorry to hear that.",
+      "vi": "Mình rất tiếc khi nghe vậy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm sorry to hear that",
+          "detail": "Câu chia sẻ, cảm thông chuẩn mực nhất khi nghe ai đó bị ốm, đau hay gặp chuyện buồn."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 26.12,
+      "end": 29.93,
+      "speaker": "A",
+      "text": "I've had it for weeks, and this is the first time that I could get in.",
+      "vi": "Mình bị đau suốt mấy tuần rồi, và đây là lần đầu tiên mình mới đặt được lịch vào khám đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get in",
+          "detail": "Trong ngữ cảnh khám bệnh hoặc đặt chỗ, 'get in' nghĩa là đặt được lịch hẹn / chen được suất khám."
+        },
+        {
+          "type": "speech",
+          "phrase": "had it / get in",
+          "detail": "Cả hai cụm đều nối phụ âm cuối sang nguyên âm đầu; 'get in' bật flap T thành /ɡet̬‿ɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 30.48,
+      "end": 32.91,
+      "speaker": "A",
+      "text": "My dentist is always so busy!",
+      "vi": "Nha sĩ của mình lúc nào cũng bận rộn kinh khủng!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "dentist is always",
+          "detail": "Nối liên hoàn /t/→/ɪz/→/ɔːl/: /ˈden.tɪst‿ɪz‿ˈɔːl.weɪz/; nhớ đọc 'busy' là /ˈbɪz.i/ (âm 'i', không phải 'u')."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 33.46,
+      "end": 38.64,
+      "speaker": "B",
+      "text": "I guess that's a good thing! It means a lot of people like him.",
+      "vi": "Mình đoán thế lại là điều tốt đấy chứ! Điều đó có nghĩa là rất nhiều người thích bác sĩ ấy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "a lot of / like him",
+          "detail": "'a lot of' đọc gọn kiểu Mỹ thành /ə ˈlɑːt̬.ə/; 'like him' nuốt /h/ nối thành /laɪk‿ɪm/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "a good thing",
+          "detail": "Một điều tốt, một tín hiệu đáng mừng — cách nhìn sự việc tích cực rất tự nhiên."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "What time is it?",
+      "pronounced": "wʌ(t) tai-mi-zit /wʌt taɪm‿ɪz‿ɪt/",
+      "explain": "Chặn hơi /t/ ở 'What' trước /t/ của 'time', rồi nối liền 3 từ 'time_is_it' thành một cụm nhịp duy nhất.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "It's three o'clock",
+      "pronounced": "its three-yə-KLAK /ɪts θriː‿jəˈklɑːk/",
+      "explain": "Tự sinh âm đệm nhẹ /j/ nối từ /iː/ của 'three' sang /ə/ của 'o'clock', trọng âm nhấn vào 'KLAK'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.48,
+      "phrase": "Where are you going?",
+      "pronounced": "weh-rər yə GOH-iŋ /wer‿ər jə ˈɡoʊ.ɪŋ/",
+      "explain": "Nối /r/ của 'Where' sang 'are' giảm âm (/ər/), 'you' đọc lướt thành /jə/, nhấn mạnh 'Where' và 'GOH'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 12.52,
+      "phrase": "Can I drive you there?",
+      "pronounced": "kə-nai dry-vyə there /kən‿aɪ draɪv jə ðer/",
+      "explain": "'Can' không nhấn đọc yếu thành /kən/ và nối /n/ sang 'I' (/kən‿aɪ/); 'you' giảm thành /jə/ sau 'drive'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 17.72,
+      "phrase": "Do you have a toothache?",
+      "pronounced": "də-yə hæ-və TOO-θayk /də jə hæv‿ə ˈtuːθ.eɪk/",
+      "explain": "'Do you' đọc gọn /də jə/, nối 'have_a' (/hæv‿ə/), và nhớ đuôi '-ache' phát âm là /eɪk/ (như 'cake').",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 23.21,
+      "phrase": "I'm sorry to hear that",
+      "pronounced": "aim SAH-ree tə hir ðæt /aɪm ˈsɑːr.i tə hɪr ðæt/",
+      "explain": "Giảm âm 'to' thành /tə/, giữ nhịp nhấn tự nhiên ở 'SAH-ree' và 'hir' để nghe chân thành.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 26.12,
+      "phrase": "I've had it for weeks",
+      "pronounced": "aiv HÆ-dit fər weeks /aɪv ˈhæd.ɪt fər wiːks/",
+      "explain": "Nối /d/ của 'had' sang 'it' thành 'HÆ-dit', đọc lướt giới từ 'for' thành /fər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 26.12,
+      "phrase": "the first time that I could get in",
+      "pronounced": "ðə fərs-taim ðæ-dai kəd ge-din /ðə fɜːrs taɪm ðæt̬‿aɪ kəd ɡet̬‿ɪn/",
+      "explain": "Gộp /t/ ở 'first time', bật flap T kép ở 'that_I' (/ðæt̬‿aɪ/) và 'get_in' (/ɡet̬‿ɪn/), đồng thời giảm 'could' thành /kəd/.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l12",
+      "time": 30.48,
+      "phrase": "dentist is always so busy",
+      "pronounced": "DEN-tis-tiz AWL-wayz soh BI-zee /ˈden.tɪst‿ɪz ˈɔːl.weɪz soʊ ˈbɪz.i/",
+      "explain": "Nối /t/ cuối 'dentist' sang 'is'; đặc biệt chú ý 'busy' đọc /ˈbɪz.i/ (âm /ɪ/ ngắn, không đọc 'bưu-di').",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 33.46,
+      "phrase": "a lot of people like him",
+      "pronounced": "ə lah-də PEE-pəl lai-kim /ə ˈlɑːt̬.ə ˈpiː.pəl laɪk‿ɪm/",
+      "explain": "'a lot of' đọc nhanh kiểu Mỹ thành 'ə lah-də'; nuốt /h/ ở 'him' nối trực tiếp sau 'like' thành 'lai-kim'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian, giờ giấc, lần",
+      "example": "What time is it?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l2",
+      "word": "three",
+      "ipa": "/θriː/",
+      "pos": "num",
+      "meaning": "số ba",
+      "example": "It's three o'clock.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/θriː/"
+    },
+    {
+      "lineId": "l2",
+      "word": "o'clock",
+      "ipa": "/əˈklɑːk/",
+      "pos": "adv",
+      "meaning": "giờ đúng",
+      "example": "It's three o'clock.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/əˈklɒk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "late",
+      "ipa": "/leɪt/",
+      "pos": "adj",
+      "meaning": "muộn, trễ giờ",
+      "example": "Oh no, I'm late.",
+      "time": 5.06,
+      "level": "A1",
+      "ipaUk": "/leɪt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi, sắp đi (V-ing của go)",
+      "example": "Where are you going?",
+      "time": 7.48,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "dentist",
+      "ipa": "/ˈdentɪst/",
+      "pos": "n",
+      "meaning": "nha sĩ, phòng khám nha sĩ",
+      "example": "To the dentist.",
+      "time": 10.1,
+      "level": "A1",
+      "ipaUk": "/ˈdentɪst/"
+    },
+    {
+      "lineId": "l6",
+      "word": "drive",
+      "ipa": "/draɪv/",
+      "pos": "v",
+      "meaning": "lái xe (chở ai đó)",
+      "example": "Can I drive you there?",
+      "time": 12.52,
+      "level": "A1",
+      "ipaUk": "/draɪv/"
+    },
+    {
+      "lineId": "l6",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, tới đó",
+      "example": "Can I drive you there?",
+      "time": 12.52,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, được chứ",
+      "example": "Sure! That will help.",
+      "time": 15.13,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "v",
+      "meaning": "giúp đỡ, giúp ích",
+      "example": "Sure! That will help.",
+      "time": 15.13,
+      "level": "A1",
+      "ipaUk": "/help/"
+    },
+    {
+      "lineId": "l8",
+      "word": "toothache",
+      "ipa": "/ˈtuːθeɪk/",
+      "pos": "n",
+      "meaning": "cơn đau răng",
+      "example": "Do you have a toothache?",
+      "time": 17.72,
+      "level": "A2",
+      "ipaUk": "/ˈtuːθeɪk/"
+    },
+    {
+      "lineId": "l9",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất, lắm",
+      "example": "Yes, and it's very bad.",
+      "time": 20.41,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l9",
+      "word": "bad",
+      "ipa": "/bæd/",
+      "pos": "adj",
+      "meaning": "nặng, tệ, nghiêm trọng",
+      "example": "Yes, and it's very bad.",
+      "time": 20.41,
+      "level": "A1",
+      "ipaUk": "/bæd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "lấy làm tiếc, thương cảm",
+      "example": "I'm sorry to hear that.",
+      "time": 23.21,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l10",
+      "word": "hear",
+      "ipa": "/hɪr/",
+      "pos": "v",
+      "meaning": "nghe thấy",
+      "example": "I'm sorry to hear that.",
+      "time": 23.21,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l11",
+      "word": "had",
+      "ipa": "/hæd/",
+      "pos": "v",
+      "meaning": "đã bị, đã có (quá khứ phân từ của have)",
+      "example": "I've had it for weeks, and this is the first time that I could get in.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/hæd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "weeks",
+      "ipa": "/wiːks/",
+      "pos": "n",
+      "meaning": "nhiều tuần (số nhiều của week)",
+      "example": "I've had it for weeks, and this is the first time that I could get in.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/wiːks/"
+    },
+    {
+      "lineId": "l11",
+      "word": "first",
+      "ipa": "/fɜːrst/",
+      "pos": "det",
+      "meaning": "đầu tiên, thứ nhất",
+      "example": "I've had it for weeks, and this is the first time that I could get in.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/fɜːst/"
+    },
+    {
+      "lineId": "l11",
+      "word": "could",
+      "ipa": "/kʊd/",
+      "pos": "v",
+      "meaning": "đã có thể (quá khứ của can)",
+      "example": "I've had it for weeks, and this is the first time that I could get in.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/kʊd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "vào được, đặt được lịch (trong 'get in')",
+      "example": "I've had it for weeks, and this is the first time that I could get in.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l12",
+      "word": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pos": "adv",
+      "meaning": "luôn luôn, lúc nào cũng",
+      "example": "My dentist is always so busy!",
+      "time": 30.48,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlweɪz/"
+    },
+    {
+      "lineId": "l12",
+      "word": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pos": "adj",
+      "meaning": "bận rộn, đông khách",
+      "example": "My dentist is always so busy!",
+      "time": 30.48,
+      "level": "A1",
+      "ipaUk": "/ˈbɪzi/"
+    },
+    {
+      "lineId": "l13",
+      "word": "guess",
+      "ipa": "/ɡes/",
+      "pos": "v",
+      "meaning": "đoán, cho rằng",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A2",
+      "ipaUk": "/ɡes/"
+    },
+    {
+      "lineId": "l13",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, đáng mừng",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l13",
+      "word": "thing",
+      "ipa": "/θɪŋ/",
+      "pos": "n",
+      "meaning": "điều, chuyện, thứ",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/θɪŋ/"
+    },
+    {
+      "lineId": "l13",
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "v",
+      "meaning": "có nghĩa là (ngôi thứ 3 số ít của mean)",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/miːnz/"
+    },
+    {
+      "lineId": "l13",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "pron",
+      "meaning": "nhiều (trong cụm 'a lot of')",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l13",
+      "word": "people",
+      "ipa": "/ˈpiːpl/",
+      "pos": "n",
+      "meaning": "mọi người, người ta",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/ˈpiːpl/"
+    },
+    {
+      "lineId": "l13",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "thích, quý mến, tin tưởng",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "What time is it?",
+      "ipa": "/wʌt taɪm ɪz ɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Mấy giờ rồi?",
+      "example": "What time is it?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wɒt taɪm ɪz ɪt/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "drive someone there",
+      "ipa": "/draɪv ˈsʌmwʌn ðer/",
+      "pos": "cụm động từ",
+      "meaning": "lái xe chở ai tới đó",
+      "example": "Can I drive you there?",
+      "time": 12.52,
+      "level": "A2",
+      "ipaUk": "/draɪv ˈsʌmwʌn ðeə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "have a toothache",
+      "ipa": "/hæv ə ˈtuːθeɪk/",
+      "pos": "cụm động từ",
+      "meaning": "bị đau răng",
+      "example": "Do you have a toothache?",
+      "time": 17.72,
+      "level": "A2",
+      "ipaUk": "/hæv ə ˈtuːθeɪk/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "I'm sorry to hear that",
+      "ipa": "/aɪm ˈsɑːri tə hɪr ðæt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Mình rất tiếc khi nghe vậy",
+      "example": "I'm sorry to hear that.",
+      "time": 23.21,
+      "level": "A2",
+      "ipaUk": "/aɪm ˈsɒri tə hɪə ðæt/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "get in",
+      "ipa": "/ɡet ɪn/",
+      "pos": "cụm động từ",
+      "meaning": "đặt được lịch hẹn, chen được suất khám",
+      "example": "I've had it for weeks, and this is the first time that I could get in.",
+      "time": 26.12,
+      "level": "B1",
+      "ipaUk": "/ɡet ɪn/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "a good thing",
+      "ipa": "/ə ɡʊd θɪŋ/",
+      "pos": "cụm danh từ",
+      "meaning": "một điều tốt, tín hiệu đáng mừng",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A2",
+      "ipaUk": "/ə ɡʊd θɪŋ/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "a lot of",
+      "ipa": "/ə lɑːt əv/",
+      "pos": "cụm danh từ",
+      "meaning": "rất nhiều",
+      "example": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/ə lɒt əv/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "What time is it?",
+      "meaning": "Mấy giờ rồi?",
+      "nuance": "Câu hỏi giờ cơ bản và thông dụng nhất; khi hỏi người lạ có thể nói lịch sự hơn 'Excuse me, what time is it?'.",
+      "quote": "What time is it?",
+      "time": 0.0,
+      "examples": [
+        "Hey, what time is it? My phone battery just died.",
+        "What time is it in Tokyo right now?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "Oh no, I'm late [for + event].",
+      "meaning": "Ôi không, mình trễ [sự kiện / cuộc hẹn] rồi.",
+      "nuance": "Phản xạ tự nhiên khi nhận ra đã quá giờ; thêm 'for + danh từ' nếu muốn nêu rõ bị trễ việc gì.",
+      "quote": "Oh no, I'm late.",
+      "time": 5.06,
+      "examples": [
+        "Oh no, I'm late for my 9 a.m. standup!",
+        "Oh no, I'm late for class again."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "Can I drive you [there / to + place]?",
+      "meaning": "Để mình lái xe chở bạn [tới đó / đến nơi nào đó] nhé?",
+      "nuance": "Lời đề nghị chở đi cực kỳ thân thiện và thiết thực khi thấy người khác đang vội hoặc mệt.",
+      "quote": "Can I drive you there?",
+      "time": 12.52,
+      "examples": [
+        "It's pouring outside — can I drive you to the station?",
+        "Can I drive you to the airport tomorrow morning?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l8",
+      "chunk": "Do you have a [toothache / headache / cold]?",
+      "meaning": "Bạn bị [đau răng / đau đầu / cảm lạnh] à?",
+      "nuance": "Mẫu hỏi thăm sức khỏe đơn giản nhưng cực kỳ hay dùng hằng ngày.",
+      "quote": "Do you have a toothache?",
+      "time": 17.72,
+      "examples": [
+        "You look pale — do you have a headache?",
+        "Do you have a sore throat, or is it just allergies?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l10",
+      "chunk": "I'm sorry to hear that.",
+      "meaning": "Mình rất tiếc khi nghe điều đó.",
+      "nuance": "Câu phản hồi đồng cảm chuẩn chỉnh, lịch sự dùng được với cả bạn bè lẫn đồng nghiệp, khách hàng.",
+      "quote": "I'm sorry to hear that.",
+      "time": 23.21,
+      "examples": [
+        "I'm sorry to hear that you've been sick all week.",
+        "I'm sorry to hear that the trip got canceled."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l11",
+      "chunk": "I've had [it / problem] for [duration].",
+      "meaning": "Mình đã bị [cơn đau / vấn đề này] suốt [khoảng thời gian] rồi.",
+      "nuance": "Dùng thì hiện tại hoàn thành 'I've had ... for ...' để nói tình trạng bắt đầu từ quá khứ và kéo dài đến tận bây giờ.",
+      "quote": "I've had it for weeks, and this is the first time that I could get in.",
+      "time": 26.12,
+      "examples": [
+        "I've had this cough for almost two weeks.",
+        "I've had this laptop for four years and it still runs smoothly."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l11",
+      "chunk": "This is the first time that I could [verb].",
+      "meaning": "Đây là lần đầu tiên mình mới có thể [làm gì].",
+      "nuance": "Nhấn mạnh việc bạn đã phải chờ đợi rất lâu mới có được cơ hội hoặc lịch hẹn này.",
+      "quote": "I've had it for weeks, and this is the first time that I could get in.",
+      "time": 26.12,
+      "examples": [
+        "This is the first time that I could book a table at that restaurant.",
+        "This is the first time that I could take a full week off this year."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c8",
+      "lineId": "l13",
+      "chunk": "I guess that's a good thing! It means [clause].",
+      "meaning": "Mình đoán thế lại là điều tốt đấy chứ! Điều đó nghĩa là [mệnh đề].",
+      "nuance": "Cách xoay góc nhìn tích cực để động viên người nghe cực khéo léo.",
+      "quote": "I guess that's a good thing! It means a lot of people like him.",
+      "time": 33.46,
+      "examples": [
+        "I guess that's a good thing! It means our product is in high demand.",
+        "I guess that's a good thing! It means you're learning fast."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Mấy giờ rồi? — Ba giờ đúng rồi.",
+      "en": "What time is it? — It's three o'clock.",
+      "tip": "Nối 'time_is_it' (/taɪm‿ɪz‿ɪt/) và 'three_o'clock' (/θriː‿jəˈklɑːk/).",
+      "backchain": [
+        "It's three o'clock.",
+        "What time is it? — It's three o'clock."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Ôi không, mình trễ rồi. Mình phải đến nha sĩ.",
+      "en": "Oh no, I'm late. I'm going to the dentist.",
+      "tip": "Luôn có 'the' trước 'dentist' ('to the dentist').",
+      "backchain": [
+        "to the dentist.",
+        "I'm going to the dentist.",
+        "Oh no, I'm late. I'm going to the dentist."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Để mình lái xe chở cậu tới đó nhé?",
+      "en": "Can I drive you there?",
+      "tip": "Đọc lướt 'Can_I' thành /kən‿aɪ/, không thêm 'to' trước 'there'.",
+      "backchain": [
+        "drive you there?",
+        "Can I drive you there?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Được chứ! Vậy thì đỡ quá.",
+      "en": "Sure! That will help.",
+      "tip": "Nhấn rõ 'Sure' (/ʃʊr/) và 'help' để thể hiện sự cảm kích.",
+      "backchain": [
+        "That will help.",
+        "Sure! That will help."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Cậu bị đau răng à? — Ừ, đau nặng lắm.",
+      "en": "Do you have a toothache? — Yes, and it's very bad.",
+      "tip": "Nối 'have_a' (/hæv‿ə/), đọc 'toothache' là /ˈtuːθ.eɪk/.",
+      "backchain": [
+        "have a toothache?",
+        "Do you have a toothache?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Mình rất tiếc khi nghe vậy.",
+      "en": "I'm sorry to hear that.",
+      "tip": "Đọc lướt 'to' (/tə/) và hạ nhẹ giọng cuối câu cho tự nhiên, ấm áp.",
+      "backchain": [
+        "to hear that.",
+        "I'm sorry to hear that."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Mình bị suốt mấy tuần rồi, và đây là lần đầu tiên mình mới đặt được lịch vào khám.",
+      "en": "I've had it for weeks, and this is the first time that I could get in.",
+      "tip": "Nối 'had_it' (/ˈhæd.ɪt/), 'that_I' (/ðæt̬‿aɪ/) và 'get_in' (/ɡet̬‿ɪn/).",
+      "backchain": [
+        "that I could get in.",
+        "the first time that I could get in.",
+        "I've had it for weeks, and this is the first time that I could get in."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Mình đoán thế là điều tốt! Điều đó nghĩa là rất nhiều người thích bác sĩ ấy.",
+      "en": "I guess that's a good thing! It means a lot of people like him.",
+      "tip": "Đọc gọn 'a lot of' (/ə ˈlɑːt̬.ə/) và nối nuốt /h/ ở 'like_him' (/laɪk‿ɪm/).",
+      "backchain": [
+        "a lot of people like him.",
+        "It means a lot of people like him.",
+        "I guess that's a good thing! It means a lot of people like him."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn bè đề nghị chở đi khi bạn sắp trễ (Offering a Ride)",
+      "scenario": "Bạn phát hiện đã trễ giờ hẹn khám bác sĩ và người bạn cùng nhà hỏi bạn sắp đi đâu để chở giúp.",
+      "question": "Oh, you're rushing out the door! Where are you going? Can I drive you there?",
+      "targetChunks": [
+        "Oh no, I'm late [for + event].",
+        "I've had [it / problem] for [duration]."
+      ],
+      "sampleAnswer": "Sure, that will help so much! I'm late for the dentist. I've had a really bad toothache for weeks, and this is the first time I could get in."
+    },
+    {
+      "id": "rp2",
+      "role": "Hỏi thăm đồng nghiệp bị ốm (Health Empathy)",
+      "scenario": "Đồng nghiệp ôm má trông rất mệt trong giờ làm và nói vừa đặt được lịch khám nha sĩ chiều nay.",
+      "question": "Sorry I'm quiet today — I have a terrible toothache and I haven't slept well all week.",
+      "targetChunks": [
+        "I'm sorry to hear that.",
+        "Can I drive you [there / to + place]?"
+      ],
+      "sampleAnswer": "Oh no, I'm sorry to hear that! Are you going to the dentist this afternoon? Can I drive you there after lunch?"
+    },
+    {
+      "id": "rp3",
+      "role": "Động viên bạn khi chờ đợi lâu (Silver Lining)",
+      "scenario": "Bạn của bạn than phiền rằng quán ăn / phòng khám yêu thích lúc nào cũng đông kín chỗ, rất khó đặt lịch.",
+      "question": "Ugh, my favorite doctor is always so busy! It took me three weeks just to get an appointment.",
+      "targetChunks": [
+        "I guess that's a good thing! It means [clause]."
+      ],
+      "sampleAnswer": "I guess that's a good thing! It means a lot of people trust him and he's really good at his job."
+    }
+  ],
+  "step5Prompts": [
+    "Tự đặt một đoạn hội thoại ngắn (4–6 câu) khi bạn bị trễ hẹn khám bác sĩ hoặc cuộc họp, có dùng 'What time is it?', 'Oh no, I'm late' và 'Can I drive you there?'.",
+    "Mô tả bằng tiếng Anh một vấn đề sức khỏe nhẹ bạn từng gặp (như đau răng, đau đầu, cảm cúm) dùng 'have a ...' và 'I've had it for ...'.",
+    "Dùng mẫu 'I guess that's a good thing! It means ...' để nói 2 câu động viên tích cực khi ai đó than phiền rằng bác sĩ, quán quen hay sản phẩm của họ lúc nào cũng đông khách."
+  ]
+}

@@ -1,0 +1,712 @@
+{
+  "id": "dd-52-a-house-at-the-shore",
+  "order": 47,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/52-a-house-at-the-shore.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/52-a-house-at-the-shore.450/listen-and-type",
+  "title": "52. A House at the Shore — Ngôi nhà ven biển",
+  "subtitle": "DailyDictation • Hội thoại A1 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Kỳ nghỉ & Du lịch biển",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 27.73,
+  "context": "Đoạn hội thoại ngắn và hóm hỉnh giữa hai người bạn (trình độ A1): người A hỏi thăm kế hoạch kỳ nghỉ sắp tới và biết gia đình người B định thuê một ngôi nhà bên bờ biển. Bất ngờ là cả nhà B chẳng hay bơi lội mấy, nhưng họ vẫn háo hức ra biển chỉ vì ai cũng vừa sắm đồ bơi mới.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "When is your vacation?",
+      "vi": "Kỳ nghỉ của cậu khi nào thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "vacation",
+          "detail": "Trong tiếng Anh Mỹ, 'vacation' nghĩa là kỳ nghỉ lễ/nghỉ phép dài ngày (tiếng Anh Anh thường dùng 'holiday')."
+        },
+        {
+          "type": "speech",
+          "phrase": "When is your",
+          "detail": "Nối âm /n/ của 'When' sang 'is' thành /wen‿ɪz/, còn 'your' giảm âm nhẹ thành /jər/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.82,
+      "speaker": "B",
+      "text": "It starts next week.",
+      "vi": "Tuần tới bắt đầu rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "next week",
+          "detail": "Cụm thời gian 'tuần tới'; lưu ý không dùng giới từ 'on' hay 'in' trước 'next'."
+        },
+        {
+          "type": "speech",
+          "phrase": "next week",
+          "detail": "Âm /t/ cuối 'next' thường lược nhẹ trước phụ âm /w/ của 'week', nghe liền như 'neks week'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.37,
+      "end": 7.24,
+      "speaker": "A",
+      "text": "Where are you going?",
+      "vi": "Cậu định đi đâu vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where are you",
+          "detail": "Cụm 'Where are you' đọc nối gọn thành /wer‿ər‿jə/, nhấn rõ vào 'Where' và 'going'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.79,
+      "end": 10.53,
+      "speaker": "B",
+      "text": "We're renting a house on the shore.",
+      "vi": "Nhà tớ đang thuê một căn nhà ven bờ biển.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "on the shore",
+          "detail": "'shore' là bờ biển/bờ hồ; dùng giới từ 'on' ('on the shore') hoặc 'at' ('at the shore') để chỉ vị trí ngay ven bờ."
+        },
+        {
+          "type": "speech",
+          "phrase": "house on",
+          "detail": "Nối phụ âm /s/ cuối 'house' sang nguyên âm của 'on' nghe mượt thành /haʊs‿ɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.08,
+      "end": 12.95,
+      "speaker": "A",
+      "text": "That's wonderful!",
+      "vi": "Tuyệt vời quá!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That's wonderful!",
+          "detail": "Câu cảm thán rất tự nhiên dùng để bày tỏ sự hào hứng, chúc mừng tin vui của đối phương."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 13.5,
+      "end": 16.21,
+      "speaker": "B",
+      "text": "Yes, we love the ocean.",
+      "vi": "Ừ, nhà tớ rất thích biển.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "the ocean",
+          "detail": "Người Mỹ rất hay dùng 'the ocean' khi nói chung về biển/đại dương (tương đương 'the sea')."
+        },
+        {
+          "type": "speech",
+          "phrase": "the ocean",
+          "detail": "Vì 'ocean' bắt đầu bằng nguyên âm /oʊ/, 'the' đọc thành /ði/ và nối bán nguyên âm /j/ thành /ði‿ˈjoʊ.ʃən/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 16.76,
+      "end": 18.64,
+      "speaker": "A",
+      "text": "Do you swim a lot?",
+      "vi": "Cậu có hay bơi nhiều không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a lot",
+          "detail": "Cụm trạng từ đứng cuối câu mang nghĩa 'rất nhiều / thường xuyên'."
+        },
+        {
+          "type": "speech",
+          "phrase": "Do you swim a",
+          "detail": "'Do you' đọc lướt thành /dəjə/; nối âm /m/ cuối 'swim' sang 'a' thành /swɪm‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.19,
+      "end": 21.32,
+      "speaker": "B",
+      "text": "Not very much.",
+      "vi": "Cũng không nhiều lắm đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Not very much.",
+          "detail": "Cách trả lời ngắn gọn, lịch sự hơn so với nói thẳng 'No' khi muốn diễn đạt mức độ ít."
+        },
+        {
+          "type": "speech",
+          "phrase": "Not very",
+          "detail": "Âm /t/ cuối 'Not' đọc chặn hơi (stop T) trước phụ âm /v/ của 'very'."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 21.87,
+      "end": 24.22,
+      "speaker": "A",
+      "text": "Then, why are you going to the shore?",
+      "vi": "Vậy thì sao nhà cậu lại ra bờ biển làm gì?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Then,",
+          "detail": "Đứng đầu câu hỏi để nối ý theo logic 'vậy thì / thế thì...'."
+        },
+        {
+          "type": "speech",
+          "phrase": "why are you",
+          "detail": "Chèn bán nguyên âm /j/ nhẹ giữa 'why' và 'are' thành /waɪ‿jər/, kéo giọng nhấn vào 'why'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 24.77,
+      "end": 27.73,
+      "speaker": "B",
+      "text": "Because we all bought new swimsuits!",
+      "vi": "Vì tất cả nhà tớ đều mới mua đồ bơi mới mà!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "swimsuits",
+          "detail": "Đồ bơi (dùng chung cho cả nam và nữ trong tiếng Anh Mỹ; tiếng Anh Anh hay nói 'swimming costume')."
+        },
+        {
+          "type": "speech",
+          "phrase": "we all bought new",
+          "detail": "Nối bán nguyên âm /j/ giữa 'we' và 'all' (/wiː‿jɔːl/); âm /t/ cuối 'bought' chặn hơi trước 'new'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "When is your vacation?",
+      "pronounced": "wen-ɪz yər vay-KAY-shən",
+      "explain": "Nối âm /n/ của 'When' sang 'is' (/wen‿ɪz/); 'your' giảm âm thành /jər/; trọng âm rơi vào âm 2 của 'vacation'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "It starts next week.",
+      "pronounced": "ɪt̚ starts neks week",
+      "explain": "Âm /t/ cuối 'It' chặn hơi nhẹ trước 'starts'; trong 'next week', âm /t/ thường lược bỏ giữa /s/ và /w/ cho dễ phát âm.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.37,
+      "phrase": "Where are you going?",
+      "pronounced": "wer-ər-yə GOH-ɪŋ",
+      "explain": "'Where are you' đọc nối rất nhanh thành /wer‿ər‿jə/, không tách rời từng chữ.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.79,
+      "phrase": "We're renting a house",
+      "pronounced": "wɪr REN-tɪŋ-ə hows",
+      "explain": "'We're' đọc lướt thành /wɪr/; âm /ŋ/ cuối 'renting' nối mượt sang mạo từ 'a' (/ə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.79,
+      "phrase": "house on the shore",
+      "pronounced": "how-sɑːn ðə shor",
+      "explain": "Nối phụ âm /s/ cuối 'house' sang nguyên âm mở đầu của 'on' tạo thành cụm liền mạch /haʊs‿ɑːn/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.08,
+      "phrase": "That's wonderful!",
+      "pronounced": "ðæts WUN-dər-fəl",
+      "explain": "Nhấn mạnh âm đầu 'WUN', hai âm sau giảm nhẹ với nguyên âm schwa /ə/; ngữ điệu cảm thán cao rồi hạ dứt khoát.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l6",
+      "time": 13.5,
+      "phrase": "we love the ocean",
+      "pronounced": "wee lʌv ðee-YOH-shən",
+      "explain": "Đứng trước nguyên âm /oʊ/ của 'ocean', 'the' đổi thành /ði/ và nối bán nguyên âm /j/ nghe như 'thee-yoh-shən'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 16.76,
+      "phrase": "Do you swim a lot?",
+      "pronounced": "də-yə swɪm-ə LɑːT",
+      "explain": "'Do you' rút gọn thành /dəjə/; nối /m/ cuối 'swim' sang 'a' (/swɪm‿ə/); lên giọng ở cuối câu hỏi Yes/No.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 19.19,
+      "phrase": "Not very much.",
+      "pronounced": "nɑːt̚ VER-ee mʌtʃ",
+      "explain": "Âm /t/ cuối 'Not' đọc chặn hơi (không bật mạnh) trước phụ âm /v/ của 'very'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l9",
+      "time": 21.87,
+      "phrase": "why are you going to the shore",
+      "pronounced": "way-yər-yə GOH-ɪŋ tə ðə shor",
+      "explain": "Chèn bán nguyên âm /j/ nối 'why are' (/waɪ‿jər/); 'to' giảm âm thành /tə/; nhấn mạnh vào 'why' để hỏi vặn lại.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 24.77,
+      "phrase": "Because we all bought new swimsuits!",
+      "pronounced": "bɪ-kʌz wee-yawl bɑːt̚ noo SWIM-soots",
+      "explain": "Nối /j/ giữa 'we' và 'all' (/wiː‿jɔːl/); âm /t/ cuối 'bought' chặn hơi trước 'new'; nhấn âm đầu của 'swimsuits'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "vacation",
+      "ipa": "/veɪˈkeɪʃn/",
+      "pos": "n",
+      "meaning": "kỳ nghỉ, kỳ nghỉ phép",
+      "example": "When is your vacation?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/veɪˈkeɪʃn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "starts",
+      "ipa": "/stɑːrts/",
+      "pos": "v",
+      "meaning": "bắt đầu (ngôi thứ 3 số ít của start)",
+      "example": "It starts next week.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/stɑːts/"
+    },
+    {
+      "lineId": "l2",
+      "word": "next",
+      "ipa": "/nekst/",
+      "pos": "adj",
+      "meaning": "kế tiếp, tới (tuần tới, tháng tới)",
+      "example": "It starts next week.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/nekst/"
+    },
+    {
+      "lineId": "l2",
+      "word": "week",
+      "ipa": "/wiːk/",
+      "pos": "n",
+      "meaning": "tuần lễ",
+      "example": "It starts next week.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/wiːk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi, sắp đi (V-ing của go)",
+      "example": "Where are you going?",
+      "time": 5.37,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "renting",
+      "ipa": "/ˈrentɪŋ/",
+      "pos": "v",
+      "meaning": "đang thuê, mướn (V-ing của rent)",
+      "example": "We're renting a house on the shore.",
+      "time": 7.79,
+      "level": "A2",
+      "ipaUk": "/ˈrentɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "house",
+      "ipa": "/haʊs/",
+      "pos": "n",
+      "meaning": "ngôi nhà",
+      "example": "We're renting a house on the shore.",
+      "time": 7.79,
+      "level": "A1",
+      "ipaUk": "/haʊs/"
+    },
+    {
+      "lineId": "l4",
+      "word": "shore",
+      "ipa": "/ʃɔːr/",
+      "pos": "n",
+      "meaning": "bờ biển, bờ hồ",
+      "example": "We're renting a house on the shore.",
+      "time": 7.79,
+      "level": "B2",
+      "ipaUk": "/ʃɔː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "wonderful",
+      "ipa": "/ˈwʌndərfl/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, kỳ diệu",
+      "example": "That's wonderful!",
+      "time": 11.08,
+      "level": "A1",
+      "ipaUk": "/ˈwʌndəfl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "love",
+      "ipa": "/lʌv/",
+      "pos": "v",
+      "meaning": "yêu thích, rất thích",
+      "example": "Yes, we love the ocean.",
+      "time": 13.5,
+      "level": "A1",
+      "ipaUk": "/lʌv/"
+    },
+    {
+      "lineId": "l6",
+      "word": "ocean",
+      "ipa": "/ˈəʊʃn/",
+      "pos": "n",
+      "meaning": "đại dương, biển cả",
+      "example": "Yes, we love the ocean.",
+      "time": 13.5,
+      "level": "A2",
+      "ipaUk": "/ˈəʊʃn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "swim",
+      "ipa": "/swɪm/",
+      "pos": "v",
+      "meaning": "bơi lội",
+      "example": "Do you swim a lot?",
+      "time": 16.76,
+      "level": "A1",
+      "ipaUk": "/swɪm/"
+    },
+    {
+      "lineId": "l7",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "n",
+      "meaning": "nhiều (trong cụm a lot)",
+      "example": "Do you swim a lot?",
+      "time": 16.76,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất, lắm",
+      "example": "Not very much.",
+      "time": 19.19,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l8",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "adv",
+      "meaning": "nhiều (về mức độ)",
+      "example": "Not very much.",
+      "time": 19.19,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "then",
+      "ipa": "/ðen/",
+      "pos": "adv",
+      "meaning": "vậy thì, thế thì",
+      "example": "Then, why are you going to the shore?",
+      "time": 21.87,
+      "level": "A1",
+      "ipaUk": "/ðen/"
+    },
+    {
+      "lineId": "l10",
+      "word": "because",
+      "ipa": "/bɪˈkəz/",
+      "pos": "conj",
+      "meaning": "bởi vì",
+      "example": "Because we all bought new swimsuits!",
+      "time": 24.77,
+      "level": "A1",
+      "ipaUk": "/bɪˈkəz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "pron",
+      "meaning": "tất cả, cả nhà",
+      "example": "Because we all bought new swimsuits!",
+      "time": 24.77,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l10",
+      "word": "bought",
+      "ipa": "/bɔːt/",
+      "pos": "v",
+      "meaning": "đã mua (quá khứ của buy)",
+      "example": "Because we all bought new swimsuits!",
+      "time": 24.77,
+      "level": "A1",
+      "ipaUk": "/bɔːt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adj",
+      "meaning": "mới",
+      "example": "Because we all bought new swimsuits!",
+      "time": 24.77,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l10",
+      "word": "swimsuits",
+      "ipa": "/ˈswɪmsuːts/",
+      "pos": "n",
+      "meaning": "những bộ đồ bơi (số nhiều của swimsuit)",
+      "example": "Because we all bought new swimsuits!",
+      "time": 24.77,
+      "level": "B1",
+      "ipaUk": "/ˈswɪmsuːts/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "next week",
+      "ipa": "/nekst wiːk/",
+      "pos": "cụm danh từ",
+      "meaning": "tuần tới, tuần sau",
+      "example": "It starts next week.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/nekst wiːk/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "rent a house",
+      "ipa": "/rent ə haʊs/",
+      "pos": "cụm động từ",
+      "meaning": "thuê một ngôi nhà",
+      "example": "We're renting a house on the shore.",
+      "time": 7.79,
+      "level": "A2",
+      "ipaUk": "/rent ə haʊs/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "on the shore",
+      "ipa": "/ɑːn ðə ʃɔːr/",
+      "pos": "cụm giới từ",
+      "meaning": "ở ngay bên bờ biển / bờ hồ",
+      "example": "We're renting a house on the shore.",
+      "time": 7.79,
+      "level": "B1",
+      "ipaUk": "/ɒn ðə ʃɔː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "That's wonderful!",
+      "ipa": "/ðæts ˈwʌndərfl/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tuyệt vời quá!",
+      "example": "That's wonderful!",
+      "time": 11.08,
+      "level": "A1",
+      "ipaUk": "/ðæts ˈwʌndəfl/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "a lot",
+      "ipa": "/ə lɑːt/",
+      "pos": "cụm trạng từ",
+      "meaning": "rất nhiều, thường xuyên",
+      "example": "Do you swim a lot?",
+      "time": 16.76,
+      "level": "A1",
+      "ipaUk": "/ə lɒt/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "Not very much.",
+      "ipa": "/nɑːt ˈveri mʌtʃ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Không nhiều lắm đâu.",
+      "example": "Not very much.",
+      "time": 19.19,
+      "level": "A1",
+      "ipaUk": "/nɒt ˈveri mʌtʃ/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "go to the shore",
+      "ipa": "/ɡəʊ tə ðə ʃɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "đi ra bờ biển / đi du lịch biển",
+      "example": "Then, why are you going to the shore?",
+      "time": 21.87,
+      "level": "B1",
+      "ipaUk": "/ɡəʊ tə ðə ʃɔː(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "When is your [event / trip]?",
+      "meaning": "[Sự kiện / chuyến đi] của bạn diễn ra khi nào?",
+      "nuance": "Câu hỏi ngắn gọn, thân thiện để hỏi thăm lịch trình sắp tới của bạn bè hoặc đồng nghiệp.",
+      "quote": "When is your vacation?",
+      "time": 0.0,
+      "examples": [
+        "When is your business trip to Singapore?",
+        "When is your flight back home?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "It starts [time expression].",
+      "meaning": "Nó bắt đầu vào [thời điểm].",
+      "nuance": "Dùng thì hiện tại đơn để nói về lịch trình đã ấn định sẵn (kỳ nghỉ, khóa học, sự kiện).",
+      "quote": "It starts next week.",
+      "time": 2.42,
+      "examples": [
+        "It starts next Monday at nine.",
+        "It starts this Friday evening."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "We're renting a [place / item] [location].",
+      "meaning": "Chúng tôi định thuê một [nơi chốn / đồ vật] ở [địa điểm].",
+      "nuance": "Thì hiện tại tiếp diễn (be + V-ing) diễn tả kế hoạch đã đặt trước chắc chắn cho chuyến đi.",
+      "quote": "We're renting a house on the shore.",
+      "time": 7.79,
+      "examples": [
+        "We're renting a small cabin in the mountains.",
+        "We're renting a car near the airport."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "Yes, we love [noun / V-ing].",
+      "meaning": "Đúng rồi, chúng tôi rất thích [thứ gì đó / việc làm gì].",
+      "nuance": "Cách hưởng ứng nhiệt tình lời khen của người đối diện và mở rộng câu chuyện.",
+      "quote": "Yes, we love the ocean.",
+      "time": 13.5,
+      "examples": [
+        "Yes, we love hiking in the fall.",
+        "Yes, we love trying local street food."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "Do you [base verb] a lot?",
+      "meaning": "Bạn có hay [làm việc gì đó] nhiều không?",
+      "nuance": "Mẫu câu hỏi tần suất cực kỳ phổ biến trong giao tiếp hằng ngày, tự nhiên hơn nhiều so với hỏi 'How often...?'",
+      "quote": "Do you swim a lot?",
+      "time": 16.76,
+      "examples": [
+        "Do you travel a lot for work?",
+        "Do you cook at home a lot?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "Then, why are you [V-ing]?",
+      "meaning": "Vậy thì tại sao bạn lại [đang / định làm gì]?",
+      "nuance": "Dùng 'Then,' ở đầu câu để hỏi vặn lại một cách tự nhiên, hài hước khi thấy câu trả lời trước hơi mâu thuẫn.",
+      "quote": "Then, why are you going to the shore?",
+      "time": 21.87,
+      "examples": [
+        "Then, why are you buying such a big umbrella?",
+        "Then, why are you waking up at five tomorrow?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "Because we all [past verb] [noun]!",
+      "meaning": "Bởi vì tất cả chúng tôi đều đã [làm gì] [thứ gì]!",
+      "nuance": "Trong văn nói, hoàn toàn có thể trả lời trực tiếp bằng 'Because...' để nhấn mạnh lý do vui vẻ hoặc bất ngờ.",
+      "quote": "Because we all bought new swimsuits!",
+      "time": 24.77,
+      "examples": [
+        "Because we all signed up for the marathon!",
+        "Because we all needed a break from the city!"
+      ],
+      "level": "A2"
+    }
+  ]
+}

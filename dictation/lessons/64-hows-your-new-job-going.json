@@ -1,0 +1,936 @@
+{
+  "id": "dd-64-hows-your-new-job-going",
+  "order": 58,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/64-hows-your-new-job-going.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/64-hows-your-new-job-going.462/listen-and-type",
+  "title": "64. How's Your New Job Going? — Công việc mới của bạn thế nào?",
+  "subtitle": "DailyDictation • Hội thoại B1 (12 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Công việc mới & Gặp lại người quen",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 37.92,
+  "context": "Đoạn hội thoại gặp lại sau một thời gian dài giữa hai người quen (trình độ B1): người A chào hỏi cô Wallace, và cô Wallace hỏi thăm công việc mới mà A vừa bắt đầu ngay hôm nay. Người A chia sẻ công việc khá đòi hỏi áp lực nhưng vui vì có việc làm, nhận xét sếp mới ban đầu có vẻ chu đáo tốt bụng rồi hài hước bảo đành chờ xem sao trước khi cả hai chúc nhau những điều tốt đẹp.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.43,
+      "speaker": "A",
+      "text": "Oh, Miss Wallace! Long time no see.",
+      "vi": "Ồ, cô Wallace! Lâu rồi không gặp.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Long time no see",
+          "detail": "Thành ngữ giao tiếp cực kỳ quen thuộc nghĩa là 'Lâu lắm rồi không gặp'."
+        },
+        {
+          "type": "speech",
+          "phrase": "Miss Wallace",
+          "detail": "'Wallace' nhấn âm tiết đầu (/ˈwɑː.lɪs/), giữ rõ âm /s/ cuối 'Miss' trước /w/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.98,
+      "end": 5.85,
+      "speaker": "A",
+      "text": "How are you?",
+      "vi": "Cô có khỏe không ạ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "How are you?",
+          "detail": "Nối bán nguyên âm /w/ nhẹ giữa 'How' và 'are' (/haʊ‿wər juː/), nhấn giọng vào 'are' hoặc 'you'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.4,
+      "end": 11.44,
+      "speaker": "B",
+      "text": "Good. Thank you. How's your new job?",
+      "vi": "Tôi khỏe, cảm ơn nhé. Công việc mới của bạn thế nào rồi?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How's your new job?",
+          "detail": "Cách hỏi thăm ngắn gọn và tự nhiên về tình hình công việc mới ('How's' = 'How is')."
+        },
+        {
+          "type": "speech",
+          "phrase": "new job",
+          "detail": "Trong tiếng Anh-Mỹ, 'new' thường đọc gọn là /nuː/ (không có âm /j/ như Anh-Anh /njuː/)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.99,
+      "end": 13.87,
+      "speaker": "A",
+      "text": "I started working today.",
+      "vi": "Hôm nay tôi mới bắt đầu đi làm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "started working",
+          "detail": "Sau 'start' có thể dùng V-ing hoặc to-V ('start working' / 'start to work')."
+        },
+        {
+          "type": "speech",
+          "phrase": "started",
+          "detail": "Âm /t/ đứng giữa nguyên âm và đuôi '-ed' (/ɪd/) biến thành flap T: /ˈstɑːr.t̬ɪd/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 14.42,
+      "end": 16.94,
+      "speaker": "B",
+      "text": "How does it seem so far?",
+      "vi": "Đến giờ thì bạn thấy nó có vẻ thế nào?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "so far",
+          "detail": "Cho đến lúc này, tính đến thời điểm hiện tại."
+        },
+        {
+          "type": "speech",
+          "phrase": "does it",
+          "detail": "Nối âm /z/ cuối 'does' sang 'it' nghe liền mạch thành /dʌz‿ɪt/ hoặc /dəz‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.49,
+      "end": 20.32,
+      "speaker": "A",
+      "text": "It's demanding, but I'm happy to be working.",
+      "vi": "Công việc khá đòi hỏi và áp lực, nhưng tôi vui vì đang được đi làm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "demanding",
+          "detail": "Đòi hỏi cao (về thời gian, công sức, kỹ năng), nhiều áp lực."
+        },
+        {
+          "type": "speech",
+          "phrase": "but I'm",
+          "detail": "Nối flap T giữa 'but' và 'I'm' thành /bət̬‿aɪm/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 20.87,
+      "end": 23.08,
+      "speaker": "B",
+      "text": "What's your boss like?",
+      "vi": "Sếp của bạn là người thế nào?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What's ... like?",
+          "detail": "Mẫu câu hỏi về tính cách hoặc đặc điểm của người/vật (KHÔNG hỏi sở thích)."
+        },
+        {
+          "type": "speech",
+          "phrase": "What's your",
+          "detail": "Khi nói nhanh, 'What's your' lướt gọn và đồng hóa nhẹ thành /ˈwʌts.jər/ hoặc /ˈwʌtʃ.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 23.63,
+      "end": 26.63,
+      "speaker": "A",
+      "text": "He appears to be very thoughtful and kind,",
+      "vi": "Ông ấy có vẻ rất chu đáo và tốt bụng,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "thoughtful",
+          "detail": "Chu đáo, biết quan tâm đến cảm xúc và nhu cầu của người khác."
+        },
+        {
+          "type": "speech",
+          "phrase": "appears to be",
+          "detail": "Nối mượt âm /z/ của 'appears' sang 'to' giảm âm thành /əˈpɪrz.tə biː/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 27.18,
+      "end": 29.05,
+      "speaker": "A",
+      "text": "but they all do at first.",
+      "vi": "nhưng sếp nào lúc đầu chẳng tỏ ra như thế.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "they all do at first",
+          "detail": "Trợ động từ 'do' thay thế cho cả cụm 'appear to be thoughtful and kind' ở vế trước; 'at first' nghĩa là ban đầu."
+        },
+        {
+          "type": "speech",
+          "phrase": "do at first",
+          "detail": "Nối bán nguyên âm /w/ giữa 'do' và 'at' (/duː‿wæt/), chặn hơi /t/ trước 'first'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 29.6,
+      "end": 31.85,
+      "speaker": "A",
+      "text": "I guess we will have to wait and see.",
+      "vi": "Tôi đoán là chúng ta đành phải chờ xem sao thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "wait and see",
+          "detail": "Thành ngữ nghĩa là chờ xem mọi chuyện diễn biến ra sao rồi mới biết chắc."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to wait and",
+          "detail": "'have to' đọc vô thanh thành /ˈhæf.tə/; 'wait and' nối flap T + giảm âm thành /weɪt̬‿ən/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 32.4,
+      "end": 35.5,
+      "speaker": "B",
+      "text": "Well, I wish you the best of luck.",
+      "vi": "Chà, tôi chúc bạn gặp thật nhiều may mắn nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "the best of luck",
+          "detail": "Lời chúc chân thành, trang trọng hơn một chút so với 'Good luck' thông thường."
+        },
+        {
+          "type": "speech",
+          "phrase": "best of luck",
+          "detail": "Nối âm /t/ của 'best' sang 'of' giảm âm (/əv/) thành /ˈbest‿əv lʌk/ (hoặc nuốt nhẹ /t/)."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 36.05,
+      "end": 37.92,
+      "speaker": "A",
+      "text": "Thanks, take care.",
+      "vi": "Cảm ơn cô, cô giữ gìn sức khỏe nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "take care",
+          "detail": "Lời chào tạm biệt ấm áp, thân thiện nghĩa là 'bảo trọng / giữ gìn sức khỏe nhé'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Long time no see.",
+      "pronounced": "lɔːŋ taym noh see",
+      "explain": "Nhịp nói gọn 4 từ nối liền, nhấn vào 'Long', 'time' và 'see' với ngữ điệu hào hứng khi gặp lại người quen.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.98,
+      "phrase": "How are you?",
+      "pronounced": "how-wər-yoo",
+      "explain": "Chèn bán nguyên âm /w/ giữa 'How' và 'are', đồng thời giảm âm 'are' thành /ər/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.4,
+      "phrase": "How's your new job?",
+      "pronounced": "howz-yər noo jɑːb",
+      "explain": "'your' giảm âm nhẹ thành /jər/; tiếng Anh-Mỹ đọc 'new' là /nuː/ và 'job' với nguyên âm mở /ɑː/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.99,
+      "phrase": "I started working today.",
+      "pronounced": "ay STɑːR-t̬ɪd WƏR-kɪŋ tə-DAY",
+      "explain": "Flap T trong 'started' (/ˈstɑːr.t̬ɪd/) khi /t/ nằm trước đuôi '-ed' (/ɪd/); âm tiết đầu của 'today' giảm thành /tə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 14.42,
+      "phrase": "How does it seem so far?",
+      "pronounced": "how də-zɪt seem soh fɑːr",
+      "explain": "Nối âm /z/ ở cuối 'does' sang nguyên âm /ɪ/ của 'it' thành /dəz‿ɪt/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.49,
+      "phrase": "It's demanding, but I'm happy",
+      "pronounced": "ɪts dɪ-MÆN-dɪŋ bə-t̬aym HÆ-pee",
+      "explain": "Nhấn âm tiết thứ 2 ở 'demanding' (/dɪˈmæn.dɪŋ/); nối flap T cực mượt ở 'but I'm' (/bət̬‿aɪm/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.49,
+      "phrase": "happy to be working.",
+      "pronounced": "HÆ-pee-t̬ə bee WƏR-kɪŋ",
+      "explain": "'to' kẹp giữa hai nguyên âm và không mang trọng âm nên đọc lướt bằng flap T /t̬ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 20.87,
+      "phrase": "What's your boss like?",
+      "pronounced": "wʌ-chər bɑːs layk",
+      "explain": "Cụm 'What's your' khi nói tự nhiên hay đồng hóa nhẹ thành /ˈwʌts.jər/ hoặc /ˈwʌtʃ.ər/, nhấn rõ vào 'boss' và 'like'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 23.63,
+      "phrase": "He appears to be very thoughtful",
+      "pronounced": "hee ə-PEERZ-tə bee VER-ee THɑːT-fəl",
+      "explain": "Âm /z/ cuối 'appears' nối sang 'to' yếu (/tə/); từ 'thoughtful' có 'gh' câm và phụ âm đầu /θ/ đặt lưỡi giữa hai răng.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l9",
+      "time": 27.18,
+      "phrase": "but they all do at first.",
+      "pronounced": "bət ðay-yɑːl doo-wæt fərst",
+      "explain": "Chèn bán nguyên âm /j/ nối 'they all' (/ðeɪ‿jɔːl/) và /w/ nối 'do at' (/duː‿wæt/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 29.6,
+      "phrase": "we will have to wait and see.",
+      "pronounced": "wee wɪl HÆF-tə WAY-t̬ən see",
+      "explain": "'have to' đồng hóa vô thanh thành /ˈhæf.tə/; 'wait and' nối flap T với 'and' giảm âm thành /weɪt̬‿ən/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 32.4,
+      "phrase": "I wish you the best of luck.",
+      "pronounced": "ay WɪSH-oo ðə BES-təv lʌk",
+      "explain": "Nối /ʃ/ của 'wish' sang 'you' nhẹ; nối 'best of' thành /ˈbest‿əv/ (thường nghe rất gần 'bes-əv').",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "oh",
+      "ipa": "/əʊ/",
+      "pos": "interj",
+      "meaning": "ồ, ôi (thốt lên khi bất ngờ gặp ai)",
+      "example": "Oh, Miss Wallace! Long time no see.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/əʊ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "Miss",
+      "ipa": "/mɪs/",
+      "pos": "n",
+      "meaning": "cô (danh xưng lịch sự trước họ của phụ nữ)",
+      "example": "Oh, Miss Wallace! Long time no see.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/mɪs/"
+    },
+    {
+      "lineId": "l1",
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "pos": "adj",
+      "meaning": "lâu, dài",
+      "example": "Oh, Miss Wallace! Long time no see.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/lɒŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian",
+      "example": "Oh, Miss Wallace! Long time no see.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l1",
+      "word": "no",
+      "ipa": "/nəʊ/",
+      "pos": "det",
+      "meaning": "không (trong thành ngữ long time no see)",
+      "example": "Oh, Miss Wallace! Long time no see.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "gặp, nhìn thấy",
+      "example": "Oh, Miss Wallace! Long time no see.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l2",
+      "word": "how",
+      "ipa": "/haʊ/",
+      "pos": "adv",
+      "meaning": "như thế nào, có khỏe không",
+      "example": "How are you?",
+      "time": 3.98,
+      "level": "A1",
+      "ipaUk": "/haʊ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "khỏe, tốt, ổn",
+      "example": "Good. Thank you. How's your new job?",
+      "time": 6.4,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Good. Thank you. How's your new job?",
+      "time": 6.4,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adj",
+      "meaning": "mới",
+      "example": "Good. Thank you. How's your new job?",
+      "time": 6.4,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l3",
+      "word": "job",
+      "ipa": "/dʒɑːb/",
+      "pos": "n",
+      "meaning": "công việc, nghề nghiệp",
+      "example": "Good. Thank you. How's your new job?",
+      "time": 6.4,
+      "level": "A1",
+      "ipaUk": "/dʒɒb/"
+    },
+    {
+      "lineId": "l4",
+      "word": "started",
+      "ipa": "/ˈstɑːrtɪd/",
+      "pos": "v",
+      "meaning": "đã bắt đầu (quá khứ của start)",
+      "example": "I started working today.",
+      "time": 11.99,
+      "level": "A1",
+      "ipaUk": "/ˈstɑːtɪd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "working",
+      "ipa": "/ˈwɜːrkɪŋ/",
+      "pos": "v",
+      "meaning": "làm việc, đi làm (V-ing của work)",
+      "example": "I started working today.",
+      "time": 11.99,
+      "level": "A1",
+      "ipaUk": "/ˈwɜːkɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm nay",
+      "example": "I started working today.",
+      "time": 11.99,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "seem",
+      "ipa": "/siːm/",
+      "pos": "v",
+      "meaning": "có vẻ, dường như",
+      "example": "How does it seem so far?",
+      "time": 14.42,
+      "level": "A2",
+      "ipaUk": "/siːm/"
+    },
+    {
+      "lineId": "l5",
+      "word": "so",
+      "ipa": "/səʊ/",
+      "pos": "adv",
+      "meaning": "đến mức đó (trong cụm so far)",
+      "example": "How does it seem so far?",
+      "time": 14.42,
+      "level": "A1",
+      "ipaUk": "/səʊ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "far",
+      "ipa": "/fɑːr/",
+      "pos": "adv",
+      "meaning": "xa (trong cụm so far – cho đến nay)",
+      "example": "How does it seem so far?",
+      "time": 14.42,
+      "level": "A1",
+      "ipaUk": "/fɑː(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "demanding",
+      "ipa": "/dɪˈmændɪŋ/",
+      "pos": "adj",
+      "meaning": "đòi hỏi cao, vất vả, nhiều áp lực",
+      "example": "It's demanding, but I'm happy to be working.",
+      "time": 17.49,
+      "level": "B2",
+      "ipaUk": "/dɪˈmɑːndɪŋ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "happy",
+      "ipa": "/ˈhæpi/",
+      "pos": "adj",
+      "meaning": "vui vẻ, hạnh phúc",
+      "example": "It's demanding, but I'm happy to be working.",
+      "time": 17.49,
+      "level": "A1",
+      "ipaUk": "/ˈhæpi/"
+    },
+    {
+      "lineId": "l7",
+      "word": "boss",
+      "ipa": "/bɔːs/",
+      "pos": "n",
+      "meaning": "sếp, người quản lý",
+      "example": "What's your boss like?",
+      "time": 20.87,
+      "level": "A2",
+      "ipaUk": "/bɒs/"
+    },
+    {
+      "lineId": "l7",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "prep",
+      "meaning": "như thế nào (trong câu hỏi What is ... like?)",
+      "example": "What's your boss like?",
+      "time": 20.87,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l8",
+      "word": "appears",
+      "ipa": "/əˈpɪrz/",
+      "pos": "v",
+      "meaning": "có vẻ như, trông có vẻ (ngôi 3 số ít của appear)",
+      "example": "He appears to be very thoughtful and kind,",
+      "time": 23.63,
+      "level": "A2",
+      "ipaUk": "/əˈpɪəz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất",
+      "example": "He appears to be very thoughtful and kind,",
+      "time": 23.63,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l8",
+      "word": "thoughtful",
+      "ipa": "/ˈθɔːtfl/",
+      "pos": "adj",
+      "meaning": "chu đáo, ân cần, biết nghĩ cho người khác",
+      "example": "He appears to be very thoughtful and kind,",
+      "time": 23.63,
+      "level": "B2",
+      "ipaUk": "/ˈθɔːtfl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "kind",
+      "ipa": "/kaɪnd/",
+      "pos": "adj",
+      "meaning": "tốt bụng, tử tế",
+      "example": "He appears to be very thoughtful and kind,",
+      "time": 23.63,
+      "level": "A1",
+      "ipaUk": "/kaɪnd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "pron",
+      "meaning": "tất cả, ai nấy đều",
+      "example": "but they all do at first.",
+      "time": 27.18,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l9",
+      "word": "first",
+      "ipa": "/fɜːrst/",
+      "pos": "adv",
+      "meaning": "ban đầu (trong cụm at first)",
+      "example": "but they all do at first.",
+      "time": 27.18,
+      "level": "A1",
+      "ipaUk": "/fɜːst/"
+    },
+    {
+      "lineId": "l10",
+      "word": "guess",
+      "ipa": "/ɡes/",
+      "pos": "v",
+      "meaning": "đoán, cho rằng",
+      "example": "I guess we will have to wait and see.",
+      "time": 29.6,
+      "level": "A2",
+      "ipaUk": "/ɡes/"
+    },
+    {
+      "lineId": "l10",
+      "word": "wait",
+      "ipa": "/weɪt/",
+      "pos": "v",
+      "meaning": "chờ đợi",
+      "example": "I guess we will have to wait and see.",
+      "time": 29.6,
+      "level": "A1",
+      "ipaUk": "/weɪt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "chà, à thì (từ mở đầu khi chuyển ý hoặc kết thúc cuộc trò chuyện)",
+      "example": "Well, I wish you the best of luck.",
+      "time": 32.4,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l11",
+      "word": "wish",
+      "ipa": "/wɪʃ/",
+      "pos": "v",
+      "meaning": "chúc, mong ước",
+      "example": "Well, I wish you the best of luck.",
+      "time": 32.4,
+      "level": "A2",
+      "ipaUk": "/wɪʃ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "best",
+      "ipa": "/best/",
+      "pos": "n",
+      "meaning": "điều tốt nhất (trong cụm the best of luck)",
+      "example": "Well, I wish you the best of luck.",
+      "time": 32.4,
+      "level": "A1",
+      "ipaUk": "/best/"
+    },
+    {
+      "lineId": "l11",
+      "word": "luck",
+      "ipa": "/lʌk/",
+      "pos": "n",
+      "meaning": "sự may mắn",
+      "example": "Well, I wish you the best of luck.",
+      "time": 32.4,
+      "level": "A2",
+      "ipaUk": "/lʌk/"
+    },
+    {
+      "lineId": "l12",
+      "word": "thanks",
+      "ipa": "/θæŋks/",
+      "pos": "interj",
+      "meaning": "cảm ơn",
+      "example": "Thanks, take care.",
+      "time": 36.05,
+      "level": "A1",
+      "ipaUk": "/θæŋks/"
+    },
+    {
+      "lineId": "l12",
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "v",
+      "meaning": "giữ gìn (trong cụm take care)",
+      "example": "Thanks, take care.",
+      "time": 36.05,
+      "level": "A1",
+      "ipaUk": "/teɪk/"
+    },
+    {
+      "lineId": "l12",
+      "word": "care",
+      "ipa": "/ker/",
+      "pos": "n",
+      "meaning": "sự chăm sóc, cẩn thận (trong cụm take care)",
+      "example": "Thanks, take care.",
+      "time": 36.05,
+      "level": "A2",
+      "ipaUk": "/keə(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "long time no see",
+      "ipa": "/lɔːŋ taɪm nəʊ siː/",
+      "pos": "thành ngữ",
+      "meaning": "lâu rồi không gặp",
+      "example": "Oh, Miss Wallace! Long time no see.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/lɒŋ taɪm nəʊ siː/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "so far",
+      "ipa": "/səʊ fɑːr/",
+      "pos": "cụm trạng từ",
+      "meaning": "cho đến bây giờ, tính đến hiện tại",
+      "example": "How does it seem so far?",
+      "time": 14.42,
+      "level": "B1",
+      "ipaUk": "/səʊ fɑː(r)/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "What's ... like?",
+      "ipa": "/wɑːts ... laɪk/",
+      "pos": "cụm giao tiếp",
+      "meaning": "... là người / thứ như thế nào?",
+      "example": "What's your boss like?",
+      "time": 20.87,
+      "level": "A2",
+      "ipaUk": "/wɒts ... laɪk/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "appear to be",
+      "ipa": "/əˈpɪr tə biː/",
+      "pos": "cụm động từ",
+      "meaning": "có vẻ là, trông như là",
+      "example": "He appears to be very thoughtful and kind,",
+      "time": 23.63,
+      "level": "B1",
+      "ipaUk": "/əˈpɪə tə biː/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "at first",
+      "ipa": "/ət fɜːrst/",
+      "pos": "cụm giới từ",
+      "meaning": "lúc đầu, ban đầu",
+      "example": "but they all do at first.",
+      "time": 27.18,
+      "level": "A2",
+      "ipaUk": "/ət fɜːst/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "wait and see",
+      "ipa": "/weɪt ənd siː/",
+      "pos": "thành ngữ",
+      "meaning": "chờ xem sao rồi mới biết",
+      "example": "I guess we will have to wait and see.",
+      "time": 29.6,
+      "level": "B1",
+      "ipaUk": "/weɪt ənd siː/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "the best of luck",
+      "ipa": "/ðə best əv lʌk/",
+      "pos": "cụm danh từ",
+      "meaning": "những điều may mắn nhất",
+      "example": "Well, I wish you the best of luck.",
+      "time": 32.4,
+      "level": "B1",
+      "ipaUk": "/ðə best əv lʌk/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "take care",
+      "ipa": "/teɪk ker/",
+      "pos": "cụm giao tiếp",
+      "meaning": "bảo trọng nhé, giữ gìn sức khỏe nhé",
+      "example": "Thanks, take care.",
+      "time": 36.05,
+      "level": "A2",
+      "ipaUk": "/teɪk keə(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Oh, [Name]! Long time no see.",
+      "meaning": "Ồ, [Tên]! Lâu rồi không gặp.",
+      "nuance": "Câu mở đầu cực kỳ tự nhiên và thân thiện khi tình cờ gặp lại bạn cũ hoặc đồng nghiệp cũ sau thời gian dài.",
+      "quote": "Oh, Miss Wallace! Long time no see.",
+      "time": 0.0,
+      "examples": [
+        "Oh, David! Long time no see. How have you been?",
+        "Hey Sarah! Long time no see—I didn't know you worked in this building."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l5",
+      "chunk": "How does [something] seem so far?",
+      "meaning": "Cho đến giờ bạn thấy [việc gì] có vẻ thế nào?",
+      "nuance": "Rất tinh tế khi hỏi cảm nhận ban đầu của ai đó về công việc, khóa học hoặc nơi ở mới vì họ mới trải nghiệm chưa lâu.",
+      "quote": "How does it seem so far?",
+      "time": 14.42,
+      "examples": [
+        "How does the new apartment seem so far?",
+        "How does the graduate program seem so far?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "It's [challenging adj], but I'm happy to be [V-ing].",
+      "meaning": "Nó khá [vất vả/khó], nhưng tôi vẫn vui vì đang được [làm gì].",
+      "nuance": "Cách trả lời thể hiện thái độ tích cực và chuyên nghiệp khi nói về khó khăn ban đầu trong công việc.",
+      "quote": "It's demanding, but I'm happy to be working.",
+      "time": 17.49,
+      "examples": [
+        "It's challenging, but I'm happy to be learning so much every day.",
+        "It's a bit stressful, but I'm happy to be leading this project."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "What's your [person / place / thing] like?",
+      "meaning": "[Người / nơi chốn / thứ gì] của bạn thế nào?",
+      "nuance": "Dùng 'What + be + S + like?' để hỏi tính cách/đặc điểm tổng quát; không nhầm với 'What does he like?' (anh ấy thích gì).",
+      "quote": "What's your boss like?",
+      "time": 20.87,
+      "examples": [
+        "What's your new team like?",
+        "What's the weather like in Seattle in November?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "[Someone] appears to be very [adj 1] and [adj 2].",
+      "meaning": "[Ai đó] có vẻ rất [tính từ 1] và [tính từ 2].",
+      "nuance": "'appear to be' diễn tả ấn tượng bề ngoài một cách thận trọng, lịch sự hơn so với khẳng định chắc nịch bằng 'is'.",
+      "quote": "He appears to be very thoughtful and kind,",
+      "time": 23.63,
+      "examples": [
+        "The new client appears to be very organized and detail-oriented.",
+        "She appears to be very confident and approachable."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "I guess we will have to wait and see.",
+      "meaning": "Tôi đoán là chúng ta đành phải chờ xem sao thôi.",
+      "nuance": "Câu chốt cực tự nhiên khi chưa thể kết luận ngay và cần thêm thời gian quan sát kết quả.",
+      "quote": "I guess we will have to wait and see.",
+      "time": 29.6,
+      "examples": [
+        "Nobody knows how the new policy will affect sales—I guess we will have to wait and see.",
+        "I submitted my application yesterday, so I guess we will have to wait and see."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l11",
+      "chunk": "I wish you the best of luck (with [noun]).",
+      "meaning": "Tôi chúc bạn thật nhiều may mắn (với [việc gì]).",
+      "nuance": "Lời chúc trang trọng, ấm áp dùng khi ai đó bắt đầu công việc mới, dự thi hay chuyển đi nơi khác.",
+      "quote": "Well, I wish you the best of luck.",
+      "time": 32.4,
+      "examples": [
+        "I wish you the best of luck with your new role in Singapore.",
+        "I wish you the best of luck on your final exam tomorrow."
+      ],
+      "level": "B1"
+    }
+  ]
+}

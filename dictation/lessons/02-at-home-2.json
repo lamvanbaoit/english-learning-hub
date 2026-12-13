@@ -1,0 +1,716 @@
+{
+  "id": "dd-02-at-home-2",
+  "order": 2,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/02-at-home-2.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/2-at-home-2.400/listen-and-type",
+  "title": "2. At home (2) — Ở nhà (2)",
+  "subtitle": "DailyDictation • Hội thoại A1 (12 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Đời sống hàng ngày",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 30.6,
+  "context": "Phần tiếp theo của chủ đề Ở nhà (trình độ A1): luyện hỏi–đáp về vị trí và hành động đang diễn ra với các ngôi you, they và thú cưng (she) — nấu bữa tối trong bếp, xem TV ở phòng khách và chú mèo ngủ trong phòng ăn.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Where are you?",
+      "vi": "Bạn đang ở đâu vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where are you",
+          "detail": "Từ 'are' đọc lướt nhẹ thành /ər/ và nối liền từ âm /r/ của 'Where' sang, nghe như /wɛər‿ər juː/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.56,
+      "speaker": "B",
+      "text": "I am in the kitchen.",
+      "vi": "Tôi đang ở trong bếp.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "am in the",
+          "detail": "Âm /m/ cuối 'am' nối sang 'in' thành /æm‿ɪn ðə/, trong nói tự nhiên hay rút gọn thành I'm in the kitchen."
+        },
+        {
+          "type": "vocab",
+          "phrase": "kitchen",
+          "detail": "Nhà bếp; lưu ý âm /tʃ/ ở giữa và trọng âm rơi vào âm tiết đầu /ˈkɪtʃ.ən/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.11,
+      "end": 6.98,
+      "speaker": "A",
+      "text": "What are you doing?",
+      "vi": "Bạn đang làm gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What are you",
+          "detail": "Giọng Mỹ làm mềm âm /t/ của 'What' thành flap /d/ khi nối sang 'are', nghe nhanh như /ˈwʌd‿ər jə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.53,
+      "end": 9.69,
+      "speaker": "B",
+      "text": "I am cooking dinner.",
+      "vi": "Tôi đang nấu bữa tối.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "cook dinner",
+          "detail": "Nấu bữa tối; không dùng mạo từ 'a' hay 'the' trước tên bữa ăn nói chung (breakfast, lunch, dinner)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.24,
+      "end": 12.11,
+      "speaker": "A",
+      "text": "Where are Bill and Mary?",
+      "vi": "Bill và Mary đang ở đâu rồi?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Bill and Mary",
+          "detail": "Từ 'and' đọc rút gọn nhẹ thành /ən/, nối liền từ 'Bill' sang thành /bɪl‿ən ˈmɛr.i/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 12.66,
+      "end": 14.97,
+      "speaker": "B",
+      "text": "They are in the living room.",
+      "vi": "Họ đang ở trong phòng khách.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "They are in",
+          "detail": "Âm /r/ của 'are' nối mượt sang 'in' (/ðeɪ ɑːr‿ɪn/), nói tự nhiên hay rút thành They're in."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 15.52,
+      "end": 17.39,
+      "speaker": "A",
+      "text": "What are they doing?",
+      "vi": "Họ đang làm gì vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What are they",
+          "detail": "Trọng âm rơi vào 'What' và 'doing'; hai từ 'are they' đọc lướt nhanh /ər ðeɪ/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 17.94,
+      "end": 20.22,
+      "speaker": "B",
+      "text": "They are watching TV.",
+      "vi": "Họ đang xem TV.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "watch TV",
+          "detail": "Xem truyền hình/TV (không dùng 'the' trước TV khi nói xem truyền hình nói chung)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 20.77,
+      "end": 22.64,
+      "speaker": "A",
+      "text": "Where is the cat?",
+      "vi": "Con mèo đang ở đâu rồi?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "cat",
+          "detail": "Mở rộng khẩu hình cho nguyên âm /æ/ (/kæt/) và bật nhẹ âm đuôi /t/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 23.19,
+      "end": 25.61,
+      "speaker": "B",
+      "text": "She is in the dining room.",
+      "vi": "Nó đang ở trong phòng ăn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "She / dining room",
+          "detail": "Thú cưng trong nhà thường được gọi thân mật là 'he/she' thay vì 'it'. 'Dining' đọc /ˈdaɪ.nɪŋ/ (âm /aɪ/, khác với 'dinner' /ɪ/)."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 26.16,
+      "end": 28.04,
+      "speaker": "A",
+      "text": "What is she doing?",
+      "vi": "Nó đang làm gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What is she",
+          "detail": "Âm /t/ của 'What' nối sang 'is' mềm thành /d/ (/wʌd‿ɪz ʃiː/), trọng âm đặt ở 'What' và 'doing'."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 28.59,
+      "end": 30.6,
+      "speaker": "B",
+      "text": "She is sleeping.",
+      "vi": "Nó đang ngủ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "is sleeping",
+          "detail": "Âm /z/ cuối 'is' chuyển thẳng sang /s/ đầu 'sleeping', chú ý nguyên âm dài /iː/ trong /ˈsliː.pɪŋ/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Where are you?",
+      "pronounced": "where-er-yoo /wɛər‿ər juː/",
+      "explain": "Chữ 'are' ở vị trí không nhấn bị giảm thành /ər/ và nối liền với âm /r/ cuối của 'Where'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "I am in the kitchen",
+      "pronounced": "I-yam-in-da kitchen /aɪ‿jæm‿ɪn ðə/",
+      "explain": "Nối âm lướt /j/ giữa 'I' và 'am', rồi nối /m/ sang 'in' thành /æm‿ɪn/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.11,
+      "phrase": "What are you doing?",
+      "pronounced": "whad-er-yuh DOO-ing /ˈwʌd‿ər jə ˈduː.ɪŋ/",
+      "explain": "Trong tiếng Anh Mỹ, 'What are' nối bằng flap T thành 'whad-er', còn 'you' lướt nhẹ thành 'yuh' (/jə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.53,
+      "phrase": "I am cooking dinner",
+      "pronounced": "I-yam cook-ing dinner",
+      "explain": "Nối mượt 'I_am'; nói tự nhiên trong giao tiếp thường rút thành I'm /aɪm/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.24,
+      "phrase": "Bill and Mary",
+      "pronounced": "Bill-un-MER-ee /bɪl‿ən ˈmɛr.i/",
+      "explain": "Liên từ 'and' hiếm khi đọc đầy đủ /ænd/ trong câu nói thường; nó thu gọn còn /ən/ dính vào từ đứng trước.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l6",
+      "time": 12.66,
+      "phrase": "They are in the living room",
+      "pronounced": "they-yar-in-da living room",
+      "explain": "Nối /r/ cuối 'are' sang 'in' thành /ɑːr‿ɪn/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l8",
+      "time": 17.94,
+      "phrase": "watching TV",
+      "pronounced": "WAH-ching tee-VEE /ˈwɑːtʃ.ɪŋ ˌtiːˈviː/",
+      "explain": "Chữ 'a' trong 'watch' đọc /ɑː/ (miệng mở rộng), và 'TV' luôn nhấn mạnh ở âm tiết thứ hai (-VEE).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l9",
+      "time": 20.77,
+      "phrase": "Where is the cat?",
+      "pronounced": "where-iz-da cat",
+      "explain": "Nối /r/ của 'Where' sang 'is' và lướt nhẹ 'the'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l10",
+      "time": 23.19,
+      "phrase": "in the dining room",
+      "pronounced": "in-da DY-ning room /ɪn ðə ˈdaɪ.nɪŋ ruːm/",
+      "explain": "Phân biệt rõ 'dining' (/ˈdaɪ.nɪŋ/ – phòng ăn) dùng nguyên âm đôi /aɪ/, khác với 'dinner' (/ˈdɪn.ər/ – bữa tối) dùng âm /ɪ/ ngắn.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l11",
+      "time": 26.16,
+      "phrase": "What is she doing?",
+      "pronounced": "whad-iz-she doo-ing",
+      "explain": "Âm /t/ của 'What' nối sang 'is' biến thành âm bật nhẹ /d/ (flap T).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l12",
+      "time": 28.59,
+      "phrase": "She is sleeping",
+      "pronounced": "shee-iz-sleeping /ʃiː ɪz‿sliːpɪŋ/",
+      "explain": "Âm /z/ cuối 'is' gặp /s/ đầu 'sleeping' hòa vào nhau thành 1 âm xuýt kéo dài.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "where",
+      "ipa": "/wer/",
+      "pos": "adv",
+      "meaning": "ở đâu (từ để hỏi vị trí)",
+      "example": "Where are you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "n",
+      "meaning": "nhà bếp, phòng bếp",
+      "example": "I am in the kitchen.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈkɪtʃɪn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "what",
+      "ipa": "/wʌt/",
+      "pos": "pron",
+      "meaning": "cái gì, gì (từ để hỏi)",
+      "example": "What are you doing?",
+      "time": 5.11,
+      "level": "A1",
+      "ipaUk": "/wɒt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "đang làm (V-ing của do)",
+      "example": "What are you doing?",
+      "time": 5.11,
+      "level": "A1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "cooking",
+      "ipa": "/ˈkʊkɪŋ/",
+      "pos": "v",
+      "meaning": "đang nấu ăn (V-ing của cook)",
+      "example": "I am cooking dinner.",
+      "time": 7.53,
+      "level": "A1",
+      "ipaUk": "/ˈkʊkɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "dinner",
+      "ipa": "/ˈdɪnər/",
+      "pos": "n",
+      "meaning": "bữa tối",
+      "example": "I am cooking dinner.",
+      "time": 7.53,
+      "level": "A1",
+      "ipaUk": "/ˈdɪnə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "they",
+      "ipa": "/ðeɪ/",
+      "pos": "pron",
+      "meaning": "họ, chúng (đại từ số nhiều)",
+      "example": "They are in the living room.",
+      "time": 12.66,
+      "level": "A1",
+      "ipaUk": "/ðeɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "room",
+      "ipa": "/ruːm/",
+      "pos": "n",
+      "meaning": "căn phòng",
+      "example": "They are in the living room.",
+      "time": 12.66,
+      "level": "A1",
+      "ipaUk": "/ruːm/"
+    },
+    {
+      "lineId": "l8",
+      "word": "watching",
+      "ipa": "/ˈwɑːtʃɪŋ/",
+      "pos": "v",
+      "meaning": "đang xem (TV, phim...)",
+      "example": "They are watching TV.",
+      "time": 17.94,
+      "level": "A1",
+      "ipaUk": "/ˈwɒtʃɪŋ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "TV",
+      "ipa": "/ˌtiː ˈviː/",
+      "pos": "n",
+      "meaning": "ti-vi, truyền hình",
+      "example": "They are watching TV.",
+      "time": 17.94,
+      "level": "A1",
+      "ipaUk": "/ˌtiː ˈviː/"
+    },
+    {
+      "lineId": "l9",
+      "word": "cat",
+      "ipa": "/kæt/",
+      "pos": "n",
+      "meaning": "con mèo",
+      "example": "Where is the cat?",
+      "time": 20.77,
+      "level": "A1",
+      "ipaUk": "/kæt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "sleeping",
+      "ipa": "/ˈsliːpɪŋ/",
+      "pos": "v",
+      "meaning": "đang ngủ (V-ing của sleep)",
+      "example": "She is sleeping.",
+      "time": 28.59,
+      "level": "A1",
+      "ipaUk": "/ˈsliːpɪŋ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "in the kitchen",
+      "ipa": "/ɪn ðə ˈkɪtʃɪn/",
+      "pos": "cụm giới từ",
+      "meaning": "ở trong bếp",
+      "example": "I am in the kitchen.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɪn ðə ˈkɪtʃɪn/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "cook dinner",
+      "ipa": "/kʊk ˈdɪnər/",
+      "pos": "cụm động từ",
+      "meaning": "nấu bữa tối",
+      "example": "I am cooking dinner.",
+      "time": 7.53,
+      "level": "A1",
+      "ipaUk": "/kʊk ˈdɪnə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "in the living room",
+      "ipa": "/ɪn ðə ˈlɪvɪŋ ruːm/",
+      "pos": "cụm giới từ",
+      "meaning": "ở trong phòng khách",
+      "example": "They are in the living room.",
+      "time": 12.66,
+      "level": "A1",
+      "ipaUk": "/ɪn ðə ˈlɪvɪŋ ruːm/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "watch TV",
+      "ipa": "/wɑːtʃ ˌtiː ˈviː/",
+      "pos": "cụm động từ",
+      "meaning": "xem ti-vi",
+      "example": "They are watching TV.",
+      "time": 17.94,
+      "level": "A1",
+      "ipaUk": "/wɒtʃ ˌtiː ˈviː/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "dining room",
+      "ipa": "/ˈdaɪnɪŋ ruːm/",
+      "pos": "cụm danh từ",
+      "meaning": "phòng ăn",
+      "example": "She is in the dining room.",
+      "time": 23.19,
+      "level": "A1",
+      "ipaUk": "/ˈdaɪnɪŋ ruːm/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Where are [you / they / A and B]?",
+      "meaning": "[Bạn / Họ / A và B] đang ở đâu vậy?",
+      "nuance": "Dùng 'Where are...' khi hỏi với ngôi 'you' hoặc từ 2 người/vật trở lên (số nhiều).",
+      "quote": "Where are you? / Where are Bill and Mary?",
+      "time": 0.0,
+      "examples": [
+        "Where are you right now? The meeting is starting.",
+        "Where are my keys and wallet?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "I am in the [room / place].",
+      "meaning": "Tôi đang ở trong [căn phòng / địa điểm].",
+      "nuance": "Cách báo vị trí nhanh và rõ ràng nhất khi gọi điện hoặc nhắn tin. Khi nói tự nhiên có thể rút thành 'I'm in the...'.",
+      "quote": "I am in the kitchen.",
+      "time": 2.42,
+      "examples": [
+        "I am in the office finishing my slides.",
+        "I am in the dining room having lunch."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "What are [you / they] doing?",
+      "meaning": "[Bạn / Họ] đang làm gì thế?",
+      "nuance": "Câu hỏi hiện tại tiếp diễn siêu phổ biến khi bắt chuyện hoặc hỏi thăm tình hình.",
+      "quote": "What are you doing? / What are they doing?",
+      "time": 5.11,
+      "examples": [
+        "What are you doing this evening?",
+        "What are they doing in the conference room?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "I am [V-ing] ...",
+      "meaning": "Tôi đang [làm việc gì đó]...",
+      "nuance": "Trả lời thẳng cho câu hỏi 'What are you doing?'. Luôn có 'am' đứng trước V-ing.",
+      "quote": "I am cooking dinner.",
+      "time": 7.53,
+      "examples": [
+        "I am writing an email to our client.",
+        "I am making a cup of coffee."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l6",
+      "chunk": "[He / She / They] [is / are] in the [room / place].",
+      "meaning": "[Ai đó] đang ở trong [phòng / địa điểm].",
+      "nuance": "Mẫu báo vị trí của 1 người (is) hoặc nhiều người (are) ở trong một không gian kín.",
+      "quote": "They are in the living room. / She is in the dining room.",
+      "time": 12.66,
+      "examples": [
+        "They are in the conference room.",
+        "She is in the kitchen making tea."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "They are [V-ing] ...",
+      "meaning": "Họ đang [làm việc gì đó]...",
+      "nuance": "Mô tả hoạt động đang diễn ra của từ hai người trở lên, nói nhanh thường rút thành 'They're V-ing'.",
+      "quote": "They are watching TV.",
+      "time": 17.94,
+      "examples": [
+        "They are having dinner in the dining room.",
+        "They are reviewing the new design together."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l9",
+      "chunk": "Where is [the + pet / item]?",
+      "meaning": "[Con vật / Đồ vật] đang ở đâu?",
+      "nuance": "Dùng 'Where is' cho danh từ số ít, khác với 'Where are' cho số nhiều.",
+      "quote": "Where is the cat?",
+      "time": 20.77,
+      "examples": [
+        "Where is the remote control?",
+        "Where is the Wi-Fi router?"
+      ],
+      "level": "A1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Bạn đang ở đâu vậy?",
+      "en": "Where are you?",
+      "tip": "Đọc lướt 'are' thành /ər/: Where_are you.",
+      "backchain": [
+        "you?",
+        "are you?",
+        "Where are you?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Tôi đang ở trong bếp.",
+      "en": "I am in the kitchen.",
+      "tip": "Nối am_in → /æm‿ɪn/, nhấn 'kitchen'.",
+      "backchain": [
+        "the kitchen.",
+        "in the kitchen.",
+        "I am in the kitchen."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Bạn đang làm gì thế?",
+      "en": "What are you doing?",
+      "tip": "Nối What_are thành 'whad-er', nhấn 'What' và 'doing'.",
+      "backchain": [
+        "doing?",
+        "you doing?",
+        "What are you doing?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Tôi đang nấu bữa tối.",
+      "en": "I am cooking dinner.",
+      "tip": "Không thêm 'the' trước 'dinner'.",
+      "backchain": [
+        "dinner.",
+        "cooking dinner.",
+        "I am cooking dinner."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Bill và Mary đang ở đâu rồi?",
+      "en": "Where are Bill and Mary?",
+      "tip": "Đọc nhẹ 'and' thành /ən/: Bill_and Mary.",
+      "backchain": [
+        "Bill and Mary?",
+        "are Bill and Mary?",
+        "Where are Bill and Mary?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Họ đang xem TV ở phòng khách.",
+      "en": "They are watching TV in the living room.",
+      "tip": "Nhấn 'watching', 'TV' (âm 2) và 'living'.",
+      "backchain": [
+        "in the living room.",
+        "watching TV in the living room.",
+        "They are watching TV in the living room."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Con mèo đang ngủ trong phòng ăn.",
+      "en": "The cat is sleeping in the dining room.",
+      "tip": "Đọc rõ 'dining' với âm /aɪ/: /ˈdaɪ.nɪŋ/.",
+      "backchain": [
+        "in the dining room.",
+        "sleeping in the dining room.",
+        "The cat is sleeping in the dining room."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Các đồng nghiệp của bạn đang làm gì trong phòng họp vậy?",
+      "en": "What are your coworkers doing in the meeting room?",
+      "tip": "Áp dụng mẫu 'What are [plural] doing...?' vào công việc.",
+      "backchain": [
+        "in the meeting room?",
+        "coworkers doing in the meeting room?",
+        "What are your coworkers doing in the meeting room?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Người nhà gọi điện về nhà (Family Call)",
+      "scenario": "Người thân gọi điện hỏi bạn đang ở phòng nào và đang làm gì vào buổi tối.",
+      "question": "Hey, I'm almost home! Where are you, and what are you doing right now?",
+      "targetChunks": [
+        "I am in the [room / place]",
+        "I am [V-ing] ..."
+      ],
+      "sampleAnswer": "I am in the kitchen right now. I am cooking dinner, so come home soon!"
+    },
+    {
+      "id": "rp2",
+      "role": "Chủ nhà hỏi thăm khách & thú cưng (At Home)",
+      "scenario": "Bạn vừa bước vào nhà và hỏi mọi người cùng chú mèo đang ở đâu.",
+      "question": "Where are Bill and Mary? And where is the cat?",
+      "targetChunks": [
+        "They are in the [place]",
+        "They are [V-ing] ..."
+      ],
+      "sampleAnswer": "Bill and Mary are in the living room. They are watching TV, and the cat is sleeping in the dining room."
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp nhắn hỏi team (Workplace)",
+      "scenario": "Quản lý hỏi xem hai đồng nghiệp trong nhóm đang ở đâu và đang xử lý việc gì.",
+      "question": "Where are Minh and Linh right now? What are they doing?",
+      "targetChunks": [
+        "They are in the [place]",
+        "They are [V-ing] ..."
+      ],
+      "sampleAnswer": "They are in the meeting room right now. They are preparing the presentation for tomorrow."
+    }
+  ],
+  "step5Prompts": [
+    "Tự nói 2 câu mô tả bạn đang ở phòng nào và đang làm gì ngay bây giờ bằng 'I am in the ...' và 'I am V-ing'.",
+    "Dùng 'Where are ...?' và 'They are V-ing ...' để nói về 2 người thân hoặc đồng nghiệp của bạn.",
+    "Phân biệt cách đọc 'dinner' và 'dining room' trong 1 câu hoàn chỉnh về bữa tối nhà bạn."
+  ]
+}

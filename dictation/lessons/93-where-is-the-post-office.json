@@ -1,0 +1,839 @@
+{
+  "id": "dd-93-where-is-the-post-office",
+  "order": 84,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/93-where-is-the-post-office.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/93-where-is-the-post-office.1391/listen-and-type",
+  "title": "93. Where is the post office — Bưu điện ở đâu?",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Hỏi đường & Địa điểm công cộng",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 35.36,
+  "context": "Đoạn hội thoại giao tiếp thực tế trên phố (trình độ A2): người A lịch sự nhờ người B chỉ đường tới bưu điện gần nhất và được hướng dẫn đi thẳng ba dãy nhà, tìm tiệm bánh bên tay phải. Sau đó người A hỏi thêm giờ đóng cửa và được trấn an rằng vẫn còn dư dả thời gian nếu đi ngay bây giờ.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.82,
+      "speaker": "A",
+      "text": "Excuse me. I'm trying to find the nearest post office.",
+      "vi": "Xin lỗi. Tôi đang cố tìm bưu điện gần nhất.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Excuse me",
+          "detail": "Cách mở lời lịch sự chuẩn mực để thu hút sự chú ý của người lạ trước khi hỏi đường hoặc nhờ giúp đỡ."
+        },
+        {
+          "type": "speech",
+          "phrase": "post office",
+          "detail": "Nối âm /t/ cuối 'post' sang nguyên âm đầu của 'office' thành /poʊsˈtɑː.fɪs/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 4.37,
+      "end": 6.24,
+      "speaker": "A",
+      "text": "Can you help me?",
+      "vi": "Bạn có thể giúp tôi được không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Can you",
+          "detail": "'Can' ở đầu câu hỏi không nhấn nên giảm âm thành /kən/, nối gọn với 'you' thành /kən.jə/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.79,
+      "end": 10.6,
+      "speaker": "B",
+      "text": "Sure. It's not far from here.",
+      "vi": "Chắc chắn rồi. Chỗ đó không xa đây đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "not far from here",
+          "detail": "Cụm từ chỉ khoảng cách rất hay dùng khi chỉ đường, mang nghĩa gần đây thôi, đi không mất nhiều thời gian."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.15,
+      "end": 15.07,
+      "speaker": "B",
+      "text": "Just go straight down this road for about three blocks.",
+      "vi": "Cứ đi thẳng dọc theo con đường này khoảng ba dãy nhà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "blocks",
+          "detail": "Trong tiếng Anh Mỹ, 'block' là một đoạn phố giữa hai ngã tư (dãy nhà / khu phố) — đơn vị đo khoảng cách phổ biến nhất khi chỉ đường."
+        },
+        {
+          "type": "speech",
+          "phrase": "for about",
+          "detail": "'for' giảm âm thành /fər/ rồi nối trực tiếp sang 'about' thành /fər.əˈbaʊt/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 15.62,
+      "end": 18.38,
+      "speaker": "B",
+      "text": "You'll see a bakery on your right.",
+      "vi": "Bạn sẽ thấy một tiệm bánh ở bên tay phải.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "on your right",
+          "detail": "Cụm chỉ phương hướng nghĩa là 'ở bên tay phải của bạn' (tương tự: 'on your left' – bên tay trái)."
+        },
+        {
+          "type": "speech",
+          "phrase": "see a",
+          "detail": "Chèn bán nguyên âm /j/ tự nhiên giữa 'see' và 'a' để đọc mượt thành /siː‿jə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 18.93,
+      "end": 21.97,
+      "speaker": "B",
+      "text": "The post office is right next to it,",
+      "vi": "Bưu điện nằm ngay sát bên cạnh nó,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "right next to",
+          "detail": "Từ 'right' đứng trước 'next to' có tác dụng nhấn mạnh vị trí sát ngay kế bên."
+        },
+        {
+          "type": "speech",
+          "phrase": "next to it",
+          "detail": "Âm /t/ cuối 'next' thường gộp vào /t/ của 'to' thành /ˈneks.tə/, sau đó nối /w/ nhẹ sang 'it' (/tə‿wɪt/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.52,
+      "end": 24.66,
+      "speaker": "B",
+      "text": "you can't miss it.",
+      "vi": "bạn không thể nào bỏ lỡ được đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "you can't miss it",
+          "detail": "Câu nói cửa miệng cực kỳ phổ biến khi kết thúc lời chỉ đường, ý bảo địa điểm đó rất dễ thấy, không sợ đi quá hay lạc."
+        },
+        {
+          "type": "speech",
+          "phrase": "miss it",
+          "detail": "Nối âm /s/ cuối 'miss' sang 'it' thành /ˈmɪs.ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 25.21,
+      "end": 28.11,
+      "speaker": "A",
+      "text": "Thank you! Do you know what time it closes?",
+      "vi": "Cảm ơn bạn! Bạn có biết mấy giờ chỗ đó đóng cửa không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Do you know what time it closes?",
+          "detail": "Lưu ý trật tự câu hỏi gián tiếp sau 'Do you know': giữ nguyên chủ ngữ + động từ ('it closes'), không đảo trợ động từ 'does'."
+        },
+        {
+          "type": "speech",
+          "phrase": "what time",
+          "detail": "Hai âm /t/ nối tiếp ở 'what' và 'time' gộp thành một lần chặn hơi ngắn (/wʌtːaɪm/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 28.66,
+      "end": 31.74,
+      "speaker": "B",
+      "text": "I think it closes at 5 PM.",
+      "vi": "Tôi nghĩ là nó đóng cửa lúc 5 giờ chiều.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "closes at",
+          "detail": "Nối âm /z/ cuối 'closes' sang 'at' giảm âm thành /ˈkloʊ.zɪz‿ət/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 32.29,
+      "end": 35.36,
+      "speaker": "B",
+      "text": "You should have plenty of time if you go now.",
+      "vi": "Bạn sẽ còn dư dả thời gian nếu đi ngay bây giờ đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "plenty of time",
+          "detail": "'plenty of' nghĩa là rất nhiều, dư dả (nhiều hơn mức cần thiết), dùng được cho cả danh từ đếm được lẫn không đếm được."
+        },
+        {
+          "type": "speech",
+          "phrase": "plenty of",
+          "detail": "Giọng Mỹ nói nhanh thường giảm nhẹ âm /t/ sau /n/ trong 'plenty' và đọc 'of' thành /əv/ (/ˈplen.i.əv/)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "trying to find the",
+      "pronounced": "TRAY-ɪŋ-də fayn ðə",
+      "explain": "'trying to' lướt thành /ˈtraɪ.ɪŋ.tə/; âm /d/ cuối 'find' thường bị nuốt nhẹ trước /ð/ của 'the'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "nearest post office",
+      "pronounced": "NIR-ɪst POHS-tɑː-fɪs",
+      "explain": "Âm /t/ cuối 'nearest' chặn hơi nhẹ trước /p/; nối âm /t/ của 'post' sang 'office' nghe như 'pos-toffice'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 4.37,
+      "phrase": "Can you help me?",
+      "pronounced": "kən-yə HELP mee",
+      "explain": "'Can' ở thể khẳng định/câu hỏi không nhấn nên giảm âm thành /kən/ thay vì /kæn/, nối liền sang 'you'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.79,
+      "phrase": "not far from here",
+      "pronounced": "nɑːt far frəm hir",
+      "explain": "Âm /t/ cuối 'not' đọc chặn hơi trước /f/; giới từ 'from' giảm âm thành /frəm/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.15,
+      "phrase": "Just go straight down",
+      "pronounced": "jəs goh strayt down",
+      "explain": "Nuốt nhẹ âm /t/ cuối 'Just' trước phụ âm /ɡ/ của 'go'; âm /t/ cuối 'straight' chặn hơi trước /d/ của 'down'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.15,
+      "phrase": "for about three blocks",
+      "pronounced": "fər-ə-bowt three blɑːks",
+      "explain": "'for' giảm âm thành /fər/ và nối liền sang nguyên âm mở đầu của 'about' thành /fər.əˈbaʊt/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 15.62,
+      "phrase": "You'll see a bakery",
+      "pronounced": "yool SEE-yə BAY-kə-ree",
+      "explain": "'You'll' rút gọn đọc nhanh /jʊl/; nối bán nguyên âm /j/ mượt giữa 'see' và 'a' (/siː‿jə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 18.93,
+      "phrase": "right next to it",
+      "pronounced": "rayt NEKS-tə-wɪt",
+      "explain": "Gộp âm /t/ trong 'next to' thành /ˈneks.tə/; thêm âm nối /w/ nhẹ giữa 'to' và 'it'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 22.52,
+      "phrase": "you can't miss it",
+      "pronounced": "yə kænt MIS-ɪt",
+      "explain": "Nhấn rõ 'can't' với âm /t/ chặn hơi để phân biệt với 'can', sau đó nối /s/ của 'miss' sang 'it'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 25.21,
+      "phrase": "Do you know what time",
+      "pronounced": "də-yə noh wʌt taym",
+      "explain": "'Do you' đọc lướt thành /də.jə/; hai âm /t/ liên tiếp trong 'what time' gộp thành một nhịp dừng ngắn.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 32.29,
+      "phrase": "plenty of time",
+      "pronounced": "PLEN-ee-əv taym",
+      "explain": "Trong giọng Mỹ nói tự nhiên, âm /t/ sau /n/ trong 'plenty' hay được giảm nhẹ nghe như 'plenny', 'of' giảm còn /əv/.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "Excuse",
+      "ipa": "/ɪkˈskjuːz/",
+      "pos": "v",
+      "meaning": "xin lỗi, thứ lỗi (trong cụm Excuse me)",
+      "example": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪkˈskjuːz/"
+    },
+    {
+      "lineId": "l1",
+      "word": "trying",
+      "ipa": "/ˈtraɪɪŋ/",
+      "pos": "v",
+      "meaning": "đang cố gắng (V-ing của try)",
+      "example": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈtraɪɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "find",
+      "ipa": "/faɪnd/",
+      "pos": "v",
+      "meaning": "tìm thấy, tìm kiếm",
+      "example": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/faɪnd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "nearest",
+      "ipa": "/ˈnɪrɪst/",
+      "pos": "adj",
+      "meaning": "gần nhất (so sánh nhất của near)",
+      "example": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈnɪərɪst/"
+    },
+    {
+      "lineId": "l1",
+      "word": "post",
+      "ipa": "/pəʊst/",
+      "pos": "n",
+      "meaning": "bưu chính, thư từ (trong cụm post office)",
+      "example": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/pəʊst/"
+    },
+    {
+      "lineId": "l1",
+      "word": "office",
+      "ipa": "/ˈɑːfɪs/",
+      "pos": "n",
+      "meaning": "văn phòng, cơ quan (trong cụm post office – bưu điện)",
+      "example": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈɒfɪs/"
+    },
+    {
+      "lineId": "l2",
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "v",
+      "meaning": "giúp đỡ",
+      "example": "Can you help me?",
+      "time": 4.37,
+      "level": "A1",
+      "ipaUk": "/help/"
+    },
+    {
+      "lineId": "l3",
+      "word": "Sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, được thôi",
+      "example": "Sure. It's not far from here.",
+      "time": 6.79,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "far",
+      "ipa": "/fɑːr/",
+      "pos": "adj",
+      "meaning": "xa",
+      "example": "Sure. It's not far from here.",
+      "time": 6.79,
+      "level": "A1",
+      "ipaUk": "/fɑː(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây",
+      "example": "Sure. It's not far from here.",
+      "time": 6.79,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "Just",
+      "ipa": "/dʒʌst/",
+      "pos": "adv",
+      "meaning": "chỉ cần, cứ (dùng để hướng dẫn nhẹ nhàng)",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A1",
+      "ipaUk": "/dʒʌst/"
+    },
+    {
+      "lineId": "l4",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "straight",
+      "ipa": "/streɪt/",
+      "pos": "adv",
+      "meaning": "thẳng, đi thẳng",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A2",
+      "ipaUk": "/streɪt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "down",
+      "ipa": "/daʊn/",
+      "pos": "prep",
+      "meaning": "dọc theo (một con đường)",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A1",
+      "ipaUk": "/daʊn/"
+    },
+    {
+      "lineId": "l4",
+      "word": "road",
+      "ipa": "/rəʊd/",
+      "pos": "n",
+      "meaning": "con đường",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A1",
+      "ipaUk": "/rəʊd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "adv",
+      "meaning": "khoảng, tầm",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "three",
+      "ipa": "/θriː/",
+      "pos": "num",
+      "meaning": "số ba",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A1",
+      "ipaUk": "/θriː/"
+    },
+    {
+      "lineId": "l4",
+      "word": "blocks",
+      "ipa": "/blɑːks/",
+      "pos": "n",
+      "meaning": "dãy nhà, khu phố giữa hai ngã tư (số nhiều của block)",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A2",
+      "ipaUk": "/blɒks/"
+    },
+    {
+      "lineId": "l5",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "thấy, nhìn thấy",
+      "example": "You'll see a bakery on your right.",
+      "time": 15.62,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l5",
+      "word": "bakery",
+      "ipa": "/ˈbeɪkəri/",
+      "pos": "n",
+      "meaning": "tiệm bánh mì, tiệm bánh ngọt",
+      "example": "You'll see a bakery on your right.",
+      "time": 15.62,
+      "level": "A2",
+      "ipaUk": "/ˈbeɪkəri/"
+    },
+    {
+      "lineId": "l5",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "n",
+      "meaning": "phía bên phải (trong cụm on your right)",
+      "example": "You'll see a bakery on your right.",
+      "time": 15.62,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "next",
+      "ipa": "/nekst/",
+      "pos": "adv",
+      "meaning": "bên cạnh, kế bên (trong cụm next to)",
+      "example": "The post office is right next to it,",
+      "time": 18.93,
+      "level": "A1",
+      "ipaUk": "/nekst/"
+    },
+    {
+      "lineId": "l7",
+      "word": "miss",
+      "ipa": "/mɪs/",
+      "pos": "v",
+      "meaning": "bỏ lỡ, đi quá mà không thấy",
+      "example": "you can't miss it.",
+      "time": 22.52,
+      "level": "A2",
+      "ipaUk": "/mɪs/"
+    },
+    {
+      "lineId": "l8",
+      "word": "Thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you! Do you know what time it closes?",
+      "time": 25.21,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    },
+    {
+      "lineId": "l8",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "Thank you! Do you know what time it closes?",
+      "time": 25.21,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian, giờ giấc",
+      "example": "Thank you! Do you know what time it closes?",
+      "time": 25.21,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l8",
+      "word": "closes",
+      "ipa": "/ˈkləʊzɪz/",
+      "pos": "v",
+      "meaning": "đóng cửa (ngôi thứ ba số ít của close)",
+      "example": "Thank you! Do you know what time it closes?",
+      "time": 25.21,
+      "level": "A1",
+      "ipaUk": "/ˈkləʊzɪz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, cho rằng",
+      "example": "I think it closes at 5 PM.",
+      "time": 28.66,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l9",
+      "word": "PM",
+      "ipa": "/ˌpiː ˈem/",
+      "pos": "adv",
+      "meaning": "buổi chiều / tối (sau 12 giờ trưa)",
+      "example": "I think it closes at 5 PM.",
+      "time": 28.66,
+      "level": "A1",
+      "ipaUk": "/ˌpiː ˈem/"
+    },
+    {
+      "lineId": "l10",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "v",
+      "meaning": "nên, hẳn là sẽ (diễn tả điều có khả năng cao)",
+      "example": "You should have plenty of time if you go now.",
+      "time": 32.29,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "plenty",
+      "ipa": "/ˈplenti/",
+      "pos": "pron",
+      "meaning": "rất nhiều, dư dả (trong cụm plenty of)",
+      "example": "You should have plenty of time if you go now.",
+      "time": 32.29,
+      "level": "B1",
+      "ipaUk": "/ˈplenti/"
+    },
+    {
+      "lineId": "l10",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "bây giờ, ngay lúc này",
+      "example": "You should have plenty of time if you go now.",
+      "time": 32.29,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "Excuse me",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Xin lỗi (dùng để mở lời lịch sự khi hỏi đường / nhờ vả)",
+      "example": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪkˈskjuːz miː/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "post office",
+      "ipa": "/pəʊst ˈɑːfɪs/",
+      "pos": "cụm danh từ",
+      "meaning": "bưu điện",
+      "example": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/pəʊst ˈɒfɪs/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "not far from here",
+      "ipa": "/nɑːt fɑːr frəm hɪr/",
+      "pos": "cụm tính từ",
+      "meaning": "không xa đây lắm",
+      "example": "Sure. It's not far from here.",
+      "time": 6.79,
+      "level": "A2",
+      "ipaUk": "/nɒt fɑː frəm hɪə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "go straight down",
+      "ipa": "/ɡəʊ streɪt daʊn/",
+      "pos": "cụm động từ",
+      "meaning": "đi thẳng dọc theo (một con đường)",
+      "example": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ streɪt daʊn/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "on your right",
+      "ipa": "/ɑːn jʊr raɪt/",
+      "pos": "cụm giới từ",
+      "meaning": "ở phía bên tay phải của bạn",
+      "example": "You'll see a bakery on your right.",
+      "time": 15.62,
+      "level": "A1",
+      "ipaUk": "/ɒn jɔː raɪt/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "right next to",
+      "ipa": "/raɪt nekst tuː/",
+      "pos": "cụm giới từ",
+      "meaning": "ngay sát bên cạnh",
+      "example": "The post office is right next to it,",
+      "time": 18.93,
+      "level": "A2",
+      "ipaUk": "/raɪt nekst tuː/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "you can't miss it",
+      "ipa": "/juː kænt mɪs ɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "bạn không thể nào đi quá / bỏ lỡ được đâu (rất dễ thấy)",
+      "example": "you can't miss it.",
+      "time": 22.52,
+      "level": "B1",
+      "ipaUk": "/juː kɑːnt mɪs ɪt/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "plenty of",
+      "ipa": "/ˈplenti əv/",
+      "pos": "cụm từ chỉ lượng",
+      "meaning": "rất nhiều, dư dả",
+      "example": "You should have plenty of time if you go now.",
+      "time": 32.29,
+      "level": "B1",
+      "ipaUk": "/ˈplenti əv/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Excuse me. I'm trying to find the nearest [place].",
+      "meaning": "Xin lỗi. Tôi đang cố tìm [địa điểm] gần nhất.",
+      "nuance": "Cách hỏi đường lịch sự, tự nhiên hơn nhiều so với hỏi thẳng 'Where is...?' khi gặp người lạ.",
+      "quote": "Excuse me. I'm trying to find the nearest post office.",
+      "time": 0.0,
+      "examples": [
+        "Excuse me. I'm trying to find the nearest subway station.",
+        "Excuse me. I'm trying to find the nearest pharmacy."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "Sure. It's not far from [place / here].",
+      "meaning": "Chắc chắn rồi. Chỗ đó không xa [nơi nào / đây] đâu.",
+      "nuance": "Câu mở đầu thân thiện khi chỉ đường giúp người hỏi cảm thấy yên tâm về khoảng cách.",
+      "quote": "Sure. It's not far from here.",
+      "time": 6.79,
+      "examples": [
+        "Sure. It's not far from the main entrance.",
+        "Sure. It's not far from here—about a five-minute walk."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "Just go straight down [this road / street] for about [distance].",
+      "meaning": "Cứ đi thẳng dọc theo [con đường này] khoảng [khoảng cách].",
+      "nuance": "Từ 'Just' giúp lời hướng dẫn nghe đơn giản và thân thiện thay vì ra lệnh cứng nhắc.",
+      "quote": "Just go straight down this road for about three blocks.",
+      "time": 11.15,
+      "examples": [
+        "Just go straight down this street for about two hundred meters.",
+        "Just go straight down the hallway for about ten steps."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "You'll see [a landmark] on your [left / right].",
+      "meaning": "Bạn sẽ thấy [một địa điểm nhận diện] ở bên tay [trái / phải].",
+      "nuance": "Cực kỳ hữu dụng để chỉ mốc nhận diện rõ ràng khi hướng dẫn đường đi.",
+      "quote": "You'll see a bakery on your right.",
+      "time": 15.62,
+      "examples": [
+        "You'll see a big bookstore on your left.",
+        "You'll see the reception desk on your right as soon as you walk in."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l6",
+      "chunk": "[Place] is right next to [landmark].",
+      "meaning": "[Địa điểm] nằm ngay sát bên cạnh [mốc nhận diện].",
+      "nuance": "Dùng 'right next to' giúp người nghe định vị chính xác vị trí liền kề ngay cạnh một địa điểm quen thuộc.",
+      "quote": "The post office is right next to it,",
+      "time": 18.93,
+      "examples": [
+        "The coffee shop is right next to the bank.",
+        "Our meeting room is right next to the main elevator."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "Do you know what time [subject] [verb]?",
+      "meaning": "Bạn có biết mấy giờ [chủ ngữ] [làm gì] không?",
+      "nuance": "Câu hỏi gián tiếp lịch sự để hỏi giờ mở/đóng cửa hoặc lịch trình; luôn dùng trật tự câu trần thuật ở vế sau.",
+      "quote": "Thank you! Do you know what time it closes?",
+      "time": 25.21,
+      "examples": [
+        "Do you know what time the museum opens tomorrow?",
+        "Do you know what time the last bus leaves?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "You should have plenty of [noun] if you [base verb] now.",
+      "meaning": "Bạn sẽ có dư dả [thứ gì] nếu bạn [làm gì] ngay bây giờ.",
+      "nuance": "'should' ở đây diễn tả sự suy đoán tích cực, mang tính trấn an người nghe.",
+      "quote": "You should have plenty of time if you go now.",
+      "time": 32.29,
+      "examples": [
+        "You should have plenty of seats if you book the tickets now.",
+        "You should have plenty of time to review the slides if you start now."
+      ],
+      "level": "B1"
+    }
+  ]
+}

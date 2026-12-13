@@ -1,0 +1,847 @@
+{
+  "id": "dd-33-gardening",
+  "order": 30,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/33-gardening.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/33-gardening.431/listen-and-type",
+  "title": "33. Gardening — Làm vườn",
+  "subtitle": "DailyDictation • Hội thoại A2 (8 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Nhà cửa & Làm vườn",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 30.49,
+  "context": "Đoạn hội thoại ngắn gọn, lịch sự trình độ A2 giữa một vị khách và chủ nhà đang trò chuyện về khu vườn xinh đẹp. Chủ nhà chia sẻ mình thích tự tay tỉa bụi cây và nhổ cỏ luống hoa, còn phần cắt bãi cỏ rộng thì thuê một cậu bé trong xóm làm rất khéo và ưng ý.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.18,
+      "speaker": "A",
+      "text": "Your garden is really lovely.",
+      "vi": "Khu vườn của bạn thật sự rất xinh đẹp.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "lovely",
+          "detail": "Xinh xắn, dễ chịu, đáng yêu — tính từ khen ngợi rất tinh tế cho nhà cửa, sân vườn hay thời tiết."
+        },
+        {
+          "type": "speech",
+          "phrase": "garden is",
+          "detail": "Âm /n/ cuối 'garden' nối thẳng sang 'is' thành /ˈɡɑːr.dən‿ɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.73,
+      "end": 6.96,
+      "speaker": "B",
+      "text": "Thank you. I enjoy working in the garden.",
+      "vi": "Cảm ơn bạn. Mình rất thích làm vườn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "enjoy working",
+          "detail": "Động từ 'enjoy' LUÔN đi với V-ing (enjoy working / gardening / reading), không dùng 'enjoy to work'."
+        },
+        {
+          "type": "speech",
+          "phrase": "working in",
+          "detail": "Nối nhẹ âm /ŋ/ cuối 'working' sang 'in': /ˈwɜːr.kɪŋ‿ɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.51,
+      "end": 9.38,
+      "speaker": "A",
+      "text": "Do you do everything yourself?",
+      "vi": "Bạn có tự tay làm hết mọi thứ không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "do everything yourself",
+          "detail": "Tự mình làm tất cả mọi việc ('yourself' ở cuối câu để nhấn mạnh sự tự làm không nhờ ai)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Do you do",
+          "detail": "Chữ 'Do' đầu là trợ động từ nên đọc lướt nhẹ (/də jə/), còn chữ 'do' thứ hai mang nghĩa chính nên đọc rõ /duː/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.93,
+      "end": 13.84,
+      "speaker": "B",
+      "text": "I trim the bushes and weed the flowerbeds myself.",
+      "vi": "Mình tự tỉa các bụi cây và nhổ cỏ mấy luống hoa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "trim the bushes / weed the flowerbeds",
+          "detail": "'trim' = cắt tỉa gọn gàng; 'weed' (động từ) = nhổ cỏ dại; 'flowerbed' = luống hoa / bồn hoa."
+        },
+        {
+          "type": "speech",
+          "phrase": "bushes and",
+          "detail": "Đuôi '-es' của 'bushes' đọc là /ɪz/, nối liền vào 'and' giảm âm còn /ən/: /ˈbʊʃ.ɪz‿ən/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 14.39,
+      "end": 16.26,
+      "speaker": "A",
+      "text": "Who cuts the grass?",
+      "vi": "Thế ai cắt cỏ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "cut the grass",
+          "detail": "Cắt cỏ sân vườn (cách nói khác rất phổ biến ở Mỹ là 'mow the lawn')."
+        },
+        {
+          "type": "speech",
+          "phrase": "cuts the",
+          "detail": "Chuyển lưỡi mượt từ âm /ts/ cuối 'cuts' sang âm /ð/ của 'the' (không ngắt hơi quá mạnh)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 16.81,
+      "end": 21.95,
+      "speaker": "B",
+      "text": "Oh, it's so big that I hire one of the boys in the neighbourhood to do it for me.",
+      "vi": "Ồ, bãi cỏ rộng quá nên mình thuê một cậu bé trong khu xóm làm giúp mình.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "so ... that ...",
+          "detail": "Cấu trúc 'quá ... đến nỗi mà ...': 'it's so big that I hire...'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "neighbourhood",
+          "detail": "Khu phố, khu xóm quanh nhà (cách viết Anh/Canada có chữ 'u'; tiếng Anh Mỹ viết 'neighborhood', phát âm giống nhau /ˈneɪ.bər.hʊd/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.5,
+      "end": 25.28,
+      "speaker": "A",
+      "text": "Well, I must say he does a good job.",
+      "vi": "Chà, tôi phải công nhận là cậu bé làm rất khéo đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I must say",
+          "detail": "Cụm mở đầu trang nhã để nhấn mạnh lời khen hoặc nhận xét chân thành ('Tôi phải công nhận rằng...')."
+        },
+        {
+          "type": "speech",
+          "phrase": "does a",
+          "detail": "Nối /z/ của 'does' sang 'a' thành /dʌz‿ə/ trong cụm 'does a good job'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 25.83,
+      "end": 30.49,
+      "speaker": "B",
+      "text": "Yes. His work is more than satisfactory.",
+      "vi": "Đúng vậy. Chất lượng làm việc của cậu bé hơn cả đạt yêu cầu luôn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "more than satisfactory",
+          "detail": "Hơn cả đạt yêu cầu / rất hài lòng — cách khen mang sắc thái lịch sự, chỉn chu (thường dùng khi đánh giá công việc)."
+        },
+        {
+          "type": "speech",
+          "phrase": "satisfactory",
+          "detail": "Từ dài 5 âm tiết, trọng âm chính rơi vào âm 3 'FAC': /ˌsæt.ɪsˈfæk.tər.i/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "garden is really lovely",
+      "pronounced": "GAR-dən-iz REE-lee LUV-lee /ˈɡɑːr.dən‿ɪz ˈrɪə.li ˈlʌv.li/",
+      "explain": "Âm /n/ cuối 'garden' nối thẳng sang 'is'; nhớ phát âm 'lovely' với nguyên âm /ʌ/ (như 'love') chứ không đọc thành /oʊ/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.73,
+      "phrase": "enjoy working in the garden",
+      "pronounced": "in-JOY WER-kiŋ-in ðə GAR-dən /ɪnˈdʒɔɪ ˈwɜːr.kɪŋ‿ɪn ðə/",
+      "explain": "Âm /ŋ/ cuối 'working' nối mượt sang 'in'; đọc lướt nhẹ 'in the' để giữ nhịp nhấn ở 'JOY', 'WERK' và 'GAR'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.51,
+      "phrase": "Do you do everything yourself?",
+      "pronounced": "də-yə doo EV-ree-θiŋ yər-SELF /də jə duː ˈev.ri.θɪŋ jʊrˈself/",
+      "explain": "'Do you' đầu câu giảm nhẹ thành /də jə/ để phân biệt rõ với động từ chính 'do'; 'everything' thường đọc gọn 3 âm tiết.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.93,
+      "phrase": "trim the bushes and weed",
+      "pronounced": "trim ðə BUSH-iz-ən weed /trɪm ðə ˈbʊʃ.ɪz‿ən wiːd/",
+      "explain": "Đuôi '-es' sau âm /ʃ/ đọc thành /ɪz/, nối thẳng vào 'and' rút gọn còn /ən/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 14.39,
+      "phrase": "Who cuts the grass?",
+      "pronounced": "hoo kʌts ðə græs /huː kʌts ðə ɡræs/",
+      "explain": "Bật rõ đuôi /ts/ của 'cuts' rồi đưa nhanh đầu lưỡi ra giữa hai răng cho âm /ð/ của 'the'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.81,
+      "phrase": "it's so big that I hire",
+      "pronounced": "its soh big ðæ-dai HI-ər /ɪts soʊ bɪɡ ðæt̬‿aɪ ˈhaɪ.ər/",
+      "explain": "Chữ 't' cuối 'that' nằm giữa nguyên âm nên bật mềm thành flap T nối sang 'I' (/ðæt̬‿aɪ/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.81,
+      "phrase": "one of the boys in the neighbourhood",
+      "pronounced": "wʌ-nəv ðə boy-zin ðə NAY-bər-hood /wʌn‿əv ðə bɔɪz‿ɪn ðə ˈneɪ.bər.hʊd/",
+      "explain": "Nối liên hoàn 'one_of' (/wʌn‿əv/) và 'boys_in' (/bɔɪz‿ɪn/); chú ý cụm 'gh' trong 'neighbourhood' là âm câm!",
+      "level": "B2"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.81,
+      "phrase": "to do it for me",
+      "pronounced": "tə doo-wit fər mee /tə duː‿wɪt fər miː/",
+      "explain": "Giữa /uː/ ('do') và /ɪ/ ('it') tự sinh âm đệm nhẹ /w/ giúp nối mượt; 'to' và 'for' đều giảm âm còn /tə/, /fər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 22.5,
+      "phrase": "I must say he does a good job",
+      "pronounced": "ai məs say hee dʌ-zə gʊd jab /aɪ məs seɪ hiː dʌz‿ə ɡʊd dʒɑːb/",
+      "explain": "Nuốt /t/ ở 'must' trước /s/ của 'say' (/məs seɪ/), đồng thời nối /z/ của 'does' sang 'a' (/dʌz‿ə/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 25.83,
+      "phrase": "more than satisfactory",
+      "pronounced": "mor ðən sæ-dis-FÆK-tə-ree /mɔːr ðən ˌsæt̬.ɪsˈfæk.tər.i/",
+      "explain": "'than' giảm âm còn /ðən/; chữ 't' đầu trong 'satisfactory' giọng Mỹ đọc mềm như /d/, trọng âm chính rơi vào 'FÆK'.",
+      "level": "B2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "garden",
+      "ipa": "/ˈɡɑːrdn/",
+      "pos": "n",
+      "meaning": "khu vườn",
+      "example": "Your garden is really lovely.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈɡɑːdn/"
+    },
+    {
+      "lineId": "l1",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "Your garden is really lovely.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l1",
+      "word": "lovely",
+      "ipa": "/ˈlʌvli/",
+      "pos": "adj",
+      "meaning": "xinh đẹp, đáng yêu, dễ chịu",
+      "example": "Your garden is really lovely.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈlʌvli/"
+    },
+    {
+      "lineId": "l2",
+      "word": "enjoy",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "pos": "v",
+      "meaning": "thích thú, tận hưởng",
+      "example": "Thank you. I enjoy working in the garden.",
+      "time": 2.73,
+      "level": "A1",
+      "ipaUk": "/ɪnˈdʒɔɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "working",
+      "ipa": "/ˈwɜːrkɪŋ/",
+      "pos": "v",
+      "meaning": "làm việc, chăm sóc (V-ing của work)",
+      "example": "Thank you. I enjoy working in the garden.",
+      "time": 2.73,
+      "level": "A1",
+      "ipaUk": "/ˈwɜːkɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "everything",
+      "ipa": "/ˈevriθɪŋ/",
+      "pos": "pron",
+      "meaning": "mọi thứ, tất cả",
+      "example": "Do you do everything yourself?",
+      "time": 7.51,
+      "level": "A1",
+      "ipaUk": "/ˈevriθɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "yourself",
+      "ipa": "/jɔːrˈself/",
+      "pos": "pron",
+      "meaning": "tự bạn, chính bạn",
+      "example": "Do you do everything yourself?",
+      "time": 7.51,
+      "level": "A1",
+      "ipaUk": "/jɔːˈself/"
+    },
+    {
+      "lineId": "l4",
+      "word": "trim",
+      "ipa": "/trɪm/",
+      "pos": "v",
+      "meaning": "cắt tỉa cho gọn",
+      "example": "I trim the bushes and weed the flowerbeds myself.",
+      "time": 9.93,
+      "level": "B2",
+      "ipaUk": "/trɪm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "bushes",
+      "ipa": "/bʊʃɪz/",
+      "pos": "n",
+      "meaning": "các bụi cây (số nhiều của bush)",
+      "example": "I trim the bushes and weed the flowerbeds myself.",
+      "time": 9.93,
+      "level": "B2",
+      "ipaUk": "/bʊʃɪz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "weed",
+      "ipa": "/wiːd/",
+      "pos": "v",
+      "meaning": "nhổ cỏ dại, làm cỏ",
+      "example": "I trim the bushes and weed the flowerbeds myself.",
+      "time": 9.93,
+      "level": "B2",
+      "ipaUk": "/wiːd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "flowerbeds",
+      "ipa": "/ˈflaʊərbedz/",
+      "pos": "n",
+      "meaning": "các luống hoa, bồn hoa",
+      "example": "I trim the bushes and weed the flowerbeds myself.",
+      "time": 9.93,
+      "level": "B2",
+      "ipaUk": "/ˈflaʊəbedz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "myself",
+      "ipa": "/maɪˈself/",
+      "pos": "pron",
+      "meaning": "tự tôi, chính tôi",
+      "example": "I trim the bushes and weed the flowerbeds myself.",
+      "time": 9.93,
+      "level": "A1",
+      "ipaUk": "/maɪˈself/"
+    },
+    {
+      "lineId": "l5",
+      "word": "cuts",
+      "ipa": "/kʌts/",
+      "pos": "v",
+      "meaning": "cắt (ngôi thứ 3 số ít của cut)",
+      "example": "Who cuts the grass?",
+      "time": 14.39,
+      "level": "A1",
+      "ipaUk": "/kʌts/"
+    },
+    {
+      "lineId": "l5",
+      "word": "grass",
+      "ipa": "/ɡræs/",
+      "pos": "n",
+      "meaning": "cỏ, bãi cỏ",
+      "example": "Who cuts the grass?",
+      "time": 14.39,
+      "level": "A2",
+      "ipaUk": "/ɡrɑːs/"
+    },
+    {
+      "lineId": "l6",
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "pos": "adj",
+      "meaning": "to, lớn, rộng",
+      "example": "Oh, it's so big that I hire one of the boys in the neighbourhood to do it for me.",
+      "time": 16.81,
+      "level": "A1",
+      "ipaUk": "/bɪɡ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "hire",
+      "ipa": "/ˈhaɪər/",
+      "pos": "v",
+      "meaning": "thuê (người làm việc)",
+      "example": "Oh, it's so big that I hire one of the boys in the neighbourhood to do it for me.",
+      "time": 16.81,
+      "level": "B1",
+      "ipaUk": "/ˈhaɪə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "boys",
+      "ipa": "/bɔɪz/",
+      "pos": "n",
+      "meaning": "các cậu bé, cậu con trai (số nhiều của boy)",
+      "example": "Oh, it's so big that I hire one of the boys in the neighbourhood to do it for me.",
+      "time": 16.81,
+      "level": "A1",
+      "ipaUk": "/bɔɪz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "neighbourhood",
+      "ipa": "/ˈneɪbərhʊd/",
+      "pos": "n",
+      "meaning": "khu phố, khu xóm lân cận",
+      "example": "Oh, it's so big that I hire one of the boys in the neighbourhood to do it for me.",
+      "time": 16.81,
+      "level": "B1",
+      "ipaUk": "/ˈneɪbəhʊd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "must",
+      "ipa": "/mʌst/",
+      "pos": "v",
+      "meaning": "phải (nhấn mạnh trong 'I must say')",
+      "example": "Well, I must say he does a good job.",
+      "time": 22.5,
+      "level": "A2",
+      "ipaUk": "/mʌst/"
+    },
+    {
+      "lineId": "l7",
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "v",
+      "meaning": "nói, công nhận",
+      "example": "Well, I must say he does a good job.",
+      "time": 22.5,
+      "level": "A1",
+      "ipaUk": "/seɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, khéo léo",
+      "example": "Well, I must say he does a good job.",
+      "time": 22.5,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "job",
+      "ipa": "/dʒɑːb/",
+      "pos": "n",
+      "meaning": "công việc, phần việc",
+      "example": "Well, I must say he does a good job.",
+      "time": 22.5,
+      "level": "A1",
+      "ipaUk": "/dʒɒb/"
+    },
+    {
+      "lineId": "l8",
+      "word": "work",
+      "ipa": "/wɜːrk/",
+      "pos": "n",
+      "meaning": "công việc, thành quả làm việc",
+      "example": "Yes. His work is more than satisfactory.",
+      "time": 25.83,
+      "level": "A1",
+      "ipaUk": "/wɜːk/"
+    },
+    {
+      "lineId": "l8",
+      "word": "more",
+      "ipa": "/mɔːr/",
+      "pos": "adv",
+      "meaning": "hơn, nhiều hơn",
+      "example": "Yes. His work is more than satisfactory.",
+      "time": 25.83,
+      "level": "A1",
+      "ipaUk": "/mɔː(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "satisfactory",
+      "ipa": "/ˌsætɪsˈfæktəri/",
+      "pos": "adj",
+      "meaning": "đạt yêu cầu, đáng hài lòng",
+      "example": "Yes. His work is more than satisfactory.",
+      "time": 25.83,
+      "level": "B2",
+      "ipaUk": "/ˌsætɪsˈfæktəri/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "work in the garden",
+      "ipa": "/wɜːrk ɪn ðə ˈɡɑːrdn/",
+      "pos": "cụm động từ",
+      "meaning": "làm vườn, chăm sóc vườn tược",
+      "example": "Thank you. I enjoy working in the garden.",
+      "time": 2.73,
+      "level": "A1",
+      "ipaUk": "/wɜːk ɪn ðə ˈɡɑːdn/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "trim the bushes",
+      "ipa": "/trɪm ðə bʊʃɪz/",
+      "pos": "cụm động từ",
+      "meaning": "cắt tỉa bụi cây",
+      "example": "I trim the bushes and weed the flowerbeds myself.",
+      "time": 9.93,
+      "level": "B2",
+      "ipaUk": "/trɪm ðə bʊʃɪz/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "weed the flowerbeds",
+      "ipa": "/wiːd ðə ˈflaʊərbedz/",
+      "pos": "cụm động từ",
+      "meaning": "nhổ cỏ luống hoa",
+      "example": "I trim the bushes and weed the flowerbeds myself.",
+      "time": 9.93,
+      "level": "B2",
+      "ipaUk": "/wiːd ðə ˈflaʊəbedz/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "cut the grass",
+      "ipa": "/kʌt ðə ɡræs/",
+      "pos": "cụm động từ",
+      "meaning": "cắt cỏ",
+      "example": "Who cuts the grass?",
+      "time": 14.39,
+      "level": "A2",
+      "ipaUk": "/kʌt ðə ɡrɑːs/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "in the neighbourhood",
+      "ipa": "/ɪn ðə ˈneɪbərhʊd/",
+      "pos": "cụm giới từ",
+      "meaning": "trong khu phố, khu xóm gần nhà",
+      "example": "Oh, it's so big that I hire one of the boys in the neighbourhood to do it for me.",
+      "time": 16.81,
+      "level": "B1",
+      "ipaUk": "/ɪn ðə ˈneɪbəhʊd/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "do a good job",
+      "ipa": "/duː ə ɡʊd dʒɑːb/",
+      "pos": "cụm động từ",
+      "meaning": "làm tốt công việc, làm rất khéo",
+      "example": "Well, I must say he does a good job.",
+      "time": 22.5,
+      "level": "A2",
+      "ipaUk": "/duː ə ɡʊd dʒɒb/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "more than satisfactory",
+      "ipa": "/mɔːr ðən ˌsætɪsˈfæktəri/",
+      "pos": "cụm giao tiếp",
+      "meaning": "hơn cả đạt yêu cầu, rất ưng ý",
+      "example": "Yes. His work is more than satisfactory.",
+      "time": 25.83,
+      "level": "B2",
+      "ipaUk": "/mɔː ðən ˌsætɪsˈfæktəri/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Your [noun] is really [lovely / nice].",
+      "meaning": "[Cái gì] của bạn thật sự rất [xinh đẹp / dễ chịu].",
+      "nuance": "Lời khen mở đầu thân thiện khi ghé thăm nhà, vườn hay không gian làm việc của ai đó.",
+      "quote": "Your garden is really lovely.",
+      "time": 0.0,
+      "examples": [
+        "Your apartment is really lovely and bright.",
+        "Your balcony garden is really lovely."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "I enjoy [V-ing] ...",
+      "meaning": "Mình rất thích [làm việc gì đó]...",
+      "nuance": "Cách nói sở thích mượt mà và tự nhiên hơn 'I like'; luôn nhớ theo sau 'enjoy' là V-ing.",
+      "quote": "Thank you. I enjoy working in the garden.",
+      "time": 2.73,
+      "examples": [
+        "I enjoy cooking dinner for my family on weekends.",
+        "I enjoy walking in the park after work."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "Do you do [everything / task] yourself?",
+      "meaning": "Bạn có tự mình làm [tất cả / việc đó] không?",
+      "nuance": "Dùng đại từ phản thân 'yourself' ở cuối câu để hỏi xem người đó tự làm hay thuê/nhờ người khác.",
+      "quote": "Do you do everything yourself?",
+      "time": 7.51,
+      "examples": [
+        "Did you paint the living room yourself?",
+        "Do you handle all the accounting yourself?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "Who [verb-s] [the + task]?",
+      "meaning": "Ai là người [làm việc gì đó]?",
+      "nuance": "Khi 'Who' làm chủ ngữ, động từ chia trực tiếp ngôi 3 số ít ('cuts', 'cleans', 'manages') mà không cần 'does'.",
+      "quote": "Who cuts the grass?",
+      "time": 14.39,
+      "examples": [
+        "Who takes care of the plants when you travel?",
+        "Who manages the social media accounts on your team?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l6",
+      "chunk": "It's so [adj] that I hire [someone] to [verb] for me.",
+      "meaning": "Nó [tính từ] quá nên mình thuê [ai đó] [làm gì] giúp mình.",
+      "nuance": "Kết hợp cấu trúc 'so + adj + that' (quá... đến mức) với 'hire someone to do something' (thuê ai làm gì).",
+      "quote": "Oh, it's so big that I hire one of the boys in the neighbourhood to do it for me.",
+      "time": 16.81,
+      "examples": [
+        "The project is so complex that we hired a consultant to help us.",
+        "The house is so big that they hire a cleaner to come twice a week."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l7",
+      "chunk": "Well, I must say [someone] does a good job.",
+      "meaning": "Chà, tôi phải công nhận [ai đó] làm rất tốt.",
+      "nuance": "'I must say' tạo sắc thái khen ngợi chân thành, hơi trang trọng và rất tự nhiên trong giao tiếp người lớn.",
+      "quote": "Well, I must say he does a good job.",
+      "time": 22.5,
+      "examples": [
+        "Well, I must say your team did a good job on the redesign.",
+        "Well, I must say this café makes a great cappuccino."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l8",
+      "chunk": "[Someone's] work is more than satisfactory.",
+      "meaning": "Công việc của [ai đó] hơn cả đạt yêu cầu / rất hài lòng.",
+      "nuance": "Cách đánh giá tích cực nhưng tinh tế, rất hay dùng trong công việc hoặc nhận xét chất lượng dịch vụ.",
+      "quote": "Yes. His work is more than satisfactory.",
+      "time": 25.83,
+      "examples": [
+        "The contractor's work was more than satisfactory.",
+        "Her performance during probation has been more than satisfactory."
+      ],
+      "level": "B2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Khu vườn của bạn thật sự rất xinh đẹp.",
+      "en": "Your garden is really lovely.",
+      "tip": "Nối 'garden_is' (/ˈɡɑːr.dən‿ɪz/), đọc 'lovely' là /ˈlʌv.li/.",
+      "backchain": [
+        "really lovely.",
+        "garden is really lovely.",
+        "Your garden is really lovely."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Cảm ơn bạn. Mình thích làm vườn lắm.",
+      "en": "Thank you. I enjoy working in the garden.",
+      "tip": "Nhớ sau 'enjoy' là V-ing ('working'), nối 'working_in'.",
+      "backchain": [
+        "in the garden.",
+        "enjoy working in the garden.",
+        "Thank you. I enjoy working in the garden."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Bạn có tự làm hết mọi thứ không?",
+      "en": "Do you do everything yourself?",
+      "tip": "Đọc lướt 'Do you' (/də jə/) và nhấn rõ động từ chính 'do' cùng 'yourself'.",
+      "backchain": [
+        "everything yourself?",
+        "do everything yourself?",
+        "Do you do everything yourself?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Mình tự tỉa bụi cây và nhổ cỏ mấy luống hoa.",
+      "en": "I trim the bushes and weed the flowerbeds myself.",
+      "tip": "Nối 'bushes_and' (/ˈbʊʃ.ɪz‿ən/), nhấn âm đầu của 'FLOW-erbeds'.",
+      "backchain": [
+        "weed the flowerbeds myself.",
+        "trim the bushes and weed the flowerbeds myself.",
+        "I trim the bushes and weed the flowerbeds myself."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Thế ai cắt cỏ?",
+      "en": "Who cuts the grass?",
+      "tip": "Chia động từ 'cuts' có 's', giữ câu ngắn gọn tự nhiên.",
+      "backchain": [
+        "the grass?",
+        "Who cuts the grass?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Nó rộng quá nên mình thuê một cậu bé trong xóm làm giúp.",
+      "en": "It's so big that I hire one of the boys in the neighbourhood to do it for me.",
+      "tip": "Nối 'that_I' (/ðæt̬‿aɪ/), 'one_of' (/wʌn‿əv/), 'do_it' (/duː‿wɪt/).",
+      "backchain": [
+        "to do it for me.",
+        "one of the boys in the neighbourhood to do it for me.",
+        "It's so big that I hire one of the boys in the neighbourhood to do it for me."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Chà, tôi phải công nhận cậu ấy làm rất khéo.",
+      "en": "Well, I must say he does a good job.",
+      "tip": "Nuốt nhẹ /t/ của 'must' trước 'say' (/məs seɪ/), nối 'does_a' (/dʌz‿ə/).",
+      "backchain": [
+        "does a good job.",
+        "I must say he does a good job.",
+        "Well, I must say he does a good job."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Đúng vậy. Công việc của cậu ấy hơn cả đạt yêu cầu.",
+      "en": "Yes. His work is more than satisfactory.",
+      "tip": "Nhấn âm 3 của 'satisfactory' (/ˌsæt.ɪsˈfæk.tər.i/).",
+      "backchain": [
+        "more than satisfactory.",
+        "His work is more than satisfactory.",
+        "Yes. His work is more than satisfactory."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Hàng xóm ghé thăm nhà (Home & Garden Chat)",
+      "scenario": "Hàng xóm sang chơi, khen khu vườn/ban công nhà bạn rất đẹp và hỏi bạn có tự chăm sóc hết không.",
+      "question": "Your garden is really lovely! Do you take care of everything yourself?",
+      "targetChunks": [
+        "I enjoy [V-ing] ...",
+        "It's so [adj] that I hire [someone] to [verb] for me."
+      ],
+      "sampleAnswer": "Thank you! I enjoy watering the plants and weeding the flowerbeds myself, though the yard is so big that I hire a gardener to cut the grass."
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn bè khen người thợ sửa nhà (Service Feedback)",
+      "scenario": "Bạn vừa thuê một thợ sơn sửa lại căn hộ; bạn của bạn đến xem và rất ấn tượng với chất lượng.",
+      "question": "Wow, the walls look spotless! Who painted your apartment?",
+      "targetChunks": [
+        "Well, I must say [someone] does a good job.",
+        "[Someone's] work is more than satisfactory."
+      ],
+      "sampleAnswer": "I hired a local painter in my neighbourhood to do it for me. His work is more than satisfactory!"
+    },
+    {
+      "id": "rp3",
+      "role": "Quản lý trao đổi phân công việc (Work Delegation)",
+      "scenario": "Đồng nghiệp hỏi bạn có tự xử lý toàn bộ công việc vận hành hay thuê ngoài phần nào không.",
+      "question": "Your online shop is growing so fast! Do you do everything yourself?",
+      "targetChunks": [
+        "Do you do [everything / task] yourself?",
+        "It's so [adj] that I hire [someone] to [verb] for me."
+      ],
+      "sampleAnswer": "I enjoy designing the products myself, but the order volume is so big now that I hire a freelancer to handle customer support for me."
+    }
+  ],
+  "step5Prompts": [
+    "Kể bằng tiếng Anh 2 việc nhà hoặc sở thích bạn thích tự làm ('I enjoy ... myself') và 1 việc bạn thuê hoặc nhờ người khác làm giúp ('It's so ... that I hire ... to do it for me').",
+    "Tập khen ngợi nhà cửa hoặc thành quả công việc của một người bạn bằng mẫu 'Your ... is really lovely' và 'Well, I must say ... does a good job'.",
+    "Dùng cấu trúc 'more than satisfactory' để đánh giá chất lượng một dịch vụ hoặc nhân sự làm việc tốt gần đây bạn trải nghiệm."
+  ]
+}

@@ -1,0 +1,571 @@
+{
+  "id": "dd-62-a-plane-reservation",
+  "order": 56,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/62-a-plane-reservation.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/62-a-plane-reservation.460/listen-and-type",
+  "title": "62. A Plane Reservation — Đặt chỗ máy bay",
+  "subtitle": "DailyDictation • Hội thoại A2 (8 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Hàng không & Xác nhận đặt vé",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 26.19,
+  "context": "Đoạn hội thoại giao dịch ngắn gọn và lịch sự giữa hành khách và nhân viên hãng hàng không (trình độ A2): hành khách Henry Chandler gọi đến để xác nhận lại vé máy bay trên chuyến bay 207. Nhân viên kiểm tra thông tin, xác nhận chỗ đã được đặt và nhắc hành khách đến làm thủ tục tại sân bay trước giờ bay một tiếng.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.76,
+      "speaker": "A",
+      "text": "I'd like to reconfirm my plane reservation.",
+      "vi": "Tôi muốn xác nhận lại đặt chỗ máy bay của mình.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "reconfirm",
+          "detail": "Xác nhận lại lần nữa (tiền tố 're-' nghĩa là lại + 'confirm' nghĩa là xác nhận)."
+        },
+        {
+          "type": "speech",
+          "phrase": "like to reconfirm",
+          "detail": "'to' đọc giảm âm nhanh thành /tə/; 'reconfirm' nhấn trọng âm vào âm tiết thứ 3 (/ˌriː.kənˈfɜːrm/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.31,
+      "end": 5.71,
+      "speaker": "B",
+      "text": "What flight are you taking?",
+      "vi": "Quý khách đi chuyến bay nào ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "take a flight",
+          "detail": "Cụm kết hợp chuẩn nghĩa là đi một chuyến bay (tương tự 'take a train / bus')."
+        },
+        {
+          "type": "speech",
+          "phrase": "flight are you",
+          "detail": "Âm /t/ cuối 'flight' chuyển thành flap T nối sang 'are', và 'you' giảm âm thành /jə/: /ˈflaɪt̬.ər.jə/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.26,
+      "end": 8.18,
+      "speaker": "A",
+      "text": "Flight 207.",
+      "vi": "Chuyến bay 207.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "207",
+          "detail": "Số hiệu chuyến bay có số 0 ở giữa thường đọc là 'two oh seven' (/tuː oʊ ˈsev.ən/)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.73,
+      "end": 11.18,
+      "speaker": "B",
+      "text": "And your name, please?",
+      "vi": "Và cho xin họ tên của quý khách ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "And your name, please?",
+          "detail": "Cách hỏi tên ngắn gọn, chuyên nghiệp và lịch sự của nhân viên dịch vụ/lễ tân."
+        },
+        {
+          "type": "speech",
+          "phrase": "And your",
+          "detail": "'And' đọc lướt thành /ən/, nối gọn sang 'your' (/jər/) và lên giọng nhẹ ở cuối 'please?'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.73,
+      "end": 13.6,
+      "speaker": "A",
+      "text": "Henry Chandler.",
+      "vi": "Henry Chandler.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Henry Chandler",
+          "detail": "Đọc rõ âm /tʃ/ ở đầu họ 'Chandler' (/ˈtʃænd.lər/), nhấn âm tiết đầu ở cả tên và họ."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.15,
+      "end": 19.31,
+      "speaker": "B",
+      "text": "Yes, sir. You're booked on Flight 207.",
+      "vi": "Vâng, thưa ông. Ông đã có tên đặt chỗ trên chuyến bay 207 rồi ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "booked on",
+          "detail": "'be booked on + chuyến bay' nghĩa là đã được đặt chỗ/xếp chỗ trên chuyến bay đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "booked on",
+          "detail": "Đuôi '-ed' của 'booked' đọc là /t/ (sau âm vô thanh /k/) và nối liền sang 'on' thành /bʊkt‿ɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.86,
+      "end": 23.77,
+      "speaker": "B",
+      "text": "Please check in at the airport an hour before flight time.",
+      "vi": "Vui lòng làm thủ tục tại sân bay trước giờ bay một tiếng.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "check in",
+          "detail": "Làm thủ tục đăng ký (lên máy bay tại sân bay hoặc nhận phòng tại khách sạn)."
+        },
+        {
+          "type": "speech",
+          "phrase": "an hour",
+          "detail": "Chữ 'h' trong 'hour' câm nên dùng mạo từ 'an' và đọc nối thành /ən‿ˈaʊ.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 24.32,
+      "end": 26.19,
+      "speaker": "A",
+      "text": "Thank you.",
+      "vi": "Cảm ơn bạn.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Thank you",
+          "detail": "Đặt đầu lưỡi giữa hai răng cho âm /θ/ và nối mượt /k/ sang 'you': /ˈθæŋk.juː/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "I'd like to reconfirm",
+      "pronounced": "ayd layk-tə ree-kən-FƏRM",
+      "explain": "Âm /d/ ở 'I'd' chặn hơi nhẹ; 'to' giảm thành /tə/; chú ý nhấn âm tiết thứ 3 ở 'reconfirm' (/ˌriː.kənˈfɜːrm/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "my plane reservation.",
+      "pronounced": "may playn rez-ər-VAY-shən",
+      "explain": "Chữ 's' trong 'reservation' phát âm là /z/ (/ˌrez.ərˈveɪ.ʃən/), không đọc thành /s/; nhấn trọng âm vào âm tiết thứ 3.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.31,
+      "phrase": "What flight are you taking?",
+      "pronounced": "wʌt flay-t̬ər-yə TAY-kɪŋ",
+      "explain": "Âm /t/ cuối 'flight' đọc nối bằng flap T sang 'are' và rút gọn 'you' thành /jə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.26,
+      "phrase": "Flight 207.",
+      "pronounced": "flayt too-oh SEV-ən",
+      "explain": "Khi đọc số hiệu chuyến bay, chữ số '0' ở giữa thường đọc là 'oh' (/oʊ/) thay vì 'zero'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.73,
+      "phrase": "And your name, please?",
+      "pronounced": "ən-jər naym pleez",
+      "explain": "'And' giảm âm thành /ən/, 'your' lướt nhẹ thành /jər/, lên giọng lịch sự ở cuối 'please?'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.15,
+      "phrase": "Yes, sir. You're booked on",
+      "pronounced": "yes sər yər bʊk-tɑːn",
+      "explain": "Hai âm /s/ ở 'Yes, sir' nối liền thành một âm kéo nhẹ; đuôi '-ed' của 'booked' đọc /t/ và nối sang 'on' (/bʊkt‿ɑːn/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.86,
+      "phrase": "check in at the airport",
+      "pronounced": "che-kɪ-næt ðee ER-pɔːrt",
+      "explain": "Nối phụ âm sang nguyên âm liên tiếp ở 'check_in_at' (/tʃek‿ɪn‿æt/); 'the' đứng trước nguyên âm 'airport' đọc là /ðiː/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.86,
+      "phrase": "an hour before flight time.",
+      "pronounced": "ə-NOW-ər bɪ-fɔːr flayt taym",
+      "explain": "Âm 'h' trong 'hour' câm nên nối /n/ từ 'an' sang thành /ən‿ˈaʊ.ər/; hai âm /t/ gặp nhau ở 'flight time' gộp thành một lần giữ hơi dài.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "muốn (trong cụm lịch sự would like to)",
+      "example": "I'd like to reconfirm my plane reservation.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "reconfirm",
+      "ipa": "/ˌriːkənˈfɜːrm/",
+      "pos": "v",
+      "meaning": "xác nhận lại",
+      "example": "I'd like to reconfirm my plane reservation.",
+      "time": 0.0,
+      "level": "B2",
+      "ipaUk": "/ˌriːkənˈfɜːm/"
+    },
+    {
+      "lineId": "l1",
+      "word": "plane",
+      "ipa": "/pleɪn/",
+      "pos": "n",
+      "meaning": "máy bay",
+      "example": "I'd like to reconfirm my plane reservation.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/pleɪn/"
+    },
+    {
+      "lineId": "l1",
+      "word": "reservation",
+      "ipa": "/ˌrezərˈveɪʃn/",
+      "pos": "n",
+      "meaning": "sự đặt chỗ, đặt vé trước",
+      "example": "I'd like to reconfirm my plane reservation.",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/ˌrezəˈveɪʃn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "flight",
+      "ipa": "/flaɪt/",
+      "pos": "n",
+      "meaning": "chuyến bay",
+      "example": "What flight are you taking?",
+      "time": 3.31,
+      "level": "A1",
+      "ipaUk": "/flaɪt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "taking",
+      "ipa": "/ˈteɪkɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi, sẽ đi (chuyến bay/phương tiện; V-ing của take)",
+      "example": "What flight are you taking?",
+      "time": 3.31,
+      "level": "A1",
+      "ipaUk": "/ˈteɪkɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "name",
+      "ipa": "/neɪm/",
+      "pos": "n",
+      "meaning": "tên, họ tên",
+      "example": "And your name, please?",
+      "time": 8.73,
+      "level": "A1",
+      "ipaUk": "/neɪm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "interj",
+      "meaning": "làm ơn, vui lòng",
+      "example": "And your name, please?",
+      "time": 8.73,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "yes",
+      "ipa": "/jes/",
+      "pos": "interj",
+      "meaning": "vâng, đúng vậy",
+      "example": "Yes, sir. You're booked on Flight 207.",
+      "time": 14.15,
+      "level": "A1",
+      "ipaUk": "/jes/"
+    },
+    {
+      "lineId": "l6",
+      "word": "sir",
+      "ipa": "/sɜːr/",
+      "pos": "n",
+      "meaning": "ông, ngài (cách gọi lịch sự với khách hàng nam)",
+      "example": "Yes, sir. You're booked on Flight 207.",
+      "time": 14.15,
+      "level": "A2",
+      "ipaUk": "/sɜː(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "booked",
+      "ipa": "/bʊkt/",
+      "pos": "adj",
+      "meaning": "đã được đặt chỗ (quá khứ phân từ của book)",
+      "example": "Yes, sir. You're booked on Flight 207.",
+      "time": 14.15,
+      "level": "B1",
+      "ipaUk": "/bʊkt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "check",
+      "ipa": "/tʃek/",
+      "pos": "v",
+      "meaning": "làm thủ tục (trong cụm check in), kiểm tra",
+      "example": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "level": "A1",
+      "ipaUk": "/tʃek/"
+    },
+    {
+      "lineId": "l7",
+      "word": "in",
+      "ipa": "/ɪn/",
+      "pos": "adv",
+      "meaning": "vào (trong cụm động từ check in – làm thủ tục)",
+      "example": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "level": "A1",
+      "ipaUk": "/ɪn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "airport",
+      "ipa": "/ˈerpɔːrt/",
+      "pos": "n",
+      "meaning": "sân bay",
+      "example": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "level": "A1",
+      "ipaUk": "/ˈeəpɔːt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "hour",
+      "ipa": "/ˈaʊər/",
+      "pos": "n",
+      "meaning": "giờ, tiếng đồng hồ",
+      "example": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "level": "A1",
+      "ipaUk": "/ˈaʊə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "before",
+      "ipa": "/bɪˈfɔːr/",
+      "pos": "prep",
+      "meaning": "trước (một thời điểm)",
+      "example": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "level": "A1",
+      "ipaUk": "/bɪˈfɔː(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "giờ, thời gian",
+      "example": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l8",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you.",
+      "time": 24.32,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "would like to",
+      "ipa": "/wʊd laɪk tuː/",
+      "pos": "cụm động từ",
+      "meaning": "muốn làm gì (lịch sự hơn want to)",
+      "example": "I'd like to reconfirm my plane reservation.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wʊd laɪk tuː/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "plane reservation",
+      "ipa": "/pleɪn ˌrezərˈveɪʃn/",
+      "pos": "cụm danh từ",
+      "meaning": "đặt chỗ máy bay, vé máy bay đã đặt",
+      "example": "I'd like to reconfirm my plane reservation.",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/pleɪn ˌrezəˈveɪʃn/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "take a flight",
+      "ipa": "/teɪk ə flaɪt/",
+      "pos": "cụm động từ",
+      "meaning": "đi một chuyến bay",
+      "example": "What flight are you taking?",
+      "time": 3.31,
+      "level": "A2",
+      "ipaUk": "/teɪk ə flaɪt/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "be booked on",
+      "ipa": "/biː bʊkt ɑːn/",
+      "pos": "cụm động từ",
+      "meaning": "đã được đặt chỗ trên (một chuyến bay/chuyến tàu)",
+      "example": "Yes, sir. You're booked on Flight 207.",
+      "time": 14.15,
+      "level": "B1",
+      "ipaUk": "/biː bʊkt ɒn/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "check in",
+      "ipa": "/tʃek ɪn/",
+      "pos": "cụm động từ",
+      "meaning": "làm thủ tục lên máy bay / nhận phòng khách sạn",
+      "example": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "level": "A2",
+      "ipaUk": "/tʃek ɪn/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "flight time",
+      "ipa": "/flaɪt taɪm/",
+      "pos": "cụm danh từ",
+      "meaning": "giờ bay, giờ khởi hành chuyến bay",
+      "example": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "level": "A2",
+      "ipaUk": "/flaɪt taɪm/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "I'd like to [reconfirm / change / cancel] my [noun] reservation.",
+      "meaning": "Tôi muốn [xác nhận lại / thay đổi / hủy] đặt chỗ [danh từ] của mình.",
+      "nuance": "Mẫu câu chuẩn mực, lịch sự nhất khi gọi điện cho hãng hàng không, khách sạn hoặc nhà hàng.",
+      "quote": "I'd like to reconfirm my plane reservation.",
+      "time": 0.0,
+      "examples": [
+        "I'd like to reconfirm my hotel reservation for this Friday.",
+        "I'd like to change my dinner reservation from seven to eight o'clock."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "What [flight / train / bus] are you taking?",
+      "meaning": "Bạn đi [chuyến bay / chuyến tàu / xe buýt] nào vậy?",
+      "nuance": "Dùng 'What + phương tiện + are you taking?' rất phổ biến khi hỏi giờ giấc hoặc mã chuyến đi của ai đó.",
+      "quote": "What flight are you taking?",
+      "time": 3.31,
+      "examples": [
+        "What flight are you taking back to Hanoi on Sunday?",
+        "What train are you taking into the city tomorrow morning?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "And your [name / email / booking number], please?",
+      "meaning": "Và cho tôi xin [tên / email / mã đặt chỗ] của bạn nhé?",
+      "nuance": "Cách hỏi thông tin kế tiếp cực gọn gàng và lịch sự khi điền biểu mẫu hoặc kiểm tra hệ thống.",
+      "quote": "And your name, please?",
+      "time": 8.73,
+      "examples": [
+        "And your phone number, please?",
+        "And your passport number, please?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "You're booked on [Flight / Train + number].",
+      "meaning": "Bạn đã được đặt chỗ trên [chuyến bay / chuyến tàu + số hiệu].",
+      "nuance": "Cấu trúc bị động rút gọn rất thường nghe từ nhân viên hãng bay hoặc công ty du lịch khi xác nhận vé.",
+      "quote": "Yes, sir. You're booked on Flight 207.",
+      "time": 14.15,
+      "examples": [
+        "You're booked on Flight 415 departing at 9:30 a.m.",
+        "Good news—you're booked on the afternoon express train."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "Please check in at [place] [duration] before [event].",
+      "meaning": "Vui lòng làm thủ tục tại [địa điểm] trước [sự kiện] [khoảng thời gian].",
+      "nuance": "Mẫu hướng dẫn rõ ràng về thời hạn có mặt; lưu ý dùng 'an hour' (âm h câm) và giới từ 'at' cho địa điểm cụ thể.",
+      "quote": "Please check in at the airport an hour before flight time.",
+      "time": 19.86,
+      "examples": [
+        "Please check in at the front desk fifteen minutes before the workshop starts.",
+        "Please check in at the counter two hours before international departures."
+      ],
+      "level": "A2"
+    }
+  ]
+}

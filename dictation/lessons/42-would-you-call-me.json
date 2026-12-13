@@ -1,0 +1,919 @@
+{
+  "id": "dd-42-would-you-call-me",
+  "order": 38,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/42-would-you-call-me.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/42-would-you-call-me.440/listen-and-type",
+  "title": "42. Would You Call me? — Cậu gọi cho tớ được không?",
+  "subtitle": "DailyDictation • Hội thoại A2 (15 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Nhờ vả & Việc vặt hàng ngày",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 47.42,
+  "context": "Đoạn hội thoại hài hước giữa hai người bạn lúc chia tay cuối ngày (trình độ A2): người A nhờ người B gọi điện đánh thức lúc 6 giờ sáng mai vì có cả đống việc chuẩn bị sinh nhật cho con gái. Khi người B tốt bụng ngỏ ý giúp đỡ, người A liền giao hết mọi việc chạy vặt cho bạn rồi thản nhiên bảo mình sẽ ngủ nướng.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Well, see you tomorrow.",
+      "vi": "Thôi, hẹn gặp lại cậu ngày mai nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "see you tomorrow",
+          "detail": "Câu chào tạm biệt thân mật rất phổ biến giữa bạn bè hoặc đồng nghiệp vào cuối ngày."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.94,
+      "speaker": "B",
+      "text": "I'd better go, too.",
+      "vi": "Tớ cũng nên về thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'd better",
+          "detail": "Viết tắt của 'I had better + V nguyên mẫu', nghĩa là 'tốt hơn hết là tôi nên...'."
+        },
+        {
+          "type": "speech",
+          "phrase": "better",
+          "detail": "Trong giọng Mỹ, 'better' đọc theo flap T thành /ˈbet̬.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.49,
+      "end": 7.87,
+      "speaker": "A",
+      "text": "Oh, would you do me a favour?",
+      "vi": "À, cậu giúp tớ một việc được không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "do me a favour",
+          "detail": "Cụm cố định nghĩa là 'giúp tôi một việc' ('favour' là cách viết kiểu Anh/Canada, Mỹ viết 'favor')."
+        },
+        {
+          "type": "speech",
+          "phrase": "would you",
+          "detail": "Đồng hóa âm /d/ + /j/ thành /dʒ/, nghe mượt thành /ˈwʊdʒ.ə/ ('would-ja')."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.42,
+      "end": 10.29,
+      "speaker": "B",
+      "text": "Sure.",
+      "vi": "Được chứ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Sure.",
+          "detail": "Cách đồng ý ngắn gọn, thân thiện khi ai đó nhờ vả hoặc hỏi xin phép."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.84,
+      "end": 13.6,
+      "speaker": "A",
+      "text": "Would you call me tomorrow at six o'clock in the morning?",
+      "vi": "Sáng mai lúc 6 giờ cậu gọi điện cho tớ được không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "six o'clock in",
+          "detail": "Nối âm /s/ của 'six' sang 'o'clock' và nối /k/ sang 'in' thành /sɪks‿əˈklɑːk‿ɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.15,
+      "end": 18.3,
+      "speaker": "A",
+      "text": "Tomorrow's my daughter's birthday. I wanna get her a new robe,",
+      "vi": "Ngày mai là sinh nhật con gái tớ. Tớ muốn mua cho con bé một chiếc áo choàng mới,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "robe",
+          "detail": "Áo choàng mặc nhà hoặc áo choàng tắm (bathrobe), món quà rất quen thuộc ở phương Tây."
+        },
+        {
+          "type": "speech",
+          "phrase": "wanna get her",
+          "detail": "'want to' đọc nối thành 'wanna' (/ˈwɑːn.ə/); âm /h/ của 'her' đọc lướt nối sau flap T thành /ˈɡet̬.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.85,
+      "end": 22.91,
+      "speaker": "A",
+      "text": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "vi": "rồi tớ phải đi lấy đồ giặt khô, và ghé tiệm bánh lấy bánh kem nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "pick up",
+          "detail": "Cụm động từ nghĩa là 'ghé lấy' (đồ đã đặt/gửi trước) hoặc 'đón' ai đó."
+        },
+        {
+          "type": "vocab",
+          "phrase": "dry cleaning",
+          "detail": "Đồ mang đi giặt khô ngoài tiệm."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 23.46,
+      "end": 26.22,
+      "speaker": "A",
+      "text": "Anyway, I have lots of things to do.",
+      "vi": "Nói chung là tớ có cả đống việc phải làm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Anyway",
+          "detail": "Trạng từ chuyển mạch nghĩa là 'dù sao thì / nói chung là', dùng để tóm lại ý vừa liệt kê."
+        },
+        {
+          "type": "speech",
+          "phrase": "lots of",
+          "detail": "Nối âm /s/ của 'lots' sang 'of' giảm âm thành /lɑːts‿əv/ (hoặc /lɑːts‿ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.77,
+      "end": 29.05,
+      "speaker": "A",
+      "text": "But I'm not sure I can get up early.",
+      "vi": "Nhưng tớ không chắc mình có thể dậy sớm được không.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get up early",
+          "detail": "Cụm động từ 'get up' nghĩa là thức dậy, ra khỏi giường."
+        },
+        {
+          "type": "speech",
+          "phrase": "get up early",
+          "detail": "Flap T nối 'get up' (/ɡet̬‿ʌp/) và nối /p/ sang 'early' thành /ɡet̬‿ʌp‿ˈɜːr.li/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 29.6,
+      "end": 31.59,
+      "speaker": "B",
+      "text": "Do you need a hand?",
+      "vi": "Cậu có cần tớ phụ một tay không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "need a hand",
+          "detail": "Thành ngữ thân mật nghĩa là 'cần giúp đỡ / cần ai phụ một tay'."
+        },
+        {
+          "type": "speech",
+          "phrase": "Do you need a",
+          "detail": "'Do you' lướt thành /dəjə/; nối /d/ trong 'need a' thành /niːd‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 32.14,
+      "end": 35.21,
+      "speaker": "A",
+      "text": "Oh, can you? That would be great.",
+      "vi": "Ồ, cậu giúp được à? Thế thì tuyệt quá.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That would be great.",
+          "detail": "Câu đáp lại rất tự nhiên và lịch sự khi ai đó đề nghị giúp đỡ hoặc đưa ra gợi ý hay."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 35.76,
+      "end": 38.45,
+      "speaker": "A",
+      "text": "Can you go to the mall and buy her a new robe,",
+      "vi": "Cậu có thể ra trung tâm thương mại mua cho con bé chiếc áo choàng mới,",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "buy her a",
+          "detail": "Âm /h/ của 'her' đọc lướt rất nhẹ, nối thành /ˈbaɪ.ər.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 39.0,
+      "end": 42.14,
+      "speaker": "A",
+      "text": "pick up the dry cleaning, and get the cake from the bakery?",
+      "vi": "lấy đồ giặt khô, rồi lấy luôn bánh kem ở tiệm bánh giúp tớ được không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "pick up",
+          "detail": "Nối phụ âm /k/ của 'pick' sang nguyên âm /ʌ/ của 'up' thành /pɪk‿ʌp/."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 42.69,
+      "end": 45.0,
+      "speaker": "B",
+      "text": "And what will you be doing?",
+      "vi": "Thế còn cậu thì sẽ làm gì?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "what will you be doing",
+          "detail": "Thì tương lai tiếp diễn dùng để hỏi hành động đang diễn ra tại một thời điểm trong tương lai (trong lúc B chạy vặt)."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 45.55,
+      "end": 47.42,
+      "speaker": "A",
+      "text": "Sleeping in of course!",
+      "vi": "Tất nhiên là ngủ nướng rồi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Sleeping in",
+          "detail": "Cụm động từ 'sleep in' nghĩa là ngủ nướng, ngủ muộn hơn bình thường."
+        },
+        {
+          "type": "speech",
+          "phrase": "Sleeping in of course",
+          "detail": "Nối /ŋ/ sang 'in', nối /n/ sang 'of' (/əv/) thành /ˈsliː.pɪŋ‿ɪn‿əv kɔːrs/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "I'd better go, too.",
+      "pronounced": "ayd BE-dər goh too",
+      "explain": "Âm /d/ trong 'I'd' đọc rất nhẹ trước /b/ của 'better'; 'better' đọc flap T (/ˈbet̬.ər/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.49,
+      "phrase": "would you do me a favour?",
+      "pronounced": "WʊD-jə doo mee-yə FAY-vər",
+      "explain": "'would you' đồng hóa thành /ˈwʊdʒ.ə/; chèn bán nguyên âm /j/ nhẹ giữa 'me' và 'a'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.84,
+      "phrase": "six o'clock in the morning",
+      "pronounced": "sɪk-sə-KLAH-kɪn ðə MOR-nɪŋ",
+      "explain": "Nối liên tiếp phụ âm–nguyên âm 'six o'clock in' thành chuỗi mượt /sɪks‿əˈklɑːk‿ɪn/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.15,
+      "phrase": "I wanna get her a new robe",
+      "pronounced": "ay WAH-nə GE-dər-ə noo rohb",
+      "explain": "'want to' rút gọn thành 'wanna'; 'get her a' lược âm /h/ và dùng flap T nghe như 'ge-der-a'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.85,
+      "phrase": "I have to pick up the dry cleaning",
+      "pronounced": "ay HÆF-tə pɪ-KʌP ðə dray KLEE-nɪŋ",
+      "explain": "'have to' đọc vô thanh thành /ˈhæf.tə/ ('hafta'); nối /k/ trong 'pick up' thành /pɪk‿ʌp/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 23.46,
+      "phrase": "lots of things to do",
+      "pronounced": "LAH-tsəv θɪŋz tə doo",
+      "explain": "'lots of' nối /s/ sang /əv/; 'to' giảm âm nhẹ thành /tə/ trước 'do'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 26.77,
+      "phrase": "I can get up early",
+      "pronounced": "ay kən ge-Dʌ-PƏR-lee",
+      "explain": "'can' giảm âm thành /kən/; nối liên hoàn flap T + /p/ trong 'get up early'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 29.6,
+      "phrase": "Do you need a hand?",
+      "pronounced": "də-yə NEE-də hænd",
+      "explain": "'Do you' đọc lướt thành /dəjə/; nối âm /d/ của 'need' sang 'a' thành /niːd‿ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l12",
+      "time": 35.76,
+      "phrase": "buy her a new robe",
+      "pronounced": "BAY-ər-ə noo rohb",
+      "explain": "Âm /h/ đầu 'her' lược nhẹ khi nói nhanh và nối mượt từ 'buy' sang 'her' rồi sang 'a'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l15",
+      "time": 45.55,
+      "phrase": "Sleeping in of course!",
+      "pronounced": "SLEE-pɪŋ-ɪn əv-KORS",
+      "explain": "Nối liền 'Sleeping in of' và dồn trọng âm rõ vào 'sleep' và 'course' để tạo điểm nhấn hài hước.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "gặp lại (trong cụm see you)",
+      "example": "Well, see you tomorrow.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "tomorrow",
+      "ipa": "/təˈmɑːrəʊ/",
+      "pos": "adv",
+      "meaning": "ngày mai",
+      "example": "Well, see you tomorrow.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/təˈmɒrəʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "better",
+      "ipa": "/ˈbetər/",
+      "pos": "adv",
+      "meaning": "tốt hơn hết là (trong cụm had better)",
+      "example": "I'd better go, too.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/ˈbetə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi, ra về",
+      "example": "I'd better go, too.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy",
+      "example": "I'd better go, too.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l3",
+      "word": "favour",
+      "ipa": "/ˈfeɪvər/",
+      "pos": "n",
+      "meaning": "sự giúp đỡ, đặc ân (cách viết Anh/Canada của favor)",
+      "example": "Oh, would you do me a favour?",
+      "time": 5.49,
+      "level": "B1",
+      "ipaUk": "/ˈfeɪvə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, được chứ",
+      "example": "Sure.",
+      "time": 8.42,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "v",
+      "meaning": "gọi điện thoại",
+      "example": "Would you call me tomorrow at six o'clock in the morning?",
+      "time": 10.84,
+      "level": "A1",
+      "ipaUk": "/kɔːl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "six",
+      "ipa": "/sɪks/",
+      "pos": "num",
+      "meaning": "số sáu",
+      "example": "Would you call me tomorrow at six o'clock in the morning?",
+      "time": 10.84,
+      "level": "A1",
+      "ipaUk": "/sɪks/"
+    },
+    {
+      "lineId": "l5",
+      "word": "o'clock",
+      "ipa": "/əˈklɑːk/",
+      "pos": "adv",
+      "meaning": "giờ đúng",
+      "example": "Would you call me tomorrow at six o'clock in the morning?",
+      "time": 10.84,
+      "level": "A1",
+      "ipaUk": "/əˈklɒk/"
+    },
+    {
+      "lineId": "l5",
+      "word": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi sáng",
+      "example": "Would you call me tomorrow at six o'clock in the morning?",
+      "time": 10.84,
+      "level": "A1",
+      "ipaUk": "/ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "daughter",
+      "ipa": "/ˈdɔːtər/",
+      "pos": "n",
+      "meaning": "con gái",
+      "example": "Tomorrow's my daughter's birthday. I wanna get her a new robe,",
+      "time": 14.15,
+      "level": "A1",
+      "ipaUk": "/ˈdɔːtə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "birthday",
+      "ipa": "/ˈbɜːrθdeɪ/",
+      "pos": "n",
+      "meaning": "sinh nhật",
+      "example": "Tomorrow's my daughter's birthday. I wanna get her a new robe,",
+      "time": 14.15,
+      "level": "A1",
+      "ipaUk": "/ˈbɜːθdeɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "wanna",
+      "ipa": "/ˈwɑːnə/",
+      "pos": "v",
+      "meaning": "muốn (dạng nói rút gọn của want to)",
+      "example": "Tomorrow's my daughter's birthday. I wanna get her a new robe,",
+      "time": 14.15,
+      "level": "B1",
+      "ipaUk": "/ˈwɒnə/"
+    },
+    {
+      "lineId": "l6",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "mua, lấy",
+      "example": "Tomorrow's my daughter's birthday. I wanna get her a new robe,",
+      "time": 14.15,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l6",
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adj",
+      "meaning": "mới",
+      "example": "Tomorrow's my daughter's birthday. I wanna get her a new robe,",
+      "time": 14.15,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l6",
+      "word": "robe",
+      "ipa": "/rəʊb/",
+      "pos": "n",
+      "meaning": "áo choàng (mặc nhà hoặc áo choàng tắm)",
+      "example": "Tomorrow's my daughter's birthday. I wanna get her a new robe,",
+      "time": 14.15,
+      "level": "B2",
+      "ipaUk": "/rəʊb/"
+    },
+    {
+      "lineId": "l7",
+      "word": "pick",
+      "ipa": "/pɪk/",
+      "pos": "v",
+      "meaning": "nhặt, ghé lấy (trong cụm pick up)",
+      "example": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "time": 18.85,
+      "level": "A2",
+      "ipaUk": "/pɪk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "dry",
+      "ipa": "/draɪ/",
+      "pos": "adj",
+      "meaning": "khô (trong cụm dry cleaning – giặt khô)",
+      "example": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "time": 18.85,
+      "level": "A2",
+      "ipaUk": "/draɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "cleaning",
+      "ipa": "/ˈkliːnɪŋ/",
+      "pos": "n",
+      "meaning": "đồ giặt, việc giặt sạch (trong cụm dry cleaning)",
+      "example": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "time": 18.85,
+      "level": "A2",
+      "ipaUk": "/ˈkliːnɪŋ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "cake",
+      "ipa": "/keɪk/",
+      "pos": "n",
+      "meaning": "bánh ngọt, bánh kem",
+      "example": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "time": 18.85,
+      "level": "A1",
+      "ipaUk": "/keɪk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "bakery",
+      "ipa": "/ˈbeɪkəri/",
+      "pos": "n",
+      "meaning": "tiệm bánh mì / bánh ngọt",
+      "example": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "time": 18.85,
+      "level": "B1",
+      "ipaUk": "/ˈbeɪkəri/"
+    },
+    {
+      "lineId": "l8",
+      "word": "anyway",
+      "ipa": "/ˈeniweɪ/",
+      "pos": "adv",
+      "meaning": "dù sao thì, nói chung là",
+      "example": "Anyway, I have lots of things to do.",
+      "time": 23.46,
+      "level": "A2",
+      "ipaUk": "/ˈeniweɪ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "lots",
+      "ipa": "/lɑːts/",
+      "pos": "pron",
+      "meaning": "rất nhiều (trong cụm lots of)",
+      "example": "Anyway, I have lots of things to do.",
+      "time": 23.46,
+      "level": "A1",
+      "ipaUk": "/lɒts/"
+    },
+    {
+      "lineId": "l8",
+      "word": "things",
+      "ipa": "/θɪŋz/",
+      "pos": "n",
+      "meaning": "những thứ, những việc (số nhiều của thing)",
+      "example": "Anyway, I have lots of things to do.",
+      "time": 23.46,
+      "level": "A1",
+      "ipaUk": "/θɪŋz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "early",
+      "ipa": "/ˈɜːrli/",
+      "pos": "adv",
+      "meaning": "sớm",
+      "example": "But I'm not sure I can get up early.",
+      "time": 26.77,
+      "level": "A1",
+      "ipaUk": "/ˈɜːli/"
+    },
+    {
+      "lineId": "l10",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần",
+      "example": "Do you need a hand?",
+      "time": 29.6,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "hand",
+      "ipa": "/hænd/",
+      "pos": "n",
+      "meaning": "bàn tay; sự giúp đỡ (trong cụm need a hand)",
+      "example": "Do you need a hand?",
+      "time": 29.6,
+      "level": "A1",
+      "ipaUk": "/hænd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời",
+      "example": "Oh, can you? That would be great.",
+      "time": 32.14,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "mall",
+      "ipa": "/mɔːl/",
+      "pos": "n",
+      "meaning": "trung tâm thương mại",
+      "example": "Can you go to the mall and buy her a new robe,",
+      "time": 35.76,
+      "level": "A2",
+      "ipaUk": "/mɔːl/"
+    },
+    {
+      "lineId": "l12",
+      "word": "buy",
+      "ipa": "/baɪ/",
+      "pos": "v",
+      "meaning": "mua",
+      "example": "Can you go to the mall and buy her a new robe,",
+      "time": 35.76,
+      "level": "A1",
+      "ipaUk": "/baɪ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "đang làm (V-ing của do)",
+      "example": "And what will you be doing?",
+      "time": 42.69,
+      "level": "A1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l15",
+      "word": "sleeping",
+      "ipa": "/ˈsliːpɪŋ/",
+      "pos": "v",
+      "meaning": "đang ngủ (V-ing của sleep)",
+      "example": "Sleeping in of course!",
+      "time": 45.55,
+      "level": "A1",
+      "ipaUk": "/ˈsliːpɪŋ/"
+    },
+    {
+      "lineId": "l15",
+      "word": "course",
+      "ipa": "/kɔːrs/",
+      "pos": "n",
+      "meaning": "tất nhiên (trong cụm of course)",
+      "example": "Sleeping in of course!",
+      "time": 45.55,
+      "level": "A1",
+      "ipaUk": "/kɔːs/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "had better",
+      "ipa": "/hæd ˈbetər/",
+      "pos": "cụm động từ",
+      "meaning": "tốt hơn hết là nên (làm gì)",
+      "example": "I'd better go, too.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/hæd ˈbetə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "do someone a favour",
+      "ipa": "/duː ˈsʌmwʌn ə ˈfeɪvər/",
+      "pos": "cụm động từ",
+      "meaning": "giúp ai đó một việc",
+      "example": "Oh, would you do me a favour?",
+      "time": 5.49,
+      "level": "B1",
+      "ipaUk": "/duː ˈsʌmwʌn ə ˈfeɪvə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "pos": "cụm động từ",
+      "meaning": "ghé lấy (đồ đạc), đón (ai đó)",
+      "example": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "time": 18.85,
+      "level": "A2",
+      "ipaUk": "/pɪk ʌp/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "dry cleaning",
+      "ipa": "/draɪ ˈkliːnɪŋ/",
+      "pos": "cụm danh từ",
+      "meaning": "đồ giặt khô, dịch vụ giặt khô",
+      "example": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "time": 18.85,
+      "level": "B1",
+      "ipaUk": "/draɪ ˈkliːnɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "get up",
+      "ipa": "/ɡet ʌp/",
+      "pos": "cụm động từ",
+      "meaning": "thức dậy, ra khỏi giường",
+      "example": "But I'm not sure I can get up early.",
+      "time": 26.77,
+      "level": "A1",
+      "ipaUk": "/ɡet ʌp/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "need a hand",
+      "ipa": "/niːd ə hænd/",
+      "pos": "thành ngữ",
+      "meaning": "cần giúp đỡ, cần ai phụ một tay",
+      "example": "Do you need a hand?",
+      "time": 29.6,
+      "level": "B1",
+      "ipaUk": "/niːd ə hænd/"
+    },
+    {
+      "lineId": "l15",
+      "phrase": "sleep in",
+      "ipa": "/sliːp ɪn/",
+      "pos": "cụm động từ",
+      "meaning": "ngủ nướng, ngủ muộn hơn thường lệ",
+      "example": "Sleeping in of course!",
+      "time": 45.55,
+      "level": "B1",
+      "ipaUk": "/sliːp ɪn/"
+    },
+    {
+      "lineId": "l15",
+      "phrase": "of course",
+      "ipa": "/əv kɔːrs/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tất nhiên rồi, dĩ nhiên rồi",
+      "example": "Sleeping in of course!",
+      "time": 45.55,
+      "level": "A1",
+      "ipaUk": "/əv kɔːs/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "I'd better [base verb].",
+      "meaning": "Tốt hơn hết là tôi nên [làm gì].",
+      "nuance": "Cực kỳ tự nhiên khi muốn kết thúc cuộc trò chuyện lịch sự để ra về hoặc bắt tay vào việc gấp.",
+      "quote": "I'd better go, too.",
+      "time": 2.42,
+      "examples": [
+        "I'd better head back to the office before the rain starts.",
+        "I'd better finish this email before lunch."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "Would you do me a favour?",
+      "meaning": "Bạn giúp tôi một việc được không?",
+      "nuance": "Câu mở đầu lịch sự trước khi nhờ vả; dùng 'Would you' mềm mại và lịch thiệp hơn 'Can you'.",
+      "quote": "Oh, would you do me a favour?",
+      "time": 5.49,
+      "examples": [
+        "Would you do me a favour and watch my laptop for a minute?",
+        "Would you do me a favour and proofread this short slide?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l7",
+      "chunk": "I have to pick up [noun] from [place].",
+      "meaning": "Tôi phải đi lấy [món đồ] ở [nơi nào đó].",
+      "nuance": "Rất tiện dùng khi kể lịch trình chạy việc vặt hàng ngày (lấy thuốc, lấy đồ giặt, lấy bánh, lấy kiện hàng).",
+      "quote": "and I have to pick up the dry cleaning, and pick up the cake from the bakery.",
+      "time": 18.85,
+      "examples": [
+        "I have to pick up a package from the post office after work.",
+        "I have to pick up my glasses from the optician at noon."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l9",
+      "chunk": "I'm not sure I can [base verb].",
+      "meaning": "Tôi không chắc mình có thể [làm gì] không.",
+      "nuance": "Cách nói giảm nhẹ khi ngại từ chối thẳng hoặc chưa tự tin vào khả năng làm kịp việc gì.",
+      "quote": "But I'm not sure I can get up early.",
+      "time": 26.77,
+      "examples": [
+        "I'm not sure I can make it to the dinner on time.",
+        "I'm not sure I can finish all the edits by tonight."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l10",
+      "chunk": "Do you need a hand (with [noun / V-ing])?",
+      "meaning": "Bạn có cần giúp một tay (với [việc gì]) không?",
+      "nuance": "Câu ngỏ ý giúp đỡ ấm áp, thân thiện hơn nhiều so với 'Do you need help?'.",
+      "quote": "Do you need a hand?",
+      "time": 29.6,
+      "examples": [
+        "Do you need a hand carrying those grocery bags?",
+        "Do you need a hand setting up the projector for the presentation?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l11",
+      "chunk": "Oh, can you? That would be great.",
+      "meaning": "Ồ, bạn làm được à? Thế thì tuyệt quá.",
+      "nuance": "Cách nhận lời giúp đỡ đầy trân trọng và tự nhiên trong giao tiếp hàng ngày lẫn công sở.",
+      "quote": "Oh, can you? That would be great.",
+      "time": 32.14,
+      "examples": [
+        "Oh, can you send me the meeting notes? That would be great.",
+        "Oh, can you drive me to the station? That would be great."
+      ],
+      "level": "A2"
+    }
+  ]
+}

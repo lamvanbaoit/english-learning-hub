@@ -1,0 +1,821 @@
+{
+  "id": "dd-31-whens-the-baby-due",
+  "order": 28,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/31-whens-the-baby-due.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/31-whens-the-baby-due.429/listen-and-type",
+  "title": "31. When's the Baby Due? — Khi nào em bé chào đời?",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Bạn bè & Tin vui gia đình",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 31.16,
+  "context": "Đoạn hội thoại thân mật, ấm áp (trình độ A2) giữa hai người bạn khi người A báo tin vui cô bạn chung tên Lisa sắp sinh em bé. Hai người hào hứng chúc mừng, hỏi thăm xem gia đình Lisa mong bé trai hay bé gái, ngày dự sinh vào đầu tháng Chín, và hẹn gọi điện chúc mừng cũng như gửi lời hỏi thăm.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "I have some good news.",
+      "vi": "Mình có một tin vui đây.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "some good news",
+          "detail": "'news' là danh từ không đếm được (dù có 's' ở cuối), nên luôn dùng 'some good news' chứ không dùng 'a good news'."
+        },
+        {
+          "type": "speech",
+          "phrase": "some good news",
+          "detail": "'some' đọc yếu thành /səm/; âm /d/ cuối 'good' chặn hơi trước /n/ của 'news'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.29,
+      "speaker": "B",
+      "text": "What is it?",
+      "vi": "Chuyện gì vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What is it?",
+          "detail": "Nối liên hoàn cực mượt với flap T: /wʌd‿ɪz‿ɪt/ (nghe như 'wud-iz-it?')."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.84,
+      "end": 7.0,
+      "speaker": "A",
+      "text": "Lisa is going to have a baby.",
+      "vi": "Lisa sắp có em bé rồi đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have a baby",
+          "detail": "Cụm tự nhiên nhất để nói 'sinh con / sắp có em bé' (thường dùng với 'be going to have a baby')."
+        },
+        {
+          "type": "speech",
+          "phrase": "have a",
+          "detail": "Âm /v/ cuối 'have' nối thẳng sang mạo từ 'a' thành /hæv‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.55,
+      "end": 11.73,
+      "speaker": "B",
+      "text": "That's great! I'm so happy for her.",
+      "vi": "Tuyệt quá! Mình mừng cho cô ấy quá đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "happy for her",
+          "detail": "Cấu trúc 'be happy for someone' = mừng thay cho ai đó (rất hay dùng khi nghe tin vui của bạn bè)."
+        },
+        {
+          "type": "speech",
+          "phrase": "for her",
+          "detail": "Trong văn nói tự nhiên, 'for' giảm âm thành /fər/ và nuốt nhẹ /h/ ở 'her', dính liền thành /fər‿ər/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.28,
+      "end": 14.15,
+      "speaker": "A",
+      "text": "Me too!",
+      "vi": "Mình cũng vậy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Me too!",
+          "detail": "Cách đồng tình ngắn gọn, thân mật nhất với câu khẳng định của người đối diện."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.7,
+      "end": 17.25,
+      "speaker": "B",
+      "text": "Do they want a boy or a girl?",
+      "vi": "Họ thích bé trai hay bé gái?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "want a ... or a",
+          "detail": "'want a' giọng Mỹ hay đọc lướt thành 'wanna' (/ˈwɑː.nə/), và 'or a' nối /r/ thành /ɔːr‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.8,
+      "end": 19.67,
+      "speaker": "A",
+      "text": "A girl.",
+      "vi": "Một bé gái.",
+      "notes": []
+    },
+    {
+      "id": "l8",
+      "start": 20.22,
+      "end": 22.35,
+      "speaker": "B",
+      "text": "When's the baby due?",
+      "vi": "Khi nào thì em bé dự sinh vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "due",
+          "detail": "Tính từ nghĩa là 'đến ngày dự sinh' (dùng cho em bé), hoặc 'đến hạn nộp / thanh toán' trong công việc (When's the report due?)."
+        },
+        {
+          "type": "speech",
+          "phrase": "due",
+          "detail": "Giọng Mỹ đọc đơn giản là /duː/ (giống 'do'), còn giọng Anh–Anh đọc /djuː/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 22.9,
+      "end": 24.85,
+      "speaker": "A",
+      "text": "In the beginning of September.",
+      "vi": "Vào đầu tháng Chín.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in the beginning of",
+          "detail": "Vào đầu (tháng / năm...); tương tự có thể nói 'at the beginning of September'."
+        },
+        {
+          "type": "speech",
+          "phrase": "beginning of",
+          "detail": "Nối âm /ŋ/ cuối 'beginning' sang 'of' đọc yếu /əv/: /bɪˈɡɪn.ɪŋ‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 25.4,
+      "end": 27.97,
+      "speaker": "B",
+      "text": "I'm gonna phone Lisa tonight.",
+      "vi": "Tối nay mình sẽ gọi điện cho Lisa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "gonna phone",
+          "detail": "'gonna' là cách nói rút gọn cực phổ biến của 'going to'; 'phone + someone' = gọi điện cho ai (giống 'call someone')."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 28.52,
+      "end": 31.16,
+      "speaker": "A",
+      "text": "That's nice. Say hello for me.",
+      "vi": "Hay quá. Gửi lời hỏi thăm của mình tới cô ấy nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Say hello for me",
+          "detail": "Cụm giao tiếp cực ấm áp và tự nhiên: 'Cho mình gửi lời hỏi thăm (đến cô ấy) nhé' (cũng hay nói 'Say hi for me')."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "I have some good news",
+      "pronounced": "ay hav suhm goo(d) nooz /səm ɡʊd nuːz/",
+      "explain": "'some' đọc yếu thành /səm/; âm /d/ cuối 'good' chặn hơi trước /n/ của 'news', còn 'news' giọng Mỹ đọc /nuːz/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "What is it?",
+      "pronounced": "wuh-DI-zit /wʌd‿ɪz‿ɪt/",
+      "explain": "Flap T biến 'What is' thành 'wuh-diz', rồi nối thẳng âm /z/ sang 'it' nghe liền 3 âm tiết 'wuh-di-zit?'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.84,
+      "phrase": "Lisa is going to have a baby",
+      "pronounced": "LEE-suh-iz GUH-nuh ha-vuh BAY-bee /ˈɡʌn.ə hæv‿ə/",
+      "explain": "'going to' rút gọn tự nhiên thành 'gonna', còn âm /v/ cuối 'have' nối mượt sang mạo từ 'a' thành 'ha-vuh'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.55,
+      "phrase": "That's great! I'm so happy for her",
+      "pronounced": "thats gray(t)! aym soh HA-pee fer-er /fər‿ər/",
+      "explain": "Giảm âm 'for' thành /fər/ và nuốt nhẹ âm /h/ của 'her', tạo thành cụm dính liền 'fer-er' rất đặc trưng tiếng Anh nói.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.7,
+      "phrase": "Do they want a boy or a girl?",
+      "pronounced": "doo thay WAH-nuh boy er-uh girl /ˈwɑː.nə bɔɪ ər‿ə/",
+      "explain": "Trong giọng Mỹ, 'want a' thường nuốt /t/ thành 'wanna' (/ˈwɑː.nə/), còn 'or a' nối /r/ mượt thành 'er-uh'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.22,
+      "phrase": "When's the baby due?",
+      "pronounced": "wenz thuh BAY-bee doo /wenz ðə ˈbeɪ.bi duː/",
+      "explain": "'When's' đọc gọn 1 âm tiết với âm /z/ cuối; 'due' trong tiếng Anh Mỹ đọc là /duː/ (không có âm /j/ ở giữa).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 22.9,
+      "phrase": "In the beginning of September",
+      "pronounced": "in thuh bi-GI-ning-uv sep-TEM-ber /bɪˈɡɪn.ɪŋ‿əv sepˈtem.bər/",
+      "explain": "Nối âm /ŋ/ của 'beginning' sang 'of' đọc yếu /əv/, và nhấn trọng âm rõ vào âm tiết thứ 2 của 'September'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 25.4,
+      "phrase": "I'm gonna phone Lisa tonight",
+      "pronounced": "aym GUH-nuh fohn LEE-suh tuh-NY(T) /ˈɡʌn.ə foʊn ˈliː.sə təˈnaɪt/",
+      "explain": "'gonna' đọc nhẹ không nhấn, trọng âm rơi vào 'phone', 'Lisa' và âm 2 của 'tonight' (âm /t/ cuối chặn hơi).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 28.52,
+      "phrase": "That's nice. Say hello for me",
+      "pronounced": "thats nys. say huh-LOH fer mee /seɪ həˈloʊ fər miː/",
+      "explain": "Giới từ 'for' giảm âm thành /fər/ khi không nhấn, giúp câu dặn dò nghe mềm mại và thân thiện.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, vui (good news = tin vui)",
+      "example": "I have some good news.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "news",
+      "ipa": "/nuːz/",
+      "pos": "n",
+      "meaning": "tin tức (danh từ không đếm được)",
+      "example": "I have some good news.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/njuːz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "sắp sửa (trong cấu trúc 'be going to')",
+      "example": "Lisa is going to have a baby.",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "v",
+      "meaning": "sinh, có (trong cụm 'have a baby')",
+      "example": "Lisa is going to have a baby.",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/hæv/"
+    },
+    {
+      "lineId": "l3",
+      "word": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "pos": "n",
+      "meaning": "em bé, trẻ sơ sinh",
+      "example": "Lisa is going to have a baby.",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ˈbeɪbi/"
+    },
+    {
+      "lineId": "l4",
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, rất hay",
+      "example": "That's great! I'm so happy for her.",
+      "time": 7.55,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "happy",
+      "ipa": "/ˈhæpi/",
+      "pos": "adj",
+      "meaning": "vui mừng, hạnh phúc",
+      "example": "That's great! I'm so happy for her.",
+      "time": 7.55,
+      "level": "A1",
+      "ipaUk": "/ˈhæpi/"
+    },
+    {
+      "lineId": "l5",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy, cũng thế",
+      "example": "Me too!",
+      "time": 12.28,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l6",
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "v",
+      "meaning": "muốn, mong muốn",
+      "example": "Do they want a boy or a girl?",
+      "time": 14.7,
+      "level": "A1",
+      "ipaUk": "/wɒnt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "boy",
+      "ipa": "/bɔɪ/",
+      "pos": "n",
+      "meaning": "bé trai, cậu bé",
+      "example": "Do they want a boy or a girl?",
+      "time": 14.7,
+      "level": "A1",
+      "ipaUk": "/bɔɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "girl",
+      "ipa": "/ɡɜːrl/",
+      "pos": "n",
+      "meaning": "bé gái, cô bé",
+      "example": "Do they want a boy or a girl?",
+      "time": 14.7,
+      "level": "A1",
+      "ipaUk": "/ɡɜːl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "due",
+      "ipa": "/duː/",
+      "pos": "adj",
+      "meaning": "đến ngày dự sinh; đến hạn (nộp bài, thanh toán)",
+      "example": "When's the baby due?",
+      "time": 20.22,
+      "level": "B1",
+      "ipaUk": "/djuː/"
+    },
+    {
+      "lineId": "l9",
+      "word": "beginning",
+      "ipa": "/bɪˈɡɪnɪŋ/",
+      "pos": "n",
+      "meaning": "phần đầu, lúc bắt đầu",
+      "example": "In the beginning of September.",
+      "time": 22.9,
+      "level": "A1",
+      "ipaUk": "/bɪˈɡɪnɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "September",
+      "ipa": "/sepˈtembər/",
+      "pos": "n",
+      "meaning": "tháng Chín",
+      "example": "In the beginning of September.",
+      "time": 22.9,
+      "level": "A1",
+      "ipaUk": "/sepˈtembə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "gonna",
+      "ipa": "/ˈɡənə/",
+      "pos": "v",
+      "meaning": "sẽ, sắp sửa (dạng nói rút gọn của going to)",
+      "example": "I'm gonna phone Lisa tonight.",
+      "time": 25.4,
+      "level": "A2",
+      "ipaUk": "/ˈɡənə/"
+    },
+    {
+      "lineId": "l10",
+      "word": "phone",
+      "ipa": "/fəʊn/",
+      "pos": "v",
+      "meaning": "gọi điện thoại cho (ai đó)",
+      "example": "I'm gonna phone Lisa tonight.",
+      "time": 25.4,
+      "level": "A1",
+      "ipaUk": "/fəʊn/"
+    },
+    {
+      "lineId": "l10",
+      "word": "tonight",
+      "ipa": "/təˈnaɪt/",
+      "pos": "adv",
+      "meaning": "tối nay",
+      "example": "I'm gonna phone Lisa tonight.",
+      "time": 25.4,
+      "level": "A1",
+      "ipaUk": "/təˈnaɪt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "tốt đẹp, dễ thương, chu đáo",
+      "example": "That's nice. Say hello for me.",
+      "time": 28.52,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l11",
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "v",
+      "meaning": "nói, gửi lời (say hello)",
+      "example": "That's nice. Say hello for me.",
+      "time": 28.52,
+      "level": "A1",
+      "ipaUk": "/seɪ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "hello",
+      "ipa": "/həˈləʊ/",
+      "pos": "interj",
+      "meaning": "lời chào, lời hỏi thăm",
+      "example": "That's nice. Say hello for me.",
+      "time": 28.52,
+      "level": "A1",
+      "ipaUk": "/həˈləʊ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "good news",
+      "ipa": "/ɡʊd nuːz/",
+      "pos": "cụm danh từ",
+      "meaning": "tin vui, tin tốt lành",
+      "example": "I have some good news.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd njuːz/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "have a baby",
+      "ipa": "/hæv ə ˈbeɪbi/",
+      "pos": "cụm động từ",
+      "meaning": "sinh em bé, có em bé",
+      "example": "Lisa is going to have a baby.",
+      "time": 4.84,
+      "level": "A2",
+      "ipaUk": "/hæv ə ˈbeɪbi/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "happy for her",
+      "ipa": "/ˈhæpi fər hɜːr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "vui mừng thay cho cô ấy",
+      "example": "That's great! I'm so happy for her.",
+      "time": 7.55,
+      "level": "A2",
+      "ipaUk": "/ˈhæpi fə hɜː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "Me too",
+      "ipa": "/miː tuː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Mình cũng vậy!",
+      "example": "Me too!",
+      "time": 12.28,
+      "level": "A1",
+      "ipaUk": "/miː tuː/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "be due",
+      "ipa": "/biː duː/",
+      "pos": "cụm động từ",
+      "meaning": "đến ngày dự sinh / đến hạn (nộp, thanh toán)",
+      "example": "When's the baby due?",
+      "time": 20.22,
+      "level": "B1",
+      "ipaUk": "/biː djuː/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "in the beginning of",
+      "ipa": "/ɪn ðə bɪˈɡɪnɪŋ əv/",
+      "pos": "cụm giới từ",
+      "meaning": "vào đầu (tháng, năm, học kỳ...)",
+      "example": "In the beginning of September.",
+      "time": 22.9,
+      "level": "A2",
+      "ipaUk": "/ɪn ðə bɪˈɡɪnɪŋ əv/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "Say hello for me",
+      "ipa": "/seɪ həˈləʊ fər miː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Gửi lời hỏi thăm giúp mình nhé",
+      "example": "That's nice. Say hello for me.",
+      "time": 28.52,
+      "level": "A2",
+      "ipaUk": "/seɪ həˈləʊ fə miː/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "I have some [good / exciting] news.",
+      "meaning": "Mình có một tin [vui / thú vị] đây.",
+      "nuance": "Câu mào đầu chuẩn mực để thu hút sự chú ý trước khi chia sẻ tin vui với gia đình, bạn bè hoặc cả nhóm làm việc.",
+      "quote": "I have some good news.",
+      "time": 0.0,
+      "examples": [
+        "Hey everyone, I have some good news—our client approved the proposal!",
+        "I have some exciting news to tell you over dinner tonight."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "[Someone] is going to have a baby.",
+      "meaning": "[Ai đó] sắp có em bé rồi.",
+      "nuance": "Cách báo tin mang thai tự nhiên và phổ biến nhất trong tiếng Anh hàng ngày.",
+      "quote": "Lisa is going to have a baby.",
+      "time": 4.84,
+      "examples": [
+        "My older sister is going to have a baby next spring.",
+        "Did you hear? Tom and Sarah are going to have a baby!"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "That's great! I'm so happy for [him / her / you].",
+      "meaning": "Tuyệt quá! Mình mừng cho [anh ấy / cô ấy / bạn] quá đi.",
+      "nuance": "Cụm phản hồi cực chân thành cho mọi tin vui (sinh con, kết hôn, đậu đại học, thăng chức).",
+      "quote": "That's great! I'm so happy for her.",
+      "time": 7.55,
+      "examples": [
+        "You got the scholarship? That's great! I'm so happy for you!",
+        "They finally bought their first house—I'm so happy for them."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "Do they want [A] or [B]?",
+      "meaning": "Họ muốn [A] hay [B]?",
+      "nuance": "Câu hỏi lựa chọn 2 phương án ngắn gọn; nhớ lên giọng ở vế A và xuống giọng ở vế B.",
+      "quote": "Do they want a boy or a girl?",
+      "time": 14.7,
+      "examples": [
+        "Do they want coffee or tea for the meeting?",
+        "Do they want to meet online or in person?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "When's [the baby / the project / it] due?",
+      "meaning": "Khi nào [em bé dự sinh / dự án đến hạn / nó đến hạn]?",
+      "nuance": "Mẫu câu siêu đa năng — dùng cả trong đời sống (ngày dự sinh, hóa đơn, sách mượn) lẫn công việc (deadline báo cáo, dự án).",
+      "quote": "When's the baby due?",
+      "time": 20.22,
+      "examples": [
+        "When's the final report due?",
+        "When's the rent due each month?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "In the beginning of [month / year].",
+      "meaning": "Vào đầu [tháng / năm].",
+      "nuance": "Cách ước lượng mốc thời gian tự nhiên (có thể thay 'beginning' bằng 'middle' = giữa hoặc 'end' = cuối).",
+      "quote": "In the beginning of September.",
+      "time": 22.9,
+      "examples": [
+        "We're launching the new app in the beginning of October.",
+        "I started learning English in the beginning of this year."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "I'm gonna [phone / call / text] [someone] tonight.",
+      "meaning": "Tối nay mình sẽ [gọi điện / nhắn tin] cho [ai đó].",
+      "nuance": "Dùng 'I'm gonna + V' để nói ý định cá nhân trong văn nói thân mật.",
+      "quote": "I'm gonna phone Lisa tonight.",
+      "time": 25.4,
+      "examples": [
+        "I'm gonna call my parents tonight to catch up.",
+        "I'm gonna text David tonight to confirm our plans."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l11",
+      "chunk": "That's nice. Say hello for me.",
+      "meaning": "Hay quá / Chu đáo quá. Cho mình gửi lời hỏi thăm nhé.",
+      "nuance": "Câu kết cuộc trò chuyện cực tự nhiên khi biết bạn mình sắp gặp hoặc gọi điện cho một người quen chung.",
+      "quote": "That's nice. Say hello for me.",
+      "time": 28.52,
+      "examples": [
+        "You're having lunch with Anna tomorrow? Say hello for me!",
+        "Tell your family I said hello—say hello for me when you call them."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Mình có một tin vui đây. — Chuyện gì vậy?",
+      "en": "I have some good news. — What is it?",
+      "tip": "Không dùng 'a' trước 'news'; nối mượt 'What_is_it' (/wʌd‿ɪz‿ɪt/).",
+      "backchain": [
+        "What is it?",
+        "some good news. — What is it?",
+        "I have some good news. — What is it?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Lisa sắp có em bé rồi đấy.",
+      "en": "Lisa is going to have a baby.",
+      "tip": "Đọc gọn 'going to' thành 'gonna' và nối 'have_a' (/hæv‿ə/).",
+      "backchain": [
+        "have a baby.",
+        "going to have a baby.",
+        "Lisa is going to have a baby."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Tuyệt quá! Mình mừng cho cô ấy quá đi.",
+      "en": "That's great! I'm so happy for her.",
+      "tip": "Nuốt nhẹ /h/ ở 'for her' thành /fər‿ər/ để nói mượt như người bản xứ.",
+      "backchain": [
+        "happy for her.",
+        "I'm so happy for her.",
+        "That's great! I'm so happy for her."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Họ thích bé trai hay bé gái?",
+      "en": "Do they want a boy or a girl?",
+      "tip": "Đọc lướt 'want a' thành 'wanna' và nối 'or_a' (/ɔːr‿ə/).",
+      "backchain": [
+        "a boy or a girl?",
+        "want a boy or a girl?",
+        "Do they want a boy or a girl?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Khi nào thì em bé dự sinh vậy?",
+      "en": "When's the baby due?",
+      "tip": "Đọc 'due' giọng Mỹ là /duː/, nhấn vào 'When's', 'baby' và 'due'.",
+      "backchain": [
+        "the baby due?",
+        "When's the baby due?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Vào đầu tháng Chín.",
+      "en": "In the beginning of September.",
+      "tip": "Nối 'beginning_of' (/bɪˈɡɪn.ɪŋ‿əv/) và nhấn âm 2 của 'September'.",
+      "backchain": [
+        "of September.",
+        "beginning of September.",
+        "In the beginning of September."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Tối nay mình sẽ gọi điện cho Lisa.",
+      "en": "I'm gonna phone Lisa tonight.",
+      "tip": "Đọc lướt 'gonna' (/ˈɡʌn.ə/), nhấn vào 'phone' và âm 2 của 'tonight'.",
+      "backchain": [
+        "Lisa tonight.",
+        "phone Lisa tonight.",
+        "I'm gonna phone Lisa tonight."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Hay quá. Gửi lời hỏi thăm giúp mình nhé.",
+      "en": "That's nice. Say hello for me.",
+      "tip": "Giảm âm 'for' thành /fər/, giọng điệu ấm áp thân thiện.",
+      "backchain": [
+        "Say hello for me.",
+        "That's nice. Say hello for me."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn thân chia sẻ tin vui (Sharing Big News)",
+      "scenario": "Bạn gặp bạn thân ở quán cà phê và muốn báo tin vui chị gái hoặc cô bạn chung sắp sinh em bé.",
+      "question": "You look excited! Tell me, what's going on?",
+      "targetChunks": [
+        "I have some [good / exciting] news.",
+        "[Someone] is going to have a baby."
+      ],
+      "sampleAnswer": "I have some good news! My sister is going to have a baby in the beginning of September. Everyone in my family is so thrilled."
+    },
+    {
+      "id": "rp2",
+      "role": "Phản hồi tin vui & hỏi ngày dự sinh (Warm Reaction)",
+      "scenario": "Đồng nghiệp vừa kể vợ anh ấy sắp sinh em bé đầu lòng; bạn muốn chúc mừng chân thành và hỏi ngày dự sinh.",
+      "question": "Guess what? My wife and I are going to have a baby!",
+      "targetChunks": [
+        "That's great! I'm so happy for [him / her / you].",
+        "When's [the baby / the project / it] due?"
+      ],
+      "sampleAnswer": "That's great! I'm so happy for you both! Do you know if it's a boy or a girl, and when's the baby due?"
+    },
+    {
+      "id": "rp3",
+      "role": "Hỏi deadline công việc & gửi lời thăm (Work & Friends)",
+      "scenario": "Bạn hỏi đồng nghiệp hạn chót của báo cáo dự án và nhờ nhắn lời chào khi người ấy gọi cho sếp cũ hoặc đồng nghiệp chung.",
+      "question": "I'm gonna phone Lisa tonight to check on the September release.",
+      "targetChunks": [
+        "When's [the baby / the project / it] due?",
+        "That's nice. Say hello for me."
+      ],
+      "sampleAnswer": "That's nice. Say hello for me! Also, could you ask her when the final report is due?"
+    }
+  ],
+  "step5Prompts": [
+    "Mở lời chia sẻ một tin vui gần đây bằng 'I have some good news.' và tự tập phản hồi lại bằng 'That's great! I'm so happy for ...'.",
+    "Dùng mẫu 'When's ... due?' để đặt 3 câu hỏi thực tế trong cả đời sống lẫn công việc (ví dụ: ngày dự sinh, hạn nộp báo cáo, hạn đóng tiền nhà).",
+    "Thực hành kết thúc cuộc trò chuyện với một người bạn sắp đi gặp người quen chung bằng 'I'm gonna phone/call ... tonight.' và 'That's nice. Say hello for me.'."
+  ]
+}

@@ -1,0 +1,1156 @@
+{
+  "id": "dd-32-bus-stop",
+  "order": 29,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/32-bus-stop.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/32-bus-stop.430/listen-and-type",
+  "title": "32. Bus Stop — Trạm xe buýt",
+  "subtitle": "DailyDictation • Hội thoại A2 (20 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Giao tiếp xã giao & Nghề nghiệp",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 70.43,
+  "context": "Đoạn hội thoại trình độ A2 khi hai người bạn cũ là Barbara và Jean tình cờ gặp lại nhau ở trạm xe buýt. Họ hỏi thăm công việc hiện tại (thư ký văn phòng luật và phục vụ nhà hàng), hoàn cảnh sống, và Barbara vui vẻ báo tin mình đã kết hôn với một bác sĩ vào năm ngoái.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Jean!",
+      "vi": "Jean ơi!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Jean",
+          "detail": "Tên riêng phát âm /dʒiːn/ với nguyên âm /iː/ dài, kéo cao giọng nhẹ để gọi người quen."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 6.07,
+      "speaker": "B",
+      "text": "Barbara! Do you work around here?",
+      "vi": "Barbara! Cậu làm việc quanh đây à?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "around here",
+          "detail": "Quanh đây, gần khu vực này — cụm rất thông dụng khi hỏi thăm địa điểm làm việc hay sinh sống."
+        },
+        {
+          "type": "speech",
+          "phrase": "work around",
+          "detail": "Âm /k/ cuối 'work' nối mượt sang nguyên âm /ə/ đầu 'around': /wɜːrk‿əˈraʊnd/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.62,
+      "end": 9.84,
+      "speaker": "A",
+      "text": "Yes, I work in that building across the street.",
+      "vi": "Ừ, mình làm ở tòa nhà bên kia đường kia kìa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "across the street",
+          "detail": "Bên kia đường, đối diện qua đường — không cần giới từ 'from' nếu chỉ nói chung chung 'bên kia đường'."
+        },
+        {
+          "type": "speech",
+          "phrase": "work in",
+          "detail": "Nối /k/ của 'work' sang 'in' thành /wɜːrk‿ɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.39,
+      "end": 13.77,
+      "speaker": "B",
+      "text": "Really? What do you do?",
+      "vi": "Thật á? Cậu làm nghề gì vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What do you do?",
+          "detail": "Câu hỏi kinh điển để hỏi nghề nghiệp ('Bạn làm nghề gì?'), khác với 'What are you doing?' ('Bạn đang làm gì?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "What do you",
+          "detail": "Khi nói tự nhiên, 'What do you' rút gọn rất nhanh thành /ˈwʌd.ə.jə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 14.32,
+      "end": 17.32,
+      "speaker": "A",
+      "text": "I work in a law office, I'm a secretary.",
+      "vi": "Mình làm ở một văn phòng luật, mình là thư ký.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "law office",
+          "detail": "Văn phòng luật sư (tương đương 'law firm' nhưng thường quy mô nhỏ hoặc vừa hơn)."
+        },
+        {
+          "type": "speech",
+          "phrase": "secretary",
+          "detail": "Giọng Mỹ đọc đủ 4 âm tiết rõ phần '-ter-y': /ˈsek.rə.ter.i/ (nhấn âm 1)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.87,
+      "end": 20.53,
+      "speaker": "B",
+      "text": "Oh, that's interesting.",
+      "vi": "Ồ, thú vị đấy chứ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "interesting",
+          "detail": "Trong tiếng Anh Mỹ thường đọc gọn 3 âm tiết /ˈɪn.trə.stɪŋ/ (nuốt âm 'e' giữa)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 21.08,
+      "end": 23.34,
+      "speaker": "A",
+      "text": "What about you? What do you do?",
+      "vi": "Còn cậu thì sao? Cậu làm nghề gì?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What about you",
+          "detail": "Âm /t/ của 'What' chuyển flap T nối sang 'about', còn /t/ + /j/ ở 'about you' gộp thành /tʃ/: /wʌd‿əˈbaʊtʃuː/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 23.89,
+      "end": 26.43,
+      "speaker": "B",
+      "text": "I work at Duru Restaurant.",
+      "vi": "Mình làm ở nhà hàng Duru.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Restaurant",
+          "detail": "Giọng Mỹ thường đọc gọn 2–3 âm tiết /ˈres.tə.rɑːnt/ hoặc /ˈres.trɑːnt/, nhấn âm 1."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.98,
+      "end": 29.07,
+      "speaker": "A",
+      "text": "Oh... are you a cook?",
+      "vi": "Ồ... cậu là đầu bếp à?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "cook",
+          "detail": "Danh từ 'cook' là đầu bếp / người nấu ăn (đừng nhầm 'cooker' là nồi cơm điện / bếp nấu!)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 29.62,
+      "end": 32.19,
+      "speaker": "B",
+      "text": "No, I'm a waitress.",
+      "vi": "Không, mình là nhân viên phục vụ nữ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "waitress",
+          "detail": "Nữ nhân viên phục vụ bàn (nam là 'waiter'; ngày nay ở Mỹ hay dùng từ trung tính 'server')."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 32.74,
+      "end": 35.84,
+      "speaker": "A",
+      "text": "That's a really hard job; I don't envy you.",
+      "vi": "Công việc đó vất vả thật đấy; mình chẳng ghen tị với cậu chút nào đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I don't envy you",
+          "detail": "Cách nói đồng cảm rất tự nhiên: 'Mình chẳng ham / chẳng ghen tị với cậu đâu' (hàm ý việc đó quá cực)."
+        },
+        {
+          "type": "speech",
+          "phrase": "don't envy",
+          "detail": "Âm /t/ cuối 'don't' thường chặn nhẹ trước 'envy', nhấn trọng âm vào 'EN-vy'."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 36.39,
+      "end": 38.26,
+      "speaker": "B",
+      "text": "Me neither!",
+      "vi": "Mình cũng thế thôi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Me neither!",
+          "detail": "Dùng để đồng tình với một câu PHỦ ĐỊNH ('I don't...'), trái với 'Me too!' dùng cho câu khẳng định."
+        },
+        {
+          "type": "speech",
+          "phrase": "neither",
+          "detail": "Giọng Mỹ phổ biến đọc /ˈniː.ðər/ (âm 'ee'), trong khi giọng Anh hay đọc /ˈnaɪ.ðər/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 38.81,
+      "end": 40.8,
+      "speaker": "A",
+      "text": "Do you live alone, Jean?",
+      "vi": "Jean ơi, cậu sống một mình à?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "live alone",
+          "detail": "Nối âm /v/ cuối 'live' sang nguyên âm /ə/ của 'alone': /lɪv‿əˈloʊn/."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 41.35,
+      "end": 47.66,
+      "speaker": "B",
+      "text": "No, I don't. I live with my family. How about you?",
+      "vi": "Không, mình sống cùng gia đình. Còn cậu thì sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How about you?",
+          "detail": "Cách hỏi ngược lại cực tự nhiên, tương đương 'What about you?' ở câu l7."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 48.21,
+      "end": 51.24,
+      "speaker": "A",
+      "text": "I'm married now. I got married last year.",
+      "vi": "Giờ mình kết hôn rồi. Mình cưới hồi năm ngoái.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm married / got married",
+          "detail": "'be married' chỉ tình trạng hôn nhân hiện tại (đã có gia đình); 'get married' chỉ hành động/sự kiện kết hôn."
+        },
+        {
+          "type": "speech",
+          "phrase": "last year",
+          "detail": "Âm /t/ cuối 'last' gặp /j/ đầu 'year' thường hòa nhẹ thành âm /tʃ/: /læstʃɪr/."
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "start": 51.79,
+      "end": 57.4,
+      "speaker": "B",
+      "text": "Really? Congratulations! Who did you marry?",
+      "vi": "Thật á? Chúc mừng cậu nhé! Cậu cưới ai vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "did you",
+          "detail": "Biến âm kinh điển: /d/ + /j/ gộp thành /dʒ/ nghe như 'di-jə' (/ˈdɪdʒ.ə/)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "marry",
+          "detail": "Động từ 'marry' đi trực tiếp với tân ngữ (marry someone), KHÔNG dùng 'marry with someone'."
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "start": 57.95,
+      "end": 61.05,
+      "speaker": "A",
+      "text": "His name's Jeff Hunt. He lives in my building.",
+      "vi": "Anh ấy tên là Jeff Hunt. Anh ấy sống cùng tòa nhà với mình.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "lives in",
+          "detail": "Âm /z/ cuối 'lives' nối thẳng sang nguyên âm /ɪ/ của 'in': /lɪvz‿ɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "start": 61.6,
+      "end": 64.05,
+      "speaker": "B",
+      "text": "Oh, what does he do?",
+      "vi": "Ồ, anh ấy làm nghề gì?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "does he",
+          "detail": "Âm /h/ ở 'he' không nhấn thường bị nuốt, nối /z/ sang /iː/ thành /dʌz‿iː/."
+        }
+      ]
+    },
+    {
+      "id": "l19",
+      "start": 64.6,
+      "end": 66.47,
+      "speaker": "A",
+      "text": "He's a doctor.",
+      "vi": "Anh ấy là bác sĩ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "He's a",
+          "detail": "Nối /z/ của 'He's' sang mạo từ 'a' đọc yếu: /hiːz‿ə ˈdɑːk.tər/."
+        }
+      ]
+    },
+    {
+      "id": "l20",
+      "start": 67.02,
+      "end": 70.43,
+      "speaker": "B",
+      "text": "How wonderful, I'm very happy for you!",
+      "vi": "Tuyệt vời quá, mình mừng cho cậu lắm!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "happy for you",
+          "detail": "Mừng cho bạn — câu chúc mừng chân thành nhất khi nghe bạn bè báo tin vui."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "Do you work around here?",
+      "pronounced": "də-yə wer-kə-ROWND here /də jə wɜːrk‿əˈraʊnd hɪr/",
+      "explain": "'Do you' đọc lướt nhanh thành /də jə/; âm /k/ cuối 'work' nối mượt sang nguyên âm /ə/ của 'around'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.62,
+      "phrase": "building across the street",
+      "pronounced": "BIL-diŋ-ə-kraws ðə street /ˈbɪl.dɪŋ‿əˈkrɔːs ðə striːt/",
+      "explain": "Âm mũi /ŋ/ cuối 'building' nối sang 'across'; nhấn trọng âm vào âm 2 của 'a-CROSS' và vào 'street'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 10.39,
+      "phrase": "What do you do?",
+      "pronounced": "Wʌ-də-yə DOO /ˈwʌd.ə.jə duː/",
+      "explain": "Cụm hỏi nghề cực nhanh: 'What do you' rút thành 3 âm nhẹ liên tiếp, trọng âm rơi trọn vào chữ 'do' cuối.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 14.32,
+      "phrase": "work in a law office",
+      "pronounced": "wer-kin-ə law AW-fis /wɜːrk‿ɪn‿ə lɔː ˈɔː.fɪs/",
+      "explain": "Nối âm liên hoàn 3 từ 'work + in + a' thành một nhịp mượt /wɜːrk‿ɪn‿ə/ trước cụm 'law office'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 14.32,
+      "phrase": "I'm a secretary",
+      "pronounced": "ai-mə SEK-rə-teh-ree /aɪm‿ə ˈsek.rə.ter.i/",
+      "explain": "Nối /m/ sang 'a' (/aɪm‿ə/); khác giọng Anh (3 âm tiết), giọng Mỹ đọc rõ 4 âm tiết 'SEK-rə-ter-i'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.87,
+      "phrase": "that's interesting",
+      "pronounced": "thats IN-trəs-tiŋ /ðæts ˈɪn.trə.stɪŋ/",
+      "explain": "Trong hội thoại tự nhiên, 'interesting' hầu như luôn rút gọn còn 3 âm tiết thay vì 4 âm tiết.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 21.08,
+      "phrase": "What about you?",
+      "pronounced": "wʌ-də-BOW-choo /wʌd‿əˈbaʊtʃuː/",
+      "explain": "Flap T ở 'What about' (/wʌd‿əˈbaʊt/) kết hợp biến âm /t/ + /j/ → /tʃ/ ở 'about you' nghe như 'bow-choo'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 32.74,
+      "phrase": "I don't envy you",
+      "pronounced": "ai dohn EN-vee yoo /aɪ doʊn ˈen.vi juː/",
+      "explain": "Âm /t/ cuối 'don't' thường chặn hơi nhẹ hoặc nối mềm sang nguyên âm /e/ của 'envy'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 38.81,
+      "phrase": "live alone",
+      "pronounced": "li-və-LOHN /lɪv‿əˈloʊn/",
+      "explain": "Âm /v/ cuối 'live' nối thẳng vào nguyên âm /ə/ đầu 'alone', nhấn mạnh âm 2 của 'a-LONE'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l15",
+      "time": 48.21,
+      "phrase": "got married last year",
+      "pronounced": "ga(t) MEH-reed læs-cheer /ɡɑːt ˈmer.id læstʃɪr/",
+      "explain": "Âm /t/ ở 'got' chặn hơi trước /m/; âm /t/ cuối 'last' gặp /j/ đầu 'year' chuyển thành /tʃ/ nghe như 'las-cheer'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l16",
+      "time": 51.79,
+      "phrase": "Who did you marry?",
+      "pronounced": "hoo di-jə MEH-ree /huː ˈdɪdʒ.ə ˈmer.i/",
+      "explain": "Hiện tượng biến âm kinh điển /d/ + /j/ → /dʒ/: 'did you' dính thành 'di-jə' trước động từ chính 'marry'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l18",
+      "time": 61.6,
+      "phrase": "what does he do?",
+      "pronounced": "wʌt də-zee doo /wʌt dʌz‿iː duː/",
+      "explain": "Nuốt âm /h/ (H-dropping) ở đại từ 'he', nối /z/ của 'does' thẳng sang /iː/ nghe như 'də-zee'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l2",
+      "word": "work",
+      "ipa": "/wɜːrk/",
+      "pos": "v",
+      "meaning": "làm việc",
+      "example": "Barbara! Do you work around here?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/wɜːk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "around",
+      "ipa": "/əˈraʊnd/",
+      "pos": "adv",
+      "meaning": "xung quanh, gần đây",
+      "example": "Barbara! Do you work around here?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/əˈraʊnd/"
+    },
+    {
+      "lineId": "l2",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây",
+      "example": "Barbara! Do you work around here?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "building",
+      "ipa": "/ˈbɪldɪŋ/",
+      "pos": "n",
+      "meaning": "tòa nhà, chung cư",
+      "example": "Yes, I work in that building across the street.",
+      "time": 6.62,
+      "level": "A1",
+      "ipaUk": "/ˈbɪldɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "across",
+      "ipa": "/əˈkrɔːs/",
+      "pos": "prep",
+      "meaning": "bên kia, ngang qua",
+      "example": "Yes, I work in that building across the street.",
+      "time": 6.62,
+      "level": "A1",
+      "ipaUk": "/əˈkrɒs/"
+    },
+    {
+      "lineId": "l3",
+      "word": "street",
+      "ipa": "/striːt/",
+      "pos": "n",
+      "meaning": "con đường, đường phố",
+      "example": "Yes, I work in that building across the street.",
+      "time": 6.62,
+      "level": "A1",
+      "ipaUk": "/striːt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thật sao, thực sự",
+      "example": "Really? What do you do?",
+      "time": 10.39,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l5",
+      "word": "law",
+      "ipa": "/lɔː/",
+      "pos": "n",
+      "meaning": "luật pháp, ngành luật",
+      "example": "I work in a law office, I'm a secretary.",
+      "time": 14.32,
+      "level": "A2",
+      "ipaUk": "/lɔː/"
+    },
+    {
+      "lineId": "l5",
+      "word": "office",
+      "ipa": "/ˈɑːfɪs/",
+      "pos": "n",
+      "meaning": "văn phòng",
+      "example": "I work in a law office, I'm a secretary.",
+      "time": 14.32,
+      "level": "A1",
+      "ipaUk": "/ˈɒfɪs/"
+    },
+    {
+      "lineId": "l5",
+      "word": "secretary",
+      "ipa": "/ˈsekrəteri/",
+      "pos": "n",
+      "meaning": "thư ký",
+      "example": "I work in a law office, I'm a secretary.",
+      "time": 14.32,
+      "level": "A2",
+      "ipaUk": "/ˈsekrətri/"
+    },
+    {
+      "lineId": "l6",
+      "word": "interesting",
+      "ipa": "/ˈɪntrəstɪŋ/",
+      "pos": "adj",
+      "meaning": "thú vị, hay ho",
+      "example": "Oh, that's interesting.",
+      "time": 17.87,
+      "level": "A1",
+      "ipaUk": "/ˈɪntrəstɪŋ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "restaurant",
+      "ipa": "/ˈrestrɑːnt/",
+      "pos": "n",
+      "meaning": "nhà hàng",
+      "example": "I work at Duru Restaurant.",
+      "time": 23.89,
+      "level": "A1",
+      "ipaUk": "/ˈrestrɒnt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "cook",
+      "ipa": "/kʊk/",
+      "pos": "n",
+      "meaning": "đầu bếp, người nấu ăn",
+      "example": "Oh... are you a cook?",
+      "time": 26.98,
+      "level": "A2",
+      "ipaUk": "/kʊk/"
+    },
+    {
+      "lineId": "l10",
+      "word": "waitress",
+      "ipa": "/ˈweɪtrəs/",
+      "pos": "n",
+      "meaning": "nữ nhân viên phục vụ bàn",
+      "example": "No, I'm a waitress.",
+      "time": 29.62,
+      "level": "A2",
+      "ipaUk": "/ˈweɪtrəs/"
+    },
+    {
+      "lineId": "l11",
+      "word": "hard",
+      "ipa": "/hɑːrd/",
+      "pos": "adj",
+      "meaning": "vất vả, khó khăn",
+      "example": "That's a really hard job; I don't envy you.",
+      "time": 32.74,
+      "level": "A1",
+      "ipaUk": "/hɑːd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "job",
+      "ipa": "/dʒɑːb/",
+      "pos": "n",
+      "meaning": "công việc, nghề nghiệp",
+      "example": "That's a really hard job; I don't envy you.",
+      "time": 32.74,
+      "level": "A1",
+      "ipaUk": "/dʒɒb/"
+    },
+    {
+      "lineId": "l11",
+      "word": "envy",
+      "ipa": "/ˈenvi/",
+      "pos": "v",
+      "meaning": "ghen tị, ước được như ai đó",
+      "example": "That's a really hard job; I don't envy you.",
+      "time": 32.74,
+      "level": "B2",
+      "ipaUk": "/ˈenvi/"
+    },
+    {
+      "lineId": "l12",
+      "word": "neither",
+      "ipa": "/ˈniːðər/",
+      "pos": "adv",
+      "meaning": "cũng không (dùng với câu phủ định)",
+      "example": "Me neither!",
+      "time": 36.39,
+      "level": "A2",
+      "ipaUk": "/ˈnaɪðə(r)/"
+    },
+    {
+      "lineId": "l13",
+      "word": "live",
+      "ipa": "/lɪv/",
+      "pos": "v",
+      "meaning": "sống, sinh sống",
+      "example": "Do you live alone, Jean?",
+      "time": 38.81,
+      "level": "A1",
+      "ipaUk": "/lɪv/"
+    },
+    {
+      "lineId": "l13",
+      "word": "alone",
+      "ipa": "/əˈləʊn/",
+      "pos": "adv",
+      "meaning": "một mình",
+      "example": "Do you live alone, Jean?",
+      "time": 38.81,
+      "level": "A2",
+      "ipaUk": "/əˈləʊn/"
+    },
+    {
+      "lineId": "l14",
+      "word": "family",
+      "ipa": "/ˈfæməli/",
+      "pos": "n",
+      "meaning": "gia đình",
+      "example": "No, I don't. I live with my family. How about you?",
+      "time": 41.35,
+      "level": "A1",
+      "ipaUk": "/ˈfæməli/"
+    },
+    {
+      "lineId": "l15",
+      "word": "married",
+      "ipa": "/ˈmærid/",
+      "pos": "adj",
+      "meaning": "đã kết hôn, có gia đình",
+      "example": "I'm married now. I got married last year.",
+      "time": 48.21,
+      "level": "A1",
+      "ipaUk": "/ˈmærid/"
+    },
+    {
+      "lineId": "l15",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "bây giờ, hiện nay",
+      "example": "I'm married now. I got married last year.",
+      "time": 48.21,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l15",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "đã trở nên / đã lập gia đình (quá khứ của get trong 'got married')",
+      "example": "I'm married now. I got married last year.",
+      "time": 48.21,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l15",
+      "word": "last",
+      "ipa": "/læst/",
+      "pos": "det",
+      "meaning": "trước, vừa qua (trong 'last year' = năm ngoái)",
+      "example": "I'm married now. I got married last year.",
+      "time": 48.21,
+      "level": "A1",
+      "ipaUk": "/lɑːst/"
+    },
+    {
+      "lineId": "l15",
+      "word": "year",
+      "ipa": "/jɪr/",
+      "pos": "n",
+      "meaning": "năm",
+      "example": "I'm married now. I got married last year.",
+      "time": 48.21,
+      "level": "A1",
+      "ipaUk": "/jɪə(r)/"
+    },
+    {
+      "lineId": "l16",
+      "word": "congratulations",
+      "ipa": "/kənˌɡrætʃəˈleɪʃnz/",
+      "pos": "n",
+      "meaning": "lời chúc mừng",
+      "example": "Really? Congratulations! Who did you marry?",
+      "time": 51.79,
+      "level": "B1",
+      "ipaUk": "/kənˌɡrætʃəˈleɪʃnz/"
+    },
+    {
+      "lineId": "l16",
+      "word": "marry",
+      "ipa": "/ˈmæri/",
+      "pos": "v",
+      "meaning": "cưới, kết hôn với ai",
+      "example": "Really? Congratulations! Who did you marry?",
+      "time": 51.79,
+      "level": "A2",
+      "ipaUk": "/ˈmæri/"
+    },
+    {
+      "lineId": "l17",
+      "word": "name",
+      "ipa": "/neɪm/",
+      "pos": "n",
+      "meaning": "tên",
+      "example": "His name's Jeff Hunt. He lives in my building.",
+      "time": 57.95,
+      "level": "A1",
+      "ipaUk": "/neɪm/"
+    },
+    {
+      "lineId": "l19",
+      "word": "doctor",
+      "ipa": "/ˈdɑːktər/",
+      "pos": "n",
+      "meaning": "bác sĩ",
+      "example": "He's a doctor.",
+      "time": 64.6,
+      "level": "A1",
+      "ipaUk": "/ˈdɒktə(r)/"
+    },
+    {
+      "lineId": "l20",
+      "word": "wonderful",
+      "ipa": "/ˈwʌndərfl/",
+      "pos": "adj",
+      "meaning": "tuyệt vời",
+      "example": "How wonderful, I'm very happy for you!",
+      "time": 67.02,
+      "level": "A1",
+      "ipaUk": "/ˈwʌndəfl/"
+    },
+    {
+      "lineId": "l20",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất, lắm",
+      "example": "How wonderful, I'm very happy for you!",
+      "time": 67.02,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l20",
+      "word": "happy",
+      "ipa": "/ˈhæpi/",
+      "pos": "adj",
+      "meaning": "vui mừng, hạnh phúc",
+      "example": "How wonderful, I'm very happy for you!",
+      "time": 67.02,
+      "level": "A1",
+      "ipaUk": "/ˈhæpi/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "around here",
+      "ipa": "/əˈraʊnd hɪr/",
+      "pos": "cụm giới từ",
+      "meaning": "quanh đây, gần khu vực này",
+      "example": "Barbara! Do you work around here?",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/əˈraʊnd hɪə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "across the street",
+      "ipa": "/əˈkrɔːs ðə striːt/",
+      "pos": "cụm giới từ",
+      "meaning": "bên kia đường, đối diện qua đường",
+      "example": "Yes, I work in that building across the street.",
+      "time": 6.62,
+      "level": "A1",
+      "ipaUk": "/əˈkrɒs ðə striːt/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "What do you do?",
+      "ipa": "/wʌt duː juː duː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Bạn làm nghề gì?",
+      "example": "Really? What do you do?",
+      "time": 10.39,
+      "level": "A1",
+      "ipaUk": "/wɒt duː juː duː/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "law office",
+      "ipa": "/lɔː ˈɑːfɪs/",
+      "pos": "cụm danh từ",
+      "meaning": "văn phòng luật",
+      "example": "I work in a law office, I'm a secretary.",
+      "time": 14.32,
+      "level": "B1",
+      "ipaUk": "/lɔː ˈɒfɪs/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "Me neither!",
+      "ipa": "/miː ˈniːðər/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Mình cũng không! (đồng tình với ý phủ định)",
+      "example": "Me neither!",
+      "time": 36.39,
+      "level": "A2",
+      "ipaUk": "/miː ˈnaɪðə(r)/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "live alone",
+      "ipa": "/lɪv əˈləʊn/",
+      "pos": "cụm động từ",
+      "meaning": "sống một mình",
+      "example": "Do you live alone, Jean?",
+      "time": 38.81,
+      "level": "A2",
+      "ipaUk": "/lɪv əˈləʊn/"
+    },
+    {
+      "lineId": "l15",
+      "phrase": "get married",
+      "ipa": "/ɡet ˈmærid/",
+      "pos": "cụm động từ",
+      "meaning": "kết hôn, lập gia đình",
+      "example": "I'm married now. I got married last year.",
+      "time": 48.21,
+      "level": "A2",
+      "ipaUk": "/ɡet ˈmærid/"
+    },
+    {
+      "lineId": "l20",
+      "phrase": "happy for you",
+      "ipa": "/ˈhæpi fər juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "mừng cho bạn",
+      "example": "How wonderful, I'm very happy for you!",
+      "time": 67.02,
+      "level": "A2",
+      "ipaUk": "/ˈhæpi fə juː/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "Do you [work / live] around here?",
+      "meaning": "Bạn [làm việc / sống] quanh đây à?",
+      "nuance": "Câu mở lời cực tự nhiên khi tình cờ gặp người quen trên phố, ở quán cà phê hay trạm xe.",
+      "quote": "Barbara! Do you work around here?",
+      "time": 2.42,
+      "examples": [
+        "Do you live around here, or are you just visiting?",
+        "Do you work around here? I see you at this coffee shop every morning."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "What [do you / does he] do?",
+      "meaning": "[Bạn / Anh ấy] làm nghề gì vậy?",
+      "nuance": "Cách hỏi nghề nghiệp chuẩn xác và tự nhiên nhất trong tiếng Anh giao tiếp.",
+      "quote": "Really? What do you do?",
+      "time": 10.39,
+      "examples": [
+        "So, what do you do for a living?",
+        "What does your sister do in Singapore?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "I work [in / at] [place], I'm a [job].",
+      "meaning": "Mình làm ở [nơi làm việc], mình là [nghề nghiệp].",
+      "nuance": "Dùng 'in' trước loại cơ quan chung (in a law office / in a hospital), dùng 'at' trước tên công ty cụ thể (at Duru Restaurant / at Google).",
+      "quote": "I work in a law office, I'm a secretary.",
+      "time": 14.32,
+      "examples": [
+        "I work at a tech startup; I'm a product designer.",
+        "I work in a clinic; I'm a nurse."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l11",
+      "chunk": "That's a really [adj] job; I don't envy you.",
+      "meaning": "Công việc đó thật sự [tính từ]; mình chẳng ham / chẳng ghen tị đâu.",
+      "nuance": "Cách thể hiện sự đồng cảm hơi dí dỏm khi nghe ai đó làm công việc vất vả, áp lực cao.",
+      "quote": "That's a really hard job; I don't envy you.",
+      "time": 32.74,
+      "examples": [
+        "Working night shifts is really tough; I don't envy you.",
+        "That's a really stressful commute; I don't envy you at all."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l12",
+      "chunk": "Me neither!",
+      "meaning": "Mình cũng không!",
+      "nuance": "Phản xạ đồng tình ngắn gọn với câu phủ định trước đó; không dùng 'Me too!' khi câu trước mang nghĩa phủ định.",
+      "quote": "Me neither!",
+      "time": 36.39,
+      "examples": [
+        "I don't really like waking up early. — Me neither!",
+        "I haven't finished the report yet. — Me neither!"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l14",
+      "chunk": "I live [alone / with + someone]. How about you?",
+      "meaning": "Mình sống [một mình / cùng ai đó]. Còn bạn thì sao?",
+      "nuance": "Trả lời ngắn gọn rồi đẩy lại câu hỏi bằng 'How about you?' giúp cuộc trò chuyện trôi chảy hai chiều.",
+      "quote": "No, I don't. I live with my family. How about you?",
+      "time": 41.35,
+      "examples": [
+        "I live with two roommates near downtown. How about you?",
+        "I live alone in a small apartment. How about you?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l15",
+      "chunk": "I'm married now. I got married [time].",
+      "meaning": "Giờ mình kết hôn rồi. Mình cưới vào [thời điểm].",
+      "nuance": "Phân biệt rõ 'be married' (trạng thái) và 'get married' (sự kiện trong quá khứ dùng 'got married').",
+      "quote": "I'm married now. I got married last year.",
+      "time": 48.21,
+      "examples": [
+        "I'm married now. I got married two years ago.",
+        "My brother got married last spring in Da Nang."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l20",
+      "chunk": "How [adj], I'm very happy for you!",
+      "meaning": "[Tính từ] quá đi, mình mừng cho bạn lắm!",
+      "nuance": "Câu cảm thán ấm áp dùng để chúc mừng bạn bè khi nghe tin cưới hỏi, thăng chức hay có em bé.",
+      "quote": "How wonderful, I'm very happy for you!",
+      "time": 67.02,
+      "examples": [
+        "How exciting, I'm very happy for you!",
+        "How wonderful, I'm so happy for you both!"
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Cậu làm việc quanh đây à?",
+      "en": "Do you work around here?",
+      "tip": "Đọc lướt 'Do you' (/də jə/) và nối 'work_around' (/wɜːrk‿əˈraʊnd/).",
+      "backchain": [
+        "around here?",
+        "work around here?",
+        "Do you work around here?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Ừ, mình làm ở tòa nhà bên kia đường.",
+      "en": "Yes, I work in that building across the street.",
+      "tip": "Nối 'work_in' và nhớ cụm cố định 'across the street'.",
+      "backchain": [
+        "across the street.",
+        "that building across the street.",
+        "Yes, I work in that building across the street."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Mình làm ở văn phòng luật, mình là thư ký.",
+      "en": "I work in a law office, I'm a secretary.",
+      "tip": "Nối 3 từ 'work_in_a', đọc rõ 4 âm tiết 'SEK-rə-ter-i'.",
+      "backchain": [
+        "I'm a secretary.",
+        "in a law office, I'm a secretary.",
+        "I work in a law office, I'm a secretary."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Còn cậu thì sao? Cậu làm nghề gì?",
+      "en": "What about you? What do you do?",
+      "tip": "Biến âm 'What about you' thành /wʌd‿əˈbaʊtʃuː/ và 'What do you' thành /ˈwʌd.ə.jə/.",
+      "backchain": [
+        "What do you do?",
+        "What about you? What do you do?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Công việc đó vất vả thật đấy; mình chẳng ghen tị với cậu đâu.",
+      "en": "That's a really hard job; I don't envy you.",
+      "tip": "Nhấn mạnh 'hard' và 'EN-vy', dùng ngữ điệu đồng cảm vui vẻ.",
+      "backchain": [
+        "I don't envy you.",
+        "a really hard job; I don't envy you.",
+        "That's a really hard job; I don't envy you."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Không, mình sống cùng gia đình. Còn cậu thì sao?",
+      "en": "No, I don't. I live with my family. How about you?",
+      "tip": "Tách nhịp nhẹ sau 'No, I don't.' rồi hỏi ngược tự nhiên 'How about you?'.",
+      "backchain": [
+        "How about you?",
+        "I live with my family. How about you?",
+        "No, I don't. I live with my family. How about you?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Giờ mình kết hôn rồi. Mình cưới hồi năm ngoái.",
+      "en": "I'm married now. I got married last year.",
+      "tip": "Phân biệt 'I'm married' và 'got married'; nối 'last_year' thành /læstʃɪr/.",
+      "backchain": [
+        "last year.",
+        "I got married last year.",
+        "I'm married now. I got married last year."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Tuyệt vời quá, mình mừng cho cậu lắm!",
+      "en": "How wonderful, I'm very happy for you!",
+      "tip": "Nhấn trọng âm vào 'WON-derful' và 'HAP-py', đọc lướt 'for' (/fər/).",
+      "backchain": [
+        "happy for you!",
+        "I'm very happy for you!",
+        "How wonderful, I'm very happy for you!"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn cũ gặp lại ở trạm xe buýt (Catching Up)",
+      "scenario": "Bạn tình cờ gặp lại một người bạn học cũ gần công ty và bạn ấy hỏi thăm công việc hiện tại của bạn.",
+      "question": "Hey! Long time no see! Do you work around here? What do you do now?",
+      "targetChunks": [
+        "I work [in / at] [place], I'm a [job].",
+        "What [do you / does he] do?"
+      ],
+      "sampleAnswer": "Yes, I work in that office building across the street. I'm a software engineer. What about you? What do you do?"
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn bè tâm sự chuyện công việc (Job Empathy)",
+      "scenario": "Người bạn kể rằng đang làm phục vụ ca tối rất vất vả ở một nhà hàng đông khách.",
+      "question": "I'm working late shifts as a waitress at a super busy restaurant downtown.",
+      "targetChunks": [
+        "That's a really [adj] job; I don't envy you.",
+        "Me neither!"
+      ],
+      "sampleAnswer": "Whoa, that's a really hard job; I don't envy you! I hate working late shifts too."
+    },
+    {
+      "id": "rp3",
+      "role": "Bạn thân báo tin vui kết hôn (Good News)",
+      "scenario": "Bạn hỏi thăm cuộc sống riêng và người bạn bất ngờ chia sẻ rằng mình vừa cưới năm ngoái.",
+      "question": "Actually, I don't live with my parents anymore. I got married last year!",
+      "targetChunks": [
+        "How [adj], I'm very happy for you!",
+        "What [do you / does he] do?"
+      ],
+      "sampleAnswer": "Really? Congratulations! How wonderful, I'm very happy for you! Who did you marry, and what does he do?"
+    }
+  ],
+  "step5Prompts": [
+    "Giới thiệu bằng tiếng Anh nơi bạn làm việc, nghề nghiệp của bạn và hoàn cảnh sống hiện tại (dùng 'I work in/at...', 'I'm a...', 'I live alone / with...').",
+    "Tưởng tượng gặp lại một người bạn cũ ở gần chỗ làm: đặt 3 câu hỏi thăm liên tiếp dùng 'Do you work around here?', 'What do you do?' và 'How about you?'.",
+    "Thực hành phản hồi đồng cảm và chúc mừng bằng 'That's a really hard job; I don't envy you', 'Me neither!' và 'How wonderful, I'm very happy for you!'."
+  ]
+}

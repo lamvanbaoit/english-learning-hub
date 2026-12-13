@@ -1,0 +1,907 @@
+{
+  "id": "dd-85-smoking",
+  "order": 77,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/85-smoking.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/85-smoking.483/listen-and-type",
+  "title": "85. Smoking — Chuyện hút thuốc lá",
+  "subtitle": "DailyDictation • Hội thoại B1 (13 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Sức khỏe & Thói quen hút thuốc",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 42.36,
+  "context": "Đoạn hội thoại giữa hai người bạn khi người A bất ngờ phát hiện người B đã hút thuốc suốt hai mươi năm với tần suất hai bao mỗi ngày (trình độ B1). Người B kể lại hai lần từng cố cai thuốc khi mang thai và khi bị đau họng nặng nhưng đều rất chật vật, khiến người A cảnh báo nghiêm túc về tác hại của thuốc lá đối với phổi.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.54,
+      "speaker": "A",
+      "text": "Do you smoke? I've never known that.",
+      "vi": "Cậu có hút thuốc à? Tớ chưa từng biết chuyện đó đấy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Do you",
+          "detail": "Đọc lướt rất nhanh trong giao tiếp thành /də.jə/ trước động từ chính 'smoke'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "never known",
+          "detail": "'known' là quá khứ phân từ của 'know' (âm 'k' đầu từ là âm câm: /noʊn/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.09,
+      "end": 4.97,
+      "speaker": "A",
+      "text": "When did you start smoking?",
+      "vi": "Cậu bắt đầu hút thuốc từ khi nào thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "did you",
+          "detail": "Đồng hóa /d/ + /j/ thành âm /dʒ/, đọc rất tự nhiên thành /ˈdɪdʒ.ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "start smoking",
+          "detail": "'start + V-ing' dùng để nói về thời điểm bắt đầu một thói quen."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.52,
+      "end": 8.68,
+      "speaker": "B",
+      "text": "I started smoking when I was eighteen.",
+      "vi": "Tớ bắt đầu hút thuốc hồi mười tám tuổi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "when I was eighteen",
+          "detail": "Nối /n/ ở 'when I' (/weˈnaɪ/) và nối /z/ ở 'was eighteen' (/wəz‿eɪˈtiːn/); nhấn âm 2 từ 'eighteen'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.23,
+      "end": 11.61,
+      "speaker": "A",
+      "text": "So, how long have you been a smoker?",
+      "vi": "Vậy cậu đã hút thuốc được bao lâu rồi?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "smoker",
+          "detail": "Danh từ chỉ người hút thuốc lá (tạo từ động từ 'smoke' + hậu tố '-er')."
+        },
+        {
+          "type": "speech",
+          "phrase": "been a",
+          "detail": "Trong giọng Mỹ, 'been' đọc gọn thành /bɪn/ và nối /n/ sang 'a' thành /bɪn‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.16,
+      "end": 14.87,
+      "speaker": "B",
+      "text": "I've smoked for twenty years.",
+      "vi": "Tớ đã hút được hai mươi năm rồi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "twenty",
+          "detail": "Người Mỹ thường đọc lược chữ 't' thứ hai sau 'n' thành /ˈtwen.i/ nghe rất mềm mại."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.42,
+      "end": 17.77,
+      "speaker": "A",
+      "text": "How many cigarettes do you smoke a day?",
+      "vi": "Mỗi ngày cậu hút bao nhiêu điếu thuốc?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a day",
+          "detail": "Dùng mạo từ 'a' trước đơn vị thời gian mang nghĩa 'mỗi' (a day = mỗi ngày, a week = mỗi tuần)."
+        },
+        {
+          "type": "speech",
+          "phrase": "cigarettes",
+          "detail": "Trong tiếng Mỹ, 'cigarettes' thường nhấn trọng âm ở âm tiết cuối (/ˌsɪɡ.əˈrets/) hoặc âm đầu tùy ngữ cảnh."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.32,
+      "end": 21.47,
+      "speaker": "B",
+      "text": "I smoke two packs of cigarettes a day.",
+      "vi": "Tớ hút hai bao thuốc mỗi ngày.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "packs of cigarettes",
+          "detail": "'pack' là đơn vị đếm 'bao, gói' cho thuốc lá (một bao thường có 20 điếu)."
+        },
+        {
+          "type": "speech",
+          "phrase": "packs of",
+          "detail": "Nối /s/ cuối 'packs' sang giới từ giảm âm 'of' (/əv/) thành /pæks‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 22.02,
+      "end": 23.89,
+      "speaker": "A",
+      "text": "Have you ever tried to quit?",
+      "vi": "Cậu đã bao giờ thử bỏ thuốc chưa?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "quit",
+          "detail": "Động từ nghĩa là từ bỏ hẳn một thói quen xấu hoặc nghỉ việc (quit smoking, quit a job)."
+        },
+        {
+          "type": "speech",
+          "phrase": "you ever",
+          "detail": "Chèn bán nguyên âm /w/ nối mượt giữa 'you' và 'ever' thành /juː‿ˈwev.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 24.44,
+      "end": 29.98,
+      "speaker": "B",
+      "text": "Yes, I have quit twice: once when I was expecting my baby, Paul,",
+      "vi": "Có chứ, tớ đã bỏ hai lần rồi: một lần hồi đang mang thai bé Paul,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "expecting my baby",
+          "detail": "'be expecting (a baby)' là cách nói lịch sự, tự nhiên mang nghĩa 'đang mang thai, sắp sinh con'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "twice",
+          "detail": "Trạng từ tần suất nghĩa là 'hai lần' (1 lần = once, 2 lần = twice, 3 lần = three times)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 30.53,
+      "end": 33.99,
+      "speaker": "B",
+      "text": "and the other time when I had a bad sore throat.",
+      "vi": "và lần còn lại là khi tớ bị đau họng rất nặng.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "bad sore throat",
+          "detail": "'sore throat' là chứng đau rát cổ họng; 'bad' đứng trước triệu chứng bệnh mang nghĩa 'nặng, nghiêm trọng'."
+        },
+        {
+          "type": "speech",
+          "phrase": "the other",
+          "detail": "Trước nguyên âm của 'other', 'the' đọc thành /ðiː/ và nối bán nguyên âm /j/ thành /ðiː‿ˈjʌð.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 34.54,
+      "end": 36.82,
+      "speaker": "B",
+      "text": "But I had a hard time.",
+      "vi": "Nhưng mà tớ thấy chật vật lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "had a hard time",
+          "detail": "Thành ngữ nghĩa là trải qua giai đoạn khó khăn, rất vất vả, chật vật để làm việc gì."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 37.37,
+      "end": 39.94,
+      "speaker": "A",
+      "text": "If you knew what it was doing to your lungs,",
+      "vi": "Nếu cậu biết thuốc lá đang gây hại thế nào cho lá phổi của cậu,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "lungs",
+          "detail": "Danh từ số nhiều chỉ hai lá phổi (lưu ý âm cuối /ŋz/ hữu thanh)."
+        },
+        {
+          "type": "speech",
+          "phrase": "what it",
+          "detail": "Âm /t/ cuối 'what' nằm giữa hai nguyên âm nên đọc thành flap T nối sang 'it': /ˈwʌt̬.ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 40.49,
+      "end": 42.36,
+      "speaker": "A",
+      "text": "you would think twice about it!",
+      "vi": "thì cậu chắc chắn sẽ phải suy nghĩ lại đấy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "think twice",
+          "detail": "Thành ngữ nghĩa là suy nghĩ kỹ lại, cân nhắc thật cẩn thận trước khi tiếp tục làm điều gì."
+        },
+        {
+          "type": "speech",
+          "phrase": "twice about it",
+          "detail": "Nối /s/ của 'twice' sang 'about' và dùng flap T nối 'about it' thành /twaɪs‿əˈbaʊt̬‿ɪt/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Do you smoke?",
+      "pronounced": "də-yə smohk",
+      "explain": "'Do you' đọc lướt cực nhanh không nhấn thành /də.jə/; nhấn trọng âm vào 'smoke' và lên giọng cuối câu hỏi.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.09,
+      "phrase": "When did you start smoking?",
+      "pronounced": "wen dɪ-jə start SMOH-kɪŋ",
+      "explain": "Âm /d/ cuối 'did' gặp /j/ đầu 'you' đồng hóa thành âm /dʒ/ (/ˈdɪdʒ.ə/), rất phổ biến trong câu hỏi quá khứ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.52,
+      "phrase": "when I was eighteen",
+      "pronounced": "we-nay wə-zay-TEEN",
+      "explain": "Nối /n/ ở 'when I' và nối /z/ ở 'was eighteen'; lưu ý 'eighteen' nhấn âm tiết thứ 2 để phân biệt với 'eighty'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.23,
+      "phrase": "how long have you been a smoker?",
+      "pronounced": "how lawŋ hæv-yə bɪ-nə SMOH-kər",
+      "explain": "'have you' đọc lướt /hæv.jə/; 'been' đọc ngắn /bɪn/ trong giọng Mỹ và nối /n/ sang 'a' (/bɪn‿ə/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.16,
+      "phrase": "for twenty years",
+      "pronounced": "fər TWEN-ee yɪrz",
+      "explain": "'for' giảm âm thành /fər/; trong tiếng Mỹ tự nhiên chữ 't' thứ hai của 'twenty' thường rụng đi thành /ˈtwen.i/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.32,
+      "phrase": "two packs of cigarettes a day",
+      "pronounced": "too pæk-səv sɪg-ə-RET-sə day",
+      "explain": "Nối /s/ của 'packs' sang 'of' giảm âm (/əv/) và nối /s/ của 'cigarettes' sang 'a' không nhấn (/sɪɡ.əˈrets‿ə/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.02,
+      "phrase": "Have you ever tried to quit?",
+      "pronounced": "hæv-yə-WEV-ər trayd tə kwɪt",
+      "explain": "Nối bán nguyên âm /w/ giữa 'you' và 'ever'; âm /d/ cuối 'tried' đọc chặn hơi trước /t/ của 'to'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 30.53,
+      "phrase": "and the other time",
+      "pronounced": "ən ðee-Yʌ-ðər taym",
+      "explain": "'and' giảm âm thành /ən/; 'the' đứng trước nguyên âm đọc /ðiː/ nối /j/ sang 'other' (/ðiː‿ˈjʌð.ər/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 30.53,
+      "phrase": "had a bad sore throat",
+      "pronounced": "hæ-də bæd sor throht",
+      "explain": "Nối /d/ ở 'had a'; cần phân biệt rõ âm /s/ trong 'sore' và âm đặt lưỡi /θ/ trong 'throat'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l12",
+      "time": 37.37,
+      "phrase": "what it was doing to your lungs",
+      "pronounced": "wʌ-dɪt wəz DOO-ɪŋ tə yər lʌŋz",
+      "explain": "Flap T nối 'what it' (/ˈwʌt̬.ɪt/); các từ chức năng 'was', 'to', 'your' đều giảm âm rất nhẹ.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 40.49,
+      "phrase": "think twice about it!",
+      "pronounced": "thɪŋk tway-sə-BOW-dɪt",
+      "explain": "Nối /s/ từ 'twice' sang 'about' và dùng flap T ở 'about it' (/twaɪs‿əˈbaʊt̬‿ɪt/).",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "smoke",
+      "ipa": "/sməʊk/",
+      "pos": "v",
+      "meaning": "hút thuốc lá",
+      "example": "Do you smoke? I've never known that.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/sməʊk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "never",
+      "ipa": "/ˈnevər/",
+      "pos": "adv",
+      "meaning": "chưa bao giờ, không bao giờ",
+      "example": "Do you smoke? I've never known that.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈnevə(r)/"
+    },
+    {
+      "lineId": "l1",
+      "word": "known",
+      "ipa": "/nəʊn/",
+      "pos": "v",
+      "meaning": "đã biết (quá khứ phân từ của know)",
+      "example": "Do you smoke? I've never known that.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/nəʊn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "start",
+      "ipa": "/stɑːrt/",
+      "pos": "v",
+      "meaning": "bắt đầu",
+      "example": "When did you start smoking?",
+      "time": 3.09,
+      "level": "A1",
+      "ipaUk": "/stɑːt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "smoking",
+      "ipa": "/ˈsməʊkɪŋ/",
+      "pos": "n",
+      "meaning": "việc hút thuốc lá (V-ing / danh động từ của smoke)",
+      "example": "When did you start smoking?",
+      "time": 3.09,
+      "level": "A2",
+      "ipaUk": "/ˈsməʊkɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "started",
+      "ipa": "/ˈstɑːrtɪd/",
+      "pos": "v",
+      "meaning": "đã bắt đầu (quá khứ của start)",
+      "example": "I started smoking when I was eighteen.",
+      "time": 5.52,
+      "level": "A1",
+      "ipaUk": "/ˈstɑːtɪd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "eighteen",
+      "ipa": "/ˌeɪˈtiːn/",
+      "pos": "num",
+      "meaning": "mười tám (số 18)",
+      "example": "I started smoking when I was eighteen.",
+      "time": 5.52,
+      "level": "A1",
+      "ipaUk": "/ˌeɪˈtiːn/"
+    },
+    {
+      "lineId": "l4",
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "pos": "adv",
+      "meaning": "lâu (trong cụm how long – bao lâu)",
+      "example": "So, how long have you been a smoker?",
+      "time": 9.23,
+      "level": "A1",
+      "ipaUk": "/lɒŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "smoker",
+      "ipa": "/ˈsməʊkər/",
+      "pos": "n",
+      "meaning": "người hút thuốc lá",
+      "example": "So, how long have you been a smoker?",
+      "time": 9.23,
+      "level": "B1",
+      "ipaUk": "/ˈsməʊkə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "smoked",
+      "ipa": "/sməʊkt/",
+      "pos": "v",
+      "meaning": "đã hút thuốc (quá khứ phân từ của smoke)",
+      "example": "I've smoked for twenty years.",
+      "time": 12.16,
+      "level": "A2",
+      "ipaUk": "/sməʊkt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "twenty",
+      "ipa": "/ˈtwenti/",
+      "pos": "num",
+      "meaning": "hai mươi (số 20)",
+      "example": "I've smoked for twenty years.",
+      "time": 12.16,
+      "level": "A1",
+      "ipaUk": "/ˈtwenti/"
+    },
+    {
+      "lineId": "l5",
+      "word": "years",
+      "ipa": "/jɪrz/",
+      "pos": "n",
+      "meaning": "năm (số nhiều của year)",
+      "example": "I've smoked for twenty years.",
+      "time": 12.16,
+      "level": "A1",
+      "ipaUk": "/jɪəz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "many",
+      "ipa": "/ˈmeni/",
+      "pos": "det",
+      "meaning": "nhiều (dùng với danh từ đếm được số nhiều)",
+      "example": "How many cigarettes do you smoke a day?",
+      "time": 15.42,
+      "level": "A1",
+      "ipaUk": "/ˈmeni/"
+    },
+    {
+      "lineId": "l6",
+      "word": "cigarettes",
+      "ipa": "/ˈsɪɡərets/",
+      "pos": "n",
+      "meaning": "những điếu thuốc lá (số nhiều của cigarette)",
+      "example": "How many cigarettes do you smoke a day?",
+      "time": 15.42,
+      "level": "A2",
+      "ipaUk": "/ˌsɪɡəˈrets/"
+    },
+    {
+      "lineId": "l6",
+      "word": "day",
+      "ipa": "/deɪ/",
+      "pos": "n",
+      "meaning": "ngày",
+      "example": "How many cigarettes do you smoke a day?",
+      "time": 15.42,
+      "level": "A1",
+      "ipaUk": "/deɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "two",
+      "ipa": "/tuː/",
+      "pos": "num",
+      "meaning": "hai (số 2)",
+      "example": "I smoke two packs of cigarettes a day.",
+      "time": 18.32,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l7",
+      "word": "packs",
+      "ipa": "/pæks/",
+      "pos": "n",
+      "meaning": "những bao, gói (thuốc lá; số nhiều của pack)",
+      "example": "I smoke two packs of cigarettes a day.",
+      "time": 18.32,
+      "level": "B1",
+      "ipaUk": "/pæks/"
+    },
+    {
+      "lineId": "l8",
+      "word": "ever",
+      "ipa": "/ˈevər/",
+      "pos": "adv",
+      "meaning": "đã bao giờ, từng",
+      "example": "Have you ever tried to quit?",
+      "time": 22.02,
+      "level": "A1",
+      "ipaUk": "/ˈevə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "tried",
+      "ipa": "/traɪd/",
+      "pos": "v",
+      "meaning": "đã thử, đã cố gắng (quá khứ phân từ của try)",
+      "example": "Have you ever tried to quit?",
+      "time": 22.02,
+      "level": "A1",
+      "ipaUk": "/traɪd/"
+    },
+    {
+      "lineId": "l8",
+      "word": "quit",
+      "ipa": "/kwɪt/",
+      "pos": "v",
+      "meaning": "bỏ hẳn, cai (thuốc lá), nghỉ (việc)",
+      "example": "Have you ever tried to quit?",
+      "time": 22.02,
+      "level": "B1",
+      "ipaUk": "/kwɪt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "twice",
+      "ipa": "/twaɪs/",
+      "pos": "adv",
+      "meaning": "hai lần",
+      "example": "Yes, I have quit twice: once when I was expecting my baby, Paul,",
+      "time": 24.44,
+      "level": "A2",
+      "ipaUk": "/twaɪs/"
+    },
+    {
+      "lineId": "l9",
+      "word": "once",
+      "ipa": "/wʌns/",
+      "pos": "adv",
+      "meaning": "một lần",
+      "example": "Yes, I have quit twice: once when I was expecting my baby, Paul,",
+      "time": 24.44,
+      "level": "A2",
+      "ipaUk": "/wʌns/"
+    },
+    {
+      "lineId": "l9",
+      "word": "expecting",
+      "ipa": "/ɪkˈspektɪŋ/",
+      "pos": "v",
+      "meaning": "đang mang thai, sắp sinh con (V-ing của expect)",
+      "example": "Yes, I have quit twice: once when I was expecting my baby, Paul,",
+      "time": 24.44,
+      "level": "B2",
+      "ipaUk": "/ɪkˈspektɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "pos": "n",
+      "meaning": "em bé",
+      "example": "Yes, I have quit twice: once when I was expecting my baby, Paul,",
+      "time": 24.44,
+      "level": "A1",
+      "ipaUk": "/ˈbeɪbi/"
+    },
+    {
+      "lineId": "l10",
+      "word": "other",
+      "ipa": "/ˈʌðər/",
+      "pos": "det",
+      "meaning": "khác, còn lại",
+      "example": "and the other time when I had a bad sore throat.",
+      "time": 30.53,
+      "level": "A1",
+      "ipaUk": "/ˈʌðə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "lần, dịp",
+      "example": "and the other time when I had a bad sore throat.",
+      "time": 30.53,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l10",
+      "word": "bad",
+      "ipa": "/bæd/",
+      "pos": "adj",
+      "meaning": "nặng, nghiêm trọng (khi nói về bệnh tật)",
+      "example": "and the other time when I had a bad sore throat.",
+      "time": 30.53,
+      "level": "A1",
+      "ipaUk": "/bæd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "sore",
+      "ipa": "/sɔːr/",
+      "pos": "adj",
+      "meaning": "đau rát, nhức mỏi",
+      "example": "and the other time when I had a bad sore throat.",
+      "time": 30.53,
+      "level": "B1",
+      "ipaUk": "/sɔː(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "throat",
+      "ipa": "/θrəʊt/",
+      "pos": "n",
+      "meaning": "cổ họng",
+      "example": "and the other time when I had a bad sore throat.",
+      "time": 30.53,
+      "level": "B1",
+      "ipaUk": "/θrəʊt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "hard",
+      "ipa": "/hɑːrd/",
+      "pos": "adj",
+      "meaning": "khó khăn, vất vả (trong cụm hard time)",
+      "example": "But I had a hard time.",
+      "time": 34.54,
+      "level": "A1",
+      "ipaUk": "/hɑːd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "knew",
+      "ipa": "/nuː/",
+      "pos": "v",
+      "meaning": "biết (quá khứ của know; dùng trong câu điều kiện loại 2)",
+      "example": "If you knew what it was doing to your lungs,",
+      "time": 37.37,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l12",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "đang gây ra, đang làm gì (V-ing của do)",
+      "example": "If you knew what it was doing to your lungs,",
+      "time": 37.37,
+      "level": "A1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "lungs",
+      "ipa": "/lʌŋz/",
+      "pos": "n",
+      "meaning": "lá phổi, buồng phổi (số nhiều của lung)",
+      "example": "If you knew what it was doing to your lungs,",
+      "time": 37.37,
+      "level": "B1",
+      "ipaUk": "/lʌŋz/"
+    },
+    {
+      "lineId": "l13",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "suy nghĩ, cân nhắc",
+      "example": "you would think twice about it!",
+      "time": 40.49,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l13",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về (chuyện gì đó)",
+      "example": "you would think twice about it!",
+      "time": 40.49,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l4",
+      "phrase": "how long",
+      "ipa": "/haʊ lɔːŋ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "bao lâu rồi",
+      "example": "So, how long have you been a smoker?",
+      "time": 9.23,
+      "level": "A1",
+      "ipaUk": "/haʊ lɒŋ/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "a day",
+      "ipa": "/ə deɪ/",
+      "pos": "cụm trạng từ",
+      "meaning": "mỗi ngày (chỉ tần suất)",
+      "example": "I smoke two packs of cigarettes a day.",
+      "time": 18.32,
+      "level": "A1",
+      "ipaUk": "/ə deɪ/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "expect a baby",
+      "ipa": "/ɪkˈspekt ə ˈbeɪbi/",
+      "pos": "cụm động từ",
+      "meaning": "mang thai, sắp đón em bé",
+      "example": "Yes, I have quit twice: once when I was expecting my baby, Paul,",
+      "time": 24.44,
+      "level": "B2",
+      "ipaUk": "/ɪkˈspekt ə ˈbeɪbi/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "the other time",
+      "ipa": "/ði ˈʌðər taɪm/",
+      "pos": "cụm danh từ",
+      "meaning": "lần kia, lần còn lại",
+      "example": "and the other time when I had a bad sore throat.",
+      "time": 30.53,
+      "level": "A2",
+      "ipaUk": "/ði ˈʌðə taɪm/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "sore throat",
+      "ipa": "/sɔːr θrəʊt/",
+      "pos": "cụm danh từ",
+      "meaning": "đau rát cổ họng",
+      "example": "and the other time when I had a bad sore throat.",
+      "time": 30.53,
+      "level": "B1",
+      "ipaUk": "/sɔː θrəʊt/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "have a hard time",
+      "ipa": "/hæv ə hɑːrd taɪm/",
+      "pos": "thành ngữ",
+      "meaning": "gặp nhiều khó khăn, chật vật",
+      "example": "But I had a hard time.",
+      "time": 34.54,
+      "level": "B1",
+      "ipaUk": "/hæv ə hɑːd taɪm/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "think twice",
+      "ipa": "/θɪŋk twaɪs/",
+      "pos": "thành ngữ",
+      "meaning": "suy nghĩ lại, cân nhắc kỹ càng",
+      "example": "you would think twice about it!",
+      "time": 40.49,
+      "level": "B2",
+      "ipaUk": "/θɪŋk twaɪs/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Do you [verb]? I've never known that.",
+      "meaning": "Bạn có [làm gì] à? Tôi chưa từng biết chuyện đó đấy.",
+      "nuance": "Dùng khi bất ngờ phát hiện một thói quen, sở thích hoặc kỹ năng của bạn bè hay đồng nghiệp.",
+      "quote": "Do you smoke? I've never known that.",
+      "time": 0.0,
+      "examples": [
+        "Do you play the violin? I've never known that.",
+        "Do you speak Japanese? I've never known that."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "How long have you been [a / an + noun]?",
+      "meaning": "Bạn đã làm / trở thành [danh từ] được bao lâu rồi?",
+      "nuance": "Mẫu câu hiện tại hoàn thành rất phổ biến để hỏi thời gian gắn bó với một nghề nghiệp, vai trò hay thói quen.",
+      "quote": "So, how long have you been a smoker?",
+      "time": 9.23,
+      "examples": [
+        "How long have you been a vegetarian?",
+        "How long have you been a team lead at this company?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "How many [plural noun] do you [verb] a [time unit]?",
+      "meaning": "Mỗi [đơn vị thời gian] bạn [làm gì] bao nhiêu [danh từ số nhiều]?",
+      "nuance": "Rất hữu ích để hỏi tần suất tiêu thụ hoặc làm việc hàng ngày, hàng tuần (cups of coffee a day, books a month).",
+      "quote": "How many cigarettes do you smoke a day?",
+      "time": 15.42,
+      "examples": [
+        "How many cups of coffee do you drink a day?",
+        "How many hours do you exercise a week?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l8",
+      "chunk": "Have you ever tried to [verb]?",
+      "meaning": "Bạn đã bao giờ thử / cố gắng [làm gì] chưa?",
+      "nuance": "Dùng hiện tại hoàn thành với 'ever' để hỏi về trải nghiệm hoặc nỗ lực trong quá khứ đến nay.",
+      "quote": "Have you ever tried to quit?",
+      "time": 22.02,
+      "examples": [
+        "Have you ever tried to cut back on sugar?",
+        "Have you ever tried to wake up at five every morning?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l11",
+      "chunk": "I had a hard time [V-ing / with + noun].",
+      "meaning": "Tôi đã rất chật vật / khó khăn khi [làm gì / với việc gì].",
+      "nuance": "Cấu trúc cực kỳ tự nhiên trong giao tiếp hàng ngày và công việc; động từ theo sau luôn ở dạng V-ing.",
+      "quote": "But I had a hard time.",
+      "time": 34.54,
+      "examples": [
+        "I had a hard time adjusting to the night shift.",
+        "I had a hard time falling asleep after drinking late-night espresso."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l12",
+      "chunk": "If you knew what [something] was doing to [noun], you would think twice about it!",
+      "meaning": "Nếu bạn biết [điều gì] đang gây ra tác động thế nào lên [danh từ], bạn sẽ phải suy nghĩ lại đấy!",
+      "nuance": "Câu điều kiện loại 2 diễn tả lời khuyên hoặc cảnh báo mạnh mẽ về một thói quen gây hại đang diễn ra.",
+      "quote": "If you knew what it was doing to your lungs,",
+      "time": 37.37,
+      "examples": [
+        "If you knew what all that stress was doing to your heart, you would think twice about working weekends!",
+        "If you knew what sugary drinks were doing to your teeth, you would think twice about buying them!"
+      ],
+      "level": "B2"
+    }
+  ]
+}

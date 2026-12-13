@@ -1,0 +1,842 @@
+{
+  "id": "dd-98-visiting-a-national-park",
+  "order": 89,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/98-visiting-a-national-park.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/98-visiting-a-national-park.1402/listen-and-type",
+  "title": "98. Visiting a national park — Tham quan vườn quốc gia",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Du lịch thiên nhiên & Vườn quốc gia",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 34.64,
+  "context": "Đoạn hội thoại thân mật đầu tuần về chuyến du lịch thiên nhiên (trình độ A2): người A hỏi thăm chuyến tham quan Vườn quốc gia Redwood dịp cuối tuần vừa rồi của người B. Người B hào hứng kể về những hàng cây gỗ đỏ cao lớn hùng vĩ, trải nghiệm tự khám phá nhờ bản đồ ở trung tâm du khách và không khí yên bình khi đi từ sáng sớm.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.17,
+      "speaker": "A",
+      "text": "Did you visit Redwood National Park over the weekend?",
+      "vi": "Cuối tuần rồi cậu có đi tham quan Vườn quốc gia Redwood không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "over the weekend",
+          "detail": "Cụm trạng từ rất tự nhiên chỉ khoảng thời gian trong suốt dịp cuối tuần (thường dùng với thì quá khứ đơn hoặc tương lai)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Did you",
+          "detail": "Trong tiếng Anh nói tự nhiên, 'Did you' gộp âm /d/ + /j/ thành /ˈdɪdʒ.ə/ (nghe gần giống 'di-jə')."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.72,
+      "end": 7.37,
+      "speaker": "B",
+      "text": "Yes. It was incredible!",
+      "vi": "Có chứ. Tuyệt vời không thể tin nổi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "incredible",
+          "detail": "Tính từ mạnh mang nghĩa tuyệt vời, đáng kinh ngạc (/ɪnˈkred.ə.bəl/, nhấn trọng âm âm tiết thứ hai)."
+        },
+        {
+          "type": "speech",
+          "phrase": "It was incredible",
+          "detail": "'was' đọc lướt thành /wəz/ và nối âm /z/ sang nguyên âm đầu của 'incredible' (/wəz‿ɪnˈkred.ə.bəl/)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.92,
+      "end": 11.08,
+      "speaker": "B",
+      "text": "The trees are so tall and majestic.",
+      "vi": "Những cái cây ở đó vừa cao vút vừa hùng vĩ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "majestic",
+          "detail": "Tính từ diễn tả vẻ đẹp uy nghi, tráng lệ, hùng vĩ (/məˈdʒes.tɪk/, thường dùng cho núi non, rừng cây cổ thụ, công trình lớn)."
+        },
+        {
+          "type": "speech",
+          "phrase": "tall and majestic",
+          "detail": "'and' rút gọn thành /ən/ nối nhẹ giữa 'tall' và 'majestic'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.63,
+      "end": 13.51,
+      "speaker": "A",
+      "text": "Oh, I bet!",
+      "vi": "Ồ, tớ đoán chắc là vậy rồi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I bet!",
+          "detail": "Cụm phản hồi cực kỳ phổ biến trong tiếng Anh Mỹ nghĩa là 'Tôi tin chắc là thế / Quá chuẩn luôn', thể hiện sự đồng cảm hào hứng."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 14.06,
+      "end": 17.13,
+      "speaker": "A",
+      "text": "Did you take the guided tour or explore on your own?",
+      "vi": "Cậu đi theo tour có hướng dẫn viên hay tự mình khám phá?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "guided tour / on your own",
+          "detail": "'guided tour' là chuyến tham quan có người hướng dẫn; 'on your own' là tự túc, tự mình làm (không cần người dẫn)."
+        },
+        {
+          "type": "speech",
+          "phrase": "explore on your own",
+          "detail": "Nối âm /r/ cuối 'explore' sang 'on' (/ɪkˈsplɔːr‿ɑːn/), và nối /r/ của 'your' (đọc yếu /jər/) sang 'own'."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.68,
+      "end": 20.58,
+      "speaker": "B",
+      "text": "We decided to explore on our own.",
+      "vi": "Bọn tớ quyết định tự mình khám phá.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "decided to explore",
+          "detail": "Đuôi '-ed' sau âm /d/ trong 'decided' đọc thành thêm một âm tiết /ɪd/ (/dɪˈsaɪ.dɪd/); 'to' giảm còn /tə/ nối nhẹ sang 'explore'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 21.13,
+      "end": 25.12,
+      "speaker": "B",
+      "text": "The map we got at the visitor center was really helpful.",
+      "vi": "Tấm bản đồ bọn tớ lấy ở trung tâm du khách thực sự rất hữu ích.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "visitor center",
+          "detail": "Trung tâm hỗ trợ du khách tại các vườn quốc gia hoặc khu di tích (nơi phát bản đồ và cung cấp thông tin)."
+        },
+        {
+          "type": "speech",
+          "phrase": "visitor center",
+          "detail": "Giọng Mỹ đọc flap T ở 'visitor' (/ˈvɪz.ə.t̬ər/) và thường lược âm /t/ sau /n/ trong 'center' (/ˈsen.ər/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 25.67,
+      "end": 27.54,
+      "speaker": "A",
+      "text": "Were there many people there?",
+      "vi": "Ở đó có đông người không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Were there ... there?",
+          "detail": "'Were there' là cấu trúc câu hỏi quá khứ 'có ... không?', còn 'there' ở cuối câu đóng vai trò trạng từ chỉ nơi chốn 'ở đó'."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 28.09,
+      "end": 30.1,
+      "speaker": "B",
+      "text": "Not too many.",
+      "vi": "Không quá đông đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Not too many.",
+          "detail": "Cách trả lời ngắn gọn, tự nhiên cho câu hỏi 'Were there many...?' hoặc 'How many...?'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 30.65,
+      "end": 34.64,
+      "speaker": "B",
+      "text": "We went early in the morning, so it was pretty peaceful.",
+      "vi": "Bọn tớ đi từ sáng sớm nên không gian khá là yên bình.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "pretty peaceful",
+          "detail": "Khi đứng trước tính từ, 'pretty' là trạng từ nghĩa là 'khá, tương đối' (khác nghĩa 'xinh đẹp'); 'peaceful' là yên bình, thanh tĩnh."
+        },
+        {
+          "type": "speech",
+          "phrase": "early in ... pretty",
+          "detail": "Chèn bán nguyên âm /j/ nối mượt giữa 'early' và 'in' (/ˈɜːr.li‿jɪn/); 'pretty' giọng Mỹ đọc flap T thành /ˈprɪt̬.i/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Did you visit",
+      "pronounced": "dɪ-jə VIZ-ɪt",
+      "explain": "Âm /d/ cuối 'Did' gặp /j/ đầu 'you' biến đổi thành âm /dʒ/ ('di-jə'), nối rất nhanh vào động từ 'visit'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "over the weekend",
+      "pronounced": "OH-vər ðə WEEK-end",
+      "explain": "Mạo từ 'the' đọc lướt nhẹ /ðə/ giữa hai từ mang trọng âm chính là 'over' và 'weekend'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.72,
+      "phrase": "It was incredible!",
+      "pronounced": "ɪt wəz ɪn-KRED-ə-bəl",
+      "explain": "'was' giảm âm còn /wəz/ và nối âm /z/ trực tiếp sang 'incredible' (nhấn mạnh âm tiết thứ hai KRED).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.92,
+      "phrase": "so tall and majestic",
+      "pronounced": "soh tawl ən mə-JES-tɪk",
+      "explain": "Liên từ 'and' đọc cực nhẹ thành /ən/; 'majestic' nhấn trọng âm âm tiết thứ hai /ˈdʒes/, âm đầu giảm thành /mə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.63,
+      "phrase": "Oh, I bet!",
+      "pronounced": "oh, ay bet",
+      "explain": "Ngữ điệu lên rồi xuống giàu cảm xúc rơi vào từ 'bet' để bày tỏ sự thích thú; âm /t/ cuối có thể chặn hơi gọn.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 14.06,
+      "phrase": "take the guided tour",
+      "pronounced": "tayk ðə GY-dɪd tʊr",
+      "explain": "Đuôi '-ed' sau /d/ trong 'guided' đọc tách thành âm tiết /ɪd/; từ 'tour' trong giọng Mỹ thường đọc là /tʊr/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 14.06,
+      "phrase": "or explore on your own",
+      "pronounced": "ər ɪk-SPLOR ɑːn yər ohn",
+      "explain": "'or' (/ər/) và 'your' (/jər/) đều giảm âm; nối mượt âm /r/ ở 'explore on' và 'your own'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.68,
+      "phrase": "We decided to explore",
+      "pronounced": "wee dɪ-SY-dɪd tə-wɪk-SPLOR",
+      "explain": "'decided' phát âm đuôi '-ed' là /ɪd/; 'to' đọc yếu thành /tə/ kèm bán nguyên âm /w/ nhẹ nối sang 'explore'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 21.13,
+      "phrase": "at the visitor center",
+      "pronounced": "æt ðə VIZ-ə-dər SEN-ər",
+      "explain": "Đặc trưng giọng Mỹ: flap T trong 'visitor' (/ˈvɪz.ə.t̬ər/) và lược nhẹ âm /t/ sau /n/ trong 'center' (/ˈsen.ər/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 30.65,
+      "phrase": "early in the morning",
+      "pronounced": "ER-lee-yɪn ðə MOR-nɪŋ",
+      "explain": "Chèn bán nguyên âm /j/ giữa nguyên âm /iː/ của 'early' và /ɪ/ của 'in' tạo mạch đọc trôi chảy.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 30.65,
+      "phrase": "so it was pretty peaceful",
+      "pronounced": "soh-wɪt wəz PRID-ee PEES-fəl",
+      "explain": "Nối /w/ nhẹ giữa 'so' và 'it'; âm 'tt' trong 'pretty' đọc thành flap T (/ˈprɪt̬.i/) nghe gần giống chữ 'đ' nhẹ.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "v",
+      "meaning": "tham quan, ghé thăm",
+      "example": "Did you visit Redwood National Park over the weekend?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈvɪzɪt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "Redwood",
+      "ipa": "/ˈredwʊd/",
+      "pos": "n",
+      "meaning": "cây gỗ đỏ khổng lồ (tên riêng Vườn quốc gia Redwood)",
+      "example": "Did you visit Redwood National Park over the weekend?",
+      "time": 0.0,
+      "level": "B2",
+      "ipaUk": "/ˈredwʊd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "National",
+      "ipa": "/ˈnæʃnəl/",
+      "pos": "adj",
+      "meaning": "thuộc quốc gia (trong cụm National Park)",
+      "example": "Did you visit Redwood National Park over the weekend?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈnæʃnəl/"
+    },
+    {
+      "lineId": "l1",
+      "word": "Park",
+      "ipa": "/pɑːrk/",
+      "pos": "n",
+      "meaning": "công viên, vườn (quốc gia)",
+      "example": "Did you visit Redwood National Park over the weekend?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/pɑːk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "over",
+      "ipa": "/ˈəʊvər/",
+      "pos": "prep",
+      "meaning": "trong suốt dịp, vào dịp (over the weekend)",
+      "example": "Did you visit Redwood National Park over the weekend?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈəʊvə(r)/"
+    },
+    {
+      "lineId": "l1",
+      "word": "weekend",
+      "ipa": "/ˈwiːkend/",
+      "pos": "n",
+      "meaning": "cuối tuần",
+      "example": "Did you visit Redwood National Park over the weekend?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˌwiːkˈend/"
+    },
+    {
+      "lineId": "l2",
+      "word": "Yes",
+      "ipa": "/jes/",
+      "pos": "interj",
+      "meaning": "vâng, có",
+      "example": "Yes. It was incredible!",
+      "time": 3.72,
+      "level": "A1",
+      "ipaUk": "/jes/"
+    },
+    {
+      "lineId": "l2",
+      "word": "incredible",
+      "ipa": "/ɪnˈkredəbl/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, đáng kinh ngạc, khó tin",
+      "example": "Yes. It was incredible!",
+      "time": 3.72,
+      "level": "B1",
+      "ipaUk": "/ɪnˈkredəbl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "trees",
+      "ipa": "/triːz/",
+      "pos": "n",
+      "meaning": "những cái cây (số nhiều của tree)",
+      "example": "The trees are so tall and majestic.",
+      "time": 7.92,
+      "level": "A1",
+      "ipaUk": "/triːz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "so",
+      "ipa": "/səʊ/",
+      "pos": "adv",
+      "meaning": "rất, quá (dùng nhấn mạnh trước tính từ)",
+      "example": "The trees are so tall and majestic.",
+      "time": 7.92,
+      "level": "A1",
+      "ipaUk": "/səʊ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "tall",
+      "ipa": "/tɔːl/",
+      "pos": "adj",
+      "meaning": "cao",
+      "example": "The trees are so tall and majestic.",
+      "time": 7.92,
+      "level": "A1",
+      "ipaUk": "/tɔːl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "majestic",
+      "ipa": "/məˈdʒestɪk/",
+      "pos": "adj",
+      "meaning": "hùng vĩ, uy nghi, tráng lệ",
+      "example": "The trees are so tall and majestic.",
+      "time": 7.92,
+      "level": "B2",
+      "ipaUk": "/məˈdʒestɪk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "Oh",
+      "ipa": "/əʊ/",
+      "pos": "interj",
+      "meaning": "ồ, ôi",
+      "example": "Oh, I bet!",
+      "time": 11.63,
+      "level": "A1",
+      "ipaUk": "/əʊ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "bet",
+      "ipa": "/bet/",
+      "pos": "v",
+      "meaning": "cá rằng, đoán chắc rằng (trong cụm I bet)",
+      "example": "Oh, I bet!",
+      "time": 11.63,
+      "level": "B1",
+      "ipaUk": "/bet/"
+    },
+    {
+      "lineId": "l5",
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "v",
+      "meaning": "tham gia, đi (trong cụm take a tour)",
+      "example": "Did you take the guided tour or explore on your own?",
+      "time": 14.06,
+      "level": "A1",
+      "ipaUk": "/teɪk/"
+    },
+    {
+      "lineId": "l5",
+      "word": "guided",
+      "ipa": "/ˈɡaɪdɪd/",
+      "pos": "adj",
+      "meaning": "có người hướng dẫn",
+      "example": "Did you take the guided tour or explore on your own?",
+      "time": 14.06,
+      "level": "B1",
+      "ipaUk": "/ˈɡaɪdɪd/"
+    },
+    {
+      "lineId": "l5",
+      "word": "tour",
+      "ipa": "/tʊr/",
+      "pos": "n",
+      "meaning": "chuyến tham quan, tour du lịch",
+      "example": "Did you take the guided tour or explore on your own?",
+      "time": 14.06,
+      "level": "A2",
+      "ipaUk": "/tʊə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "explore",
+      "ipa": "/ɪkˈsplɔːr/",
+      "pos": "v",
+      "meaning": "khám phá, thám hiểm",
+      "example": "Did you take the guided tour or explore on your own?",
+      "time": 14.06,
+      "level": "B1",
+      "ipaUk": "/ɪkˈsplɔː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "own",
+      "ipa": "/əʊn/",
+      "pos": "pron",
+      "meaning": "của riêng mình (dùng trong cụm on one's own)",
+      "example": "Did you take the guided tour or explore on your own?",
+      "time": 14.06,
+      "level": "A2",
+      "ipaUk": "/əʊn/"
+    },
+    {
+      "lineId": "l6",
+      "word": "decided",
+      "ipa": "/dɪˈsaɪdɪd/",
+      "pos": "v",
+      "meaning": "đã quyết định (quá khứ của decide)",
+      "example": "We decided to explore on our own.",
+      "time": 17.68,
+      "level": "A1",
+      "ipaUk": "/dɪˈsaɪdɪd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "n",
+      "meaning": "bản đồ",
+      "example": "The map we got at the visitor center was really helpful.",
+      "time": 21.13,
+      "level": "A1",
+      "ipaUk": "/mæp/"
+    },
+    {
+      "lineId": "l7",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "đã lấy, đã nhận được (quá khứ của get)",
+      "example": "The map we got at the visitor center was really helpful.",
+      "time": 21.13,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "visitor",
+      "ipa": "/ˈvɪzɪtər/",
+      "pos": "n",
+      "meaning": "du khách, khách tham quan",
+      "example": "The map we got at the visitor center was really helpful.",
+      "time": 21.13,
+      "level": "A2",
+      "ipaUk": "/ˈvɪzɪtə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "center",
+      "ipa": "/ˈsentər/",
+      "pos": "n",
+      "meaning": "trung tâm",
+      "example": "The map we got at the visitor center was really helpful.",
+      "time": 21.13,
+      "level": "A1",
+      "ipaUk": "/ˈsentə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "The map we got at the visitor center was really helpful.",
+      "time": 21.13,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l7",
+      "word": "helpful",
+      "ipa": "/ˈhelpfl/",
+      "pos": "adj",
+      "meaning": "hữu ích, giúp ích nhiều",
+      "example": "The map we got at the visitor center was really helpful.",
+      "time": 21.13,
+      "level": "A2",
+      "ipaUk": "/ˈhelpfl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "many",
+      "ipa": "/ˈmeni/",
+      "pos": "det",
+      "meaning": "nhiều (dùng với danh từ đếm được số nhiều)",
+      "example": "Were there many people there?",
+      "time": 25.67,
+      "level": "A1",
+      "ipaUk": "/ˈmeni/"
+    },
+    {
+      "lineId": "l8",
+      "word": "people",
+      "ipa": "/ˈpiːpl/",
+      "pos": "n",
+      "meaning": "mọi người, du khách",
+      "example": "Were there many people there?",
+      "time": 25.67,
+      "level": "A1",
+      "ipaUk": "/ˈpiːpl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, tại đó",
+      "example": "Were there many people there?",
+      "time": 25.67,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "quá (mức)",
+      "example": "Not too many.",
+      "time": 28.09,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l10",
+      "word": "went",
+      "ipa": "/went/",
+      "pos": "v",
+      "meaning": "đã đi (quá khứ của go)",
+      "example": "We went early in the morning, so it was pretty peaceful.",
+      "time": 30.65,
+      "level": "A1",
+      "ipaUk": "/went/"
+    },
+    {
+      "lineId": "l10",
+      "word": "early",
+      "ipa": "/ˈɜːrli/",
+      "pos": "adv",
+      "meaning": "sớm",
+      "example": "We went early in the morning, so it was pretty peaceful.",
+      "time": 30.65,
+      "level": "A1",
+      "ipaUk": "/ˈɜːli/"
+    },
+    {
+      "lineId": "l10",
+      "word": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi sáng",
+      "example": "We went early in the morning, so it was pretty peaceful.",
+      "time": 30.65,
+      "level": "A1",
+      "ipaUk": "/ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "pretty",
+      "ipa": "/ˈprɪti/",
+      "pos": "adv",
+      "meaning": "khá, tương đối (dùng trước tính từ/trạng từ)",
+      "example": "We went early in the morning, so it was pretty peaceful.",
+      "time": 30.65,
+      "level": "A2",
+      "ipaUk": "/ˈprɪti/"
+    },
+    {
+      "lineId": "l10",
+      "word": "peaceful",
+      "ipa": "/ˈpiːsfl/",
+      "pos": "adj",
+      "meaning": "yên bình, thanh tĩnh",
+      "example": "We went early in the morning, so it was pretty peaceful.",
+      "time": 30.65,
+      "level": "B1",
+      "ipaUk": "/ˈpiːsfl/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "over the weekend",
+      "ipa": "/ˈəʊvər ðə ˈwiːkend/",
+      "pos": "cụm trạng từ",
+      "meaning": "vào dịp cuối tuần",
+      "example": "Did you visit Redwood National Park over the weekend?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈəʊvə ðə ˌwiːkˈend/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "I bet!",
+      "ipa": "/aɪ bet/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi đoán chắc là vậy rồi! / Chắc chắn luôn!",
+      "example": "Oh, I bet!",
+      "time": 11.63,
+      "level": "B1",
+      "ipaUk": "/aɪ bet/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "guided tour",
+      "ipa": "/ˈɡaɪdɪd tʊr/",
+      "pos": "cụm danh từ",
+      "meaning": "chuyến tham quan có hướng dẫn viên",
+      "example": "Did you take the guided tour or explore on your own?",
+      "time": 14.06,
+      "level": "B1",
+      "ipaUk": "/ˈɡaɪdɪd tʊə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "on your own",
+      "ipa": "/ɑːn jʊr əʊn/",
+      "pos": "cụm giới từ",
+      "meaning": "tự mình, tự túc",
+      "example": "Did you take the guided tour or explore on your own?",
+      "time": 14.06,
+      "level": "A2",
+      "ipaUk": "/ɒn jɔːr əʊn/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "visitor center",
+      "ipa": "/ˈvɪzɪtər ˈsentər/",
+      "pos": "cụm danh từ",
+      "meaning": "trung tâm hỗ trợ du khách",
+      "example": "The map we got at the visitor center was really helpful.",
+      "time": 21.13,
+      "level": "B1",
+      "ipaUk": "/ˈvɪzɪtə ˈsentə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "Not too many.",
+      "ipa": "/nɑːt tuː ˈmeni/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Không quá nhiều / Không đông lắm đâu.",
+      "example": "Not too many.",
+      "time": 28.09,
+      "level": "A2",
+      "ipaUk": "/nɒt tuː ˈmeni/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "early in the morning",
+      "ipa": "/ˈɜːrli ɪn ðə ˈmɔːrnɪŋ/",
+      "pos": "cụm trạng từ",
+      "meaning": "vào sáng sớm",
+      "example": "We went early in the morning, so it was pretty peaceful.",
+      "time": 30.65,
+      "level": "A1",
+      "ipaUk": "/ˈɜːli ɪn ðə ˈmɔːnɪŋ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Did you [base verb] [place / activity] over the weekend?",
+      "meaning": "Cuối tuần rồi bạn có [làm gì / đi đâu] không?",
+      "nuance": "Câu mở đầu kinh điển vào sáng thứ Hai để hỏi thăm hoạt động cuối tuần của đồng nghiệp hoặc bạn bè.",
+      "quote": "Did you visit Redwood National Park over the weekend?",
+      "time": 0.0,
+      "examples": [
+        "Did you try that new ramen place over the weekend?",
+        "Did you get a chance to rest over the weekend?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l5",
+      "chunk": "Did you [option A] or [option B] on your own?",
+      "meaning": "Bạn [chọn cách A] hay tự mình [làm cách B]?",
+      "nuance": "Cấu trúc hỏi lựa chọn rất hay dùng khi trao đổi về du lịch, học tập hoặc cách xử lý công việc.",
+      "quote": "Did you take the guided tour or explore on your own?",
+      "time": 14.06,
+      "examples": [
+        "Did you hire a contractor or paint the living room on your own?",
+        "Did you take a cooking class or learn to bake bread on your own?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "We decided to [base verb].",
+      "meaning": "Chúng tôi đã quyết định [làm gì đó].",
+      "nuance": "Đơn giản, rõ ràng để kể lại phương án cuối cùng mà cả nhóm hoặc gia đình đã chốt.",
+      "quote": "We decided to explore on our own.",
+      "time": 17.68,
+      "examples": [
+        "We decided to rent bikes and ride along the river.",
+        "We decided to postpone the launch until next Monday."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "The [noun] we got at [place] was really [adj].",
+      "meaning": "[Thứ gì] mà bọn tôi lấy/mua ở [nơi nào] thực sự rất [tính từ].",
+      "nuance": "Lược bỏ 'that/which' sau danh từ ('The map we got') giúp câu tiếng Anh gọn và giống người bản xứ hơn hẳn.",
+      "quote": "The map we got at the visitor center was really helpful.",
+      "time": 21.13,
+      "examples": [
+        "The guidebook we got at the bookstore was really useful.",
+        "The coffee we got at the corner café was really strong."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "Were there many [plural noun] there?",
+      "meaning": "Ở đó có nhiều [danh từ số nhiều] không?",
+      "nuance": "Dùng để hỏi về mật độ hoặc số lượng tại một địa điểm bạn từng ghé qua.",
+      "quote": "Were there many people there?",
+      "time": 25.67,
+      "examples": [
+        "Were there many tourists there during the holiday?",
+        "Were there many food stalls there at the night market?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "We went [time], so it was pretty [adj].",
+      "meaning": "Chúng tôi đi vào [thời điểm], nên khá là [tính từ].",
+      "nuance": "Mệnh đề nguyên nhân – kết quả ngắn gọn; dùng 'pretty + adj' tạo giọng kể tự nhiên, vừa phải.",
+      "quote": "We went early in the morning, so it was pretty peaceful.",
+      "time": 30.65,
+      "examples": [
+        "We went on a weekday afternoon, so it was pretty quiet.",
+        "We went right after it opened, so the line was pretty short."
+      ],
+      "level": "A2"
+    }
+  ]
+}

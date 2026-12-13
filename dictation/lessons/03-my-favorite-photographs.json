@@ -1,0 +1,614 @@
+{
+  "id": "dd-03-my-favorite-photographs",
+  "order": 3,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/03-my-favorite-photographs.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/3-my-favorite-photographs.401/listen-and-type",
+  "title": "3. My Favorite Photographs (1) — Ảnh yêu thích của tôi",
+  "subtitle": "DailyDictation • Hội thoại A1 (8 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Gia đình & Du lịch",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 21.47,
+  "context": "Đoạn hội thoại cơ bản (A1) khi hai người cùng xem một bức ảnh du lịch yêu thích: hỏi người trong ảnh là ai, tên gì, chụp ở Toronto và tòa tháp nổi tiếng phía sau là CN Tower.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Who is she?",
+      "vi": "Cô ấy là ai vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Who is",
+          "detail": "Giữa hai nguyên âm /uː/ và /ɪ/ tự động xuất hiện âm chuyển nhẹ /w/, nghe mượt thành /huː‿wɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.63,
+      "speaker": "B",
+      "text": "She is my sister.",
+      "vi": "Cô ấy là chị/em gái của tôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "sister",
+          "detail": "Chị gái hoặc em gái (tiếng Anh không phân biệt thứ bậc trừ khi thêm older/younger sister)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.18,
+      "end": 7.05,
+      "speaker": "A",
+      "text": "What's her name?",
+      "vi": "Tên cô ấy là gì?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What's her",
+          "detail": "Khi nói tự nhiên, âm /h/ của 'her' hay bị nuốt và nối thẳng vào /s/ thành /wʌts‿ər neɪm/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.6,
+      "end": 9.88,
+      "speaker": "B",
+      "text": "Her name is Jennifer.",
+      "vi": "Tên cô ấy là Jennifer.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "name is",
+          "detail": "Âm /m/ cuối 'name' nối sang 'is' thành /neɪm‿ɪz/, trọng âm chính rơi vào tên riêng 'Jennifer'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.43,
+      "end": 12.33,
+      "speaker": "A",
+      "text": "Where is she in this photograph?",
+      "vi": "Cô ấy đang ở đâu trong bức ảnh này vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "photograph",
+          "detail": "Bức ảnh (nhấn âm 1 /ˈfoʊ.t̬ə.ɡræf/); giao tiếp hàng ngày hay nói ngắn gọn là 'photo'."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 12.88,
+      "end": 15.09,
+      "speaker": "B",
+      "text": "She's in Toronto.",
+      "vi": "Cô ấy đang ở Toronto.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "She's in Toronto",
+          "detail": "Âm /z/ cuối 'She's' nối sang 'in' (/ʃiːz‿ɪn/); người Bắc Mỹ hay đọc 'Toronto' thành /təˈrɑːn.toʊ/ hoặc lướt chữ 't' thứ 2 thành 'Tuh-RON-oh'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 15.64,
+      "end": 17.58,
+      "speaker": "A",
+      "text": "What is that building behind her?",
+      "vi": "Tòa nhà phía sau cô ấy là gì vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "behind her",
+          "detail": "Âm /h/ đầu 'her' thường lướt mất, nối thẳng âm /d/ của 'behind' sang thành /bɪˈhaɪnd‿ər/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "building",
+          "detail": "Tòa nhà; chữ 'ui' đọc là /ɪ/ ngắn (/ˈbɪl.dɪŋ/), không đọc là /uː/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 18.13,
+      "end": 21.47,
+      "speaker": "B",
+      "text": "She's standing in front of the CN Tower.",
+      "vi": "Cô ấy đang đứng trước tháp CN Tower.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "in front of the",
+          "detail": "Nối đuôi /t/ của 'front' sang 'of' đọc yếu thành /ɪn frʌnt‿əv ðə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "CN Tower",
+          "detail": "Tháp truyền hình nổi tiếng ở Toronto, Canada; luôn dùng mạo từ 'the' trước tên công trình này."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Who is she?",
+      "pronounced": "hoo-wiz she /huː‿wɪz ʃiː/",
+      "explain": "Nguyên âm tròn môi /uː/ của 'Who' nối sang /ɪ/ của 'is' tạo ra âm đệm /w/ rất tự nhiên.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "She is my sister",
+      "pronounced": "shee-iz my sister",
+      "explain": "Nối mượt nguyên âm 'She_is'; khi nói nhanh thường rút thành She's /ʃiːz/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.18,
+      "phrase": "What's her name?",
+      "pronounced": "wuts-er name /wʌts‿ər neɪm/",
+      "explain": "Trong câu nói tự nhiên, đại từ 'her/him/his' không nhấn thường rụng âm /h/ (H-dropping) và dính vào từ trước.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.6,
+      "phrase": "Her name is Jennifer",
+      "pronounced": "her naim-iz Jennifer /neɪm‿ɪz/",
+      "explain": "Âm /m/ cuối 'name' nối thẳng sang nguyên âm /ɪ/ của 'is'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.43,
+      "phrase": "in this photograph",
+      "pronounced": "in this FOH-duh-graf /ɪn ðɪs ˈfoʊ.t̬ə.ɡræf/",
+      "explain": "Nhấn mạnh âm 1 'FOH', chữ 't' ở giữa mềm thành flap /d/, và đuôi 'ph' đọc là /f/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l6",
+      "time": 12.88,
+      "phrase": "She's in Toronto",
+      "pronounced": "sheez-in tuh-RON-oh /ʃiːz‿ɪn təˈrɑːnoʊ/",
+      "explain": "Nối /z/ sang 'in'; người Bắc Mỹ hay đọc lướt chữ 't' thứ hai trong 'Toronto' gần như 'Toronno'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 15.64,
+      "phrase": "building behind her",
+      "pronounced": "BIL-ding bi-HYN-der /ˈbɪl.dɪŋ bɪˈhaɪnd‿ər/",
+      "explain": "Nhớ đọc 'building' là /ˈbɪl.dɪŋ/ (âm /ɪ/), và nối 'behind her' bỏ âm /h/ thành 'bi-HYN-der'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 18.13,
+      "phrase": "standing in front of the",
+      "pronounced": "STAN-ding in frun-tuv-da /ˈstæn.dɪŋ ɪn frʌnt‿əv ðə/",
+      "explain": "Cụm 4 từ 'in front of the' được nói liền một hơi không ngắt, chỉ nhấn vào 'front'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "who",
+      "ipa": "/huː/",
+      "pos": "pron",
+      "meaning": "ai (từ để hỏi về người)",
+      "example": "Who is she?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/huː/"
+    },
+    {
+      "lineId": "l2",
+      "word": "sister",
+      "ipa": "/ˈsɪstər/",
+      "pos": "n",
+      "meaning": "chị gái, em gái",
+      "example": "She is my sister.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈsɪstə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "her",
+      "ipa": "/hɜːr/",
+      "pos": "det",
+      "meaning": "của cô ấy (tính từ sở hữu)",
+      "example": "What's her name?",
+      "time": 5.18,
+      "level": "A1",
+      "ipaUk": "/hɜː(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "name",
+      "ipa": "/neɪm/",
+      "pos": "n",
+      "meaning": "tên",
+      "example": "What's her name?",
+      "time": 5.18,
+      "level": "A1",
+      "ipaUk": "/neɪm/"
+    },
+    {
+      "lineId": "l5",
+      "word": "photograph",
+      "ipa": "/ˈfəʊtəɡræf/",
+      "pos": "n",
+      "meaning": "bức ảnh (dạng đầy đủ của photo)",
+      "example": "Where is she in this photograph?",
+      "time": 10.43,
+      "level": "A1",
+      "ipaUk": "/ˈfəʊtəɡrɑːf/"
+    },
+    {
+      "lineId": "l5",
+      "word": "where",
+      "ipa": "/wer/",
+      "pos": "adv",
+      "meaning": "ở đâu (từ để hỏi vị trí)",
+      "example": "Where is she in this photograph?",
+      "time": 10.43,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "building",
+      "ipa": "/ˈbɪldɪŋ/",
+      "pos": "n",
+      "meaning": "tòa nhà, công trình kiến trúc",
+      "example": "What is that building behind her?",
+      "time": 15.64,
+      "level": "A1",
+      "ipaUk": "/ˈbɪldɪŋ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "pos": "prep",
+      "meaning": "ở phía sau",
+      "example": "What is that building behind her?",
+      "time": 15.64,
+      "level": "A1",
+      "ipaUk": "/bɪˈhaɪnd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "what",
+      "ipa": "/wʌt/",
+      "pos": "pron",
+      "meaning": "cái gì, gì (từ để hỏi)",
+      "example": "What is that building behind her?",
+      "time": 15.64,
+      "level": "A1",
+      "ipaUk": "/wɒt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "standing",
+      "ipa": "/ˈstændɪŋ/",
+      "pos": "v",
+      "meaning": "đang đứng (V-ing của stand)",
+      "example": "She's standing in front of the CN Tower.",
+      "time": 18.13,
+      "level": "A1",
+      "ipaUk": "/ˈstændɪŋ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "tower",
+      "ipa": "/ˈtaʊər/",
+      "pos": "n",
+      "meaning": "tòa tháp",
+      "example": "She's standing in front of the CN Tower.",
+      "time": 18.13,
+      "level": "A2",
+      "ipaUk": "/ˈtaʊə(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "my sister",
+      "ipa": "/maɪ ˈsɪstər/",
+      "pos": "cụm danh từ",
+      "meaning": "chị/em gái của tôi",
+      "example": "She is my sister.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/maɪ ˈsɪstə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "in this photograph",
+      "ipa": "/ɪn ðɪs ˈfəʊtəɡræf/",
+      "pos": "cụm giới từ",
+      "meaning": "trong bức ảnh này (luôn dùng giới từ 'in' với ảnh)",
+      "example": "Where is she in this photograph?",
+      "time": 10.43,
+      "level": "A1",
+      "ipaUk": "/ɪn ðɪs ˈfəʊtəɡrɑːf/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "behind her",
+      "ipa": "/bɪˈhaɪnd hɜːr/",
+      "pos": "cụm giới từ",
+      "meaning": "ở phía sau cô ấy",
+      "example": "What is that building behind her?",
+      "time": 15.64,
+      "level": "A1",
+      "ipaUk": "/bɪˈhaɪnd hɜː(r)/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "in front of",
+      "ipa": "/ɪn frʌnt əv/",
+      "pos": "cụm giới từ",
+      "meaning": "ở phía trước (trái nghĩa với behind)",
+      "example": "She's standing in front of the CN Tower.",
+      "time": 18.13,
+      "level": "A1",
+      "ipaUk": "/ɪn frʌnt əv/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Who is [he / she / that person]?",
+      "meaning": "[Anh ấy / Cô ấy / Người kia] là ai vậy?",
+      "nuance": "Câu hỏi ngắn gọn để hỏi danh tính ai đó trong ảnh, trong cuộc họp hoặc ở ngoài đời.",
+      "quote": "Who is she?",
+      "time": 0.0,
+      "examples": [
+        "Who is that person sitting next to our manager?",
+        "Who is he in your profile picture?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l2",
+      "chunk": "[He / She] is my [relationship].",
+      "meaning": "[Anh ấy / Cô ấy] là [người thân / đồng nghiệp] của tôi.",
+      "nuance": "Mẫu giới thiệu ngắn gọn mối quan hệ khi xem ảnh hoặc giới thiệu người quen.",
+      "quote": "She is my sister.",
+      "time": 2.42,
+      "examples": [
+        "He is my team lead.",
+        "She is my older sister."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "What's [his / her] name? — [His / Her] name is [Name].",
+      "meaning": "Tên [anh ấy / cô ấy] là gì? — Tên [anh ấy / cô ấy] là [Tên].",
+      "nuance": "Cặp hỏi–đáp tên người thứ ba rất cơ bản; nhớ phân biệt 'his' (nam) và 'her' (nữ).",
+      "quote": "What's her name? / Her name is Jennifer.",
+      "time": 5.18,
+      "examples": [
+        "What's his name? — His name is David.",
+        "What's her name? She looks very familiar."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "Where is [he / she] in this [photograph / photo]?",
+      "meaning": "[Anh ấy / Cô ấy] đang ở đâu trong bức ảnh này vậy?",
+      "nuance": "Luôn dùng giới từ 'in' (không dùng 'on') khi nói về người hay vật xuất hiện trong một bức ảnh.",
+      "quote": "Where is she in this photograph?",
+      "time": 10.43,
+      "examples": [
+        "Where are you in this photo? The beach looks amazing!",
+        "Where is your brother in this picture?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l6",
+      "chunk": "[He's / She's] in [city / country].",
+      "meaning": "[Anh ấy / Cô ấy] đang ở [thành phố / quốc gia].",
+      "nuance": "Dùng giới từ 'in' trước tên thành phố, tỉnh, quốc gia.",
+      "quote": "She's in Toronto.",
+      "time": 12.88,
+      "examples": [
+        "He's in Singapore for a business trip.",
+        "She's in Tokyo this week."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "What is that [building / place] behind [him / her / you]?",
+      "meaning": "[Tòa nhà / Địa điểm] phía sau [anh ấy / cô ấy / bạn] là gì thế?",
+      "nuance": "Rất hữu ích khi hỏi về bối cảnh trong ảnh du lịch hoặc trong cuộc gọi video.",
+      "quote": "What is that building behind her?",
+      "time": 15.64,
+      "examples": [
+        "What is that tall building behind you?",
+        "What is that mountain behind them in the photo?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "[He's / She's] standing in front of [the landmark].",
+      "meaning": "[Anh ấy / Cô ấy] đang đứng trước [địa danh / công trình].",
+      "nuance": "Mẫu câu chuẩn để mô tả ảnh chụp du lịch (cũng dùng thì hiện tại tiếp diễn để miêu tả nội dung ảnh).",
+      "quote": "She's standing in front of the CN Tower.",
+      "time": 18.13,
+      "examples": [
+        "He's standing in front of the Eiffel Tower.",
+        "We're standing in front of our new office building."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Cô ấy là ai vậy?",
+      "en": "Who is she?",
+      "tip": "Nối nhẹ Who_is bằng âm đệm /w/: /huː‿wɪz/.",
+      "backchain": [
+        "she?",
+        "is she?",
+        "Who is she?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Cô ấy là chị gái của tôi.",
+      "en": "She is my sister.",
+      "tip": "Nhấn trọng âm vào âm đầu của 'sister' /ˈsɪs.tər/.",
+      "backchain": [
+        "my sister.",
+        "is my sister.",
+        "She is my sister."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Tên cô ấy là gì?",
+      "en": "What's her name?",
+      "tip": "Đọc mượt What's_her → /wʌts‿ər/ (lướt nhẹ âm /h/).",
+      "backchain": [
+        "her name?",
+        "What's her name?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Tên cô ấy là Jennifer.",
+      "en": "Her name is Jennifer.",
+      "tip": "Nối name_is → /neɪm‿ɪz/.",
+      "backchain": [
+        "is Jennifer.",
+        "name is Jennifer.",
+        "Her name is Jennifer."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Cô ấy đang ở đâu trong bức ảnh này vậy?",
+      "en": "Where is she in this photograph?",
+      "tip": "Dùng giới từ 'in' (in this photograph), nhấn âm 1 của 'FOH-duh-graf'.",
+      "backchain": [
+        "in this photograph?",
+        "she in this photograph?",
+        "Where is she in this photograph?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Tòa nhà phía sau cô ấy là gì vậy?",
+      "en": "What is that building behind her?",
+      "tip": "Đọc 'building' là /ˈbɪl.dɪŋ/ và nối behind_her → 'bi-HYN-der'.",
+      "backchain": [
+        "behind her?",
+        "that building behind her?",
+        "What is that building behind her?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Cô ấy đang đứng trước tháp CN Tower.",
+      "en": "She's standing in front of the CN Tower.",
+      "tip": "Nối mượt 'in front of the' và đừng quên 'the' trước 'CN Tower'.",
+      "backchain": [
+        "the CN Tower.",
+        "in front of the CN Tower.",
+        "She's standing in front of the CN Tower."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Anh ấy đang đứng trước tòa nhà văn phòng mới của chúng tôi.",
+      "en": "He's standing in front of our new office building.",
+      "tip": "Áp dụng mẫu miêu tả ảnh vào tình huống công việc.",
+      "backchain": [
+        "our new office building.",
+        "in front of our new office building.",
+        "He's standing in front of our new office building."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn bè xem ảnh trên điện thoại (Showing Photos)",
+      "scenario": "Bạn cho một người bạn nước ngoài xem ảnh gia đình và họ hỏi về người đứng trong ảnh.",
+      "question": "Oh, nice photo! Who is she, and what's her name?",
+      "targetChunks": [
+        "She is my [family member]",
+        "Her name is [Name]"
+      ],
+      "sampleAnswer": "She is my older sister. Her name is Linh, and she lives in Da Nang."
+    },
+    {
+      "id": "rp2",
+      "role": "Đồng nghiệp hỏi về ảnh du lịch (Travel Photo)",
+      "scenario": "Đồng nghiệp thấy bức ảnh bạn đặt trên bàn làm việc và hỏi địa điểm cùng công trình phía sau.",
+      "question": "Where are you in this photograph? What is that big building behind you?",
+      "targetChunks": [
+        "I'm in [city]",
+        "standing in front of [the landmark]"
+      ],
+      "sampleAnswer": "I'm in Ho Chi Minh City in this photograph. I'm standing in front of Landmark 81."
+    },
+    {
+      "id": "rp3",
+      "role": "Người mới vào công ty (Team Introduction)",
+      "scenario": "Một nhân viên mới xem ảnh team của bạn và hỏi người đứng sau trưởng nhóm là ai.",
+      "question": "Who is that guy standing behind our manager in this photo? What's his name?",
+      "targetChunks": [
+        "He is [role]",
+        "His name is [Name]"
+      ],
+      "sampleAnswer": "He is our senior engineer. His name is Tuan, and he's standing in front of the office banner."
+    }
+  ],
+  "step5Prompts": [
+    "Mở 1 tấm ảnh gia đình hoặc bạn bè trong điện thoại và tự giới thiệu người trong ảnh (Who, name, nơi chụp).",
+    "Mô tả 1 tấm ảnh du lịch yêu thích của bạn bằng mẫu 'I'm standing in front of ...' và 'behind me is ...'.",
+    "Tự đặt 2 câu hỏi bằng 'Who is ...?' và 'What is that building behind ...?'."
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "id": "dd-22-employing-a-new-member",
+  "order": 20,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/22-employing-a-new-member.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/22-employing-a-new-member.420/listen-and-type",
+  "title": "22. Employing a new member — Tuyển nhân sự mới",
+  "subtitle": "DailyDictation • Hội thoại B1 (8 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Tuyển dụng & Công sở",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 34.98,
+  "context": "Đoạn trao đổi trình độ B1 giữa hai quản lý sau vòng phỏng vấn để đánh giá một nữ ứng viên tiềm năng. Họ lần lượt kiểm tra các tố chất quan trọng như mức độ phù hợp, năng lượng, tham vọng, sự linh hoạt và quyết đoán, rồi quyết định cho cô ấy cơ hội thử sức.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.1,
+      "speaker": "A",
+      "text": "Well, this woman may be suitable for the job.",
+      "vi": "Chà, người phụ nữ này có thể phù hợp với công việc đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "suitable for",
+          "detail": "Phù hợp với (vị trí, công việc, mục đích); chú ý phát âm 'suitable' là /ˈsuː.tə.bəl/."
+        },
+        {
+          "type": "speech",
+          "phrase": "for the",
+          "detail": "Hai từ chức năng 'for the' đọc lướt nhẹ thành /fər ðə/, dồn trọng âm vào 'suitable' và 'job'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.65,
+      "end": 6.19,
+      "speaker": "B",
+      "text": "But is she energetic enough?",
+      "vi": "Nhưng liệu cô ấy có đủ năng lượng không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "energetic enough",
+          "detail": "Nối âm /k/ cuối 'energetic' sang nguyên âm /ɪ/ của 'enough': /ˌɛn.ərˈdʒɛd.ɪk‿ɪˈnʌf/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "energetic enough",
+          "detail": "Nhớ quy tắc: 'enough' luôn đứng SAU tính từ (energetic enough), nhưng đứng TRƯỚC danh từ (enough energy)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.74,
+      "end": 10.12,
+      "speaker": "A",
+      "text": "Yes, she certainly seems to have lots of energy.",
+      "vi": "Có chứ, cô ấy chắc chắn trông có vẻ rất tràn đầy năng lượng.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "lots of",
+          "detail": "Âm /s/ của 'lots' nối sang 'of' đọc yếu thành /lɑːts‿əv/ (nói nhanh nghe gần như 'lotsa')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "seems to",
+          "detail": "Có vẻ như — cách nhận xét khách quan, khéo léo dựa trên ấn tượng phỏng vấn."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.67,
+      "end": 16.15,
+      "speaker": "B",
+      "text": "Mmm. She's got to be ambitious too. Is she?",
+      "vi": "Ừm. Cô ấy cũng phải có tham vọng nữa. Cô ấy có vậy không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "got to",
+          "detail": "Trong văn nói Mỹ, 'got to' hầu như luôn rút gọn thành 'gotta' /ˈɡɑːd.ə/ hoặc /ˈɡɑːt.ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "ambitious",
+          "detail": "Có tham vọng, cầu tiến (tính từ tương ứng với danh từ 'ambition' ở câu tiếp theo)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 16.7,
+      "end": 19.26,
+      "speaker": "A",
+      "text": "Yes, she has plenty of ambition.",
+      "vi": "Có, cô ấy có rất nhiều tham vọng.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "plenty of",
+          "detail": "Giọng Mỹ thường lược nhẹ âm /t/ sau /n/ ở 'plenty' rồi nối sang 'of': /ˈplɛn.i‿əv/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "plenty of",
+          "detail": "Rất nhiều, dư dả (dùng được với cả danh từ không đếm được lẫn danh từ số nhiều)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 19.81,
+      "end": 25.29,
+      "speaker": "B",
+      "text": "And we really need a flexible sort of person. Do you think she is?",
+      "vi": "Và chúng ta thực sự cần một kiểu người linh hoạt. Bạn có nghĩ cô ấy như vậy không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "sort of",
+          "detail": "Văn nói Mỹ nối liền và rút nhẹ thành 'sorta' /ˈsɔːr.də/ hoặc /ˈsɔːr.tə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "sort of person",
+          "detail": "Một kiểu người / mẫu người (cách diễn đạt mềm mại, tự nhiên hơn chỉ nói 'a flexible person')."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 25.84,
+      "end": 30.18,
+      "speaker": "A",
+      "text": "Mmm. She seems to be determined enough, but she's a little tough.",
+      "vi": "Ừm. Cô ấy trông có vẻ đủ quyết tâm đấy, nhưng hơi cứng rắn một chút.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "determined",
+          "detail": "Quyết tâm, kiên định — nhấn trọng âm vào âm tiết thứ 2: /dɪˈtɜːr.mɪnd/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "tough",
+          "detail": "Cứng rắn, rắn rỏi hoặc hơi khó tính; phát âm là /tʌf/ (cùng vần với 'enough' /ɪˈnʌf/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 30.73,
+      "end": 34.98,
+      "speaker": "B",
+      "text": "Well I guess we'll give her a try, and see how she works out!",
+      "vi": "Thôi tôi đoán chúng ta cứ cho cô ấy thử sức xem sao, rồi xem cô ấy thể hiện thế nào!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "give her a",
+          "detail": "Hiện tượng nuốt âm /h/ (H-dropping) siêu tự nhiên: 'her' giảm thành /ər/, nối liền 3 từ thành /ɡɪv‿ər‿ə/."
+        },
+        {
+          "type": "speech",
+          "phrase": "works out",
+          "detail": "Âm /s/ cuối 'works' nối liền sang nguyên âm của 'out': /wɜːrks‿aʊt/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "suitable for the job",
+      "pronounced": "soo-də-bəl fer-da job /ˈsuː.t̬ə.bəl fər ðə/",
+      "explain": "Chữ 't' trong 'suitable' biến thành flap T (/ˈsuː.də.bəl/), còn 'for the' giảm âm thành /fər ðə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.65,
+      "phrase": "energetic enough",
+      "pronounced": "eh-ner-JEH-dik ih-NUF /ˌɛn.ərˈdʒɛd.ɪk‿ɪˈnʌf/",
+      "explain": "Giọng Mỹ làm mềm âm /t/ trong 'energetic' thành /d/, nối /k/ sang 'enough'; nhớ đuôi 'gh' của 'enough' đọc là /f/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.74,
+      "phrase": "lots of energy",
+      "pronounced": "lot-suv EH-ner-jee /lɑːts‿əv ˈɛn.ər.dʒi/",
+      "explain": "Chữ 'of' đọc yếu thành /əv/ và dính liền vào đuôi /s/ của 'lots', khi nói nhanh nghe gần như 'lotsa'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.74,
+      "phrase": "she certainly seems to have",
+      "pronounced": "shee cer-ʔn-ly seemz-tuh have",
+      "explain": "'certainly' giọng Mỹ hay đọc với âm chặn thanh hầu /ˈsɜːr.ʔn.li/; 'seems to' giảm thành /siːmz tə/.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l4",
+      "time": 10.67,
+      "phrase": "got to be",
+      "pronounced": "gah-duh bee /ˈɡɑːd.ə biː/",
+      "explain": "Cụm 'got to' trong giao tiếp tự nhiên gần như luôn rút gọn thành 'gotta' /ˈɡɑːd.ə/.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l5",
+      "time": 16.7,
+      "phrase": "plenty of ambition",
+      "pronounced": "plen-nee-yuv-am-BI-shun /ˈplen.ti‿əv‿æmˈbɪʃ.ən/",
+      "explain": "Nối liên hoàn 3 từ 'plenty_of_ambition'; chữ 'nt' trong 'plenty' giọng Mỹ hay lướt thành 'plenny'!",
+      "level": "B2"
+    },
+    {
+      "lineId": "l6",
+      "time": 19.81,
+      "phrase": "sort of person",
+      "pronounced": "sor-duh PER-suhn /ˈsɔːr.də ˈpɜːr.sən/",
+      "explain": "'sort of' thường được giảm nhẹ thành 'sorta' khi nói nhanh; nhấn trọng âm vào 'flexible' và 'person'.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l7",
+      "time": 25.84,
+      "phrase": "determined enough, but she's a little tough",
+      "pronounced": "di-ter-mind-i-nuf, bud sheez-uh lid-əl tuf",
+      "explain": "Nối /d/ của 'determined' sang 'enough' + flap T trong 'little' (/ˈlɪd.əl/) + 'gh' trong 'tough' đọc là /f/!",
+      "level": "B2"
+    },
+    {
+      "lineId": "l8",
+      "time": 30.73,
+      "phrase": "give her a try",
+      "pronounced": "giv-er-uh try /ɡɪv‿ər‿ə traɪ/",
+      "explain": "Âm /h/ ở đại từ không nhấn 'her' thường bị lược bỏ, nối mượt 3 từ 'give + her + a' thành một nhịp.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l8",
+      "time": 30.73,
+      "phrase": "works out",
+      "pronounced": "werk-sowt /wɜːrks‿aʊt/",
+      "explain": "Âm /s/ cuối 'works' nối thẳng sang nguyên âm đôi /aʊ/ của 'out'.",
+      "level": "B2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "suitable",
+      "ipa": "/ˈsuːtəbl/",
+      "pos": "adj",
+      "meaning": "phù hợp, thích hợp",
+      "example": "Well, this woman may be suitable for the job.",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/ˈsuːtəbl/"
+    },
+    {
+      "lineId": "l1",
+      "word": "woman",
+      "ipa": "/ˈwʊmən/",
+      "pos": "n",
+      "meaning": "người phụ nữ",
+      "example": "Well, this woman may be suitable for the job.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈwʊmən/"
+    },
+    {
+      "lineId": "l1",
+      "word": "may",
+      "ipa": "/meɪ/",
+      "pos": "v",
+      "meaning": "có thể, có lẽ (động từ khuyết thiếu)",
+      "example": "Well, this woman may be suitable for the job.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/meɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "job",
+      "ipa": "/dʒɑːb/",
+      "pos": "n",
+      "meaning": "công việc, vị trí tuyển dụng",
+      "example": "Well, this woman may be suitable for the job.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/dʒɒb/"
+    },
+    {
+      "lineId": "l2",
+      "word": "energetic",
+      "ipa": "/ˌenərˈdʒetɪk/",
+      "pos": "adj",
+      "meaning": "tràn đầy năng lượng, năng nổ",
+      "example": "But is she energetic enough?",
+      "time": 3.65,
+      "level": "B1",
+      "ipaUk": "/ˌenəˈdʒetɪk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "enough",
+      "ipa": "/ɪˈnʌf/",
+      "pos": "adv",
+      "meaning": "đủ (đứng sau tính từ hoặc trạng từ)",
+      "example": "But is she energetic enough?",
+      "time": 3.65,
+      "level": "A2",
+      "ipaUk": "/ɪˈnʌf/"
+    },
+    {
+      "lineId": "l3",
+      "word": "certainly",
+      "ipa": "/ˈsɜːrtnli/",
+      "pos": "adv",
+      "meaning": "chắc chắn, nhất định",
+      "example": "Yes, she certainly seems to have lots of energy.",
+      "time": 6.74,
+      "level": "B1",
+      "ipaUk": "/ˈsɜːtnli/"
+    },
+    {
+      "lineId": "l3",
+      "word": "energy",
+      "ipa": "/ˈenərdʒi/",
+      "pos": "n",
+      "meaning": "năng lượng, sức sống",
+      "example": "Yes, she certainly seems to have lots of energy.",
+      "time": 6.74,
+      "level": "A2",
+      "ipaUk": "/ˈenədʒi/"
+    },
+    {
+      "lineId": "l4",
+      "word": "ambitious",
+      "ipa": "/æmˈbɪʃəs/",
+      "pos": "adj",
+      "meaning": "có tham vọng, cầu tiến",
+      "example": "Mmm. She's got to be ambitious too. Is she?",
+      "time": 10.67,
+      "level": "B1",
+      "ipaUk": "/æmˈbɪʃəs/"
+    },
+    {
+      "lineId": "l5",
+      "word": "ambition",
+      "ipa": "/æmˈbɪʃn/",
+      "pos": "n",
+      "meaning": "tham vọng, hoài bão",
+      "example": "Yes, she has plenty of ambition.",
+      "time": 16.7,
+      "level": "B1",
+      "ipaUk": "/æmˈbɪʃn/"
+    },
+    {
+      "lineId": "l6",
+      "word": "flexible",
+      "ipa": "/ˈfleksəbl/",
+      "pos": "adj",
+      "meaning": "linh hoạt, dễ thích nghi",
+      "example": "And we really need a flexible sort of person. Do you think she is?",
+      "time": 19.81,
+      "level": "B2",
+      "ipaUk": "/ˈfleksəbl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "And we really need a flexible sort of person. Do you think she is?",
+      "time": 19.81,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l6",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần",
+      "example": "And we really need a flexible sort of person. Do you think she is?",
+      "time": 19.81,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l6",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, cho rằng",
+      "example": "And we really need a flexible sort of person. Do you think she is?",
+      "time": 19.81,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "determined",
+      "ipa": "/dɪˈtɜːrmɪnd/",
+      "pos": "adj",
+      "meaning": "quyết tâm, kiên định",
+      "example": "Mmm. She seems to be determined enough, but she's a little tough.",
+      "time": 25.84,
+      "level": "B1",
+      "ipaUk": "/dɪˈtɜːmɪnd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "tough",
+      "ipa": "/tʌf/",
+      "pos": "adj",
+      "meaning": "cứng rắn, mạnh mẽ (đôi khi hơi khó tính)",
+      "example": "Mmm. She seems to be determined enough, but she's a little tough.",
+      "time": 25.84,
+      "level": "B2",
+      "ipaUk": "/tʌf/"
+    },
+    {
+      "lineId": "l7",
+      "word": "little",
+      "ipa": "/ˈlɪtl/",
+      "pos": "adv",
+      "meaning": "hơi, một chút (trong 'a little tough')",
+      "example": "Mmm. She seems to be determined enough, but she's a little tough.",
+      "time": 25.84,
+      "level": "A1",
+      "ipaUk": "/ˈlɪtl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "try",
+      "ipa": "/traɪ/",
+      "pos": "n",
+      "meaning": "lần thử, cơ hội thử sức",
+      "example": "Well I guess we'll give her a try, and see how she works out!",
+      "time": 30.73,
+      "level": "A1",
+      "ipaUk": "/traɪ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "guess",
+      "ipa": "/ɡes/",
+      "pos": "v",
+      "meaning": "đoán, cho là",
+      "example": "Well I guess we'll give her a try, and see how she works out!",
+      "time": 30.73,
+      "level": "A2",
+      "ipaUk": "/ɡes/"
+    },
+    {
+      "lineId": "l8",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "xem thử, đánh giá xem",
+      "example": "Well I guess we'll give her a try, and see how she works out!",
+      "time": 30.73,
+      "level": "A2",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l8",
+      "word": "how",
+      "ipa": "/haʊ/",
+      "pos": "adv",
+      "meaning": "như thế nào, bằng cách nào",
+      "example": "Well I guess we'll give her a try, and see how she works out!",
+      "time": 30.73,
+      "level": "A1",
+      "ipaUk": "/haʊ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "be suitable for",
+      "ipa": "/biː ˈsuːtəbl fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "phù hợp với (công việc, vai trò, hoàn cảnh)",
+      "example": "Well, this woman may be suitable for the job.",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/biː ˈsuːtəbl fɔː(r)/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "lots of energy",
+      "ipa": "/lɑːts əv ˈenərdʒi/",
+      "pos": "cụm danh từ",
+      "meaning": "rất nhiều năng lượng",
+      "example": "Yes, she certainly seems to have lots of energy.",
+      "time": 6.74,
+      "level": "B1",
+      "ipaUk": "/lɒts əv ˈenədʒi/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "has got to be",
+      "ipa": "/hæz ɡɑːt tə biː/",
+      "pos": "cụm động từ",
+      "meaning": "nhất định phải là (khẩu ngữ nhấn mạnh)",
+      "example": "Mmm. She's got to be ambitious too. Is she?",
+      "time": 10.67,
+      "level": "B1",
+      "ipaUk": "/hæz ɡɒt tə biː/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "plenty of ambition",
+      "ipa": "/ˈplenti əv æmˈbɪʃn/",
+      "pos": "cụm danh từ",
+      "meaning": "rất nhiều tham vọng / hoài bão",
+      "example": "Yes, she has plenty of ambition.",
+      "time": 16.7,
+      "level": "B1",
+      "ipaUk": "/ˈplenti əv æmˈbɪʃn/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "sort of person",
+      "ipa": "/sɔːrt əv ˈpɜːrsn/",
+      "pos": "cụm danh từ",
+      "meaning": "kiểu người, mẫu người",
+      "example": "And we really need a flexible sort of person. Do you think she is?",
+      "time": 19.81,
+      "level": "B1",
+      "ipaUk": "/sɔːt əv ˈpɜːsn/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "seems to be",
+      "ipa": "/siːmz tə biː/",
+      "pos": "cụm động từ",
+      "meaning": "có vẻ như là, dường như là",
+      "example": "Mmm. She seems to be determined enough, but she's a little tough.",
+      "time": 25.84,
+      "level": "B1",
+      "ipaUk": "/siːmz tə biː/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "give her a try",
+      "ipa": "/ɡɪv hər ə traɪ/",
+      "pos": "cụm động từ",
+      "meaning": "cho cô ấy cơ hội thử sức (cụm gốc: give someone a try)",
+      "example": "Well I guess we'll give her a try, and see how she works out!",
+      "time": 30.73,
+      "level": "B1",
+      "ipaUk": "/ɡɪv hər ə traɪ/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "works out",
+      "ipa": "/wɜːrks aʊt/",
+      "pos": "cụm động từ",
+      "meaning": "tiến triển tốt, làm việc hiệu quả (cụm gốc: work out)",
+      "example": "Well I guess we'll give her a try, and see how she works out!",
+      "time": 30.73,
+      "level": "B2",
+      "ipaUk": "/wɜːks aʊt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "[Someone / Something] may be suitable for [the role / job].",
+      "meaning": "[Ai đó / Cái gì] có thể phù hợp với [vị trí / công việc].",
+      "nuance": "Mẫu câu đánh giá chuyên nghiệp, thận trọng khi bàn về ứng viên hoặc đề xuất giải pháp trong cuộc họp.",
+      "quote": "Well, this woman may be suitable for the job.",
+      "time": 0.0,
+      "examples": [
+        "This candidate may be suitable for the product manager role.",
+        "That approach may not be suitable for a small startup."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "Is [he / she / it] [adj] enough?",
+      "meaning": "[Anh ấy / Cô ấy / Nó] có đủ [tố chất] không?",
+      "nuance": "Luôn đặt 'enough' SAU tính từ để hỏi kiểm tra xem người hoặc phương án có đáp ứng tiêu chí hay chưa.",
+      "quote": "But is she energetic enough?",
+      "time": 3.65,
+      "examples": [
+        "Is he experienced enough to lead the client pitch?",
+        "Is this schedule flexible enough for remote team members?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l3",
+      "chunk": "[He / She] certainly seems to have [lots of + N].",
+      "meaning": "[Anh ấy / Cô ấy] chắc chắn có vẻ rất giàu [phẩm chất / năng lượng].",
+      "nuance": "Cách nhận xét ứng viên hoặc đồng nghiệp tinh tế, khách quan ('certainly seems to have').",
+      "quote": "Yes, she certainly seems to have lots of energy.",
+      "time": 6.74,
+      "examples": [
+        "He certainly seems to have lots of experience.",
+        "She certainly seems to have strong leadership skills."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "[He / She]'s got to be [adj] too.",
+      "meaning": "[Anh ấy / Cô ấy] cũng phải [có tố chất gì] nữa.",
+      "nuance": "'has got to' (= must / have to) nhấn mạnh yêu cầu bắt buộc với giọng điệu tự nhiên nơi công sở; đọc nhanh rút thành 'gotta'.",
+      "quote": "She's got to be ambitious too.",
+      "time": 10.67,
+      "examples": [
+        "A good project lead has got to be patient too.",
+        "Our new designer has got to be detail-oriented too."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l5",
+      "chunk": "[He / She] has plenty of [noun].",
+      "meaning": "[Anh ấy / Cô ấy] có rất nhiều [tham vọng / kinh nghiệm / thời gian].",
+      "nuance": "'plenty of' tự nhiên và mạnh hơn 'a lot of', đi được với cả danh từ đếm được lẫn không đếm được.",
+      "quote": "Yes, she has plenty of ambition.",
+      "time": 16.7,
+      "examples": [
+        "We still have plenty of time before the release.",
+        "He has plenty of hands-on experience."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c8",
+      "lineId": "l6",
+      "chunk": "We really need a [adj] sort of person. Do you think [he / she] is?",
+      "meaning": "Chúng ta thật sự cần một người kiểu [tính từ]. Bạn có nghĩ [anh/cô ấy] như vậy không?",
+      "nuance": "Mẫu thảo luận tuyển dụng / đánh giá nhân sự rất tự nhiên ở mức B1–B2.",
+      "quote": "And we really need a flexible sort of person. Do you think she is?",
+      "time": 19.81,
+      "examples": [
+        "We really need a proactive sort of person for this role.",
+        "We need a detail-oriented sort of person. Do you think he is?"
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "[He / She] seems to be [adj], but [he / she]'s a little [adj].",
+      "meaning": "[Anh ấy / Cô ấy] trông có vẻ [tích cực], nhưng hơi [hạn chế] một chút.",
+      "nuance": "Công thức nhận xét hai chiều cực tinh tế trong phỏng vấn tuyển dụng hoặc góp ý đồng nghiệp để tránh nghe quá gay gắt.",
+      "quote": "She seems to be determined enough, but she's a little tough.",
+      "time": 25.84,
+      "examples": [
+        "He seems to be very capable, but he's a little quiet in meetings.",
+        "She seems to be well-organized, but she's a little strict with deadlines."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "We'll give [someone / something] a try, and see how [it / he / she] works out.",
+      "meaning": "Chúng ta cứ thử [ai đó / phương án nào], rồi xem tiến triển thế nào.",
+      "nuance": "Câu chốt quyết định đậm chất bản xứ khi muốn thử nghiệm nhân sự mới, quy trình mới hoặc một công cụ mới.",
+      "quote": "Well I guess we'll give her a try, and see how she works out!",
+      "time": 30.73,
+      "examples": [
+        "Let's give this new tool a try, and see how it works out.",
+        "I guess we'll give him a try during probation and see how he works out."
+      ],
+      "level": "B2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Người phụ nữ này có thể phù hợp với công việc đấy.",
+      "en": "This woman may be suitable for the job.",
+      "tip": "Đọc 'suitable' là /ˈsuː.tə.bəl/, lướt nhẹ 'for the'.",
+      "backchain": [
+        "for the job.",
+        "suitable for the job.",
+        "This woman may be suitable for the job."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Nhưng cô ấy có đủ năng lượng không?",
+      "en": "But is she energetic enough?",
+      "tip": "Nối 'energetic_enough' → /ˌɛn.ərˈdʒɛd.ɪk‿ɪˈnʌf/, nhớ 'enough' đứng sau tính từ.",
+      "backchain": [
+        "energetic enough?",
+        "is she energetic enough?",
+        "But is she energetic enough?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Cô ấy cũng phải có tham vọng nữa.",
+      "en": "She's got to be ambitious too.",
+      "tip": "Rút tự nhiên 'got to' thành 'gotta' /ˈɡɑːd.ə/.",
+      "backchain": [
+        "ambitious too.",
+        "got to be ambitious too.",
+        "She's got to be ambitious too."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Chúng ta thực sự cần một kiểu người linh hoạt.",
+      "en": "We really need a flexible sort of person.",
+      "tip": "Đọc lướt 'sort of' thành 'sorta' /ˈsɔːr.də/.",
+      "backchain": [
+        "sort of person.",
+        "a flexible sort of person.",
+        "We really need a flexible sort of person."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Cô ấy trông có vẻ đủ quyết tâm, nhưng hơi cứng rắn một chút.",
+      "en": "She seems to be determined enough, but she's a little tough.",
+      "tip": "Nhấn âm 2 'determined' /dɪˈtɜːr.mɪnd/ và đọc 'tough' /tʌf/.",
+      "backchain": [
+        "but she's a little tough.",
+        "determined enough, but she's a little tough.",
+        "She seems to be determined enough, but she's a little tough."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Chúng ta cứ cho cô ấy thử sức, rồi xem cô ấy làm việc thế nào!",
+      "en": "We'll give her a try, and see how she works out!",
+      "tip": "Nuốt /h/ nối 'give_her_a' → /ɡɪv‿ər‿ə/, nối 'works_out' → /wɜːrks‿aʊt/.",
+      "backchain": [
+        "how she works out!",
+        "and see how she works out!",
+        "We'll give her a try, and see how she works out!"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Anh ấy có đủ kinh nghiệm để dẫn dắt dự án không?",
+      "en": "Is he experienced enough to lead the project?",
+      "tip": "Áp dụng mẫu 'Is [he] [adj] enough?' vào công sở.",
+      "backchain": [
+        "to lead the project?",
+        "experienced enough to lead the project?",
+        "Is he experienced enough to lead the project?"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Hãy cứ thử quy trình mới này rồi xem kết quả ra sao.",
+      "en": "Let's give this new workflow a try, and see how it works out.",
+      "tip": "Áp dụng mẫu 'give [something] a try, and see how it works out'.",
+      "backchain": [
+        "how it works out.",
+        "a try, and see how it works out.",
+        "Let's give this new workflow a try, and see how it works out."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Quản lý tuyển dụng (Hiring Debrief)",
+      "scenario": "Bạn và trưởng nhóm vừa phỏng vấn xong một ứng viên mới và đang thảo luận xem có nên nhận người này không.",
+      "question": "So, what did you think of the candidate we just interviewed? Do you think she's suitable for the job?",
+      "targetChunks": [
+        "[Someone] may be suitable for [the role / job]",
+        "[He / She] seems to be [adj], but [he / she]'s a little [adj]",
+        "We'll give [someone] a try, and see how [he / she] works out"
+      ],
+      "sampleAnswer": "She may be suitable for the job—she certainly seems to have lots of energy and plenty of ambition. She seems to be determined enough, though she's a little tough. Still, I think we should give her a try and see how she works out."
+    },
+    {
+      "id": "rp2",
+      "role": "Trưởng bộ phận nhân sự (HR Planning)",
+      "scenario": "HR hỏi bạn team đang tìm mẫu người như thế nào cho vị trí sắp mở.",
+      "question": "Before we post the job description, what kind of person are you really looking for on your team?",
+      "targetChunks": [
+        "a [adj] sort of person",
+        "[He / She]'s got to be [adj] too"
+      ],
+      "sampleAnswer": "We really need a flexible sort of person who can adapt quickly. They've got to be energetic and ambitious too, because our next quarter is going to be very busy."
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp đề xuất công cụ mới (Team Meeting)",
+      "scenario": "Đồng nghiệp đề xuất dùng thử một phần mềm quản lý công việc mới nhưng vẫn băn khoăn xem có hợp với team không.",
+      "question": "I'm not 100% sure this app is flexible enough for our whole team. Should we switch to it?",
+      "targetChunks": [
+        "[Something] may be suitable for [the team]",
+        "give [something] a try, and see how it works out"
+      ],
+      "sampleAnswer": "It may be suitable for our daily tasks, and it seems to be simple enough to learn. Let's give it a try for two weeks and see how it works out!"
+    }
+  ],
+  "step5Prompts": [
+    "Mô tả 1 ứng viên hoặc đồng nghiệp lý tưởng cho team của bạn bằng 'suitable for', 'a ... sort of person' và 'has got to be ...'.",
+    "Nhận xét cân bằng 2 mặt về một người hoặc một giải pháp công việc bằng mẫu 'seems to be ..., but ... a little ...'.",
+    "Đề xuất thử nghiệm một ý tưởng, thói quen hoặc công cụ mới trong tuần này bằng 'give ... a try, and see how ... works out'."
+  ]
+}

@@ -1,0 +1,1114 @@
+{
+  "id": "dd-67-we-must-be-out-of-them",
+  "order": 61,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/67-we-must-be-out-of-them.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/67-we-must-be-out-of-them.465/listen-and-type",
+  "title": "67. We Must be Out of Them — Chắc chúng ta hết rồi",
+  "subtitle": "DailyDictation • Hội thoại A2 (14 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Sức khỏe & Quan tâm hằng ngày",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 49.97,
+  "context": "Đoạn hội thoại ấm áp pha chút hài hước giữa hai người sống chung hoặc bạn thân (trình độ A2): người A về muộn vì lỡ xe buýt và nhận ra người B trông mệt mỏi, hắt hơi liên tục như sắp bị cảm. Người A mở tủ thuốc tìm aspirin thì thấy hết sạch nên định chạy ra hiệu thuốc mua thêm, rồi trêu đùa cực duyên khi người B hắt hơi ngay giữa câu nhờ vả.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.6,
+      "speaker": "A",
+      "text": "Hi! Sorry I'm late. I missed the bus.",
+      "vi": "Chào! Xin lỗi mình về muộn nhé. Mình bị lỡ chuyến xe buýt.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "missed the bus",
+          "detail": "'miss' kết hợp với phương tiện giao thông (bus, train, flight) mang nghĩa 'bị lỡ chuyến'."
+        },
+        {
+          "type": "speech",
+          "phrase": "missed the",
+          "detail": "Đuôi '-ed' của 'missed' đọc là /t/ nhưng gần như nuốt nhẹ trước âm /ð/ của 'the' (/mɪs ðə/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 4.15,
+      "end": 9.69,
+      "speaker": "B",
+      "text": "Oh, that's OK. I had time to clean up before you came.",
+      "vi": "Ồ, không sao đâu. Mình cũng có thời gian dọn dẹp trước khi cậu tới.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "clean up",
+          "detail": "Cụm động từ nghĩa là dọn dẹp gọn gàng, lau chùi sạch sẽ."
+        },
+        {
+          "type": "speech",
+          "phrase": "clean up",
+          "detail": "Nối phụ âm cuối /n/ của 'clean' sang nguyên âm /ʌ/ của 'up' thành /kliːn‿ʌp/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 10.24,
+      "end": 12.12,
+      "speaker": "A",
+      "text": "You don't look very good.",
+      "vi": "Trông sắc mặt cậu không được khỏe lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "don't look very good",
+          "detail": "Trong ngữ cảnh sức khỏe, 'not look very good' / 'not look well' nghĩa là trông nhợt nhạt, có vẻ đang ốm."
+        },
+        {
+          "type": "speech",
+          "phrase": "don't look",
+          "detail": "Âm /t/ cuối 'don't' đọc chặn hơi (glottal stop) trước âm /l/ của 'look'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 12.67,
+      "end": 17.51,
+      "speaker": "B",
+      "text": "I must be getting a cold. I've been sneezing all day.",
+      "vi": "Chắc mình sắp bị cảm lạnh rồi. Cả ngày nay mình cứ hắt hơi suốt.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "must be getting a cold",
+          "detail": "'must be + V-ing' diễn tả suy đoán rất có cơ sở ở hiện tại ('chắc chắn là đang bị...')."
+        },
+        {
+          "type": "speech",
+          "phrase": "getting a cold",
+          "detail": "Flap T trong 'getting' (/ˈɡet̬.ɪŋ/) và nối /ŋ/ nhẹ sang mạo từ 'a' (/ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 18.06,
+      "end": 19.94,
+      "speaker": "B",
+      "text": "A-A-ATCHOO!",
+      "vi": "Hắt-hắt-xì!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "A-A-ATCHOO",
+          "detail": "Từ tượng thanh mô phỏng tiếng hắt hơi trong tiếng Anh (tương đương 'hắt xì' trong tiếng Việt)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 20.49,
+      "end": 22.36,
+      "speaker": "A",
+      "text": "Bless you.",
+      "vi": "Trộm vía / Sức khỏe nhé (lời chúc khi ai đó hắt hơi).",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Bless you",
+          "detail": "Câu phép lịch sự phổ biến trong văn hóa phương Tây nói ngay khi ai đó hắt hơi (rút gọn của 'God bless you')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Bless you",
+          "detail": "Khi nói nhanh, /s/ gặp /j/ thường hòa thành âm /ʃ/: nghe gần như 'Blesh-you' (/ˈbleʃ.uː/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.91,
+      "end": 24.78,
+      "speaker": "B",
+      "text": "Thank you.",
+      "vi": "Cảm ơn cậu.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Thank you",
+          "detail": "Đặt đầu lưỡi giữa hai răng cho âm /θ/ của 'thank' và nối /k/ sang 'you' thành /ˈθæŋk.juː/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 25.33,
+      "end": 27.2,
+      "speaker": "A",
+      "text": "You must be getting a cold.",
+      "vi": "Đúng là cậu sắp bị cảm thật rồi đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "You must be getting a cold",
+          "detail": "Lặp lại câu suy đoán của đối phương với giọng đồng cảm để xác nhận sau khi nghe tiếng hắt hơi."
+        },
+        {
+          "type": "speech",
+          "phrase": "must be",
+          "detail": "Âm /t/ ở cuối 'must' nuốt nhẹ trước phụ âm môi /b/ của 'be' thành /mʌs biː/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 27.75,
+      "end": 31.09,
+      "speaker": "A",
+      "text": "Why don't you go lie down? I'll bring you some aspirin.",
+      "vi": "Sao cậu không đi nằm nghỉ đi? Để mình mang cho cậu ít thuốc aspirin.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "go lie down",
+          "detail": "Trong tiếng Anh-Mỹ giao tiếp, người ta thường bỏ 'and' sau 'go' ('go lie down' = 'go and lie down')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Why don't you",
+          "detail": "Nối biến âm rất đặc trưng: /t/ + /j/ đọc thành /tʃ/ -> 'Why don-cha' (/waɪ ˈdoʊn.tʃə/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 31.64,
+      "end": 34.9,
+      "speaker": "A",
+      "text": "I don't see any aspirin in the medicine cabinet.",
+      "vi": "Mình chẳng thấy viên aspirin nào trong tủ thuốc cả.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "medicine cabinet",
+          "detail": "Tủ thuốc nhỏ (thường gắn trên tường phòng tắm phía sau gương trong nhà ở Mỹ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "aspirin / medicine",
+          "detail": "Trong giọng Mỹ nói tự nhiên, cả 'aspirin' (/ˈæs.prɪn/) và 'medicine' (/ˈmed.ɪ.sən/) thường nuốt gọn thành 2 âm tiết."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 35.45,
+      "end": 37.76,
+      "speaker": "B",
+      "text": "We must be out of them.",
+      "vi": "Chắc nhà mình hết sạch rồi đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "be out of them",
+          "detail": "'be out of something' nghĩa là đã dùng hết, không còn dự trữ nữa."
+        },
+        {
+          "type": "speech",
+          "phrase": "out of them",
+          "detail": "Đọc lướt rất nhanh thành /ˈaʊt̬.ə.ðəm/ hoặc lược nhẹ /ð/ thành 'outta 'em'."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 38.31,
+      "end": 41.74,
+      "speaker": "A",
+      "text": "I'll go to the drugstore. Is there anything else we need?",
+      "vi": "Để mình ra hiệu thuốc mua. Nhà mình còn cần gì khác nữa không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "drugstore",
+          "detail": "Hiệu thuốc tây (từ tiếng Anh-Mỹ, thường bán thêm cả đồ dùng cá nhân; tương đương 'pharmacy')."
+        },
+        {
+          "type": "speech",
+          "phrase": "anything else",
+          "detail": "Nhấn rõ 'else' (/els/) để hỏi xem còn bổ sung thêm món nào ngoài aspirin không."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 42.29,
+      "end": 45.72,
+      "speaker": "B",
+      "text": "Could you get some... ATCHOO...",
+      "vi": "Cậu mua giùm ít... HẮT XÌ...",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Could you",
+          "detail": "Âm /d/ nối sang /j/ biến âm tự nhiên thành /dʒ/, nghe thành 'Could-ja' (/ˈkʊdʒ.ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 46.27,
+      "end": 49.97,
+      "speaker": "A",
+      "text": "I don't know if they sell ATCHOO here, but I'll check!",
+      "vi": "Mình không biết ở đây họ có bán 'hắt xì' không nữa, nhưng để mình hỏi thử xem!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'll check",
+          "detail": "Câu chốt ngắn gọn nghĩa là 'để tôi xem thử / kiểm tra xem', ở đây tạo hiệu ứng đùa vui rất duyên."
+        },
+        {
+          "type": "speech",
+          "phrase": "I don't know if",
+          "detail": "'I don't know' rút gọn thành 'I dunno' (/aɪ dʌˈnoʊ/) và nối liền sang 'if'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Sorry I'm late. I missed the bus.",
+      "pronounced": "SAR-ee aym layt. ay mɪs ðə bʌs",
+      "explain": "Âm /t/ trong 'missed' (/mɪst/) đứng ngay trước 'the' nên thường bị nuốt nhẹ giúp câu trôi chảy hơn.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 4.15,
+      "phrase": "clean up before you came",
+      "pronounced": "klee-NʌP bɪ-FOR yə kaym",
+      "explain": "Nối /n/ của 'clean' sang 'up' (/kliːn‿ʌp/); giảm âm 'you' thành /jə/ không nhấn trọng âm.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 10.24,
+      "phrase": "You don't look very good.",
+      "pronounced": "yə dohn lʊk VER-ee gʊd",
+      "explain": "Âm /t/ cuối 'don't' bị chặn hơi trước phụ âm /l/ của 'look'; trọng âm rơi vào 'look' và 'good'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 12.67,
+      "phrase": "must be getting a cold",
+      "pronounced": "mʌs bee GED-ɪŋ-ə kohld",
+      "explain": "Nuốt /t/ cuối 'must' trước 'be'; đọc flap T trong 'getting' (/ˈɡet̬.ɪŋ/) rồi nối sang 'a'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 12.67,
+      "phrase": "I've been sneezing all day.",
+      "pronounced": "ayv bɪn SNEE-zɪŋ awl day",
+      "explain": "'been' trong giọng Mỹ luôn đọc ngắn là /bɪn/ (không đọc /biːn/); nối nhẹ /ŋ/ sang 'all'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 20.49,
+      "phrase": "Bless you.",
+      "pronounced": "BLESH-yoo",
+      "explain": "Đồng hóa phụ âm kinh điển: /s/ cuối 'bless' gặp /j/ đầu 'you' tạo thành âm /ʃ/ mềm.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 27.75,
+      "phrase": "Why don't you go lie down?",
+      "pronounced": "way DOHN-chə goh lay down",
+      "explain": "'don't you' luôn biến âm /t/ + /j/ thành /tʃ/ (/ˈdoʊn.tʃə/), nói rất nhanh trong câu gợi ý.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 31.64,
+      "phrase": "aspirin in the medicine cabinet",
+      "pronounced": "ÆS-prɪn-ɪn ðə MED-ə-sən KÆB-nɪt",
+      "explain": "Cả 'aspirin' và 'cabinet' thường rụng nguyên âm schwa ở giữa khi nói tốc độ bản xứ (/ˈæs.prɪn/, /ˈkæb.nɪt/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 35.45,
+      "phrase": "We must be out of them.",
+      "pronounced": "wee mʌs bee OW-də-ðəm",
+      "explain": "'must be' lược /t/, 'out of' biến thành flap T + schwa (/ˈaʊt̬.ə/), 'them' giảm thành /ðəm/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l12",
+      "time": 38.31,
+      "phrase": "Is there anything else we need?",
+      "pronounced": "ɪz ðer EN-ee-θɪŋ els wee need",
+      "explain": "Nối cụm 'Is there' mượt mà; nhấn mạnh trọng âm vào 'else' và lên giọng cuối câu hỏi Yes/No.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l13",
+      "time": 42.29,
+      "phrase": "Could you get some...",
+      "pronounced": "KʊD-jə get sʌm",
+      "explain": "'Could you' biến âm /d/ + /j/ thành /dʒ/ (/ˈkʊdʒ.ə/), âm 'some' ở đây kéo dài nhẹ vì đang suy nghĩ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l14",
+      "time": 46.27,
+      "phrase": "I don't know if they sell",
+      "pronounced": "ay də-NOH-wɪf ðay sel",
+      "explain": "'don't know' rút gọn thành /dəˈnoʊ/, chèn bán nguyên âm /w/ nhẹ nối sang 'if'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "hi",
+      "ipa": "/haɪ/",
+      "pos": "interj",
+      "meaning": "chào (thân mật)",
+      "example": "Hi! Sorry I'm late. I missed the bus.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/haɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "xin lỗi, rất tiếc",
+      "example": "Hi! Sorry I'm late. I missed the bus.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l1",
+      "word": "late",
+      "ipa": "/leɪt/",
+      "pos": "adj",
+      "meaning": "muộn, trễ giờ",
+      "example": "Hi! Sorry I'm late. I missed the bus.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/leɪt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "missed",
+      "ipa": "/mɪst/",
+      "pos": "v",
+      "meaning": "đã bỏ lỡ (quá khứ của miss)",
+      "example": "Hi! Sorry I'm late. I missed the bus.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/mɪst/"
+    },
+    {
+      "lineId": "l1",
+      "word": "bus",
+      "ipa": "/bʌs/",
+      "pos": "n",
+      "meaning": "xe buýt",
+      "example": "Hi! Sorry I'm late. I missed the bus.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/bʌs/"
+    },
+    {
+      "lineId": "l2",
+      "word": "oh",
+      "ipa": "/əʊ/",
+      "pos": "interj",
+      "meaning": "ồ, à",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/əʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "OK",
+      "ipa": "/əʊˈkeɪ/",
+      "pos": "adj",
+      "meaning": "ổn, không sao đâu",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/əʊˈkeɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "had",
+      "ipa": "/hæd/",
+      "pos": "v",
+      "meaning": "đã có (quá khứ của have)",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/hæd/"
+    },
+    {
+      "lineId": "l2",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l2",
+      "word": "clean",
+      "ipa": "/kliːn/",
+      "pos": "v",
+      "meaning": "dọn dẹp, lau chùi",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/kliːn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "up",
+      "ipa": "/ʌp/",
+      "pos": "adv",
+      "meaning": "gọn gàng, hoàn toàn (trong cụm clean up)",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/ʌp/"
+    },
+    {
+      "lineId": "l2",
+      "word": "before",
+      "ipa": "/bɪˈfɔːr/",
+      "pos": "conj",
+      "meaning": "trước khi",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/bɪˈfɔː(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "came",
+      "ipa": "/keɪm/",
+      "pos": "v",
+      "meaning": "đã đến (quá khứ của come)",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/keɪm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "look",
+      "ipa": "/lʊk/",
+      "pos": "v",
+      "meaning": "trông có vẻ, có diện mạo",
+      "example": "You don't look very good.",
+      "time": 10.24,
+      "level": "A1",
+      "ipaUk": "/lʊk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất, lắm",
+      "example": "You don't look very good.",
+      "time": 10.24,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l3",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "khỏe khoắn, ổn (về sức khỏe)",
+      "example": "You don't look very good.",
+      "time": 10.24,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "must",
+      "ipa": "/mʌst/",
+      "pos": "modal",
+      "meaning": "chắc hẳn là (suy đoán có căn cứ)",
+      "example": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "level": "A2",
+      "ipaUk": "/mʌst/"
+    },
+    {
+      "lineId": "l4",
+      "word": "getting",
+      "ipa": "/ˈɡetɪŋ/",
+      "pos": "v",
+      "meaning": "đang mắc phải, đang bị (V-ing của get)",
+      "example": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "level": "A1",
+      "ipaUk": "/ˈɡetɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "cold",
+      "ipa": "/kəʊld/",
+      "pos": "n",
+      "meaning": "bệnh cảm lạnh",
+      "example": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "level": "A1",
+      "ipaUk": "/kəʊld/"
+    },
+    {
+      "lineId": "l4",
+      "word": "sneezing",
+      "ipa": "/ˈsniːzɪŋ/",
+      "pos": "v",
+      "meaning": "hắt hơi, nhảy mũi (V-ing của sneeze)",
+      "example": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "level": "B1",
+      "ipaUk": "/ˈsniːzɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "det",
+      "meaning": "suốt, cả (cả ngày)",
+      "example": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l4",
+      "word": "day",
+      "ipa": "/deɪ/",
+      "pos": "n",
+      "meaning": "ngày",
+      "example": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "level": "A1",
+      "ipaUk": "/deɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "atchoo",
+      "ipa": "/əˈtʃuː/",
+      "pos": "interj",
+      "meaning": "hắt xì (từ tượng thanh mô phỏng tiếng hắt hơi)",
+      "example": "A-A-ATCHOO!",
+      "time": 18.06,
+      "level": "B1",
+      "ipaUk": "/əˈtʃuː/"
+    },
+    {
+      "lineId": "l6",
+      "word": "bless",
+      "ipa": "/bles/",
+      "pos": "v",
+      "meaning": "ban phước lành (trong câu chúc Bless you khi hắt hơi)",
+      "example": "Bless you.",
+      "time": 20.49,
+      "level": "B1",
+      "ipaUk": "/bles/"
+    },
+    {
+      "lineId": "l7",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you.",
+      "time": 22.91,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    },
+    {
+      "lineId": "l9",
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adv",
+      "meaning": "tại sao (trong câu gợi ý Why don't you...?)",
+      "example": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/waɪ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi",
+      "example": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "lie",
+      "ipa": "/laɪ/",
+      "pos": "v",
+      "meaning": "nằm (trong cụm lie down – nằm xuống nghỉ)",
+      "example": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "level": "A2",
+      "ipaUk": "/laɪ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "down",
+      "ipa": "/daʊn/",
+      "pos": "adv",
+      "meaning": "xuống",
+      "example": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/daʊn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "bring",
+      "ipa": "/brɪŋ/",
+      "pos": "v",
+      "meaning": "mang đến, đem lại",
+      "example": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/brɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "some",
+      "ipa": "/sʌm/",
+      "pos": "det",
+      "meaning": "một ít, vài",
+      "example": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/sʌm/"
+    },
+    {
+      "lineId": "l9",
+      "word": "aspirin",
+      "ipa": "/ˈæsprɪn/",
+      "pos": "n",
+      "meaning": "thuốc giảm đau hạ sốt aspirin",
+      "example": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "level": "B1",
+      "ipaUk": "/ˈæsprɪn/"
+    },
+    {
+      "lineId": "l10",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "nhìn thấy, thấy",
+      "example": "I don't see any aspirin in the medicine cabinet.",
+      "time": 31.64,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l10",
+      "word": "any",
+      "ipa": "/ˈeni/",
+      "pos": "det",
+      "meaning": "bất kỳ, chút nào (dùng trong câu phủ định)",
+      "example": "I don't see any aspirin in the medicine cabinet.",
+      "time": 31.64,
+      "level": "A1",
+      "ipaUk": "/ˈeni/"
+    },
+    {
+      "lineId": "l10",
+      "word": "medicine",
+      "ipa": "/ˈmedɪsn/",
+      "pos": "n",
+      "meaning": "thuốc men, dược phẩm",
+      "example": "I don't see any aspirin in the medicine cabinet.",
+      "time": 31.64,
+      "level": "A2",
+      "ipaUk": "/ˈmedsn/"
+    },
+    {
+      "lineId": "l10",
+      "word": "cabinet",
+      "ipa": "/ˈkæbɪnət/",
+      "pos": "n",
+      "meaning": "tủ nhỏ có ngăn / cánh cửa",
+      "example": "I don't see any aspirin in the medicine cabinet.",
+      "time": 31.64,
+      "level": "B1",
+      "ipaUk": "/ˈkæbɪnət/"
+    },
+    {
+      "lineId": "l11",
+      "word": "out",
+      "ipa": "/aʊt/",
+      "pos": "adv",
+      "meaning": "hết, cạn sạch (trong cụm be out of)",
+      "example": "We must be out of them.",
+      "time": 35.45,
+      "level": "A2",
+      "ipaUk": "/aʊt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "drugstore",
+      "ipa": "/ˈdrʌɡstɔːr/",
+      "pos": "n",
+      "meaning": "hiệu thuốc tây (tiếng Anh-Mỹ)",
+      "example": "I'll go to the drugstore. Is there anything else we need?",
+      "time": 38.31,
+      "level": "A2",
+      "ipaUk": "/ˈdrʌɡstɔː(r)/"
+    },
+    {
+      "lineId": "l12",
+      "word": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pos": "pron",
+      "meaning": "bất cứ thứ gì",
+      "example": "I'll go to the drugstore. Is there anything else we need?",
+      "time": 38.31,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "else",
+      "ipa": "/els/",
+      "pos": "adv",
+      "meaning": "khác, thêm nữa",
+      "example": "I'll go to the drugstore. Is there anything else we need?",
+      "time": 38.31,
+      "level": "A1",
+      "ipaUk": "/els/"
+    },
+    {
+      "lineId": "l12",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần",
+      "example": "I'll go to the drugstore. Is there anything else we need?",
+      "time": 38.31,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l13",
+      "word": "could",
+      "ipa": "/kʊd/",
+      "pos": "modal",
+      "meaning": "có thể ... không (nhờ vả lịch sự)",
+      "example": "Could you get some... ATCHOO...",
+      "time": 42.29,
+      "level": "A1",
+      "ipaUk": "/kʊd/"
+    },
+    {
+      "lineId": "l13",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "mua, lấy giúp",
+      "example": "Could you get some... ATCHOO...",
+      "time": 42.29,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l14",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I don't know if they sell ATCHOO here, but I'll check!",
+      "time": 46.27,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "if",
+      "ipa": "/ɪf/",
+      "pos": "conj",
+      "meaning": "liệu xem có ... hay không",
+      "example": "I don't know if they sell ATCHOO here, but I'll check!",
+      "time": 46.27,
+      "level": "A1",
+      "ipaUk": "/ɪf/"
+    },
+    {
+      "lineId": "l14",
+      "word": "sell",
+      "ipa": "/sel/",
+      "pos": "v",
+      "meaning": "bán",
+      "example": "I don't know if they sell ATCHOO here, but I'll check!",
+      "time": 46.27,
+      "level": "A1",
+      "ipaUk": "/sel/"
+    },
+    {
+      "lineId": "l14",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây",
+      "example": "I don't know if they sell ATCHOO here, but I'll check!",
+      "time": 46.27,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l14",
+      "word": "but",
+      "ipa": "/bʌt/",
+      "pos": "conj",
+      "meaning": "nhưng",
+      "example": "I don't know if they sell ATCHOO here, but I'll check!",
+      "time": 46.27,
+      "level": "A1",
+      "ipaUk": "/bʌt/"
+    },
+    {
+      "lineId": "l14",
+      "word": "check",
+      "ipa": "/tʃek/",
+      "pos": "v",
+      "meaning": "kiểm tra, xem thử",
+      "example": "I don't know if they sell ATCHOO here, but I'll check!",
+      "time": 46.27,
+      "level": "A1",
+      "ipaUk": "/tʃek/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "miss the bus",
+      "ipa": "/mɪs ðə bʌs/",
+      "pos": "cụm động từ",
+      "meaning": "bị lỡ chuyến xe buýt",
+      "example": "Hi! Sorry I'm late. I missed the bus.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/mɪs ðə bʌs/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "clean up",
+      "ipa": "/kliːn ʌp/",
+      "pos": "cụm động từ",
+      "meaning": "dọn dẹp sạch sẽ, thu xếp gọn gàng",
+      "example": "Oh, that's OK. I had time to clean up before you came.",
+      "time": 4.15,
+      "level": "A2",
+      "ipaUk": "/kliːn ʌp/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "get a cold",
+      "ipa": "/ɡet ə kəʊld/",
+      "pos": "cụm động từ",
+      "meaning": "bị cảm lạnh (tương đương catch a cold)",
+      "example": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "level": "A2",
+      "ipaUk": "/ɡet ə kəʊld/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "all day",
+      "ipa": "/ɔːl deɪ/",
+      "pos": "cụm trạng từ",
+      "meaning": "suốt cả ngày",
+      "example": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "level": "A1",
+      "ipaUk": "/ɔːl deɪ/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "Bless you",
+      "ipa": "/bles juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "chúc sức khỏe / trộm vía (nói khi ai đó hắt hơi)",
+      "example": "Bless you.",
+      "time": 20.49,
+      "level": "A2",
+      "ipaUk": "/bles juː/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "lie down",
+      "ipa": "/laɪ daʊn/",
+      "pos": "cụm động từ",
+      "meaning": "nằm xuống nghỉ ngơi",
+      "example": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "level": "A2",
+      "ipaUk": "/laɪ daʊn/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "medicine cabinet",
+      "ipa": "/ˈmedɪsn ˈkæbɪnət/",
+      "pos": "cụm danh từ",
+      "meaning": "tủ thuốc gia đình",
+      "example": "I don't see any aspirin in the medicine cabinet.",
+      "time": 31.64,
+      "level": "B1",
+      "ipaUk": "/ˈmedsn ˈkæbɪnət/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "be out of something",
+      "ipa": "/biː aʊt əv ˈsʌmθɪŋ/",
+      "pos": "cụm giới từ",
+      "meaning": "hết sạch, không còn thứ gì nữa",
+      "example": "We must be out of them.",
+      "time": 35.45,
+      "level": "B1",
+      "ipaUk": "/biː aʊt əv ˈsʌmθɪŋ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Sorry I'm late. I [past-tense reason].",
+      "meaning": "Xin lỗi tôi đến muộn. Tôi bị [lý do quá khứ].",
+      "nuance": "Cách xin lỗi nhanh gọn, lịch sự và đi thẳng vào lý do thực tế trong cả đời sống lẫn công việc.",
+      "quote": "Hi! Sorry I'm late. I missed the bus.",
+      "time": 0.0,
+      "examples": [
+        "Sorry I'm late. I got stuck in heavy traffic on the bridge.",
+        "Sorry I'm late. My previous call ran over by ten minutes."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "You don't look very [adj].",
+      "meaning": "Trông bạn không được [tính từ] lắm.",
+      "nuance": "Cách hỏi thăm tinh tế khi thấy ai đó mệt mỏi, ốm yếu hoặc lo âu (good, well, happy, rested).",
+      "quote": "You don't look very good.",
+      "time": 10.24,
+      "examples": [
+        "You don't look very well—do you have a fever?",
+        "You don't look very happy about the schedule change."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "I must be [V-ing]. I've been [V-ing] all day.",
+      "meaning": "Chắc tôi đang [làm gì / bị gì]. Cả ngày nay tôi cứ [làm gì] suốt.",
+      "nuance": "Kết hợp hoàn hảo giữa 'must be + V-ing' (suy đoán chắc chắn) và thì hiện tại hoàn thành tiếp diễn ('have been + V-ing') để nêu dấu hiệu kéo dài.",
+      "quote": "I must be getting a cold. I've been sneezing all day.",
+      "time": 12.67,
+      "examples": [
+        "I must be coming down with the flu. I've been coughing all day.",
+        "I must be getting overtired. I've been staring at this screen all day."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l9",
+      "chunk": "Why don't you go [base verb]?",
+      "meaning": "Sao bạn không đi [làm gì] đi?",
+      "nuance": "Dù có dạng câu hỏi nhưng thực chất là lời khuyên nhẹ nhàng, ân cần; lưu ý không cần 'to' sau 'go' trong văn nói Mỹ.",
+      "quote": "Why don't you go lie down? I'll bring you some aspirin.",
+      "time": 27.75,
+      "examples": [
+        "Why don't you go take a short break? I'll finish this report.",
+        "Why don't you go get some rest? You've been working since 7 a.m."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l11",
+      "chunk": "We must be out of [noun].",
+      "meaning": "Chắc chúng ta hết [thứ gì] rồi.",
+      "nuance": "Cực kỳ thông dụng ở nhà hoặc văn phòng khi mở tủ tìm đồ dùng, thực phẩm, giấy in mà không thấy.",
+      "quote": "We must be out of them.",
+      "time": 35.45,
+      "examples": [
+        "We must be out of coffee beans—the jar is completely empty.",
+        "We must be out of printer paper; let me ask the admin team."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l12",
+      "chunk": "Is there anything else we [need / should know]?",
+      "meaning": "Còn bất cứ thứ gì khác chúng ta [cần / nên biết] không?",
+      "nuance": "Câu kiểm tra chốt cuối rất chu đáo trước khi đi mua đồ hoặc trước khi kết thúc cuộc họp.",
+      "quote": "I'll go to the drugstore. Is there anything else we need?",
+      "time": 38.31,
+      "examples": [
+        "I'm heading to the grocery store. Is there anything else we need?",
+        "Before we wrap up, is there anything else we need to discuss?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l14",
+      "chunk": "I don't know if [clause], but I'll check!",
+      "meaning": "Tôi không biết liệu [mệnh đề] không, nhưng để tôi kiểm tra xem!",
+      "nuance": "Câu phản hồi chuyên nghiệp và nhiệt tình khi bạn chưa chắc câu trả lời nhưng sẵn sàng tìm hiểu giúp.",
+      "quote": "I don't know if they sell ATCHOO here, but I'll check!",
+      "time": 46.27,
+      "examples": [
+        "I don't know if the hotel has an early check-in option, but I'll check!",
+        "I don't know if Sarah is back from lunch yet, but I'll check!"
+      ],
+      "level": "B1"
+    }
+  ]
+}

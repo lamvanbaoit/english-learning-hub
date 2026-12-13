@@ -1,0 +1,1114 @@
+{
+  "id": "dd-25-travelling-by-air",
+  "order": 23,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/25-travelling-by-air.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/25-travelling-by-air.423/listen-and-type",
+  "title": "25. Travelling by Air — Làm thủ tục đi máy bay",
+  "subtitle": "DailyDictation • Hội thoại A2 (16 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Du lịch & Sân bay",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 58.36,
+  "context": "Tình huống thực tế cực kỳ thiết yếu khi đi máy bay quốc tế (trình độ A2): hành khách (A) làm thủ tục check-in tại quầy hãng Air Canada đi Mexico, bị tính phụ phí hành lý quá kiện ($45) vì mang 3 va-li trong khi hãng chỉ cho phép 2 kiện, sau đó chọn ghế cửa sổ (15A) và nhận thẻ lên máy bay (boarding pass).",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.59,
+      "speaker": "A",
+      "text": "Do I check in here for Air Canada to Mexico?",
+      "vi": "Tôi làm thủ tục check-in chuyến bay của Air Canada đi Mexico ở đây phải không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "check in",
+          "detail": "Cụm động từ nghĩa là làm thủ tục ký gửi hành lý và lấy thẻ lên máy bay (hoặc nhận phòng khách sạn)."
+        },
+        {
+          "type": "speech",
+          "phrase": "check in",
+          "detail": "Nối âm /k/ cuối 'check' sang 'in' nghe mượt thành /ˈtʃek‿ɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.14,
+      "end": 5.71,
+      "speaker": "B",
+      "text": "You already have your ticket?",
+      "vi": "Quý khách đã có vé rồi chứ ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "You already have...?",
+          "detail": "Trong văn nói tự nhiên, người bản xứ thường bỏ 'Do' ở đầu câu và lên giọng ở cuối câu để xác nhận nhanh."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.26,
+      "end": 8.32,
+      "speaker": "A",
+      "text": "Yes. Here you are.",
+      "vi": "Vâng. Vé của tôi đây ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Here you are",
+          "detail": "Câu lịch sự tiêu chuẩn khi đưa vật gì đó tận tay người khác ('Của anh/chị đây ạ')."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.87,
+      "end": 13.65,
+      "speaker": "B",
+      "text": "Thank you. Can you put your luggage up here, please?",
+      "vi": "Cảm ơn quý khách. Quý khách vui lòng đặt hành lý lên trên này được không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "luggage",
+          "detail": "Danh từ không đếm được nghĩa là hành lý (không thêm '-s'; muốn đếm dùng 'pieces of luggage')."
+        },
+        {
+          "type": "speech",
+          "phrase": "put your",
+          "detail": "Âm /t/ + /j/ gộp tự nhiên thành /tʃ/, nghe mượt thành /ˈpʊtʃ.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 14.2,
+      "end": 16.84,
+      "speaker": "A",
+      "text": "Sure, I have three suitcases.",
+      "vi": "Được chứ, tôi có ba chiếc va-li.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "suitcases",
+          "detail": "Khác với 'luggage' (không đếm được), 'suitcase' là danh từ đếm được (three suitcases)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.39,
+      "end": 23.01,
+      "speaker": "B",
+      "text": "We allow only two pieces. You'll have to pay an extra charge.",
+      "vi": "Chúng tôi chỉ cho phép hai kiện thôi ạ. Quý khách sẽ phải trả thêm phụ phí.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "extra charge",
+          "detail": "Phụ phí / phí phát sinh thêm (rất hay gặp ở sân bay, khách sạn và nhà hàng)."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to",
+          "detail": "Đọc chuyển âm /v/ thành /f/ và giảm âm thành /ˈhæf.tə/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 23.56,
+      "end": 26.08,
+      "speaker": "A",
+      "text": "Oh! Can I carry this one with me?",
+      "vi": "Ồ! Tôi có thể mang xách tay chiếc này theo mình được không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Can I",
+          "detail": "'Can' giảm âm thành /kən/ và nối /n/ sang 'I' thành /kən‿aɪ/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "carry ... with me",
+          "detail": "Mang xách tay lên khoang hành khách thay vì ký gửi."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 26.63,
+      "end": 31.43,
+      "speaker": "B",
+      "text": "No, I'm sorry. It won't fit under your seat.",
+      "vi": "Không được, tôi rất tiếc. Nó sẽ không để vừa dưới ghế của quý khách đâu ạ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "fit under",
+          "detail": "Âm /t/ cuối 'fit' nối sang 'under' chuyển thành flap T mềm: /fɪt̬‿ˈʌn.dər/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "fit",
+          "detail": "Vừa vặn về kích cỡ (để lọt vào không gian hay mặc vừa quần áo)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 31.98,
+      "end": 34.59,
+      "speaker": "B",
+      "text": "That's $45.",
+      "vi": "Phí là 45 đô-la ạ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "$45",
+          "detail": "Đọc thành 'forty-five dollars' (/ˈfɔːr.t̬i faɪv ˈdɑː.lərz/), chữ 't' trong 'forty' đọc mềm kiểu flap T."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 35.14,
+      "end": 37.01,
+      "speaker": "A",
+      "text": "Here you are.",
+      "vi": "Tiền đây ạ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Here you are",
+          "detail": "Nhịp điệu tự nhiên nhấn nhẹ vào 'Here' và 'are', đọc lướt 'you' thành /jə/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 37.56,
+      "end": 41.43,
+      "speaker": "B",
+      "text": "Thank you. You can choose your seat.",
+      "vi": "Cảm ơn quý khách. Quý khách có thể chọn chỗ ngồi ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "choose your seat",
+          "detail": "Chọn vị trí ghế ngồi trên máy bay (chú ý 'choose' /tʃuːz/ có âm /z/ cuối)."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 41.98,
+      "end": 44.69,
+      "speaker": "B",
+      "text": "A window seat or aisle seat?",
+      "vi": "Quý khách chọn ghế cạnh cửa sổ hay ghế cạnh lối đi ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "aisle seat",
+          "detail": "Ghế sát lối đi; chú ý chữ 's' trong 'aisle' là âm CÂM, đọc giống hệt 'I'll' (/aɪl/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "seat or",
+          "detail": "Flap T nối 'seat' sang 'or' giảm âm thành /siːt̬‿ər/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 45.24,
+      "end": 47.66,
+      "speaker": "A",
+      "text": "I'd like a window seat, please.",
+      "vi": "Tôi muốn chọn ghế cạnh cửa sổ, làm ơn.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "like a",
+          "detail": "Nối âm /k/ của 'like' sang 'a' thành /ˈlaɪk‿ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "I'd like ...",
+          "detail": "Rút gọn của 'I would like' — cách gọi món, yêu cầu lịch sự hơn nhiều so với 'I want'."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 48.21,
+      "end": 51.91,
+      "speaker": "B",
+      "text": "Fine. Seat 15A.",
+      "vi": "Được ạ. Ghế 15A nhé.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "15A",
+          "detail": "Đọc 'fifteen A' (/ˌfɪfˈtiːn eɪ/) — nhớ nhấn âm 2 ở 'fifteen' để tránh nhầm với 'fifty'."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 52.46,
+      "end": 55.63,
+      "speaker": "B",
+      "text": "Here's your ticket and your boarding pass.",
+      "vi": "Đây là vé và thẻ lên máy bay của quý khách.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "boarding pass",
+          "detail": "Thẻ lên máy bay (in sẵn số ghế, cổng ra máy bay và giờ lên tàu bay)."
+        },
+        {
+          "type": "speech",
+          "phrase": "ticket and",
+          "detail": "Flap T nối sang 'and' giảm âm: /ˈtɪk.ɪt̬‿ən/."
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "start": 56.18,
+      "end": 58.36,
+      "speaker": "B",
+      "text": "Enjoy your flight!",
+      "vi": "Chúc quý khách có một chuyến bay tốt đẹp!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Enjoy your flight!",
+          "detail": "Lời chúc tiêu chuẩn của nhân viên hàng không khi hoàn tất thủ tục check-in."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Do I check in here",
+      "pronounced": "doo-way CHEK-ɪn heer",
+      "explain": "Nối /w/ giữa 'Do' và 'I' (/duː‿waɪ/), rồi nối phụ âm /k/ của 'check' sang 'in' (/ˈtʃek‿ɪn/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.14,
+      "phrase": "You already have your ticket?",
+      "pronounced": "yoo-wɔːl-RED-ee hæv yər TIK-ɪt",
+      "explain": "Câu hỏi lược trợ động từ 'Do', cần lên giọng rõ ở cuối 'ticket'; 'your' giảm âm thành /jər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.26,
+      "phrase": "Here you are.",
+      "pronounced": "heer-yə-wɑːr",
+      "explain": "'you' giảm âm thành /jə/ rồi nối nhẹ /w/ sang 'are' tạo nhịp mượt 3 âm tiết.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.87,
+      "phrase": "put your luggage up here",
+      "pronounced": "Pʊ-chər LʌG-ɪdʒ-ʌp heer",
+      "explain": "'put your' đồng hóa /t/ + /j/ thành /tʃ/ (/ˈpʊtʃ.ər/); nối âm /dʒ/ của 'luggage' sang 'up'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.39,
+      "phrase": "We allow only two pieces.",
+      "pronounced": "wee-yə-LOW-wohn-lee too PEE-səz",
+      "explain": "Nối /j/ giữa 'We' và 'allow', nối /w/ giữa 'allow' và 'only'; đuôi '-es' của 'pieces' đọc /ɪz/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.39,
+      "phrase": "You'll have to pay an extra charge.",
+      "pronounced": "yool HÆF-tə pay-yən EK-strə tʃɑːrdʒ",
+      "explain": "'have to' đọc là /ˈhæf.tə/; nối bán nguyên âm /j/ giữa 'pay' và 'an' (/peɪ‿jən/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 23.56,
+      "phrase": "Can I carry this one with me?",
+      "pronounced": "kə-nay KER-ee ðɪs wʌn wɪθ mee",
+      "explain": "'Can I' giảm âm và nối /n/ thành /kən‿aɪ/; trọng âm rơi vào 'carry' và 'this one'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 26.63,
+      "phrase": "It won't fit under your seat.",
+      "pronounced": "ɪt wohnt FI-dʌn-dər yər seet",
+      "explain": "Âm /t/ ở cuối 'fit' nằm giữa hai nguyên âm nên biến thành flap T mềm: /fɪt̬‿ˈʌn.dər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 31.98,
+      "phrase": "That's $45.",
+      "pronounced": "ðæts FOR-dee-fayv Dɑː-lərz",
+      "explain": "Đọc '$45' là 'forty-five dollars'; lưu ý flap T ở 'forty' (/ˈfɔːr.t̬i/) và số nhiều /z/ ở 'dollars'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l12",
+      "time": 41.98,
+      "phrase": "A window seat or aisle seat?",
+      "pronounced": "ə WIN-doh see-dər AYL seet",
+      "explain": "Từ 'aisle' có âm 's' CÂM, đọc là /aɪl/; nối flap T trong 'seat or' thành /siːt̬‿ər/.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l13",
+      "time": 45.24,
+      "phrase": "I'd like a window seat",
+      "pronounced": "ayd LAY-kə WIN-doh seet",
+      "explain": "Âm /d/ cuối 'I'd' chặn hơi nhẹ trước /l/, nối âm /k/ của 'like' sang 'a' (/ˈlaɪk‿ə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l15",
+      "time": 52.46,
+      "phrase": "your ticket and your boarding pass",
+      "pronounced": "yər TIK-ɪ-dən yər BOR-dɪŋ pæs",
+      "explain": "'ticket and' nối mượt bằng flap T + 'and' giảm âm (/ˈtɪk.ɪt̬‿ən/); cả hai từ 'your' đều đọc nhẹ /jər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l16",
+      "time": 56.18,
+      "phrase": "Enjoy your flight!",
+      "pronounced": "ɪn-JOY yər flayt",
+      "explain": "'Enjoy' nhấn âm 2, 'your' giảm âm thành /jər/ để làm nổi bật từ 'flight'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "check",
+      "ipa": "/tʃek/",
+      "pos": "v",
+      "meaning": "làm thủ tục, kiểm tra (trong cụm check in)",
+      "example": "Do I check in here for Air Canada to Mexico?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/tʃek/"
+    },
+    {
+      "lineId": "l2",
+      "word": "already",
+      "ipa": "/ɔːlˈredi/",
+      "pos": "adv",
+      "meaning": "đã, rồi",
+      "example": "You already have your ticket?",
+      "time": 3.14,
+      "level": "A2",
+      "ipaUk": "/ɔːlˈredi/"
+    },
+    {
+      "lineId": "l2",
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "pos": "n",
+      "meaning": "vé (máy bay, tàu xe)",
+      "example": "You already have your ticket?",
+      "time": 3.14,
+      "level": "A1",
+      "ipaUk": "/ˈtɪkɪt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you. Can you put your luggage up here, please?",
+      "time": 8.87,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "put",
+      "ipa": "/pʊt/",
+      "pos": "v",
+      "meaning": "đặt, để",
+      "example": "Thank you. Can you put your luggage up here, please?",
+      "time": 8.87,
+      "level": "A1",
+      "ipaUk": "/pʊt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pos": "n",
+      "meaning": "hành lý (danh từ không đếm được)",
+      "example": "Thank you. Can you put your luggage up here, please?",
+      "time": 8.87,
+      "level": "A2",
+      "ipaUk": "/ˈlʌɡɪdʒ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "up",
+      "ipa": "/ʌp/",
+      "pos": "adv",
+      "meaning": "lên trên (put ... up here)",
+      "example": "Thank you. Can you put your luggage up here, please?",
+      "time": 8.87,
+      "level": "A1",
+      "ipaUk": "/ʌp/"
+    },
+    {
+      "lineId": "l4",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "adv",
+      "meaning": "làm ơn, vui lòng",
+      "example": "Thank you. Can you put your luggage up here, please?",
+      "time": 8.87,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l5",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, vâng",
+      "example": "Sure, I have three suitcases.",
+      "time": 14.2,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "three",
+      "ipa": "/θriː/",
+      "pos": "num",
+      "meaning": "số ba",
+      "example": "Sure, I have three suitcases.",
+      "time": 14.2,
+      "level": "A1",
+      "ipaUk": "/θriː/"
+    },
+    {
+      "lineId": "l5",
+      "word": "suitcases",
+      "ipa": "/ˈsuːtkeɪsɪz/",
+      "pos": "n",
+      "meaning": "những chiếc va-li (số nhiều của suitcase)",
+      "example": "Sure, I have three suitcases.",
+      "time": 14.2,
+      "level": "A2",
+      "ipaUk": "/ˈsuːtkeɪsɪz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v",
+      "meaning": "cho phép",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "A2",
+      "ipaUk": "/əˈlaʊ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "only",
+      "ipa": "/ˈəʊnli/",
+      "pos": "adv",
+      "meaning": "chỉ, duy nhất",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/ˈəʊnli/"
+    },
+    {
+      "lineId": "l6",
+      "word": "two",
+      "ipa": "/tuː/",
+      "pos": "num",
+      "meaning": "số hai",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l6",
+      "word": "pieces",
+      "ipa": "/piːsɪz/",
+      "pos": "n",
+      "meaning": "kiện (hành lý), chiếc (số nhiều của piece)",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/piːsɪz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "pay",
+      "ipa": "/peɪ/",
+      "pos": "v",
+      "meaning": "trả tiền, thanh toán",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/peɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "extra",
+      "ipa": "/ˈekstrə/",
+      "pos": "adj",
+      "meaning": "thêm, phụ trội",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/ˈekstrə/"
+    },
+    {
+      "lineId": "l6",
+      "word": "charge",
+      "ipa": "/tʃɑːrdʒ/",
+      "pos": "n",
+      "meaning": "khoản phí, lệ phí",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "B1",
+      "ipaUk": "/tʃɑːdʒ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "carry",
+      "ipa": "/ˈkæri/",
+      "pos": "v",
+      "meaning": "mang theo, xách tay",
+      "example": "Oh! Can I carry this one with me?",
+      "time": 23.56,
+      "level": "A1",
+      "ipaUk": "/ˈkæri/"
+    },
+    {
+      "lineId": "l7",
+      "word": "one",
+      "ipa": "/wʌn/",
+      "pos": "pron",
+      "meaning": "chiếc này, cái (thay cho danh từ suitcase đã nhắc)",
+      "example": "Oh! Can I carry this one with me?",
+      "time": 23.56,
+      "level": "A1",
+      "ipaUk": "/wʌn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "xin lỗi, rất tiếc",
+      "example": "No, I'm sorry. It won't fit under your seat.",
+      "time": 26.63,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l8",
+      "word": "fit",
+      "ipa": "/fɪt/",
+      "pos": "v",
+      "meaning": "vừa vặn, để vừa",
+      "example": "No, I'm sorry. It won't fit under your seat.",
+      "time": 26.63,
+      "level": "A2",
+      "ipaUk": "/fɪt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "under",
+      "ipa": "/ˈʌndər/",
+      "pos": "prep",
+      "meaning": "ở phía dưới",
+      "example": "No, I'm sorry. It won't fit under your seat.",
+      "time": 26.63,
+      "level": "A1",
+      "ipaUk": "/ˈʌndə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "seat",
+      "ipa": "/siːt/",
+      "pos": "n",
+      "meaning": "ghế ngồi, chỗ ngồi",
+      "example": "No, I'm sorry. It won't fit under your seat.",
+      "time": 26.63,
+      "level": "A2",
+      "ipaUk": "/siːt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "choose",
+      "ipa": "/tʃuːz/",
+      "pos": "v",
+      "meaning": "chọn, lựa chọn",
+      "example": "Thank you. You can choose your seat.",
+      "time": 37.56,
+      "level": "A1",
+      "ipaUk": "/tʃuːz/"
+    },
+    {
+      "lineId": "l12",
+      "word": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "pos": "n",
+      "meaning": "cửa sổ",
+      "example": "A window seat or aisle seat?",
+      "time": 41.98,
+      "level": "A1",
+      "ipaUk": "/ˈwɪndəʊ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "aisle",
+      "ipa": "/aɪl/",
+      "pos": "n",
+      "meaning": "lối đi (giữa các hàng ghế trên máy bay, siêu thị)",
+      "example": "A window seat or aisle seat?",
+      "time": 41.98,
+      "level": "B2",
+      "ipaUk": "/aɪl/"
+    },
+    {
+      "lineId": "l13",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "muốn, thích (trong cụm lịch sự would like)",
+      "example": "I'd like a window seat, please.",
+      "time": 45.24,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l14",
+      "word": "fine",
+      "ipa": "/faɪn/",
+      "pos": "adj",
+      "meaning": "ổn, được rồi",
+      "example": "Fine. Seat 15A.",
+      "time": 48.21,
+      "level": "A1",
+      "ipaUk": "/faɪn/"
+    },
+    {
+      "lineId": "l15",
+      "word": "boarding",
+      "ipa": "/ˈbɔːrdɪŋ/",
+      "pos": "n",
+      "meaning": "việc lên máy bay (trong cụm boarding pass)",
+      "example": "Here's your ticket and your boarding pass.",
+      "time": 52.46,
+      "level": "B1",
+      "ipaUk": "/ˈbɔːdɪŋ/"
+    },
+    {
+      "lineId": "l15",
+      "word": "pass",
+      "ipa": "/pæs/",
+      "pos": "n",
+      "meaning": "thẻ, giấy thông hành (trong cụm boarding pass)",
+      "example": "Here's your ticket and your boarding pass.",
+      "time": 52.46,
+      "level": "B1",
+      "ipaUk": "/pɑːs/"
+    },
+    {
+      "lineId": "l16",
+      "word": "enjoy",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "pos": "v",
+      "meaning": "tận hưởng, chúc vui vẻ",
+      "example": "Enjoy your flight!",
+      "time": 56.18,
+      "level": "A1",
+      "ipaUk": "/ɪnˈdʒɔɪ/"
+    },
+    {
+      "lineId": "l16",
+      "word": "flight",
+      "ipa": "/flaɪt/",
+      "pos": "n",
+      "meaning": "chuyến bay",
+      "example": "Enjoy your flight!",
+      "time": 56.18,
+      "level": "A1",
+      "ipaUk": "/flaɪt/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "check in",
+      "ipa": "/tʃek ɪn/",
+      "pos": "cụm động từ",
+      "meaning": "làm thủ tục lên máy bay / nhận phòng khách sạn",
+      "example": "Do I check in here for Air Canada to Mexico?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/tʃek ɪn/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "Here you are",
+      "ipa": "/hɪr juː ɑːr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Của anh/chị đây ạ (khi đưa đồ cho ai)",
+      "example": "Yes. Here you are.",
+      "time": 6.26,
+      "level": "A1",
+      "ipaUk": "/hɪə juː ɑː(r)/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "have to",
+      "ipa": "/hæv tuː/",
+      "pos": "cụm động từ",
+      "meaning": "phải (làm gì đó theo quy định)",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/hæv tuː/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "extra charge",
+      "ipa": "/ˈekstrə tʃɑːrdʒ/",
+      "pos": "cụm danh từ",
+      "meaning": "phụ phí, khoản tiền tính thêm",
+      "example": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "level": "B1",
+      "ipaUk": "/ˈekstrə tʃɑːdʒ/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "window seat",
+      "ipa": "/ˈwɪndəʊ siːt/",
+      "pos": "cụm danh từ",
+      "meaning": "ghế cạnh cửa sổ",
+      "example": "A window seat or aisle seat?",
+      "time": 41.98,
+      "level": "A2",
+      "ipaUk": "/ˈwɪndəʊ siːt/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "aisle seat",
+      "ipa": "/aɪl siːt/",
+      "pos": "cụm danh từ",
+      "meaning": "ghế cạnh lối đi",
+      "example": "A window seat or aisle seat?",
+      "time": 41.98,
+      "level": "B1",
+      "ipaUk": "/aɪl siːt/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "I'd like",
+      "ipa": "/aɪd laɪk/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi muốn (cách nói lịch sự)",
+      "example": "I'd like a window seat, please.",
+      "time": 45.24,
+      "level": "A1",
+      "ipaUk": "/aɪd laɪk/"
+    },
+    {
+      "lineId": "l15",
+      "phrase": "boarding pass",
+      "ipa": "/ˈbɔːrdɪŋ pæs/",
+      "pos": "cụm danh từ",
+      "meaning": "thẻ lên máy bay",
+      "example": "Here's your ticket and your boarding pass.",
+      "time": 52.46,
+      "level": "A2",
+      "ipaUk": "/ˈbɔːdɪŋ pɑːs/"
+    },
+    {
+      "lineId": "l16",
+      "phrase": "Enjoy your flight!",
+      "ipa": "/ɪnˈdʒɔɪ jʊr flaɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Chúc quý khách có chuyến bay tốt đẹp!",
+      "example": "Enjoy your flight!",
+      "time": 56.18,
+      "level": "A2",
+      "ipaUk": "/ɪnˈdʒɔɪ jɔː flaɪt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Do I check in here for [airline / flight] to [destination]?",
+      "meaning": "Tôi làm thủ tục chuyến bay [hãng / số hiệu] đi [điểm đến] ở đây phải không?",
+      "nuance": "Câu hỏi sinh tồn ở sân bay để chắc chắn mình đang xếp hàng đúng quầy check-in.",
+      "quote": "Do I check in here for Air Canada to Mexico?",
+      "time": 0.0,
+      "examples": [
+        "Do I check in here for Vietnam Airlines to Tokyo?",
+        "Do I check in here for flight SQ177 to Singapore?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "Can you put your [item] up here, please?",
+      "meaning": "Bạn vui lòng đặt [món đồ] lên trên này được không?",
+      "nuance": "Dùng giới từ 'up here' khi muốn người nghe nhấc đồ lên bề mặt cao hơn như bàn cân hoặc quầy.",
+      "quote": "Thank you. Can you put your luggage up here, please?",
+      "time": 8.87,
+      "examples": [
+        "Can you put your backpack up here on the tray, please?",
+        "Can you put your signature right here, please?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "We allow only [number] [pieces / items].",
+      "meaning": "Chúng tôi chỉ cho phép tối đa [số lượng] [kiện / món].",
+      "nuance": "Mẫu câu giải thích quy định, giới hạn dịch vụ một cách lịch sự và rõ ràng.",
+      "quote": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "examples": [
+        "We allow only one carry-on bag per passenger.",
+        "We allow only two free revisions in this design package."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "You'll have to pay an extra charge [for ...].",
+      "meaning": "Bạn sẽ phải trả thêm phụ phí [cho ...].",
+      "nuance": "Rất hữu ích khi nghe hiểu hoặc thông báo các khoản phí phát sinh (hành lý, trả phòng trễ, nâng hạng).",
+      "quote": "We allow only two pieces. You'll have to pay an extra charge.",
+      "time": 17.39,
+      "examples": [
+        "You'll have to pay an extra charge for late checkout.",
+        "You'll have to pay an extra charge if your bag is over 23 kilos."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "Can I carry [this one / it] with me?",
+      "meaning": "Tôi có thể mang xách tay [chiếc này / nó] theo mình không?",
+      "nuance": "Dùng khi muốn hỏi xem món đồ có được mang theo người thay vì gửi riêng hay không.",
+      "quote": "Oh! Can I carry this one with me?",
+      "time": 23.56,
+      "examples": [
+        "Can I carry my laptop bag with me onto the plane?",
+        "Can I carry this camera tripod with me in the cabin?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "It won't fit under [your seat / place].",
+      "meaning": "Nó sẽ không nhét vừa dưới [ghế của bạn / vị trí đó] đâu.",
+      "nuance": "Động từ 'fit' diễn tả sự vừa vặn không gian cực gọn, tránh dịch máy móc từ tiếng Việt.",
+      "quote": "No, I'm sorry. It won't fit under your seat.",
+      "time": 26.63,
+      "examples": [
+        "This box won't fit in the overhead bin.",
+        "The new desk won't fit under the window."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l13",
+      "chunk": "I'd like a [window / aisle] seat, please.",
+      "meaning": "Tôi muốn chọn một ghế [cạnh cửa sổ / cạnh lối đi], làm ơn.",
+      "nuance": "Mẫu câu chuẩn mực và lịch sự nhất khi yêu cầu vị trí ngồi trên máy bay, tàu hỏa hay nhà hàng.",
+      "quote": "I'd like a window seat, please.",
+      "time": 45.24,
+      "examples": [
+        "I'd like an aisle seat near the front, please.",
+        "I'd like a table by the window, please."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c8",
+      "lineId": "l15",
+      "chunk": "Here's your [item 1] and your [item 2].",
+      "meaning": "Đây là [vật 1] và [vật 2] của bạn.",
+      "nuance": "Trong văn nói tự nhiên, người bản xứ dùng 'Here's' (số ít) rất phổ biến ngay cả khi liệt kê 2 món đồ đi liền nhau.",
+      "quote": "Here's your ticket and your boarding pass.",
+      "time": 52.46,
+      "examples": [
+        "Here's your passport and your room key.",
+        "Here's your receipt and your change."
+      ],
+      "level": "A1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Tôi làm thủ tục chuyến Air Canada đi Mexico ở đây phải không?",
+      "en": "Do I check in here for Air Canada to Mexico?",
+      "tip": "Nối âm 'check_in' (/ˈtʃek‿ɪn/) và 'Do_I' (/duː‿waɪ/).",
+      "backchain": [
+        "for Air Canada to Mexico?",
+        "check in here for Air Canada to Mexico?",
+        "Do I check in here for Air Canada to Mexico?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Cảm ơn. Quý khách vui lòng đặt hành lý lên trên này được không?",
+      "en": "Thank you. Can you put your luggage up here, please?",
+      "tip": "Đọc nối 'put your' thành /ˈpʊtʃ.ər/, nhớ 'luggage' không có '-s'.",
+      "backchain": [
+        "up here, please?",
+        "put your luggage up here, please?",
+        "Thank you. Can you put your luggage up here, please?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Chúng tôi chỉ cho phép hai kiện. Quý khách sẽ phải trả thêm phụ phí.",
+      "en": "We allow only two pieces. You'll have to pay an extra charge.",
+      "tip": "Đọc 'have to' thành /ˈhæf.tə/ và nhấn trọng âm vào 'extra charge'.",
+      "backchain": [
+        "pay an extra charge.",
+        "You'll have to pay an extra charge.",
+        "We allow only two pieces. You'll have to pay an extra charge."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Tôi có thể mang xách tay chiếc này theo mình được không?",
+      "en": "Can I carry this one with me?",
+      "tip": "Nối 'Can_I' (/kən‿aɪ/) và nhấn vào 'this one'.",
+      "backchain": [
+        "with me?",
+        "carry this one with me?",
+        "Can I carry this one with me?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Không được, tôi rất tiếc. Nó sẽ không để vừa dưới ghế của quý khách.",
+      "en": "No, I'm sorry. It won't fit under your seat.",
+      "tip": "Dùng flap T nối 'fit_under' (/fɪt̬‿ˈʌn.dər/).",
+      "backchain": [
+        "under your seat.",
+        "It won't fit under your seat.",
+        "No, I'm sorry. It won't fit under your seat."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Ghế cạnh cửa sổ hay ghế cạnh lối đi ạ?",
+      "en": "A window seat or aisle seat?",
+      "tip": "Đọc 'aisle' là /aɪl/ (bỏ hẳn âm 's'); lên giọng ở 'window seat', xuống giọng ở 'aisle seat'.",
+      "backchain": [
+        "or aisle seat?",
+        "A window seat or aisle seat?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Tôi muốn chọn ghế cạnh cửa sổ, làm ơn.",
+      "en": "I'd like a window seat, please.",
+      "tip": "Nối 'like_a' thành /ˈlaɪk‿ə/, giữ giọng lịch sự nhẹ nhàng.",
+      "backchain": [
+        "a window seat, please.",
+        "I'd like a window seat, please."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Đây là vé và thẻ lên máy bay của quý khách. Chúc chuyến bay tốt đẹp!",
+      "en": "Here's your ticket and your boarding pass. Enjoy your flight!",
+      "tip": "Nối 'ticket_and' (/ˈtɪk.ɪt̬‿ən/), đọc nhẹ 'your' thành /jər/.",
+      "backchain": [
+        "Enjoy your flight!",
+        "and your boarding pass. Enjoy your flight!",
+        "Here's your ticket and your boarding pass. Enjoy your flight!"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Nhân viên quầy check-in sân bay (Airport Check-in Counter)",
+      "scenario": "Bạn đang làm thủ tục bay quốc tế và nhân viên báo bạn có quá số kiện hành lý miễn cước, sau đó hỏi bạn muốn chọn chỗ ngồi nào.",
+      "question": "We allow only two pieces of checked luggage, so there's an extra charge of $45 for the third suitcase. Would you prefer a window seat or an aisle seat?",
+      "targetChunks": [
+        "Can I carry [this one / it] with me?",
+        "I'd like a [window / aisle] seat, please."
+      ],
+      "sampleAnswer": "Oh, can I carry this smaller one with me on the plane instead? If not, here's my card. And I'd like an aisle seat, please."
+    },
+    {
+      "id": "rp2",
+      "role": "Nhân viên sân bay hướng dẫn hành khách (Airline Staff)",
+      "scenario": "Bạn đóng vai nhân viên check-in trả lại hộ chiếu, thẻ lên máy bay cho khách và giải thích lý do chiếc va-li to không thể xách tay lên cabin.",
+      "question": "Excuse me, can I take this big rolling suitcase into the cabin? And is my boarding pass ready?",
+      "targetChunks": [
+        "It won't fit under [your seat / place].",
+        "Here's your [item 1] and your [item 2]."
+      ],
+      "sampleAnswer": "I'm sorry, it won't fit under your seat or in the overhead bin, so we have to check it. Everything is set now—here's your passport and your boarding pass. Enjoy your flight!"
+    },
+    {
+      "id": "rp3",
+      "role": "Khách đến sân bay tìm đúng quầy (Finding the Counter)",
+      "scenario": "Bạn vừa đến sảnh đi quốc tế và muốn hỏi chắc chắn xem quầy trước mặt có phải nơi check-in chuyến bay của mình không.",
+      "question": "Good morning! How can I help you today?",
+      "targetChunks": [
+        "Do I check in here for [airline / flight] to [destination]?",
+        "I'd like a [window / aisle] seat, please."
+      ],
+      "sampleAnswer": "Hi! Do I check in here for Japan Airlines to Tokyo? Here's my passport and e-ticket. Also, if possible, I'd like a window seat, please."
+    }
+  ],
+  "step5Prompts": [
+    "Tự đóng vai hành khách đi check-in tại sân bay: nói liền mạch 3 câu hỏi quầy check-in, hỏi mang hành lý xách tay và chọn ghế cửa sổ hay lối đi.",
+    "Phân biệt cách dùng 'luggage' (không đếm được) và 'suitcases' (đếm được) bằng cách tự đặt 2 câu về lần đi du lịch gần nhất của bạn.",
+    "Luyện phát âm thật chuẩn 3 từ dễ sai nhất trong bài ('aisle' /aɪl/, 'luggage' /ˈlʌɡ.ɪdʒ/, 'suitcases' /ˈsuːt.keɪ.sɪz/) và đặt mỗi từ vào một câu hoàn chỉnh."
+  ]
+}

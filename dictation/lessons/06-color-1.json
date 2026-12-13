@@ -1,0 +1,669 @@
+{
+  "id": "dd-06-color-1",
+  "order": 6,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/06-color-1.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/6-color.404/listen-and-type",
+  "title": "6. Color (1) — Mua ô & màu sắc",
+  "subtitle": "DailyDictation • Hội thoại A1 (8 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Mua sắm & Màu sắc",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 26.19,
+  "context": "Đoạn hội thoại mua sắm cơ bản (A1) trong cửa hàng: khách hàng muốn tìm mua một chiếc ô màu đen nhưng cửa hàng tạm hết, nên nhân viên bán hàng khéo léo giới thiệu chiếc ô màu vàng đang rất thịnh hành năm nay.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "May I help you?",
+      "vi": "Tôi có thể giúp gì cho anh/chị ạ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "May I",
+          "detail": "Giữa 'May' (/meɪ/) và 'I' (/aɪ/) xuất hiện âm lướt /j/ tự nhiên, nghe mượt thành /meɪ‿jaɪ/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "May I help you?",
+          "detail": "Câu chào kinh điển, lịch sự nhất của nhân viên bán hàng hoặc lễ tân."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 7.2,
+      "speaker": "B",
+      "text": "Yes, please. I am looking for an umbrella.",
+      "vi": "Vâng, cảm ơn. Tôi đang tìm mua một chiếc ô.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "looking for / an umbrella",
+          "detail": "'look for' = tìm kiếm; dùng 'an' trước 'umbrella' vì từ này bắt đầu bằng nguyên âm /ʌ/ (/ʌmˈbrel.ə/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "for an umbrella",
+          "detail": "'for' đọc yếu thành /fər/ nối liền sang 'an' và 'umbrella': /fər‿ən‿ʌmˈbrel.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.75,
+      "end": 9.62,
+      "speaker": "A",
+      "text": "What's your favorite color?",
+      "vi": "Màu yêu thích của anh/chị là gì ạ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "favorite",
+          "detail": "Giọng Mỹ thường nuốt âm 'o' ở giữa và đọc gọn 2 âm tiết thành /ˈfeɪ.vrɪt/ ('FAY-vrit')."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.17,
+      "end": 12.04,
+      "speaker": "B",
+      "text": "It's black.",
+      "vi": "Là màu đen.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "black",
+          "detail": "Mở khẩu hình rộng cho nguyên âm /æ/ (/blæk/) và bật rõ âm /k/ cuối."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.59,
+      "end": 15.76,
+      "speaker": "A",
+      "text": "Sorry, we have no black umbrellas right now.",
+      "vi": "Xin lỗi, hiện tại chúng tôi không còn chiếc ô màu đen nào cả.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have no ...",
+          "detail": "'We have no black umbrellas' đồng nghĩa và nhấn mạnh gọn hơn 'We don't have any black umbrellas'."
+        },
+        {
+          "type": "speech",
+          "phrase": "right now",
+          "detail": "Âm /t/ cuối 'right' chặn hơi (stop T) trước âm mũi /n/ của 'now', nghe như 'ry-NOW'."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 16.31,
+      "end": 18.18,
+      "speaker": "A",
+      "text": "Here is a nice umbrella.",
+      "vi": "Đây là một chiếc ô rất đẹp ạ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Here is a",
+          "detail": "Nối liên hoàn 3 từ /hɪr/ + /ɪz/ + /ə/ thành một nhịp mượt mà /hɪr‿ɪz‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.73,
+      "end": 21.42,
+      "speaker": "B",
+      "text": "But this umbrella is yellow.",
+      "vi": "Nhưng chiếc ô này màu vàng mà.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "this umbrella is",
+          "detail": "Nối /s/ của 'this' sang /ʌ/ của 'umbrella', và nhấn trọng âm đối lập vào chữ 'yellow'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.97,
+      "end": 26.19,
+      "speaker": "A",
+      "text": "That's OK. Yellow umbrellas are very popular this year.",
+      "vi": "Không sao đâu ạ. Ô màu vàng năm nay rất thịnh hành đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "popular",
+          "detail": "Thịnh hành, được ưa chuộng; nhớ có âm /j/ sau /p/: /ˈpɑːp.jə.lər/ ('PAHP-yuh-ler')."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "May I help you?",
+      "pronounced": "may-yai HELP yoo /meɪ‿jaɪ help juː/",
+      "explain": "Hai nguyên âm đôi /eɪ/ và /aɪ/ nối liền nhau bằng âm lướt /j/ nhẹ; lên giọng nhẹ ở cuối câu hỏi Yes/No.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "looking for an umbrella",
+      "pronounced": "LOO-king fer-un um-BREL-uh /ˈlʊk.ɪŋ fər‿ən ʌmˈbrel.ə/",
+      "explain": "'For' và 'an' đều đọc lướt thành /fər‿ən/, còn 'umbrella' nhấn mạnh vào âm tiết thứ 2 (-BREL-).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.75,
+      "phrase": "What's your favorite color?",
+      "pronounced": "wuts-yer FAY-vrit KUL-er /wʌts jər ˈfeɪ.vrɪt ˈkʌl.ər/",
+      "explain": "Trong tiếng Anh Mỹ, 'favorite' đọc gọn thành 2 âm tiết 'FAY-vrit' và 'color' đọc /ˈkʌl.ər/ (không đọc là 'co-lo').",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 10.17,
+      "phrase": "It's black",
+      "pronounced": "its black",
+      "explain": "Giữ âm /ts/ của 'It's' và âm bật /k/ cuối 'black' (không đọc thành 'bờ-lách').",
+      "level": "A1"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.59,
+      "phrase": "right now",
+      "pronounced": "ry-NOW /raɪt naʊ/",
+      "explain": "Khi /t/ đứng trước âm mũi /n/, người bản xứ giữ hơi âm /t/ thay vì bật mạnh ra ngoài.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.59,
+      "phrase": "black umbrellas",
+      "pronounced": "blak-um-BRE-luhz /blæk‿ʌmˈbreləz/",
+      "explain": "Âm /k/ cuối 'black' nối sang nguyên âm /ʌ/ đầu 'umbrellas'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.31,
+      "phrase": "Here is a nice umbrella",
+      "pronounced": "heer-iz-uh nys-um-BREL-uh /hɪr‿ɪz‿ə naɪs‿ʌmˈbrel.ə/",
+      "explain": "Nối âm liên tiếp ở cả hai chỗ: 'Here_is_a' và 'nice_umbrella' (/s/ nối sang /ʌ/).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.73,
+      "phrase": "this umbrella is yellow",
+      "pronounced": "this-um-bre-la-iz yellow /ðɪs‿ʌmˈbrelə‿ɪz/",
+      "explain": "Nối /s/ của 'this' sang 'umbrella' rồi nối tiếp sang 'is'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.97,
+      "phrase": "very popular this year",
+      "pronounced": "VER-ee PAHP-yuh-ler this yir /ˈver.i ˈpɑːp.jə.lər ðɪs jɪr/",
+      "explain": "Đừng quên âm lướt /j/ trong 'popular' (/ˈpɑːp.jə.lər/) và phân biệt 'year' (/jɪr/) với 'ear' (/ɪr/).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.97,
+      "phrase": "That's OK",
+      "pronounced": "thats-oh-KAY /ðæts‿oʊˈkeɪ/",
+      "explain": "Âm /s/ cuối 'That's' nối thẳng sang nguyên âm /oʊ/ của 'OK'.",
+      "level": "A1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "v",
+      "meaning": "giúp đỡ",
+      "example": "May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/help/"
+    },
+    {
+      "lineId": "l2",
+      "word": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pos": "n",
+      "meaning": "cái ô, cái dù",
+      "example": "Yes, please. I am looking for an umbrella.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ʌmˈbrelə/"
+    },
+    {
+      "lineId": "l2",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "adv",
+      "meaning": "làm ơn, vui lòng (lịch sự)",
+      "example": "Yes, please. I am looking for an umbrella.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l2",
+      "word": "looking",
+      "ipa": "/ˈlʊkɪŋ/",
+      "pos": "v",
+      "meaning": "đang tìm kiếm (trong 'looking for')",
+      "example": "Yes, please. I am looking for an umbrella.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈlʊkɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "favorite",
+      "ipa": "/ˈfeɪvərɪt/",
+      "pos": "adj",
+      "meaning": "yêu thích nhất",
+      "example": "What's your favorite color?",
+      "time": 7.75,
+      "level": "A1",
+      "ipaUk": "/ˈfeɪvərɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "color",
+      "ipa": "/ˈkʌlər/",
+      "pos": "n",
+      "meaning": "màu sắc",
+      "example": "What's your favorite color?",
+      "time": 7.75,
+      "level": "A1",
+      "ipaUk": "/ˈkʌlə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "black",
+      "ipa": "/blæk/",
+      "pos": "adj",
+      "meaning": "màu đen",
+      "example": "It's black.",
+      "time": 10.17,
+      "level": "A1",
+      "ipaUk": "/blæk/"
+    },
+    {
+      "lineId": "l5",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "xin lỗi, rất tiếc",
+      "example": "Sorry, we have no black umbrellas right now.",
+      "time": 12.59,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l6",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "đẹp, tốt, dễ thương",
+      "example": "Here is a nice umbrella.",
+      "time": 16.31,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l7",
+      "word": "yellow",
+      "ipa": "/ˈjeləʊ/",
+      "pos": "adj",
+      "meaning": "màu vàng",
+      "example": "But this umbrella is yellow.",
+      "time": 18.73,
+      "level": "A1",
+      "ipaUk": "/ˈjeləʊ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "popular",
+      "ipa": "/ˈpɑːpjələr/",
+      "pos": "adj",
+      "meaning": "phổ biến, thịnh hành, được ưa chuộng",
+      "example": "That's OK. Yellow umbrellas are very popular this year.",
+      "time": 21.97,
+      "level": "A1",
+      "ipaUk": "/ˈpɒpjələ(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "year",
+      "ipa": "/jɪr/",
+      "pos": "n",
+      "meaning": "năm",
+      "example": "That's OK. Yellow umbrellas are very popular this year.",
+      "time": 21.97,
+      "level": "A1",
+      "ipaUk": "/jɪə(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "May I help you?",
+      "ipa": "/meɪ aɪ help juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi có thể giúp gì cho anh/chị ạ?",
+      "example": "May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/meɪ aɪ help juː/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "look for",
+      "ipa": "/lʊk fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "tìm kiếm (một món đồ / thông tin)",
+      "example": "Yes, please. I am looking for an umbrella.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/lʊk fɔː(r)/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "favorite color",
+      "ipa": "/ˈfeɪvərɪt ˈkʌlər/",
+      "pos": "cụm danh từ",
+      "meaning": "màu sắc yêu thích",
+      "example": "What's your favorite color?",
+      "time": 7.75,
+      "level": "A1",
+      "ipaUk": "/ˈfeɪvərɪt ˈkʌlə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "right now",
+      "ipa": "/raɪt naʊ/",
+      "pos": "cụm trạng từ",
+      "meaning": "ngay lúc này, hiện tại",
+      "example": "Sorry, we have no black umbrellas right now.",
+      "time": 12.59,
+      "level": "A1",
+      "ipaUk": "/raɪt naʊ/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "That's OK",
+      "ipa": "/ðæts əʊˈkeɪ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "không sao đâu, ổn mà",
+      "example": "That's OK. Yellow umbrellas are very popular this year.",
+      "time": 21.97,
+      "level": "A1",
+      "ipaUk": "/ðæts əʊˈkeɪ/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "this year",
+      "ipa": "/ðɪs jɪr/",
+      "pos": "cụm danh từ",
+      "meaning": "năm nay",
+      "example": "That's OK. Yellow umbrellas are very popular this year.",
+      "time": 21.97,
+      "level": "A1",
+      "ipaUk": "/ðɪs jɪə(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "May I help you [with something / find ...]?",
+      "meaning": "Tôi có thể giúp bạn [việc gì / tìm gì] ạ?",
+      "nuance": "Câu mở lời lịch sự dùng ở cửa hàng, quầy lễ tân hoặc khi tiếp khách ở văn phòng; có thể nói ngắn gọn 'May I help you?'.",
+      "quote": "May I help you?",
+      "time": 0.0,
+      "examples": [
+        "Good morning! May I help you find your size?",
+        "Hello, welcome to our office. May I help you with anything?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "I am looking for [a / an + item].",
+      "meaning": "Tôi đang tìm mua / tìm kiếm [món đồ].",
+      "nuance": "Mẫu câu mua sắm số 1 giúp bạn nói ngay món mình cần tìm mà không ngập ngừng.",
+      "quote": "Yes, please. I am looking for an umbrella.",
+      "time": 2.42,
+      "examples": [
+        "I am looking for a black backpack for my laptop.",
+        "I am looking for a gift for my sister."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "What's your favorite [color / food / movie]?",
+      "meaning": "[Màu sắc / Món ăn / Bộ phim] yêu thích nhất của bạn là gì?",
+      "nuance": "Câu hỏi bắt chuyện (small talk) cực kỳ thân thiện và dễ áp dụng trong mọi cuộc trò chuyện.",
+      "quote": "What's your favorite color?",
+      "time": 7.75,
+      "examples": [
+        "What's your favorite coffee shop near here?",
+        "What's your favorite dish at this restaurant?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "Sorry, we have no [items] right now.",
+      "meaning": "Xin lỗi, hiện tại chúng tôi không còn [mặt hàng] nào cả.",
+      "nuance": "Cách báo hết hàng ngắn gọn, rõ ràng và lịch sự nhờ mở đầu bằng 'Sorry'.",
+      "quote": "Sorry, we have no black umbrellas right now.",
+      "time": 12.59,
+      "examples": [
+        "Sorry, we have no medium sizes right now.",
+        "Sorry, we have no open tables right now."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l6",
+      "chunk": "Here is a [adj] [item].",
+      "meaning": "Đây có một chiếc [đồ vật] rất [tính từ] này.",
+      "nuance": "Cụm nhân viên bán hàng (hoặc đồng nghiệp) dùng khi đưa ra 1 lựa chọn/tài liệu gợi ý.",
+      "quote": "Here is a nice umbrella.",
+      "time": 16.31,
+      "examples": [
+        "Here is a clean copy of the contract.",
+        "Here is a better example."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l7",
+      "chunk": "But this [item] is [color / adj].",
+      "meaning": "Nhưng cái [đồ vật] này lại [màu sắc / tính từ].",
+      "nuance": "Cách nêu điểm chưa ưng ý một cách ngắn gọn, lịch sự khi mua sắm hoặc duyệt phương án.",
+      "quote": "But this umbrella is yellow.",
+      "time": 18.73,
+      "examples": [
+        "But this shirt is too small.",
+        "But this version is outdated."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "[Plural noun] are very popular this year.",
+      "meaning": "[Món đồ / Xu hướng] năm nay rất thịnh hành / được ưa chuộng.",
+      "nuance": "Hữu ích khi bán hàng, giới thiệu sản phẩm hoặc nói chuyện về xu hướng thời trang/công nghệ.",
+      "quote": "Yellow umbrellas are very popular this year.",
+      "time": 21.97,
+      "examples": [
+        "Light green jackets are very popular this year.",
+        "AI tools are very popular this year."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Tôi có thể giúp gì cho anh/chị ạ?",
+      "en": "May I help you?",
+      "tip": "Nối mượt May_I → 'may-yai' và lên giọng nhẹ cuối câu.",
+      "backchain": [
+        "help you?",
+        "May I help you?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Vâng, cảm ơn. Tôi đang tìm mua một chiếc ô.",
+      "en": "Yes, please. I am looking for an umbrella.",
+      "tip": "Dùng 'an' trước 'umbrella' và nhấn âm 2: um-BREL-uh.",
+      "backchain": [
+        "an umbrella.",
+        "looking for an umbrella.",
+        "I am looking for an umbrella.",
+        "Yes, please. I am looking for an umbrella."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Màu yêu thích của bạn là gì?",
+      "en": "What's your favorite color?",
+      "tip": "Đọc gọn 'favorite' thành 2 âm tiết 'FAY-vrit'.",
+      "backchain": [
+        "favorite color?",
+        "your favorite color?",
+        "What's your favorite color?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Xin lỗi, hiện tại chúng tôi không còn chiếc ô đen nào cả.",
+      "en": "Sorry, we have no black umbrellas right now.",
+      "tip": "Chặn nhẹ âm /t/ trong 'right now' → 'ry-NOW'.",
+      "backchain": [
+        "right now.",
+        "no black umbrellas right now.",
+        "we have no black umbrellas right now.",
+        "Sorry, we have no black umbrellas right now."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Đây là một chiếc ô rất đẹp ạ.",
+      "en": "Here is a nice umbrella.",
+      "tip": "Nối liên tiếp Here_is_a và nice_umbrella.",
+      "backchain": [
+        "a nice umbrella.",
+        "Here is a nice umbrella."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Nhưng chiếc ô này màu vàng mà.",
+      "en": "But this umbrella is yellow.",
+      "tip": "Nhấn trọng âm rõ vào 'this' và 'yellow'.",
+      "backchain": [
+        "is yellow.",
+        "this umbrella is yellow.",
+        "But this umbrella is yellow."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Ô màu vàng năm nay rất thịnh hành đấy.",
+      "en": "Yellow umbrellas are very popular this year.",
+      "tip": "Đọc rõ âm /j/ trong 'popular' (/ˈpɑːp.jə.lər/).",
+      "backchain": [
+        "very popular this year.",
+        "are very popular this year.",
+        "Yellow umbrellas are very popular this year."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Tôi đang tìm mua một chiếc áo khoác màu xanh dương.",
+      "en": "I am looking for a blue jacket.",
+      "tip": "Áp dụng mẫu 'I am looking for [a/an + item]' khi đi mua sắm.",
+      "backchain": [
+        "a blue jacket.",
+        "looking for a blue jacket.",
+        "I am looking for a blue jacket."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Nhân viên cửa hàng (Shop Clerk)",
+      "scenario": "Bạn bước vào cửa hàng phụ kiện khi trời sắp mưa và nhân viên ra chào hỏi.",
+      "question": "Hello! May I help you? What are you looking for today?",
+      "targetChunks": [
+        "I am looking for [a / an + item]",
+        "My favorite color is [color]"
+      ],
+      "sampleAnswer": "Yes, please. I am looking for an umbrella. My favorite color is black, so do you have any black umbrellas?"
+    },
+    {
+      "id": "rp2",
+      "role": "Khách mua đồ công nghệ (Tech Store)",
+      "scenario": "Bạn đóng vai nhân viên cửa hàng: khách hỏi mua ốp điện thoại màu đen nhưng hết hàng, bạn gợi ý màu khác đang rất hot.",
+      "question": "Excuse me, I'm looking for a black phone case. Do you have one?",
+      "targetChunks": [
+        "Sorry, we have no [items] right now",
+        "[Items] are very popular this year"
+      ],
+      "sampleAnswer": "Sorry, we have no black phone cases right now. Here is a nice blue one — blue cases are very popular this year!"
+    },
+    {
+      "id": "rp3",
+      "role": "Bạn bè tán gẫu (Small Talk)",
+      "scenario": "Một người bạn nước ngoài hỏi màu yêu thích của bạn khi hai người đi chọn đồ lưu niệm.",
+      "question": "What's your favorite color? Do you like this yellow mug?",
+      "targetChunks": [
+        "It's [color]",
+        "That's OK"
+      ],
+      "sampleAnswer": "My favorite color is blue, but that's OK — this yellow mug looks really nice too!"
+    }
+  ],
+  "step5Prompts": [
+    "Tưởng tượng bạn đang đi mua sắm và tự nói 2 câu dùng 'I am looking for a/an ...' kèm màu sắc bạn muốn.",
+    "Trả lời câu hỏi 'What's your favorite color?' và kể tên 1 món đồ mang màu đó của bạn.",
+    "Đóng vai nhân viên bán hàng báo hết một món đồ bằng 'Sorry, we have no ... right now' và gợi ý món khác bằng '... are very popular this year'."
+  ]
+}

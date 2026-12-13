@@ -1,0 +1,825 @@
+{
+  "id": "dd-63-getting-together",
+  "order": 57,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/63-getting-together.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/63-getting-together.461/listen-and-type",
+  "title": "63. Getting Together — Tụ tập bạn bè",
+  "subtitle": "DailyDictation • Hội thoại B1 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Hẹn gặp bạn bè & Kế hoạch tối thứ Sáu",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 37.13,
+  "context": "Đoạn hội thoại thân mật giữa hai người bạn bàn kế hoạch cho tối thứ Sáu (trình độ B1): người A rủ người B đi tụ tập cùng nhóm bạn, nhưng B chưa chắc có ở thành phố hay không vì có bạn rủ đi Vancouver. Sau khi nghe A nói nhóm có thể đi quán bar hoặc đi xem bộ phim 'A.I.', B hào hứng bảo mình chưa xem phim đó và hứa sẽ gọi báo lại nếu ở lại thành phố.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Are you free Friday night?",
+      "vi": "Tối thứ Sáu cậu có rảnh không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "free Friday night",
+          "detail": "Trong văn nói tiếng Anh-Mỹ, có thể lược giới từ 'on' trước các ngày trong tuần ('free Friday night' = 'free on Friday night')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Are you",
+          "detail": "Đọc lướt rất nhanh thành /ər.jə/, nhấn trọng âm vào 'free' và 'Friday'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 6.93,
+      "speaker": "B",
+      "text": "I might not be in town. I'm not sure yet.",
+      "vi": "Tớ có thể sẽ không có mặt ở thành phố. Tớ vẫn chưa chắc nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in town",
+          "detail": "Có mặt ở thành phố/địa phương (trái nghĩa: 'out of town' – đi vắng khỏi thành phố)."
+        },
+        {
+          "type": "speech",
+          "phrase": "be in",
+          "detail": "Nối bán nguyên âm /j/ mượt giữa 'be' và 'in' thành /biː‿jɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.48,
+      "end": 10.75,
+      "speaker": "B",
+      "text": "A friend suggested I go to Vancouver.",
+      "vi": "Một người bạn gợi ý tớ đi Vancouver.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "suggested I go",
+          "detail": "Cấu trúc giả định sau 'suggest': suggest (that) + S + V nguyên mẫu ('I go', kể cả ngôi thứ 3 cũng dùng nguyên mẫu)."
+        },
+        {
+          "type": "speech",
+          "phrase": "suggested I",
+          "detail": "Nối âm /d/ cuối 'suggested' sang 'I' thành /səɡˈdʒes.tɪd‿aɪ/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.3,
+      "end": 16.03,
+      "speaker": "A",
+      "text": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "vi": "À, mấy đứa bọn tớ định tụ tập, nên tớ nghĩ có thể cậu cũng muốn đi cùng.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "getting together",
+          "detail": "'get together' nghĩa là tụ tập, gặp gỡ bạn bè hoặc người thân một cách thoải mái."
+        },
+        {
+          "type": "speech",
+          "phrase": "might wanna",
+          "detail": "'wanna' là dạng rút gọn tự nhiên trong văn nói của 'want to' (/ˈwɑː.nə/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 16.58,
+      "end": 19.0,
+      "speaker": "B",
+      "text": "What are you thinking of doing?",
+      "vi": "Các cậu đang tính làm gì thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "thinking of doing",
+          "detail": "'think of + V-ing' diễn tả việc đang cân nhắc, dự tính làm một hoạt động nào đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "What are you",
+          "detail": "Đọc nối flap T + giảm âm gọn thành /ˈwʌt̬.ər.jə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 19.55,
+      "end": 21.42,
+      "speaker": "A",
+      "text": "We're not sure yet.",
+      "vi": "Bọn tớ vẫn chưa chắc nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "not sure yet",
+          "detail": "'yet' đặt cuối câu phủ định mang nghĩa 'vẫn chưa', nhấn mạnh kế hoạch có thể sẽ sớm rõ."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 21.97,
+      "end": 25.62,
+      "speaker": "A",
+      "text": "We might go to a bar, but we'll probably go to see A.I.",
+      "vi": "Bọn tớ có thể đi quán bar, nhưng có lẽ sẽ đi xem phim A.I.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "go to see A.I.",
+          "detail": "'go to see + tên phim/buổi diễn' nghĩa là đi xem phim; 'A.I.' ở đây là tên bộ phim khoa học viễn tưởng 'A.I. Artificial Intelligence'."
+        },
+        {
+          "type": "speech",
+          "phrase": "probably",
+          "detail": "Trong giọng Mỹ nói nhanh, 'probably' hay đọc lướt nhẹ âm giữa thành /ˈprɑː.bə.bli/ hoặc /ˈprɑː.bli/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 26.17,
+      "end": 29.0,
+      "speaker": "B",
+      "text": "Oh, I haven't seen it yet.",
+      "vi": "Ồ, tớ vẫn chưa xem phim đó.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "haven't seen it yet",
+          "detail": "Thì hiện tại hoàn thành + 'yet' diễn tả trải nghiệm từ trước đến nay vẫn chưa làm."
+        },
+        {
+          "type": "speech",
+          "phrase": "seen it",
+          "detail": "Nối âm /n/ cuối 'seen' sang 'it' thành /siːn‿ɪt/, chặn hơi /t/ trước 'yet'."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 29.55,
+      "end": 31.42,
+      "speaker": "A",
+      "text": "Well, come then.",
+      "vi": "Thế thì đi cùng đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "then",
+          "detail": "Đặt ở cuối câu mang nghĩa 'thế thì, vậy thì' để chốt lời rủ rê dựa trên điều đối phương vừa nói."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 31.97,
+      "end": 37.13,
+      "speaker": "B",
+      "text": "Sure, if I'm in town. I'll call you and let you know.",
+      "vi": "Được thôi, nếu tớ ở thành phố. Tớ sẽ gọi điện báo cho cậu biết.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "let you know",
+          "detail": "Cụm giao tiếp cực kỳ phổ biến nghĩa là báo cho bạn biết, thông báo lại cho bạn."
+        },
+        {
+          "type": "speech",
+          "phrase": "let you know",
+          "detail": "Âm /t/ gặp /j/ đồng hóa thành /tʃ/ và 'you' giảm âm thành /ə/: /ˈletʃ.ə noʊ/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Are you free Friday night?",
+      "pronounced": "ər-yə free FRAY-day nayt",
+      "explain": "'Are you' lướt cực nhẹ thành /ər.jə/; lên giọng ở cuối câu hỏi Yes/No; âm /t/ cuối 'night' chặn hơi nhẹ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "I might not be in town.",
+      "pronounced": "ay mayt nɑːt bee-yɪn town",
+      "explain": "Âm /t/ ở cuối 'might' và 'not' đều chặn hơi; chèn bán nguyên âm /j/ nối 'be' sang 'in' (/biː‿jɪn/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "I'm not sure yet.",
+      "pronounced": "aym nɑːt shʊr yet",
+      "explain": "Giữ hơi /t/ ở 'not', phát âm tròn môi /ʃ/ cho 'sure' và nối nhẹ sang 'yet'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.48,
+      "phrase": "A friend suggested I go",
+      "pronounced": "ə fren səɡ-JES-tɪ-day goh",
+      "explain": "Nuốt nhẹ âm /d/ cuối 'friend' trước /s/; nối âm /d/ cuối 'suggested' sang nguyên âm 'I' (/səɡˈdʒes.tɪd‿aɪ/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.3,
+      "phrase": "a few of us are getting together",
+      "pronounced": "ə FYOO-wə-vʌs ər GE-t̬ɪŋ tə-GE-ðər",
+      "explain": "Nối /w/ giữa 'few' và 'of', nối /v/ sang 'us' (/fjuː‿wəv‿ʌs/); đọc flap T trong 'getting' (/ˈɡet̬.ɪŋ/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.3,
+      "phrase": "you might wanna come, too.",
+      "pronounced": "yə mayt Wɑː-nə kʌm too",
+      "explain": "'want to' rút gọn tự nhiên thành 'wanna' (/ˈwɑː.nə/); âm /t/ cuối 'might' đọc chặn hơi trước /w/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 16.58,
+      "phrase": "What are you thinking of doing?",
+      "pronounced": "wʌ-t̬ər-yə THIŊ-kɪŋ-əv DOO-ɪŋ",
+      "explain": "Flap T + giảm âm trong 'What are you' (/ˈwʌt̬.ər.jə/); 'of' giảm thành /əv/ nối ngay sau 'thinking'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 21.97,
+      "phrase": "we'll probably go to see A.I.",
+      "pronounced": "weel PRɑː-bə-blee goh-t̬ə see ay-ay",
+      "explain": "'go to' nối bằng flap T (/ɡoʊ.t̬ə/); 'probably' hay lướt nhanh âm giữa; 'A.I.' đọc tách hai chữ cái /ˌeɪˈaɪ/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 26.17,
+      "phrase": "Oh, I haven't seen it yet.",
+      "pronounced": "oh ay HÆ-vən SEE-nɪt yet",
+      "explain": "Âm /t/ ở 'haven't' chặn hơi (glottal T); nối /n/ của 'seen' sang 'it' thành /siːn‿ɪt/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 31.97,
+      "phrase": "I'll call you and let you know.",
+      "pronounced": "ayl Kɑːl-yoo ən le-chə noh",
+      "explain": "'and' giảm âm thành /ən/; cặp 'let you' đồng hóa /t/ + /j/ → /tʃ/ nghe mượt như 'le-chə'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "free",
+      "ipa": "/friː/",
+      "pos": "adj",
+      "meaning": "rảnh rỗi, không bận",
+      "example": "Are you free Friday night?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/friː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "Friday",
+      "ipa": "/ˈfraɪdeɪ/",
+      "pos": "n",
+      "meaning": "thứ Sáu",
+      "example": "Are you free Friday night?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈfraɪdeɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "night",
+      "ipa": "/naɪt/",
+      "pos": "n",
+      "meaning": "buổi tối, ban đêm",
+      "example": "Are you free Friday night?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/naɪt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "might",
+      "ipa": "/maɪt/",
+      "pos": "modal v",
+      "meaning": "có thể, có lẽ",
+      "example": "I might not be in town. I'm not sure yet.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/maɪt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "town",
+      "ipa": "/taʊn/",
+      "pos": "n",
+      "meaning": "thị trấn, thành phố (trong cụm in town)",
+      "example": "I might not be in town. I'm not sure yet.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/taʊn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adj",
+      "meaning": "chắc chắn",
+      "example": "I might not be in town. I'm not sure yet.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "yet",
+      "ipa": "/jet/",
+      "pos": "adv",
+      "meaning": "vẫn chưa (dùng cuối câu phủ định/nghi vấn)",
+      "example": "I might not be in town. I'm not sure yet.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/jet/"
+    },
+    {
+      "lineId": "l3",
+      "word": "friend",
+      "ipa": "/frend/",
+      "pos": "n",
+      "meaning": "người bạn",
+      "example": "A friend suggested I go to Vancouver.",
+      "time": 7.48,
+      "level": "A1",
+      "ipaUk": "/frend/"
+    },
+    {
+      "lineId": "l3",
+      "word": "suggested",
+      "ipa": "/səˈdʒestɪd/",
+      "pos": "v",
+      "meaning": "đã gợi ý, đề xuất (quá khứ của suggest)",
+      "example": "A friend suggested I go to Vancouver.",
+      "time": 7.48,
+      "level": "A2",
+      "ipaUk": "/səˈdʒestɪd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi",
+      "example": "A friend suggested I go to Vancouver.",
+      "time": 7.48,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "Vancouver",
+      "ipa": "/vænˈkuːvər/",
+      "pos": "n",
+      "meaning": "thành phố Vancouver (Canada)",
+      "example": "A friend suggested I go to Vancouver.",
+      "time": 7.48,
+      "level": "A2",
+      "ipaUk": "/vænˈkuːvə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "à, ừ thì (từ mở đầu câu nói tự nhiên)",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l4",
+      "word": "few",
+      "ipa": "/fjuː/",
+      "pos": "pron",
+      "meaning": "một vài (trong cụm a few of us)",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "A1",
+      "ipaUk": "/fjuː/"
+    },
+    {
+      "lineId": "l4",
+      "word": "getting",
+      "ipa": "/ˈɡetɪŋ/",
+      "pos": "v",
+      "meaning": "đang tụ tập (trong cụm get together; V-ing của get)",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "A1",
+      "ipaUk": "/ˈɡetɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "together",
+      "ipa": "/təˈɡeðər/",
+      "pos": "adv",
+      "meaning": "cùng nhau, với nhau",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "A1",
+      "ipaUk": "/təˈɡeðə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "thought",
+      "ipa": "/θɔːt/",
+      "pos": "v",
+      "meaning": "đã nghĩ rằng (quá khứ của think)",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "A1",
+      "ipaUk": "/θɔːt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "wanna",
+      "ipa": "/ˈwɑːnə/",
+      "pos": "v",
+      "meaning": "muốn (dạng văn nói rút gọn của want to)",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "B1",
+      "ipaUk": "/ˈwɒnə/"
+    },
+    {
+      "lineId": "l4",
+      "word": "come",
+      "ipa": "/kʌm/",
+      "pos": "v",
+      "meaning": "đến, đi cùng",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "A1",
+      "ipaUk": "/kʌm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l5",
+      "word": "thinking",
+      "ipa": "/ˈθɪŋkɪŋ/",
+      "pos": "v",
+      "meaning": "đang suy nghĩ, dự định (V-ing của think)",
+      "example": "What are you thinking of doing?",
+      "time": 16.58,
+      "level": "A1",
+      "ipaUk": "/ˈθɪŋkɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "làm (V-ing của do)",
+      "example": "What are you thinking of doing?",
+      "time": 16.58,
+      "level": "A1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "bar",
+      "ipa": "/bɑːr/",
+      "pos": "n",
+      "meaning": "quán bar, quán rượu",
+      "example": "We might go to a bar, but we'll probably go to see A.I.",
+      "time": 21.97,
+      "level": "A2",
+      "ipaUk": "/bɑː(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "probably",
+      "ipa": "/ˈprɑːbəbli/",
+      "pos": "adv",
+      "meaning": "có lẽ, nhiều khả năng là",
+      "example": "We might go to a bar, but we'll probably go to see A.I.",
+      "time": 21.97,
+      "level": "A1",
+      "ipaUk": "/ˈprɒbəbli/"
+    },
+    {
+      "lineId": "l7",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "xem (phim, buổi diễn)",
+      "example": "We might go to a bar, but we'll probably go to see A.I.",
+      "time": 21.97,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l7",
+      "word": "A.I.",
+      "ipa": "/ˌeɪ ˈaɪ/",
+      "pos": "n",
+      "meaning": "tên bộ phim A.I. (viết tắt của Artificial Intelligence – Trí tuệ Nhân tạo)",
+      "example": "We might go to a bar, but we'll probably go to see A.I.",
+      "time": 21.97,
+      "level": "B1",
+      "ipaUk": "/ˌeɪ ˈaɪ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "oh",
+      "ipa": "/əʊ/",
+      "pos": "interj",
+      "meaning": "ồ, à (tỏ ý ngạc nhiên hoặc hứng thú)",
+      "example": "Oh, I haven't seen it yet.",
+      "time": 26.17,
+      "level": "A1",
+      "ipaUk": "/əʊ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "seen",
+      "ipa": "/siːn/",
+      "pos": "v",
+      "meaning": "đã xem (quá khứ phân từ của see)",
+      "example": "Oh, I haven't seen it yet.",
+      "time": 26.17,
+      "level": "A1",
+      "ipaUk": "/siːn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "then",
+      "ipa": "/ðen/",
+      "pos": "adv",
+      "meaning": "thế thì, vậy thì",
+      "example": "Well, come then.",
+      "time": 29.55,
+      "level": "A1",
+      "ipaUk": "/ðen/"
+    },
+    {
+      "lineId": "l10",
+      "word": "if",
+      "ipa": "/ɪf/",
+      "pos": "conj",
+      "meaning": "nếu",
+      "example": "Sure, if I'm in town. I'll call you and let you know.",
+      "time": 31.97,
+      "level": "A1",
+      "ipaUk": "/ɪf/"
+    },
+    {
+      "lineId": "l10",
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "v",
+      "meaning": "gọi điện thoại",
+      "example": "Sure, if I'm in town. I'll call you and let you know.",
+      "time": 31.97,
+      "level": "A1",
+      "ipaUk": "/kɔːl/"
+    },
+    {
+      "lineId": "l10",
+      "word": "let",
+      "ipa": "/let/",
+      "pos": "v",
+      "meaning": "để cho (trong cụm let someone know)",
+      "example": "Sure, if I'm in town. I'll call you and let you know.",
+      "time": 31.97,
+      "level": "A1",
+      "ipaUk": "/let/"
+    },
+    {
+      "lineId": "l10",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "Sure, if I'm in town. I'll call you and let you know.",
+      "time": 31.97,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "in town",
+      "ipa": "/ɪn taʊn/",
+      "pos": "cụm giới từ",
+      "meaning": "có mặt ở thành phố / địa phương",
+      "example": "I might not be in town. I'm not sure yet.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/ɪn taʊn/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "not sure yet",
+      "ipa": "/nɑːt ʃʊr jet/",
+      "pos": "cụm tính từ",
+      "meaning": "vẫn chưa chắc chắn",
+      "example": "I might not be in town. I'm not sure yet.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/nɒt ʃʊə jet/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "a few of us",
+      "ipa": "/ə fjuː əv əs/",
+      "pos": "cụm đại từ",
+      "meaning": "một vài người trong nhóm chúng tôi",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "A2",
+      "ipaUk": "/ə fjuː əv əs/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "get together",
+      "ipa": "/ɡet təˈɡeðər/",
+      "pos": "cụm động từ",
+      "meaning": "tụ tập, họp mặt bạn bè",
+      "example": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "level": "B1",
+      "ipaUk": "/ɡet təˈɡeðə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "think of doing",
+      "ipa": "/θɪŋk əv ˈduːɪŋ/",
+      "pos": "cụm động từ",
+      "meaning": "dự tính, cân nhắc làm việc gì",
+      "example": "What are you thinking of doing?",
+      "time": 16.58,
+      "level": "B1",
+      "ipaUk": "/θɪŋk əv ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "go to see",
+      "ipa": "/ɡəʊ tə siː/",
+      "pos": "cụm động từ",
+      "meaning": "đi xem (phim, kịch, buổi hòa nhạc)",
+      "example": "We might go to a bar, but we'll probably go to see A.I.",
+      "time": 21.97,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ tə siː/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "let you know",
+      "ipa": "/let juː nəʊ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "báo cho bạn biết, thông tin lại cho bạn",
+      "example": "Sure, if I'm in town. I'll call you and let you know.",
+      "time": 31.97,
+      "level": "A2",
+      "ipaUk": "/let juː nəʊ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Are you free [day / time]?",
+      "meaning": "Bạn có rảnh vào [ngày / buổi] không?",
+      "nuance": "Câu mở lời rủ đi chơi hoặc hẹn lịch họp cực kỳ ngắn gọn và tự nhiên.",
+      "quote": "Are you free Friday night?",
+      "time": 0.0,
+      "examples": [
+        "Are you free tomorrow afternoon for a quick coffee?",
+        "Are you free this Saturday morning?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "I might not be [place / adj]. I'm not sure yet.",
+      "meaning": "Tôi có thể sẽ không [ở đâu / như thế nào]. Tôi vẫn chưa chắc nữa.",
+      "nuance": "Dùng 'might not' để báo trước khả năng không chắc chắn một cách lịch sự, tránh hứa suông.",
+      "quote": "I might not be in town. I'm not sure yet.",
+      "time": 2.42,
+      "examples": [
+        "I might not be available after six. I'm not sure yet.",
+        "I might not be able to make it to dinner. I'm not sure yet."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "[Someone] suggested I [base verb] ...",
+      "meaning": "[Ai đó] gợi ý tôi nên [làm gì] ...",
+      "nuance": "Chú ý ngữ pháp B1: sau 'suggest (that) + chủ ngữ', động từ luôn để ở dạng nguyên mẫu không 'to' (không nói 'suggested me to go').",
+      "quote": "A friend suggested I go to Vancouver.",
+      "time": 7.48,
+      "examples": [
+        "My manager suggested I take a few days off after the launch.",
+        "A coworker suggested I try the Vietnamese noodle shop near the office."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "A few of us are [V-ing], and I thought you might wanna [base verb], too.",
+      "meaning": "Mấy người bọn tôi định [làm gì], nên tôi nghĩ có thể bạn cũng muốn [tham gia].",
+      "nuance": "Lời mời rất khéo léo, thoải mái và không tạo áp lực cho đối phương nhờ 'I thought you might...'.",
+      "quote": "Well, a few of us are getting together, and I thought you might wanna come, too.",
+      "time": 11.3,
+      "examples": [
+        "A few of us are grabbing lunch downtown, and I thought you might wanna join us, too.",
+        "A few of us are going hiking this Sunday, and I thought you might wanna come, too."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l5",
+      "chunk": "What are you thinking of [V-ing]?",
+      "meaning": "Các bạn đang dự định [làm gì] thế?",
+      "nuance": "Hỏi về kế hoạch chưa chốt cứng một cách nhẹ nhàng; luôn dùng V-ing sau giới từ 'of'.",
+      "quote": "What are you thinking of doing?",
+      "time": 16.58,
+      "examples": [
+        "What are you thinking of ordering for dinner?",
+        "What are you thinking of getting her for her birthday?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l7",
+      "chunk": "We might [base verb A], but we'll probably [base verb B].",
+      "meaning": "Chúng tôi có thể [làm A], nhưng nhiều khả năng sẽ [làm B].",
+      "nuance": "Cách so sánh mức độ chắc chắn của hai phương án: 'might' (~30-50%) và 'will probably' (~70-80%).",
+      "quote": "We might go to a bar, but we'll probably go to see A.I.",
+      "time": 21.97,
+      "examples": [
+        "We might cook at home, but we'll probably order pizza.",
+        "We might meet online, but we'll probably hold the workshop in person."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "I'll [call / text / email] you and let you know.",
+      "meaning": "Tôi sẽ [gọi / nhắn tin / gửi email] cho bạn và báo lại sau.",
+      "nuance": "Câu chốt cực kỳ thông dụng trong cả đời sống lẫn công việc khi bạn cần kiểm tra lại lịch rồi phản hồi.",
+      "quote": "Sure, if I'm in town. I'll call you and let you know.",
+      "time": 31.97,
+      "examples": [
+        "Let me check my schedule—I'll text you and let you know tonight.",
+        "I'll confirm with the client and email you to let you know."
+      ],
+      "level": "A2"
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "id": "dd-12-im-busy-on-friday",
+  "order": 11,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/12-im-busy-on-friday.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/12-im-busy-on-friday.410/listen-and-type",
+  "title": "12. I'm Busy On Friday — Thứ Sáu tôi bận rồi",
+  "subtitle": "DailyDictation • Hội thoại A2 (8 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Giao tiếp & Hẹn hò",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 25.02,
+  "context": "Đoạn hội thoại tự nhiên (trình độ A2) về lời mời đi xem hòa nhạc pop vào tối thứ Sáu: ban đầu người B tiếc nuối báo bận, nhưng sau khi người A thuyết phục đổi lịch vì buổi diễn rất hay, người B đồng ý vì không muốn bỏ lỡ.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.18,
+      "speaker": "A",
+      "text": "Would you like to go to a pop concert?",
+      "vi": "Bạn có muốn đi xem một buổi hòa nhạc pop không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Would you",
+          "detail": "Âm /d/ gặp /j/ bị đồng hóa thành âm /dʒ/ nghe tự nhiên là /ˈwʊdʒ.ə/ ('wʊ-jə')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "pop concert",
+          "detail": "Buổi hòa nhạc nhạc pop; 'concert' nhấn âm tiết đầu tiên: /ˈkɑːn.sərt/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.73,
+      "end": 6.05,
+      "speaker": "B",
+      "text": "Well, I'd like to... but when is it?",
+      "vi": "Ừm, tôi cũng muốn đi... nhưng khi nào diễn ra vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "when is it",
+          "detail": "Nối âm liên hoàn 3 từ /n/→/ɪz/→/ɪt/ thành /wen‿ɪz‿ɪt/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "I'd like to",
+          "detail": "Cách đáp lời mời rất lịch sự (lược bỏ động từ phía sau vì cả hai đều đã hiểu là 'go to the concert')."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.6,
+      "end": 8.47,
+      "speaker": "A",
+      "text": "On Friday evening.",
+      "vi": "Vào tối thứ Sáu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "On Friday evening",
+          "detail": "Bình thường buổi tối dùng 'in the evening', nhưng khi có kèm thứ trong tuần luôn dùng 'on' (on Friday evening)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.02,
+      "end": 13.0,
+      "speaker": "B",
+      "text": "What a pity! I'm busy on Friday.",
+      "vi": "Tiếc quá đi mất! Thứ Sáu tôi lại bận rồi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What a pity",
+          "detail": "Giọng Mỹ làm mềm cả hai âm /t/ thành flap /d/: /wʌd‿ə ˈpɪt.i/ ('wʌ-də PID-ee')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "What a pity",
+          "detail": "Câu cảm thán bày tỏ sự tiếc nuối ('Tiếc quá!'), tương tự 'That's too bad!'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 13.55,
+      "end": 15.59,
+      "speaker": "A",
+      "text": "Maybe you could change your plans?",
+      "vi": "Hay là bạn thử đổi kế hoạch xem sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Maybe you could",
+          "detail": "Dùng 'Maybe you could...' để gợi ý nhẹ nhàng, lịch sự mà không gây áp lực cho người nghe."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 16.14,
+      "end": 18.52,
+      "speaker": "A",
+      "text": "It's gonna be a really great concert.",
+      "vi": "Đó chắc chắn sẽ là một buổi hòa nhạc cực kỳ tuyệt vời đấy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "gonna",
+          "detail": "Dạng rút gọn cực phổ biến trong văn nói của 'going to' (/ˈɡʌn.ə/); tránh dùng 'gonna' trong văn viết trang trọng."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.07,
+      "end": 22.38,
+      "speaker": "B",
+      "text": "Maybe I will, I wouldn't wanna miss it.",
+      "vi": "Có lẽ tôi sẽ đổi lịch thật, tôi không muốn bỏ lỡ nó đâu.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "wanna miss it",
+          "detail": "'wanna' là dạng văn nói của 'want to' (/ˈwɑː.nə/); nối âm /s/ của 'miss' sang 'it' thành /mɪs‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 22.93,
+      "end": 25.02,
+      "speaker": "A",
+      "text": "Great, I'll see you Friday!",
+      "vi": "Tuyệt vời, hẹn gặp bạn vào thứ Sáu nhé!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "I'll see you Friday",
+          "detail": "Trong tiếng Anh–Mỹ thân mật, người nói hay bỏ giới từ 'on' trước tên thứ ('see you Friday' = 'see you on Friday')."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Would you like to",
+      "pronounced": "wʊ-jə laik-tə /ˈwʊdʒ.ə laɪk tə/",
+      "explain": "Hai âm /d/ + /j/ gộp lại thành âm /dʒ/ ('wʊ-jə'), còn 'to' đọc lướt nhẹ thành /tə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.73,
+      "phrase": "when is it?",
+      "pronounced": "wen-iz-it /wen‿ɪz‿ɪt/",
+      "explain": "Nối âm liên hoàn cả 3 từ không ngắt quãng; trọng âm rơi vào chữ 'when'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.6,
+      "phrase": "On Friday evening",
+      "pronounced": "on Fri-day-yeev-ning /ˈfraɪ.deɪ‿ˈjiːv.nɪŋ/",
+      "explain": "Nối lướt bán nguyên âm /j/ giữa 'Friday' và 'evening'; 'evening' chỉ đọc 2 âm tiết /ˈiːv.nɪŋ/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.02,
+      "phrase": "What a pity!",
+      "pronounced": "wʌ-də PID-ee /wʌd‿ə ˈpɪt.i/",
+      "explain": "Cả âm /t/ ở 'What' và 'pity' đều nằm giữa hai nguyên âm nên giọng Mỹ bật rất nhẹ như âm /d/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 13.55,
+      "phrase": "change your plans",
+      "pronounced": "change-yer plans /tʃeɪndʒ‿jər/",
+      "explain": "'your' không nhấn rút gọn thành /jər/ và nối ngay sau âm /dʒ/ của 'change'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.14,
+      "phrase": "It's gonna be a",
+      "pronounced": "its gʌ-nə bee-ə /ɪts ˈɡʌn.ə biː‿ə/",
+      "explain": "'going to' rút ngắn còn 2 âm tiết 'gonna' (/ˈɡʌn.ə/) và đọc nhanh để nhấn mạnh vào 'really great concert'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.07,
+      "phrase": "wouldn't wanna miss it",
+      "pronounced": "Wʊd-ənt wɑː-nə mis-it /ˈwʊd.ənt ˈwɑː.nə mɪs‿ɪt/",
+      "explain": "'want to' đọc rút thành 'wanna' (/ˈwɑː.nə/), nối liền âm /s/ của 'miss' sang 'it'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.07,
+      "phrase": "Maybe I will",
+      "pronounced": "may-bee-yai will",
+      "explain": "Nối nhẹ âm /j/ giữa 'Maybe' và 'I'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.93,
+      "phrase": "I'll see you Friday",
+      "pronounced": "ail see-yə FRAI-day /aɪl siː jə ˈfraɪ.deɪ/",
+      "explain": "'I'll' đọc gọn 1 âm tiết /aɪl/, 'you' giảm âm thành /jə/, lược bỏ 'on' theo lối nói tự nhiên của người Mỹ.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "concert",
+      "ipa": "/ˈkɑːnsərt/",
+      "pos": "n",
+      "meaning": "buổi hòa nhạc, đêm nhạc",
+      "example": "Would you like to go to a pop concert?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈkɒnsət/"
+    },
+    {
+      "lineId": "l1",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi",
+      "example": "Would you like to go to a pop concert?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "when",
+      "ipa": "/wen/",
+      "pos": "adv",
+      "meaning": "khi nào, lúc nào",
+      "example": "Well, I'd like to... but when is it?",
+      "time": 2.73,
+      "level": "A1",
+      "ipaUk": "/wen/"
+    },
+    {
+      "lineId": "l3",
+      "word": "evening",
+      "ipa": "/ˈiːvnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi tối (khoảng 18h–21h)",
+      "example": "On Friday evening.",
+      "time": 6.6,
+      "level": "A1",
+      "ipaUk": "/ˈiːvnɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "pity",
+      "ipa": "/ˈpɪti/",
+      "pos": "n",
+      "meaning": "điều đáng tiếc",
+      "example": "What a pity! I'm busy on Friday.",
+      "time": 9.02,
+      "level": "B1",
+      "ipaUk": "/ˈpɪti/"
+    },
+    {
+      "lineId": "l4",
+      "word": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pos": "adj",
+      "meaning": "bận, bận rộn",
+      "example": "What a pity! I'm busy on Friday.",
+      "time": 9.02,
+      "level": "A1",
+      "ipaUk": "/ˈbɪzi/"
+    },
+    {
+      "lineId": "l5",
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, biết đâu đấy",
+      "example": "Maybe you could change your plans?",
+      "time": 13.55,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l5",
+      "word": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pos": "v",
+      "meaning": "thay đổi, đổi",
+      "example": "Maybe you could change your plans?",
+      "time": 13.55,
+      "level": "A1",
+      "ipaUk": "/tʃeɪndʒ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "plans",
+      "ipa": "/plænz/",
+      "pos": "n",
+      "meaning": "các kế hoạch, lịch hẹn (số nhiều của 'plan')",
+      "example": "Maybe you could change your plans?",
+      "time": 13.55,
+      "level": "A1",
+      "ipaUk": "/plænz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "gonna",
+      "ipa": "/ˈɡənə/",
+      "pos": "v",
+      "meaning": "sẽ, sắp (dạng văn nói của 'going to')",
+      "example": "It's gonna be a really great concert.",
+      "time": 16.14,
+      "level": "A2",
+      "ipaUk": "/ˈɡənə/"
+    },
+    {
+      "lineId": "l6",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "It's gonna be a really great concert.",
+      "time": 16.14,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l6",
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, rất hay",
+      "example": "It's gonna be a really great concert.",
+      "time": 16.14,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "wanna",
+      "ipa": "/ˈwɑːnə/",
+      "pos": "v",
+      "meaning": "muốn (dạng văn nói của 'want to')",
+      "example": "Maybe I will, I wouldn't wanna miss it.",
+      "time": 19.07,
+      "level": "A2",
+      "ipaUk": "/ˈwɒnə/"
+    },
+    {
+      "lineId": "l7",
+      "word": "miss",
+      "ipa": "/mɪs/",
+      "pos": "v",
+      "meaning": "bỏ lỡ, lỡ mất",
+      "example": "Maybe I will, I wouldn't wanna miss it.",
+      "time": 19.07,
+      "level": "A2",
+      "ipaUk": "/mɪs/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "pop concert",
+      "ipa": "/pɑːp ˈkɑːnsərt/",
+      "pos": "cụm danh từ",
+      "meaning": "buổi hòa nhạc nhạc pop",
+      "example": "Would you like to go to a pop concert?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/pɒp ˈkɒnsət/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "would like to",
+      "ipa": "/wʊd laɪk tuː/",
+      "pos": "cụm động từ",
+      "meaning": "muốn (làm gì — cách nói lịch sự)",
+      "example": "Would you like to go to a pop concert?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wʊd laɪk tuː/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "on Friday evening",
+      "ipa": "/ɑːn ˈfraɪdeɪ ˈiːvnɪŋ/",
+      "pos": "cụm giới từ",
+      "meaning": "vào tối thứ Sáu",
+      "example": "On Friday evening.",
+      "time": 6.6,
+      "level": "A1",
+      "ipaUk": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "What a pity!",
+      "ipa": "/wʌt ə ˈpɪti/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tiếc quá! thật đáng tiếc!",
+      "example": "What a pity! I'm busy on Friday.",
+      "time": 9.02,
+      "level": "B1",
+      "ipaUk": "/wɒt ə ˈpɪti/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "change your plans",
+      "ipa": "/tʃeɪndʒ jʊr plænz/",
+      "pos": "cụm động từ",
+      "meaning": "thay đổi kế hoạch của bạn",
+      "example": "Maybe you could change your plans?",
+      "time": 13.55,
+      "level": "A2",
+      "ipaUk": "/tʃeɪndʒ jɔː plænz/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "see you Friday",
+      "ipa": "/siː juː ˈfraɪdeɪ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "hẹn gặp bạn vào thứ Sáu nhé",
+      "example": "Great, I'll see you Friday!",
+      "time": 22.93,
+      "level": "A2",
+      "ipaUk": "/siː juː ˈfraɪdeɪ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Would you like to [verb] ...?",
+      "meaning": "Bạn có muốn [làm gì đó] không?",
+      "nuance": "Mẫu lời mời lịch sự, thông dụng nhất trong cả giao tiếp bạn bè lẫn công sở. Đáp lại bằng 'I'd like to' hoặc 'I'd love to'.",
+      "quote": "Would you like to go to a pop concert?",
+      "time": 0.0,
+      "examples": [
+        "Would you like to grab coffee after work?",
+        "Would you like to join our team dinner?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l2",
+      "chunk": "Well, I'd like to... but [question / problem]?",
+      "meaning": "Ừm, tôi cũng muốn lắm... nhưng mà [câu hỏi / trở ngại]?",
+      "nuance": "Cách đáp lời mời cực tự nhiên trước khi nhận lời hoặc từ chối khéo.",
+      "quote": "Well, I'd like to... but when is it?",
+      "time": 2.73,
+      "examples": [
+        "Well, I'd like to, but how long will it take?",
+        "Well, I'd like to, but I have a deadline."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "What a pity! I'm busy on [day].",
+      "meaning": "Tiếc quá! Hôm [thứ / ngày] tôi bận rồi.",
+      "nuance": "Cách từ chối lời mời lịch sự bằng cách bày tỏ sự tiếc nuối trước khi báo lịch bận. Luôn dùng giới từ 'on' trước thứ trong tuần.",
+      "quote": "What a pity! I'm busy on Friday.",
+      "time": 9.02,
+      "examples": [
+        "What a pity! I'm busy on Saturday morning.",
+        "What a pity! I'm busy on Tuesday afternoon."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "Maybe you could [verb] ...?",
+      "meaning": "Hay là bạn thử [làm gì đó] xem sao?",
+      "nuance": "Cấu trúc gợi ý mềm mại với 'Maybe + could', rất hữu ích khi thuyết phục bạn bè hoặc đề xuất phương án trong công việc.",
+      "quote": "Maybe you could change your plans?",
+      "time": 13.55,
+      "examples": [
+        "Maybe you could move the call to Thursday?",
+        "Maybe you could take a short break first?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "It's gonna be a really [adj] [noun].",
+      "meaning": "Đó chắc chắn sẽ là một [sự kiện / thứ gì] cực kỳ [tính từ].",
+      "nuance": "Dùng trong giao tiếp thân mật để hào hứng dự đoán một sự kiện sắp tới; khi viết trang trọng đổi 'gonna' thành 'going to'.",
+      "quote": "It's gonna be a really great concert.",
+      "time": 16.14,
+      "examples": [
+        "It's gonna be a really fun trip.",
+        "It's gonna be a really busy week at work."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "I wouldn't wanna miss [something].",
+      "meaning": "Tôi không muốn bỏ lỡ [sự kiện / cơ hội] đâu.",
+      "nuance": "Cách diễn đạt cực tự nhiên để cho thấy bạn rất coi trọng sự kiện đó; dùng 'want to' khi viết lịch sự.",
+      "quote": "Maybe I will, I wouldn't wanna miss it.",
+      "time": 19.07,
+      "examples": [
+        "I wouldn't wanna miss your birthday party.",
+        "I wouldn't wanna miss the keynote talk tomorrow."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l8",
+      "chunk": "Great, I'll see you [day / time]!",
+      "meaning": "Tuyệt, hẹn gặp bạn vào [thứ / giờ] nhé!",
+      "nuance": "Câu chốt lịch hẹn ngắn gọn, thân thiện cuối cuộc gọi hoặc tin nhắn.",
+      "quote": "Great, I'll see you Friday!",
+      "time": 22.93,
+      "examples": [
+        "Great, I'll see you Monday morning!",
+        "Great, I'll see you at 3 PM!"
+      ],
+      "level": "A1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Bạn có muốn đi xem một buổi hòa nhạc pop không?",
+      "en": "Would you like to go to a pop concert?",
+      "tip": "Đọc nối 'Would you' thành /ˈwʊdʒ.ə/, nhấn âm 1 của 'concert'.",
+      "backchain": [
+        "a pop concert?",
+        "go to a pop concert?",
+        "Would you like to go to a pop concert?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Ừm, tôi cũng muốn đi... nhưng khi nào diễn ra vậy?",
+      "en": "Well, I'd like to... but when is it?",
+      "tip": "Nối liên hoàn 'when_is_it' (/wen‿ɪz‿ɪt/).",
+      "backchain": [
+        "when is it?",
+        "I'd like to... but when is it?",
+        "Well, I'd like to... but when is it?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Tiếc quá! Thứ Sáu tôi bận rồi.",
+      "en": "What a pity! I'm busy on Friday.",
+      "tip": "Đọc mềm hai âm /t/ trong 'What a pity' thành 'wʌ-də PID-ee'.",
+      "backchain": [
+        "busy on Friday.",
+        "I'm busy on Friday.",
+        "What a pity! I'm busy on Friday."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Hay là bạn thử đổi kế hoạch xem sao?",
+      "en": "Maybe you could change your plans?",
+      "tip": "Lên giọng nhẹ cuối câu để tạo sắc thái gợi ý thân thiện.",
+      "backchain": [
+        "change your plans?",
+        "you could change your plans?",
+        "Maybe you could change your plans?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Đó sẽ là một buổi hòa nhạc cực kỳ tuyệt vời đấy.",
+      "en": "It's gonna be a really great concert.",
+      "tip": "Đọc gọn 'gonna' (/ˈɡʌn.ə/), nhấn mạnh vào 'really great'.",
+      "backchain": [
+        "a really great concert.",
+        "gonna be a really great concert.",
+        "It's gonna be a really great concert."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Có lẽ tôi sẽ đổi lịch, tôi không muốn bỏ lỡ nó đâu.",
+      "en": "Maybe I will, I wouldn't wanna miss it.",
+      "tip": "Đọc 'wanna' (/ˈwɑː.nə/) và nối 'miss_it' (/mɪs‿ɪt/).",
+      "backchain": [
+        "wanna miss it.",
+        "I wouldn't wanna miss it.",
+        "Maybe I will, I wouldn't wanna miss it."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Tuyệt vời, hẹn gặp bạn vào thứ Sáu nhé!",
+      "en": "Great, I'll see you Friday!",
+      "tip": "Đọc gọn 'I'll' 1 âm tiết và lướt nhẹ 'you' thành /jə/.",
+      "backchain": [
+        "see you Friday!",
+        "I'll see you Friday!",
+        "Great, I'll see you Friday!"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Bạn có muốn đi ăn tối cùng nhóm vào tối thứ Sáu không?",
+      "en": "Would you like to have dinner with the team on Friday evening?",
+      "tip": "Áp dụng 'Would you like to...' và 'on Friday evening' vào tình huống công sở.",
+      "backchain": [
+        "on Friday evening?",
+        "have dinner with the team on Friday evening?",
+        "Would you like to have dinner with the team on Friday evening?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn thân rủ đi xem ca nhạc (Concert Invite)",
+      "scenario": "Bạn thân vừa mua được vé xem một đêm nhạc rất hot vào tối thứ Sáu và rủ bạn đi cùng, nhưng thứ Sáu bạn đang có lịch khác.",
+      "question": "Would you like to go to a pop concert with me on Friday evening?",
+      "targetChunks": [
+        "What a pity! I'm busy on [day].",
+        "I wouldn't wanna miss [something]."
+      ],
+      "sampleAnswer": "Well, I'd like to, but what a pity! I'm busy on Friday. Wait — maybe I can change my plans because I wouldn't wanna miss it!"
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn thuyết phục đồng nghiệp tham gia tiệc (Team Party)",
+      "scenario": "Đồng nghiệp nói bận vào tối thứ Bảy nên định không đi tiệc sinh nhật công ty; bạn muốn thuyết phục họ đổi lịch.",
+      "question": "Oh, what a pity! I'm busy on Saturday evening, so I might have to skip the team party.",
+      "targetChunks": [
+        "Maybe you could [verb] ...?",
+        "It's gonna be a really [adj] [noun]."
+      ],
+      "sampleAnswer": "Maybe you could change your plans? It's gonna be a really fun party, and everyone from the team will be there!"
+    },
+    {
+      "id": "rp3",
+      "role": "Bạn bè rủ đi uống cà phê cuối tuần (Weekend Plans)",
+      "scenario": "Bạn muốn mời một người bạn đi xem phim hoặc uống cà phê vào tối thứ Sáu.",
+      "question": "Hey, do you have any plans for this weekend?",
+      "targetChunks": [
+        "Would you like to [verb] ...?",
+        "It's gonna be a really [adj] [noun]."
+      ],
+      "sampleAnswer": "Not really! Would you like to go to that new movie on Friday evening? It's gonna be a really great show."
+    }
+  ],
+  "step5Prompts": [
+    "Mời một người bạn đi làm 2 hoạt động cuối tuần bằng mẫu 'Would you like to ...?' kèm thời gian cụ thể (ví dụ: on Friday evening).",
+    "Luyện cách từ chối khéo rồi đổi ý bằng 'What a pity! I'm busy on ...' và 'Maybe I will, I wouldn't wanna miss it.'.",
+    "Dùng 'Maybe you could ...?' và 'It's gonna be a really ...' để thuyết phục một đồng nghiệp tham gia buổi chia sẻ hoặc tiệc nhóm."
+  ]
+}

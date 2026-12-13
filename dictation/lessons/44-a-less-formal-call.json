@@ -1,0 +1,567 @@
+{
+  "id": "dd-44-a-less-formal-call",
+  "order": 40,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/44-a-less-formal-call.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/44-a-less-formal-call.442/listen-and-type",
+  "title": "44. A Less Formal Call — Cuộc gọi bớt trang trọng",
+  "subtitle": "DailyDictation • Hội thoại A2 (7 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Giao tiếp qua điện thoại & Công sở",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 25.21,
+  "context": "Đoạn hội thoại điện thoại công sở ngắn gọn, lịch sự nhưng không quá cầu kỳ (trình độ A2): nhân viên trực tổng đài công ty Scott and Smith nghe máy khi ông George Martin gọi tìm ông Scott hoặc ông Smith. Vì cả hai đều vắng mặt, nhân viên đề nghị ghi lại lời nhắn nhưng ông Martin chọn sẽ gọi lại sau.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.72,
+      "speaker": "A",
+      "text": "Good afternoon, Scott and Smith. May I help you?",
+      "vi": "Chào buổi chiều, đây là công ty Scott và Smith. Tôi có thể giúp gì cho ông ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "May I help you?",
+          "detail": "Câu chào nghe máy chuẩn mực, lịch sự tại văn phòng và bộ phận chăm sóc khách hàng."
+        },
+        {
+          "type": "speech",
+          "phrase": "Good afternoon",
+          "detail": "Nối phụ âm /d/ cuối 'Good' sang nguyên âm /æ/ của 'afternoon' thành /ɡʊd‿ˌæf.tərˈnuːn/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 4.27,
+      "end": 8.33,
+      "speaker": "B",
+      "text": "May I speak to Mr. Scott or Mr. Smith, please?",
+      "vi": "Cho tôi nói chuyện với ông Scott hoặc ông Smith được không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "May I speak to",
+          "detail": "Mẫu câu lịch sự nhất để xin gặp ai đó qua điện thoại."
+        },
+        {
+          "type": "speech",
+          "phrase": "Scott or",
+          "detail": "Trong giọng Mỹ, âm /t/ kẹp giữa hai nguyên âm trong 'Scott or' biến thành flap T /skɑːt̬‿ər/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 8.88,
+      "end": 13.03,
+      "speaker": "A",
+      "text": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "vi": "Tôi xin lỗi, hiện tại cả hai ông đều không có mặt ở đây. Xin hỏi ai đang gọi đấy ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Who's calling, please?",
+          "detail": "Cách hỏi tên người gọi qua điện thoại rất tự nhiên và lịch sự (không nói 'Who are you?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "right now",
+          "detail": "Âm /t/ cuối 'right' chặn hơi (glottal stop) ngay trước /n/ của 'now'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 13.58,
+      "end": 15.47,
+      "speaker": "B",
+      "text": "George Martin.",
+      "vi": "George Martin.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Martin",
+          "detail": "Trong giọng Mỹ, âm /t/ trước /ən/ trong 'Martin' hay đọc chặn hơi /ˈmɑːr.ʔən/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 16.02,
+      "end": 18.95,
+      "speaker": "A",
+      "text": "Is there any message I can take, Mr. Martin?",
+      "vi": "Tôi có thể ghi lại lời nhắn nào không, thưa ông Martin?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "take a message",
+          "detail": "Cụm động từ chuẩn công sở nghĩa là 'ghi lại lời nhắn' (người gọi thì dùng 'leave a message')."
+        },
+        {
+          "type": "speech",
+          "phrase": "there any",
+          "detail": "Nối âm /r/ cuối 'there' sang nguyên âm /e/ của 'any' thành /ðer‿ˈen.i/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 19.5,
+      "end": 22.24,
+      "speaker": "B",
+      "text": "No, I'll call back later.",
+      "vi": "Không cần đâu, tôi sẽ gọi lại sau.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "call back",
+          "detail": "Cụm động từ nghĩa là 'gọi điện lại'."
+        },
+        {
+          "type": "speech",
+          "phrase": "later",
+          "detail": "Trong giọng Mỹ, 'later' đọc với flap T thành /ˈleɪt̬.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.79,
+      "end": 25.21,
+      "speaker": "A",
+      "text": "Thank you for calling Scott and Smith.",
+      "vi": "Cảm ơn ông đã gọi đến Scott và Smith.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Thank you for calling",
+          "detail": "Câu kết thúc cuộc gọi chuẩn mực của lễ tân doanh nghiệp; sau 'for' luôn dùng V-ing."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Good afternoon",
+      "pronounced": "gʊ-dæf-tər-NOON",
+      "explain": "Nối phụ âm /d/ của 'Good' sang 'afternoon', trọng âm chính rơi vào âm tiết cuối '-noon'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Scott and Smith",
+      "pronounced": "SKAH-dən smɪθ",
+      "explain": "'and' giảm âm thành /ən/; âm /t/ của 'Scott' biến thành flap T nối liền sang 'and'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "May I help you?",
+      "pronounced": "may-yay HELP yoo",
+      "explain": "Chèn bán nguyên âm /j/ tự nhiên giữa 'May' (/eɪ/) và 'I' (/aɪ/) thành /meɪ‿jaɪ/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 4.27,
+      "phrase": "speak to Mr. Scott or Mr. Smith",
+      "pronounced": "speek tə MɪS-tər SKAH-dər MɪS-tər smɪθ",
+      "explain": "'to' giảm thành /tə/; 'Scott or' nối với flap T thành /skɑːt̬‿ər/ ('Scod-er').",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 8.88,
+      "phrase": "they aren't here right now",
+      "pronounced": "ðay arnt hɪr rayt now",
+      "explain": "Âm /t/ cuối 'aren't' và 'right' đều chặn hơi (unreleased/glottal T) trước phụ âm /h/ và /n/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 16.02,
+      "phrase": "Is there any message I can take",
+      "pronounced": "ɪz ðe-REN-ee ME-sɪ-jay kən tayk",
+      "explain": "Nối /r/ ở 'there any', nối /dʒ/ ở 'message I', và giảm 'can' xuống /kən/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 19.5,
+      "phrase": "I'll call back later.",
+      "pronounced": "ayl kɔl bæk LAY-dər",
+      "explain": "'I'll' đọc gọn /aɪl/ (thậm chí /ɑːl/ khi nói nhanh); 'later' đọc flap T thành /ˈleɪt̬.ər/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 22.79,
+      "phrase": "Thank you for calling",
+      "pronounced": "ΘÆŊK-yoo fər KƆ-lɪŋ",
+      "explain": "Giới từ 'for' giảm âm thành /fər/; nối mượt /k/ của 'Thank' sang 'you'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt lành (trong lời chào Good afternoon)",
+      "example": "Good afternoon, Scott and Smith. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "afternoon",
+      "ipa": "/ˌæftərˈnuːn/",
+      "pos": "n",
+      "meaning": "buổi chiều",
+      "example": "Good afternoon, Scott and Smith. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˌɑːftəˈnuːn/"
+    },
+    {
+      "lineId": "l1",
+      "word": "may",
+      "ipa": "/meɪ/",
+      "pos": "modal",
+      "meaning": "có thể (dùng để xin phép hoặc đề nghị một cách lịch sự)",
+      "example": "Good afternoon, Scott and Smith. May I help you?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/meɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "v",
+      "meaning": "giúp đỡ",
+      "example": "Good afternoon, Scott and Smith. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/help/"
+    },
+    {
+      "lineId": "l2",
+      "word": "speak",
+      "ipa": "/spiːk/",
+      "pos": "v",
+      "meaning": "nói chuyện (với ai đó)",
+      "example": "May I speak to Mr. Scott or Mr. Smith, please?",
+      "time": 4.27,
+      "level": "A1",
+      "ipaUk": "/spiːk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "interj",
+      "meaning": "làm ơn, xin vui lòng",
+      "example": "May I speak to Mr. Scott or Mr. Smith, please?",
+      "time": 4.27,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "xin lỗi, rất tiếc",
+      "example": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "time": 8.88,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l3",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây, có mặt tại đây",
+      "example": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "time": 8.88,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adv",
+      "meaning": "ngay (trong cụm right now)",
+      "example": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "time": 8.88,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "bây giờ, hiện tại",
+      "example": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "time": 8.88,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "calling",
+      "ipa": "/ˈkɔːlɪŋ/",
+      "pos": "v",
+      "meaning": "đang gọi điện (V-ing của call)",
+      "example": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "time": 8.88,
+      "level": "A1",
+      "ipaUk": "/ˈkɔːlɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "any",
+      "ipa": "/ˈeni/",
+      "pos": "det",
+      "meaning": "nào, bất kỳ (dùng trong câu hỏi)",
+      "example": "Is there any message I can take, Mr. Martin?",
+      "time": 16.02,
+      "level": "A1",
+      "ipaUk": "/ˈeni/"
+    },
+    {
+      "lineId": "l5",
+      "word": "message",
+      "ipa": "/ˈmesɪdʒ/",
+      "pos": "n",
+      "meaning": "lời nhắn, tin nhắn",
+      "example": "Is there any message I can take, Mr. Martin?",
+      "time": 16.02,
+      "level": "A1",
+      "ipaUk": "/ˈmesɪdʒ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "v",
+      "meaning": "ghi nhận, nhận (lời nhắn)",
+      "example": "Is there any message I can take, Mr. Martin?",
+      "time": 16.02,
+      "level": "A1",
+      "ipaUk": "/teɪk/"
+    },
+    {
+      "lineId": "l6",
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "v",
+      "meaning": "gọi điện thoại",
+      "example": "No, I'll call back later.",
+      "time": 19.5,
+      "level": "A1",
+      "ipaUk": "/kɔːl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "back",
+      "ipa": "/bæk/",
+      "pos": "adv",
+      "meaning": "lại, trở lại (trong cụm call back)",
+      "example": "No, I'll call back later.",
+      "time": 19.5,
+      "level": "A1",
+      "ipaUk": "/bæk/"
+    },
+    {
+      "lineId": "l6",
+      "word": "later",
+      "ipa": "/ˈleɪtər/",
+      "pos": "adv",
+      "meaning": "sau đó, lát nữa",
+      "example": "No, I'll call back later.",
+      "time": 19.5,
+      "level": "A1",
+      "ipaUk": "/ˈleɪtə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you for calling Scott and Smith.",
+      "time": 22.79,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "May I help you?",
+      "ipa": "/meɪ aɪ help juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi có thể giúp gì cho anh/chị ạ?",
+      "example": "Good afternoon, Scott and Smith. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/meɪ aɪ help juː/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "speak to",
+      "ipa": "/spiːk tuː/",
+      "pos": "cụm động từ",
+      "meaning": "nói chuyện với (ai đó)",
+      "example": "May I speak to Mr. Scott or Mr. Smith, please?",
+      "time": 4.27,
+      "level": "A1",
+      "ipaUk": "/spiːk tuː/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "right now",
+      "ipa": "/raɪt naʊ/",
+      "pos": "cụm trạng từ",
+      "meaning": "ngay lúc này, hiện tại",
+      "example": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "time": 8.88,
+      "level": "A1",
+      "ipaUk": "/raɪt naʊ/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "Who's calling, please?",
+      "ipa": "/huːz ˈkɔːlɪŋ pliːz/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Xin hỏi ai đang gọi đấy ạ?",
+      "example": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "time": 8.88,
+      "level": "A2",
+      "ipaUk": "/huːz ˈkɔːlɪŋ pliːz/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "take a message",
+      "ipa": "/teɪk ə ˈmesɪdʒ/",
+      "pos": "cụm động từ",
+      "meaning": "ghi lại lời nhắn",
+      "example": "Is there any message I can take, Mr. Martin?",
+      "time": 16.02,
+      "level": "A2",
+      "ipaUk": "/teɪk ə ˈmesɪdʒ/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "call back",
+      "ipa": "/kɔːl bæk/",
+      "pos": "cụm động từ",
+      "meaning": "gọi điện lại",
+      "example": "No, I'll call back later.",
+      "time": 19.5,
+      "level": "A2",
+      "ipaUk": "/kɔːl bæk/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "Thank you for calling",
+      "ipa": "/θæŋk juː fər ˈkɔːlɪŋ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Cảm ơn anh/chị đã gọi điện",
+      "example": "Thank you for calling Scott and Smith.",
+      "time": 22.79,
+      "level": "A1",
+      "ipaUk": "/θæŋk juː fə ˈkɔːlɪŋ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Good [morning / afternoon], [Company Name]. May I help you?",
+      "meaning": "Chào buổi [sáng / chiều], đây là [Tên công ty]. Tôi có thể giúp gì cho anh/chị ạ?",
+      "nuance": "Khuôn mẫu chuẩn mực khi trực điện thoại văn phòng: chào thời điểm + xưng tên công ty/phòng ban + đề nghị hỗ trợ.",
+      "quote": "Good afternoon, Scott and Smith. May I help you?",
+      "time": 0.0,
+      "examples": [
+        "Good morning, Apex Support. May I help you?",
+        "Good afternoon, Marketing Department. May I help you?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "May I speak to [Name], please?",
+      "meaning": "Cho tôi nói chuyện với [Tên], làm ơn?",
+      "nuance": "Lịch sự và chuyên nghiệp hơn 'Can I talk to...'; luôn thêm 'please' ở cuối câu.",
+      "quote": "May I speak to Mr. Scott or Mr. Smith, please?",
+      "time": 4.27,
+      "examples": [
+        "May I speak to Ms. Nguyen in Human Resources, please?",
+        "May I speak to the store manager, please?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "I'm sorry, [someone] isn't / aren't here right now. Who's calling, please?",
+      "meaning": "Tôi xin lỗi, hiện tại [ai đó] không có ở đây. Xin hỏi ai đang gọi ạ?",
+      "nuance": "Tuyệt đối không hỏi 'Who are you?' qua điện thoại; dùng 'Who's calling, please?' vừa lịch sự vừa đúng chuẩn bản xứ.",
+      "quote": "I'm sorry, they aren't here right now. Who's calling, please?",
+      "time": 8.88,
+      "examples": [
+        "I'm sorry, Dr. Lee isn't here right now. Who's calling, please?",
+        "I'm sorry, he's in a meeting right now. Who's calling, please?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "Is there any message I can take, [Title + Last Name]?",
+      "meaning": "Tôi có thể ghi lại lời nhắn nào không, thưa [Danh xưng + Họ]?",
+      "nuance": "Chủ động đề nghị hỗ trợ ghi lời nhắn kèm gọi tên người gọi giúp cuộc gọi chuyên nghiệp và chu đáo hơn.",
+      "quote": "Is there any message I can take, Mr. Martin?",
+      "time": 16.02,
+      "examples": [
+        "Is there any message I can take, Ms. Davis?",
+        "Is there any message I can pass along to him when he returns?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l6",
+      "chunk": "No, I'll call back [time].",
+      "meaning": "Không cần đâu, tôi sẽ gọi lại vào [thời điểm].",
+      "nuance": "Câu từ chối để lại lời nhắn ngắn gọn, lịch sự khi bạn muốn tự gọi lại sau.",
+      "quote": "No, I'll call back later.",
+      "time": 19.5,
+      "examples": [
+        "No, thanks. I'll call back after 3:00 p.m.",
+        "No, I'll call back tomorrow morning."
+      ],
+      "level": "A2"
+    }
+  ]
+}

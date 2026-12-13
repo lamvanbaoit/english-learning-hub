@@ -1,0 +1,861 @@
+{
+  "id": "dd-45-a-cup-of-coffee",
+  "order": 41,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/45-a-cup-of-coffee.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/45-a-cup-of-coffee.443/listen-and-type",
+  "title": "45. A Cup of Coffee — Một tách cà phê",
+  "subtitle": "DailyDictation • Hội thoại A2 (14 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Đồ uống & Thói quen ăn uống",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 38.76,
+  "context": "Đoạn hội thoại nhẹ nhàng giữa chủ nhà và khách vào buổi tối (trình độ A2): người A mời người B uống nước và người B chọn một tách cà phê ít sữa không đường. Nhân đó hai người trò chuyện về thói quen uống cà phê hay trà buổi tối, và người A khuyên người B nên thử nhiều loại trà khác nhau thay vì uống cà phê.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Can I get you something to drink?",
+      "vi": "Tớ lấy cho cậu chút gì đó uống nhé?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Can I get you",
+          "detail": "Câu mời khách cực kỳ tự nhiên và thân thiện ('Để tôi lấy cho bạn... nhé?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "get you",
+          "detail": "Đồng hóa âm /t/ + /j/ thành /tʃ/, nghe mượt thành /ˈɡetʃ.ə/ ('get-cha')."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.21,
+      "speaker": "B",
+      "text": "A cup of coffee, please.",
+      "vi": "Cho tớ một tách cà phê nhé.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "cup of",
+          "detail": "'of' giảm âm thành /əv/ (hoặc /ə/) và nối sau /p/ thành /ˈkʌp.əv/ ('cuppa')."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.76,
+      "end": 7.63,
+      "speaker": "A",
+      "text": "With milk and sugar?",
+      "vi": "Có thêm sữa với đường không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "milk and",
+          "detail": "'and' giảm âm thành /ən/ và nối liền sau /k/ thành /mɪlk‿ən/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.18,
+      "end": 11.2,
+      "speaker": "B",
+      "text": "A little milk, but no sugar.",
+      "vi": "Một ít sữa thôi, nhưng không đường nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "A little",
+          "detail": "Dùng 'a little' (một ít) trước danh từ không đếm được như 'milk', 'sugar', 'water'."
+        },
+        {
+          "type": "speech",
+          "phrase": "little",
+          "detail": "Trong giọng Mỹ, 'little' đọc với flap T thành /ˈlɪt̬.əl/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.75,
+      "end": 13.67,
+      "speaker": "A",
+      "text": "I never drink coffee at night.",
+      "vi": "Tớ chẳng bao giờ uống cà phê vào buổi tối cả.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "at night",
+          "detail": "Cụm giới từ cố định nghĩa là 'vào ban đêm / buổi tối' (không dùng 'in night')."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.22,
+      "end": 16.09,
+      "speaker": "B",
+      "text": "Why not?",
+      "vi": "Sao thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Why not?",
+          "detail": "Khi đáp lại một câu phủ định ('never drink'), 'Why not?' nghĩa là 'Tại sao lại không?'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 16.64,
+      "end": 18.52,
+      "speaker": "A",
+      "text": "It keeps me awake.",
+      "vi": "Nó làm tớ tỉnh táo không ngủ được.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "keeps me awake",
+          "detail": "Cấu trúc 'keep someone awake' nghĩa là làm ai đó thao thức, tỉnh táo khó ngủ."
+        },
+        {
+          "type": "speech",
+          "phrase": "me awake",
+          "detail": "Chèn bán nguyên âm /j/ nhẹ giữa 'me' (/iː/) và 'awake' (/ə/) thành /miː‿jəˈweɪk/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.07,
+      "end": 21.47,
+      "speaker": "B",
+      "text": "What do you drink with supper?",
+      "vi": "Thế cậu uống gì cùng bữa tối?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "supper",
+          "detail": "Bữa ăn tối (thường mang sắc thái bữa tối nhẹ, ấm cúng ở nhà; gần nghĩa 'dinner')."
+        },
+        {
+          "type": "speech",
+          "phrase": "What do you",
+          "detail": "Trong văn nói nhanh, 'What do you' rút gọn thành /ˈwʌt̬.ə.jə/ ('whaddaya')."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 22.02,
+      "end": 24.13,
+      "speaker": "A",
+      "text": "Tea, it helps me relax.",
+      "vi": "Trà, nó giúp tớ thư giãn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "helps me relax",
+          "detail": "Cấu trúc 'help + tân ngữ + V nguyên mẫu (không to)' rất phổ biến trong tiếng Anh Mỹ."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 24.68,
+      "end": 26.77,
+      "speaker": "B",
+      "text": "I don't like tea.",
+      "vi": "Tớ không thích trà.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "don't like",
+          "detail": "Âm /t/ cuối 'don't' chặn hơi nhẹ trước /l/ của 'like'."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 27.32,
+      "end": 29.76,
+      "speaker": "A",
+      "text": "There are so many kinds of tea;",
+      "vi": "Có biết bao nhiêu loại trà mà;",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "kinds of tea",
+          "detail": "'kinds of + N' nghĩa là 'các loại...', tương đương 'types of'."
+        },
+        {
+          "type": "speech",
+          "phrase": "kinds of",
+          "detail": "Nối âm /z/ cuối 'kinds' sang 'of' (/əv/) thành /kaɪndz‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 30.31,
+      "end": 33.41,
+      "speaker": "A",
+      "text": "maybe you should shop around and try to find one you like",
+      "vi": "có lẽ cậu nên dạo xem thử nhiều chỗ và tìm một loại cậu thích",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "shop around",
+          "detail": "Cụm động từ nghĩa là đi xem thử, so sánh nhiều nơi hoặc nhiều lựa chọn trước khi mua."
+        },
+        {
+          "type": "speech",
+          "phrase": "shop around",
+          "detail": "Nối phụ âm /p/ của 'shop' sang nguyên âm /ə/ của 'around' thành /ʃɑːp‿əˈraʊnd/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 33.96,
+      "end": 36.07,
+      "speaker": "A",
+      "text": "because coffee is bad for you.",
+      "vi": "vì cà phê không tốt cho sức khỏe của cậu đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "bad for you",
+          "detail": "Cụm tính từ 'be bad for someone' nghĩa là có hại / không tốt cho ai đó (trái nghĩa: 'good for you')."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 36.62,
+      "end": 38.76,
+      "speaker": "B",
+      "text": "That's a good idea.",
+      "vi": "Ý hay đấy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "good idea",
+          "detail": "Nối âm /d/ cuối 'good' sang nguyên âm /aɪ/ của 'idea' thành /ɡʊd‿aɪˈdiː.ə/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Can I get you something to drink?",
+      "pronounced": "kə-nay GE-chə SʌM-θɪŋ tə drɪŋk",
+      "explain": "'Can I' nối thành /kən‿aɪ/; 'get you' đồng hóa /t/+/j/ thành /tʃ/; 'to' giảm thành /tə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "A cup of coffee, please.",
+      "pronounced": "ə Kʌ-pəv KƆ-fee pleez",
+      "explain": "'cup of' nối liền phụ âm /p/ sang /əv/ (thậm chí /ə/ khi nói nhanh), nghe mượt thành 'cu-pəv'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.76,
+      "phrase": "With milk and sugar?",
+      "pronounced": "wɪð mɪl-kən SHʊ-gər",
+      "explain": "'and' rút gọn thành /ən/ nối sau 'milk'; lưu ý chữ 's' trong 'sugar' đọc là /ʃ/ (/ˈʃʊɡ.ər/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.18,
+      "phrase": "A little milk, but no sugar.",
+      "pronounced": "ə Lɪ-dəl mɪlk, bət noh SHʊ-gər",
+      "explain": "'little' dùng flap T (/ˈlɪt̬.əl/); âm /t/ cuối 'but' chặn hơi trước /n/ của 'no'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 16.64,
+      "phrase": "It keeps me awake.",
+      "pronounced": "ɪt keeps mee-yə-WAYK",
+      "explain": "Chèn bán nguyên âm /j/ nối giữa 'me' và 'awake'; âm đầu 'awake' là âm schwa nhẹ /ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 19.07,
+      "phrase": "What do you drink with supper?",
+      "pronounced": "Wʌ-də-yə drɪŋk wɪð Sʌ-pər",
+      "explain": "'What do you' trong giọng Mỹ thường nối thành /ˈwʌt̬.ə.jə/, dồn trọng âm lên 'drink' và 'supper'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 27.32,
+      "phrase": "There are so many kinds of tea",
+      "pronounced": "ðer-ər soh MEN-ee KAYND-zəv tee",
+      "explain": "'There are' đọc lướt nhanh /ðer‿ər/; nối /z/ cuối 'kinds' sang 'of' thành /kaɪndz‿əv/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l12",
+      "time": 30.31,
+      "phrase": "shop around and try to find one",
+      "pronounced": "SHAH-pə-ROWND-ən tray-də faynd wʌn",
+      "explain": "Nối /p/ trong 'shop around', giảm 'and' thành /ən/, và đọc 'try to' lướt thành flap T /ˈtraɪt̬.ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 33.96,
+      "phrase": "coffee is bad for you",
+      "pronounced": "KƆ-fee-yɪz bæd fər yoo",
+      "explain": "Chèn /j/ nhẹ giữa 'coffee' và 'is'; 'for' giảm âm thành /fər/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l14",
+      "time": 36.62,
+      "phrase": "That's a good idea.",
+      "pronounced": "ðæts-ə gʊ-day-DEE-ə",
+      "explain": "Nối /s/ trong 'That's a' và nối /d/ trong 'good idea' (/ɡʊd‿aɪˈdiː.ə/).",
+      "level": "A1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "lấy cho, mang đến cho (ai đó)",
+      "example": "Can I get you something to drink?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l1",
+      "word": "something",
+      "ipa": "/ˈsʌmθɪŋ/",
+      "pos": "pron",
+      "meaning": "một thứ gì đó",
+      "example": "Can I get you something to drink?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈsʌmθɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "drink",
+      "ipa": "/drɪŋk/",
+      "pos": "v",
+      "meaning": "uống",
+      "example": "Can I get you something to drink?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/drɪŋk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "pos": "n",
+      "meaning": "tách, cốc (uống trà, cà phê)",
+      "example": "A cup of coffee, please.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/kʌp/"
+    },
+    {
+      "lineId": "l2",
+      "word": "coffee",
+      "ipa": "/ˈkɔːfi/",
+      "pos": "n",
+      "meaning": "cà phê",
+      "example": "A cup of coffee, please.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈkɒfi/"
+    },
+    {
+      "lineId": "l2",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "interj",
+      "meaning": "làm ơn, nhé (cách nói lịch sự)",
+      "example": "A cup of coffee, please.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "with",
+      "ipa": "/wɪð/",
+      "pos": "prep",
+      "meaning": "với, kèm theo",
+      "example": "With milk and sugar?",
+      "time": 5.76,
+      "level": "A1",
+      "ipaUk": "/wɪð/"
+    },
+    {
+      "lineId": "l3",
+      "word": "milk",
+      "ipa": "/mɪlk/",
+      "pos": "n",
+      "meaning": "sữa",
+      "example": "With milk and sugar?",
+      "time": 5.76,
+      "level": "A1",
+      "ipaUk": "/mɪlk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "sugar",
+      "ipa": "/ˈʃʊɡər/",
+      "pos": "n",
+      "meaning": "đường (gia vị)",
+      "example": "With milk and sugar?",
+      "time": 5.76,
+      "level": "A1",
+      "ipaUk": "/ˈʃʊɡə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "little",
+      "ipa": "/ˈlɪtl/",
+      "pos": "det",
+      "meaning": "một ít (trong cụm a little)",
+      "example": "A little milk, but no sugar.",
+      "time": 8.18,
+      "level": "A1",
+      "ipaUk": "/ˈlɪtl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "never",
+      "ipa": "/ˈnevər/",
+      "pos": "adv",
+      "meaning": "không bao giờ",
+      "example": "I never drink coffee at night.",
+      "time": 11.75,
+      "level": "A1",
+      "ipaUk": "/ˈnevə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "night",
+      "ipa": "/naɪt/",
+      "pos": "n",
+      "meaning": "ban đêm, buổi tối",
+      "example": "I never drink coffee at night.",
+      "time": 11.75,
+      "level": "A1",
+      "ipaUk": "/naɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adv",
+      "meaning": "tại sao",
+      "example": "Why not?",
+      "time": 14.22,
+      "level": "A1",
+      "ipaUk": "/waɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "keeps",
+      "ipa": "/kiːps/",
+      "pos": "v",
+      "meaning": "giữ cho, khiến cho (ngôi thứ 3 số ít của keep)",
+      "example": "It keeps me awake.",
+      "time": 16.64,
+      "level": "A1",
+      "ipaUk": "/kiːps/"
+    },
+    {
+      "lineId": "l7",
+      "word": "awake",
+      "ipa": "/əˈweɪk/",
+      "pos": "adj",
+      "meaning": "tỉnh táo, thức (không ngủ)",
+      "example": "It keeps me awake.",
+      "time": 16.64,
+      "level": "B1",
+      "ipaUk": "/əˈweɪk/"
+    },
+    {
+      "lineId": "l8",
+      "word": "supper",
+      "ipa": "/ˈsʌpər/",
+      "pos": "n",
+      "meaning": "bữa ăn tối",
+      "example": "What do you drink with supper?",
+      "time": 19.07,
+      "level": "B1",
+      "ipaUk": "/ˈsʌpə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "tea",
+      "ipa": "/tiː/",
+      "pos": "n",
+      "meaning": "trà",
+      "example": "Tea, it helps me relax.",
+      "time": 22.02,
+      "level": "A1",
+      "ipaUk": "/tiː/"
+    },
+    {
+      "lineId": "l9",
+      "word": "helps",
+      "ipa": "/helps/",
+      "pos": "v",
+      "meaning": "giúp (ngôi thứ 3 số ít của help)",
+      "example": "Tea, it helps me relax.",
+      "time": 22.02,
+      "level": "A1",
+      "ipaUk": "/helps/"
+    },
+    {
+      "lineId": "l9",
+      "word": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "v",
+      "meaning": "thư giãn, nghỉ ngơi",
+      "example": "Tea, it helps me relax.",
+      "time": 22.02,
+      "level": "A1",
+      "ipaUk": "/rɪˈlæks/"
+    },
+    {
+      "lineId": "l10",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "thích",
+      "example": "I don't like tea.",
+      "time": 24.68,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l11",
+      "word": "many",
+      "ipa": "/ˈmeni/",
+      "pos": "det",
+      "meaning": "nhiều (dùng với danh từ đếm được số nhiều)",
+      "example": "There are so many kinds of tea;",
+      "time": 27.32,
+      "level": "A1",
+      "ipaUk": "/ˈmeni/"
+    },
+    {
+      "lineId": "l11",
+      "word": "kinds",
+      "ipa": "/kaɪndz/",
+      "pos": "n",
+      "meaning": "các loại, chủng loại (số nhiều của kind)",
+      "example": "There are so many kinds of tea;",
+      "time": 27.32,
+      "level": "A1",
+      "ipaUk": "/kaɪndz/"
+    },
+    {
+      "lineId": "l12",
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, biết đâu",
+      "example": "maybe you should shop around and try to find one you like",
+      "time": 30.31,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l12",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "modal",
+      "meaning": "nên",
+      "example": "maybe you should shop around and try to find one you like",
+      "time": 30.31,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "shop",
+      "ipa": "/ʃɑːp/",
+      "pos": "v",
+      "meaning": "đi mua sắm, xem hàng (trong cụm shop around)",
+      "example": "maybe you should shop around and try to find one you like",
+      "time": 30.31,
+      "level": "A1",
+      "ipaUk": "/ʃɒp/"
+    },
+    {
+      "lineId": "l12",
+      "word": "around",
+      "ipa": "/əˈraʊnd/",
+      "pos": "adv",
+      "meaning": "khắp nơi, vòng quanh (trong cụm shop around)",
+      "example": "maybe you should shop around and try to find one you like",
+      "time": 30.31,
+      "level": "A1",
+      "ipaUk": "/əˈraʊnd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "try",
+      "ipa": "/traɪ/",
+      "pos": "v",
+      "meaning": "cố gắng, thử",
+      "example": "maybe you should shop around and try to find one you like",
+      "time": 30.31,
+      "level": "A1",
+      "ipaUk": "/traɪ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "find",
+      "ipa": "/faɪnd/",
+      "pos": "v",
+      "meaning": "tìm thấy",
+      "example": "maybe you should shop around and try to find one you like",
+      "time": 30.31,
+      "level": "A1",
+      "ipaUk": "/faɪnd/"
+    },
+    {
+      "lineId": "l13",
+      "word": "because",
+      "ipa": "/bɪˈkəz/",
+      "pos": "conj",
+      "meaning": "bởi vì",
+      "example": "because coffee is bad for you.",
+      "time": 33.96,
+      "level": "A1",
+      "ipaUk": "/bɪˈkəz/"
+    },
+    {
+      "lineId": "l13",
+      "word": "bad",
+      "ipa": "/bæd/",
+      "pos": "adj",
+      "meaning": "xấu, có hại (trong cụm bad for you)",
+      "example": "because coffee is bad for you.",
+      "time": 33.96,
+      "level": "A1",
+      "ipaUk": "/bæd/"
+    },
+    {
+      "lineId": "l14",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, hay",
+      "example": "That's a good idea.",
+      "time": 36.62,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l14",
+      "word": "idea",
+      "ipa": "/aɪˈdiːə/",
+      "pos": "n",
+      "meaning": "ý tưởng, ý kiến",
+      "example": "That's a good idea.",
+      "time": 36.62,
+      "level": "A1",
+      "ipaUk": "/aɪˈdɪə/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "something to drink",
+      "ipa": "/ˈsʌmθɪŋ tə drɪŋk/",
+      "pos": "cụm danh từ",
+      "meaning": "chút gì đó để uống",
+      "example": "Can I get you something to drink?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈsʌmθɪŋ tə drɪŋk/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "a cup of coffee",
+      "ipa": "/ə kʌp əv ˈkɔːfi/",
+      "pos": "cụm danh từ",
+      "meaning": "một tách cà phê",
+      "example": "A cup of coffee, please.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ə kʌp əv ˈkɒfi/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "at night",
+      "ipa": "/ət naɪt/",
+      "pos": "cụm giới từ",
+      "meaning": "vào ban đêm, buổi tối",
+      "example": "I never drink coffee at night.",
+      "time": 11.75,
+      "level": "A1",
+      "ipaUk": "/ət naɪt/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "keep someone awake",
+      "ipa": "/kiːp ˈsʌmwʌn əˈweɪk/",
+      "pos": "cụm động từ",
+      "meaning": "khiến ai đó tỉnh táo, khó ngủ",
+      "example": "It keeps me awake.",
+      "time": 16.64,
+      "level": "B1",
+      "ipaUk": "/kiːp ˈsʌmwʌn əˈweɪk/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "kinds of",
+      "ipa": "/kaɪndz əv/",
+      "pos": "cụm danh từ",
+      "meaning": "các loại (gì đó)",
+      "example": "There are so many kinds of tea;",
+      "time": 27.32,
+      "level": "A2",
+      "ipaUk": "/kaɪndz əv/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "shop around",
+      "ipa": "/ʃɑːp əˈraʊnd/",
+      "pos": "cụm động từ",
+      "meaning": "đi xem thử, so sánh nhiều chỗ/loại trước khi chọn mua",
+      "example": "maybe you should shop around and try to find one you like",
+      "time": 30.31,
+      "level": "B1",
+      "ipaUk": "/ʃɒp əˈraʊnd/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "bad for you",
+      "ipa": "/bæd fər juː/",
+      "pos": "cụm tính từ",
+      "meaning": "có hại / không tốt cho sức khỏe của bạn",
+      "example": "because coffee is bad for you.",
+      "time": 33.96,
+      "level": "A2",
+      "ipaUk": "/bæd fə juː/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Can I get you something to [verb]?",
+      "meaning": "Tôi lấy cho bạn chút gì đó để [ăn / uống / đọc] nhé?",
+      "nuance": "Câu đón tiếp khách thân mật và chu đáo hơn hẳn so với hỏi trực diện 'Do you want...?'.",
+      "quote": "Can I get you something to drink?",
+      "time": 0.0,
+      "examples": [
+        "Welcome in! Can I get you something to eat while we wait?",
+        "Can I get you something to drink before we start the meeting?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l7",
+      "chunk": "[Noun / It] keeps me [adj].",
+      "meaning": "[Thứ gì đó] làm tôi giữ trạng thái [tính từ].",
+      "nuance": "Mẫu câu ngắn gọn diễn tả tác động kéo dài của đồ ăn, thói quen hoặc công việc (keeps me awake, busy, motivated, focused).",
+      "quote": "It keeps me awake.",
+      "time": 16.64,
+      "examples": [
+        "Listening to lo-fi music keeps me focused while coding.",
+        "This new project keeps me busy all week."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l9",
+      "chunk": "[Noun / V-ing] helps me [base verb].",
+      "meaning": "[Thứ gì / Việc gì] giúp tôi [làm gì].",
+      "nuance": "Rất hay dùng khi chia sẻ bí quyết thư giãn, làm việc hiệu quả hoặc chăm sóc sức khỏe.",
+      "quote": "Tea, it helps me relax.",
+      "time": 22.02,
+      "examples": [
+        "Taking a short walk after lunch helps me stay alert.",
+        "Writing a to-do list every morning helps me prioritize my tasks."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l11",
+      "chunk": "There are so many kinds of [noun].",
+      "meaning": "Có biết bao nhiêu loại [danh từ].",
+      "nuance": "Dùng để mở lời gợi ý ai đó thử thêm các lựa chọn đa dạng thay vì vội kết luận không thích.",
+      "quote": "There are so many kinds of tea;",
+      "time": 27.32,
+      "examples": [
+        "There are so many kinds of herbal tea you can try without caffeine.",
+        "There are so many kinds of project management tools on the market now."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l12",
+      "chunk": "Maybe you should [base verb] and try to [base verb].",
+      "meaning": "Có lẽ bạn nên [làm việc 1] và thử [làm việc 2].",
+      "nuance": "Thêm 'maybe' trước 'you should' làm lời khuyên trở nên nhẹ nhàng, tôn trọng người nghe hơn.",
+      "quote": "maybe you should shop around and try to find one you like",
+      "time": 30.31,
+      "examples": [
+        "Maybe you should compare a few vendors and try to get a better quote.",
+        "Maybe you should take a short break and try to get some fresh air."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l13",
+      "chunk": "[Noun / V-ing] is bad for you.",
+      "meaning": "[Thứ gì / Việc gì] không tốt cho sức khỏe của bạn đâu.",
+      "nuance": "Cấu trúc quen thuộc để đưa lời khuyên về sức khỏe hoặc lối sống; đổi 'bad' thành 'good' khi khen có lợi.",
+      "quote": "because coffee is bad for you.",
+      "time": 33.96,
+      "examples": [
+        "Sitting at a desk all day without stretching is bad for you.",
+        "Skipping breakfast every morning is bad for you."
+      ],
+      "level": "A2"
+    }
+  ]
+}

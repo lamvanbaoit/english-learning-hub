@@ -1,0 +1,737 @@
+{
+  "id": "dd-75-a-cashier",
+  "order": 68,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/75-a-cashier.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/75-a-cashier.473/listen-and-type",
+  "title": "75. A Cashier — Nhân viên thu ngân",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Công việc & Tìm việc làm",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 31.81,
+  "context": "Đoạn hội thoại đời thường giữa hai người bạn hỏi thăm về công việc (trình độ A2): người B cho biết mình đang làm nhân viên thu ngân tại siêu thị nhưng công việc không mấy thú vị và thu nhập rất thấp. Người A khuyên bạn nên tìm công việc khác và động viên bạn cứ kiên trì tìm kiếm rồi sẽ tìm được chỗ làm mới.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "What kind of work do you do?",
+      "vi": "Bạn đang làm công việc gì thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What kind of work do you do?",
+          "detail": "Cách hỏi nghề nghiệp tự nhiên và thân thiện, tương đương với 'What do you do for a living?'."
+        },
+        {
+          "type": "speech",
+          "phrase": "kind of",
+          "detail": "Trong văn nói Mỹ, 'kind of' thường giảm âm thành 'kinda' (/ˈkaɪn.də/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.3,
+      "speaker": "B",
+      "text": "I'm a cashier at a supermarket.",
+      "vi": "Mình làm nhân viên thu ngân ở một siêu thị.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "cashier",
+          "detail": "Nhân viên thu ngân (người tính tiền tại quầy ở siêu thị, cửa hàng, nhà hàng); chú ý nhấn âm 2 (/kæˈʃɪr/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "at a",
+          "detail": "Đọc nối flap T thành /æt̬‿ə/ (nghe như 'æ-də')."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.85,
+      "end": 7.72,
+      "speaker": "A",
+      "text": "Do you like your job?",
+      "vi": "Bạn có thích công việc của mình không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Do you",
+          "detail": "Đọc lướt nhanh thành /dəjə/ và lên giọng ở cuối câu hỏi có/không."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.27,
+      "end": 11.27,
+      "speaker": "B",
+      "text": "No, It's not very interesting.",
+      "vi": "Không, công việc đó không thú vị cho lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "not very interesting",
+          "detail": "Cách nói giảm nói tránh lịch sự thay vì chê thẳng là 'boring' (nhàm chán)."
+        },
+        {
+          "type": "speech",
+          "phrase": "interesting",
+          "detail": "Người Mỹ thường đọc gọn thành 3 âm tiết /ˈɪn.trə.stɪŋ/ thay vì 4 âm tiết."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.82,
+      "end": 13.7,
+      "speaker": "A",
+      "text": "And you don't make much money.",
+      "vi": "Và thu nhập cũng không được nhiều nữa nhỉ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "make much money",
+          "detail": "'make money' nghĩa là kiếm tiền; dùng 'much' trong câu phủ định trước danh từ không đếm được 'money'."
+        },
+        {
+          "type": "speech",
+          "phrase": "don't make",
+          "detail": "Âm /t/ cuối 'don't' bị chặn hơi hoặc nuốt nhẹ trước phụ âm /m/ của 'make'."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.25,
+      "end": 18.18,
+      "speaker": "B",
+      "text": "That's right. I make very little.",
+      "vi": "Đúng vậy. Mình kiếm được rất ít.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "very little",
+          "detail": "Rất ít (lược bớt 'money' vì đã rõ ngữ cảnh; dùng 'little' chứ không dùng 'few' cho tiền)."
+        },
+        {
+          "type": "speech",
+          "phrase": "little",
+          "detail": "Trong giọng Mỹ, 'tt' giữa hai âm đọc thành flap T mềm: /ˈlɪt̬.əl/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.73,
+      "end": 21.04,
+      "speaker": "A",
+      "text": "I think you should look for another job.",
+      "vi": "Mình nghĩ bạn nên tìm một công việc khác đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "look for",
+          "detail": "Cụm động từ nghĩa là tìm kiếm (chú ý phải có giới từ 'for' trước tân ngữ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "for another",
+          "detail": "Nối âm /r/ của 'for' sang nguyên âm /ə/ của 'another' thành /fər‿əˈnʌð.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.59,
+      "end": 24.92,
+      "speaker": "B",
+      "text": "I am, but it's not easy to find one.",
+      "vi": "Mình cũng đang tìm đây, nhưng không dễ để tìm được một công việc mới.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I am ... find one",
+          "detail": "'I am' rút gọn cho 'I am looking for another job', còn 'one' thay thế cho danh từ 'a job' để tránh lặp từ."
+        },
+        {
+          "type": "speech",
+          "phrase": "but it's not easy",
+          "detail": "Hai chỗ nối flap T liên tiếp: 'but it's' (/bʌt̬‿ɪts/) và 'not easy' (/nɑːt̬‿ˈiː.zi/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 25.47,
+      "end": 27.63,
+      "speaker": "A",
+      "text": "Keep looking! You'll get one.",
+      "vi": "Cứ tiếp tục tìm đi! Rồi bạn sẽ tìm được một việc thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Keep looking",
+          "detail": "Cấu trúc 'keep + V-ing' diễn tả lời động viên hãy cứ tiếp tục kiên trì làm việc gì."
+        },
+        {
+          "type": "speech",
+          "phrase": "get one",
+          "detail": "Âm /t/ cuối 'get' đọc chặn hơi (glottal T) trước phụ âm /w/ của 'one'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 28.18,
+      "end": 31.81,
+      "speaker": "B",
+      "text": "Thanks. I hope you're right.",
+      "vi": "Cảm ơn bạn. Mình hy vọng bạn nói đúng.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I hope you're right",
+          "detail": "Câu đáp cực kỳ tự nhiên khi nhận được lời động viên hoặc dự đoán tích cực từ người khác."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "What kind of work",
+      "pronounced": "wʌʔ KAYN-də wərk",
+      "explain": "'kind of' giảm âm thành 'kinda' (/ˈkaɪn.də/); âm /t/ cuối 'What' chặn hơi trước /k/ của 'kind'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "do you do?",
+      "pronounced": "də-yə DOO",
+      "explain": "Trợ động từ 'do you' phía trước đọc lướt cực nhẹ /dəjə/, còn động từ chính 'do' cuối câu được nhấn rõ /duː/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "a cashier at a supermarket",
+      "pronounced": "ə kæ-SHEE-rə-də SOO-pər-mar-kɪt",
+      "explain": "Nhấn âm 2 ở 'ca-SHIER' (/kæˈʃɪr/); nối /r/ và flap T trong 'cashier at a' (/kæˈʃɪr‿æt̬‿ə/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.85,
+      "phrase": "Do you like your job?",
+      "pronounced": "də-yə LAYK yər dʒɑːb",
+      "explain": "'Do you' giảm thành /dəjə/ và 'your' giảm thành /jər/, dồn nhịp rõ vào 'like' và 'job'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.27,
+      "phrase": "It's not very interesting.",
+      "pronounced": "ɪts nɑːʔ VER-ee IN-trə-stɪŋ",
+      "explain": "Chặn âm /t/ cuối 'not' trước /v/; từ 'interesting' thường rút còn 3 âm tiết /ˈɪn.trə.stɪŋ/ trong giọng Mỹ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.82,
+      "phrase": "don't make much money",
+      "pronounced": "dohn mayk mʌtʃ Mʌ-nee",
+      "explain": "Âm /t/ ở cuối 'don't' biến mất nhẹ trước âm mũi /m/ của 'make' để đọc liền mạch.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.25,
+      "phrase": "I make very little.",
+      "pronounced": "ay mayk VER-ee LI-dəl",
+      "explain": "Trong giọng Mỹ, 'little' đọc bằng flap T (/ˈlɪt̬.əl/) kết hợp âm L tối ở cuối, nghe mềm như 'LI-dəl'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.73,
+      "phrase": "you should look for another job",
+      "pronounced": "yə shəd LʊK fə-rə-Nʌ-ðər dʒɑːb",
+      "explain": "'should' giảm âm thành /ʃəd/; nối phụ âm /r/ giữa 'for' và 'another' thành /fər‿əˈnʌð.ər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.59,
+      "phrase": "but it's not easy to find one",
+      "pronounced": "bʌ-dɪts nɑː-DEE-zee tə faynd wʌn",
+      "explain": "Nối flap T liên tiếp ở 'but it's' (/bʌt̬‿ɪts/) và 'not easy' (/nɑːt̬‿ˈiː.zi/); giảm 'to' thành /tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 25.47,
+      "phrase": "You'll get one.",
+      "pronounced": "yʊl geʔ wʌn",
+      "explain": "'You'll' đọc lướt thành /jʊl/ hoặc /jəl/; âm /t/ ở cuối 'get' chặn hơi (glottal T) trước 'one'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "kind",
+      "ipa": "/kaɪnd/",
+      "pos": "n",
+      "meaning": "loại, kiểu (trong cụm kind of)",
+      "example": "What kind of work do you do?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/kaɪnd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "work",
+      "ipa": "/wɜːrk/",
+      "pos": "n",
+      "meaning": "công việc, việc làm (danh từ không đếm được)",
+      "example": "What kind of work do you do?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wɜːk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "cashier",
+      "ipa": "/kæˈʃɪr/",
+      "pos": "n",
+      "meaning": "nhân viên thu ngân",
+      "example": "I'm a cashier at a supermarket.",
+      "time": 2.42,
+      "level": "B1",
+      "ipaUk": "/kæˈʃɪə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "supermarket",
+      "ipa": "/ˈsuːpərmɑːrkɪt/",
+      "pos": "n",
+      "meaning": "siêu thị",
+      "example": "I'm a cashier at a supermarket.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈsuːpəmɑːkɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "thích",
+      "example": "Do you like your job?",
+      "time": 5.85,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "job",
+      "ipa": "/dʒɑːb/",
+      "pos": "n",
+      "meaning": "công việc, nghề nghiệp (danh từ đếm được)",
+      "example": "Do you like your job?",
+      "time": 5.85,
+      "level": "A1",
+      "ipaUk": "/dʒɒb/"
+    },
+    {
+      "lineId": "l4",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất, lắm",
+      "example": "No, It's not very interesting.",
+      "time": 8.27,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l4",
+      "word": "interesting",
+      "ipa": "/ˈɪntrəstɪŋ/",
+      "pos": "adj",
+      "meaning": "thú vị, hay ho",
+      "example": "No, It's not very interesting.",
+      "time": 8.27,
+      "level": "A1",
+      "ipaUk": "/ˈɪntrəstɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "make",
+      "ipa": "/meɪk/",
+      "pos": "v",
+      "meaning": "kiếm được (tiền, thu nhập)",
+      "example": "And you don't make much money.",
+      "time": 11.82,
+      "level": "A1",
+      "ipaUk": "/meɪk/"
+    },
+    {
+      "lineId": "l5",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "det",
+      "meaning": "nhiều (dùng trước danh từ không đếm được trong câu phủ định/nghi vấn)",
+      "example": "And you don't make much money.",
+      "time": 11.82,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "money",
+      "ipa": "/ˈmʌni/",
+      "pos": "n",
+      "meaning": "tiền, thu nhập",
+      "example": "And you don't make much money.",
+      "time": 11.82,
+      "level": "A1",
+      "ipaUk": "/ˈmʌni/"
+    },
+    {
+      "lineId": "l6",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "đúng, chính xác",
+      "example": "That's right. I make very little.",
+      "time": 14.25,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "little",
+      "ipa": "/ˈlɪtl/",
+      "pos": "pron",
+      "meaning": "rất ít (dùng cho lượng không đếm được như tiền)",
+      "example": "That's right. I make very little.",
+      "time": 14.25,
+      "level": "A2",
+      "ipaUk": "/ˈlɪtl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, cho rằng",
+      "example": "I think you should look for another job.",
+      "time": 18.73,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "modal v",
+      "meaning": "nên (dùng để đưa ra lời khuyên)",
+      "example": "I think you should look for another job.",
+      "time": 18.73,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "look",
+      "ipa": "/lʊk/",
+      "pos": "v",
+      "meaning": "tìm kiếm (trong cụm look for)",
+      "example": "I think you should look for another job.",
+      "time": 18.73,
+      "level": "A1",
+      "ipaUk": "/lʊk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "another",
+      "ipa": "/əˈnʌðər/",
+      "pos": "det",
+      "meaning": "một ... khác",
+      "example": "I think you should look for another job.",
+      "time": 18.73,
+      "level": "A1",
+      "ipaUk": "/əˈnʌðə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "easy",
+      "ipa": "/ˈiːzi/",
+      "pos": "adj",
+      "meaning": "dễ dàng",
+      "example": "I am, but it's not easy to find one.",
+      "time": 21.59,
+      "level": "A1",
+      "ipaUk": "/ˈiːzi/"
+    },
+    {
+      "lineId": "l8",
+      "word": "find",
+      "ipa": "/faɪnd/",
+      "pos": "v",
+      "meaning": "tìm thấy, tìm được",
+      "example": "I am, but it's not easy to find one.",
+      "time": 21.59,
+      "level": "A1",
+      "ipaUk": "/faɪnd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "keep",
+      "ipa": "/kiːp/",
+      "pos": "v",
+      "meaning": "tiếp tục, giữ nguyên (hành động)",
+      "example": "Keep looking! You'll get one.",
+      "time": 25.47,
+      "level": "A1",
+      "ipaUk": "/kiːp/"
+    },
+    {
+      "lineId": "l9",
+      "word": "looking",
+      "ipa": "/ˈlʊkɪŋ/",
+      "pos": "v",
+      "meaning": "tìm kiếm (dạng V-ing của look sau động từ keep)",
+      "example": "Keep looking! You'll get one.",
+      "time": 25.47,
+      "level": "A1",
+      "ipaUk": "/ˈlʊkɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "nhận được, có được (công việc)",
+      "example": "Keep looking! You'll get one.",
+      "time": 25.47,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l10",
+      "word": "thanks",
+      "ipa": "/θæŋks/",
+      "pos": "excl",
+      "meaning": "cảm ơn",
+      "example": "Thanks. I hope you're right.",
+      "time": 28.18,
+      "level": "A1",
+      "ipaUk": "/θæŋks/"
+    },
+    {
+      "lineId": "l10",
+      "word": "hope",
+      "ipa": "/həʊp/",
+      "pos": "v",
+      "meaning": "hy vọng",
+      "example": "Thanks. I hope you're right.",
+      "time": 28.18,
+      "level": "A1",
+      "ipaUk": "/həʊp/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "kind of",
+      "ipa": "/kaɪnd əv/",
+      "pos": "cụm danh từ",
+      "meaning": "loại, kiểu (gì)",
+      "example": "What kind of work do you do?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/kaɪnd əv/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "make money",
+      "ipa": "/meɪk ˈmʌni/",
+      "pos": "cụm động từ",
+      "meaning": "kiếm tiền, kiếm thu nhập",
+      "example": "And you don't make much money.",
+      "time": 11.82,
+      "level": "A2",
+      "ipaUk": "/meɪk ˈmʌni/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "That's right",
+      "ipa": "/ðæts raɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Đúng vậy / Chính xác",
+      "example": "That's right. I make very little.",
+      "time": 14.25,
+      "level": "A1",
+      "ipaUk": "/ðæts raɪt/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "very little",
+      "ipa": "/ˈveri ˈlɪtl/",
+      "pos": "cụm lượng từ",
+      "meaning": "rất ít (dùng cho danh từ không đếm được)",
+      "example": "That's right. I make very little.",
+      "time": 14.25,
+      "level": "A2",
+      "ipaUk": "/ˈveri ˈlɪtl/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "look for",
+      "ipa": "/lʊk fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "tìm kiếm",
+      "example": "I think you should look for another job.",
+      "time": 18.73,
+      "level": "A1",
+      "ipaUk": "/lʊk fɔː(r)/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "keep looking",
+      "ipa": "/kiːp ˈlʊkɪŋ/",
+      "pos": "cụm động từ",
+      "meaning": "cứ tiếp tục tìm kiếm",
+      "example": "Keep looking! You'll get one.",
+      "time": 25.47,
+      "level": "A2",
+      "ipaUk": "/kiːp ˈlʊkɪŋ/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "I hope you're right",
+      "ipa": "/aɪ həʊp jʊr raɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Mình hy vọng bạn nói đúng",
+      "example": "Thanks. I hope you're right.",
+      "time": 28.18,
+      "level": "A2",
+      "ipaUk": "/aɪ həʊp jʊə raɪt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "What kind of [noun] do you [verb]?",
+      "meaning": "Bạn [làm / thích / nghe] loại [danh từ] nào?",
+      "nuance": "Cấu trúc hỏi sở thích, nghề nghiệp hay thói quen cực kỳ tự nhiên khi mới làm quen hoặc bắt chuyện.",
+      "quote": "What kind of work do you do?",
+      "time": 0.0,
+      "examples": [
+        "What kind of music do you listen to while working?",
+        "What kind of movies do you usually watch on weekends?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "I'm a [job] at a [workplace].",
+      "meaning": "Tôi là [nghề nghiệp] tại một [nơi làm việc].",
+      "nuance": "Luôn nhớ thêm mạo từ 'a/an' trước tên nghề nghiệp số ít trong tiếng Anh (I'm a cashier, không nói I'm cashier).",
+      "quote": "I'm a cashier at a supermarket.",
+      "time": 2.42,
+      "examples": [
+        "I'm a software engineer at a tech startup.",
+        "I'm a barista at a small coffee shop downtown."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "It's not very [adj].",
+      "meaning": "Nó không được [tính từ] cho lắm.",
+      "nuance": "Cách nhận xét nhẹ nhàng, lịch sự thay vì dùng tính từ chê bai quá gắt (ví dụ 'not very interesting' thay cho 'boring').",
+      "quote": "No, It's not very interesting.",
+      "time": 8.27,
+      "examples": [
+        "The hotel was clean, though the neighborhood wasn't very quiet.",
+        "This app works fine, but it's not very user-friendly."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "I think you should [base verb].",
+      "meaning": "Tôi nghĩ bạn nên [làm gì].",
+      "nuance": "Mở đầu bằng 'I think' giúp lời khuyên nghe mềm mỏng, thân tình hơn thay vì ra lệnh trực tiếp.",
+      "quote": "I think you should look for another job.",
+      "time": 18.73,
+      "examples": [
+        "I think you should take a few days off to rest.",
+        "I think you should negotiate your salary before signing the offer."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "It's not easy to [base verb].",
+      "meaning": "Thật không dễ để [làm gì].",
+      "nuance": "Mẫu câu chuẩn dùng chủ ngữ giả 'It' để chia sẻ khó khăn thực tế một cách khách quan, tự nhiên.",
+      "quote": "I am, but it's not easy to find one.",
+      "time": 21.59,
+      "examples": [
+        "It's not easy to balance full-time work and evening classes.",
+        "It's not easy to find an affordable apartment near the city center."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "Keep [V-ing]! You'll [positive outcome].",
+      "meaning": "Cứ tiếp tục [làm gì] đi! Rồi bạn sẽ [đạt được kết quả tốt] thôi.",
+      "nuance": "Câu khích lệ ngắn gọn, giàu năng lượng; nhớ động từ sau 'keep' luôn chia ở dạng V-ing.",
+      "quote": "Keep looking! You'll get one.",
+      "time": 25.47,
+      "examples": [
+        "Keep practicing! You'll speak much more fluently in a few months.",
+        "Keep applying! You'll land a great offer soon."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "I hope [clause].",
+      "meaning": "Tôi hy vọng [mệnh đề].",
+      "nuance": "Dùng để bày tỏ mong ước tích cực trong giao tiếp hằng ngày; thường lược bỏ 'that' cho tự nhiên.",
+      "quote": "Thanks. I hope you're right.",
+      "time": 28.18,
+      "examples": [
+        "I hope the interview goes well tomorrow.",
+        "I hope we can work together on the next project."
+      ],
+      "level": "A2"
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "id": "dd-57-telephone",
+  "order": 52,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/57-telephone.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/57-telephone.455/listen-and-type",
+  "title": "57. Telephone — Gọi nhầm số điện thoại",
+  "subtitle": "DailyDictation • Hội thoại A1 (7 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Giao tiếp qua điện thoại",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 20.39,
+  "context": "Đoạn hội thoại cơ bản và rất thực tế (trình độ A1) về tình huống gọi nhầm số điện thoại. Người gọi hỏi gặp Mary, được người nghe báo là đã nhầm số nên kiểm tra lại số 685-5290, sau đó lịch sự xin lỗi và nhận được lời đáp thông cảm.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Hello?",
+      "vi": "A lô?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Hello?",
+          "detail": "Cách mở đầu chuẩn khi nhấc máy điện thoại trong tiếng Anh, tương đương 'A lô?'."
+        },
+        {
+          "type": "speech",
+          "phrase": "Hello?",
+          "detail": "Nhấn trọng âm vào âm tiết 2 (/həˈloʊ/) và lên giọng nhẹ ở cuối để báo hiệu bạn đang lắng nghe."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.01,
+      "speaker": "B",
+      "text": "Hello, is Mary there?",
+      "vi": "A lô, cho hỏi Mary có ở đó không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "is Mary there?",
+          "detail": "Mẫu câu lịch sự, tự nhiên nhất để hỏi gặp ai đó khi gọi điện thoại đến nhà hoặc văn phòng."
+        },
+        {
+          "type": "speech",
+          "phrase": "is Mary there?",
+          "detail": "Câu hỏi Yes/No nên lên giọng rõ ở từ cuối 'there' (/ðer↗/)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.56,
+      "end": 8.18,
+      "speaker": "A",
+      "text": "I'm sorry, you have the wrong number.",
+      "vi": "Xin lỗi, bạn gọi nhầm số rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have the wrong number",
+          "detail": "Tiếng Anh dùng động từ 'have' ('you have the wrong number') để báo đối phương gọi nhầm số."
+        },
+        {
+          "type": "speech",
+          "phrase": "wrong number",
+          "detail": "Chữ 'w' đầu từ 'wrong' là âm câm, đọc trực tiếp từ âm /r/: /rɔːŋ ˈnʌm.bər/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.73,
+      "end": 13.12,
+      "speaker": "B",
+      "text": "Oh... is this 685-5290?",
+      "vi": "Ồ... đây có phải số 685-5290 không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "is this",
+          "detail": "Trên điện thoại, luôn dùng 'this' (không dùng 'it') khi hỏi xác nhận số máy hoặc người đang nghe máy."
+        },
+        {
+          "type": "speech",
+          "phrase": "685-5290",
+          "detail": "Số điện thoại 7 chữ số kiểu Mỹ đọc ngắt nhóm 3–4 (six-eight-five, five-two-nine-oh); số 0 thường đọc là 'oh' (/oʊ/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 13.67,
+      "end": 15.54,
+      "speaker": "A",
+      "text": "No, it's not.",
+      "vi": "Không, không phải đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "it's not",
+          "detail": "Câu hỏi dùng 'is this...?' nhưng khi trả lời ngắn sẽ chuyển sang chủ ngữ 'it' ('No, it's not.')."
+        },
+        {
+          "type": "speech",
+          "phrase": "it's not",
+          "detail": "Âm /t/ cuối 'not' thường đọc chặn hơi (unreleased T /nɑːt̚/) trong tiếng Anh Mỹ."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 16.09,
+      "end": 17.97,
+      "speaker": "B",
+      "text": "I'm sorry.",
+      "vi": "Tôi xin lỗi nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm sorry.",
+          "detail": "Ở đây mang nghĩa xin lỗi trực tiếp vì đã gọi nhầm làm phiền (khác với câu 3 dùng để mở lời lịch sự)."
+        },
+        {
+          "type": "speech",
+          "phrase": "I'm sorry",
+          "detail": "Giọng Mỹ đọc 'sorry' với âm /ɑːr/ (/ˈsɑːr.i/), xuống giọng nhẹ ở cuối câu để thể hiện sự chân thành."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.52,
+      "end": 20.39,
+      "speaker": "A",
+      "text": "That's OK.",
+      "vi": "Không sao đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That's OK.",
+          "detail": "Cách đáp lại lời xin lỗi rất thân thiện và phổ biến ('Không sao đâu / Không có gì')."
+        },
+        {
+          "type": "speech",
+          "phrase": "That's OK",
+          "detail": "Nối phụ âm cuối /s/ của 'That's' sang nguyên âm đầu /oʊ/ của 'OK' thành /ðæts‿oʊˈkeɪ/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Hello?",
+      "pronounced": "hə-LOH↗",
+      "explain": "Nhấn trọng âm vào âm tiết 2 và lên giọng cuối câu khi nhấc máy trả lời điện thoại.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "is Mary there?",
+      "pronounced": "ɪz MER-ee ðer↗",
+      "explain": "'is' đọc nhẹ không nhấn; lên giọng ở cuối 'there' theo ngữ điệu câu hỏi Yes/No.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.56,
+      "phrase": "I'm sorry",
+      "pronounced": "aym SAHR-ee",
+      "explain": "'I'm' đọc gọn một âm tiết; giọng Mỹ đọc 'sorry' là /ˈsɑːr.i/ thay vì /ˈsɒr.i/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.56,
+      "phrase": "you have the wrong number",
+      "pronounced": "yə hæv ðə rɔŋ NʌM-bər",
+      "explain": "'you' giảm âm thành /jə/; chữ 'w' trong 'wrong' hoàn toàn câm, phát âm bắt đầu từ /r/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.73,
+      "phrase": "is this",
+      "pronounced": "ɪz ðɪs",
+      "explain": "Chuyển mượt từ âm /z/ cuối 'is' sang âm răng hữu thanh /ð/ đầu 'this' (đầu lưỡi chạm nhẹ răng trên).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.73,
+      "phrase": "685-5290?",
+      "pronounced": "sɪks-ayt-fayv / fayv-too-nayn-oh↗",
+      "explain": "Ngắt nhịp 3–4 chữ số khi đọc số điện thoại; số 0 thường đọc là 'oh' (/oʊ/) và lên giọng cuối để xác nhận.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 13.67,
+      "phrase": "No, it's not.",
+      "pronounced": "noh, ɪts naht̚",
+      "explain": "Ngắt nhịp nhẹ sau 'No'; âm /t/ cuối 'not' đọc chặn hơi không bật mạnh (unreleased T).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.52,
+      "phrase": "That's OK.",
+      "pronounced": "ðæt-soh-KAY",
+      "explain": "Nối liền phụ âm /s/ của 'That's' sang 'OK' thành /ðæts‿oʊˈkeɪ/, trọng âm rơi vào âm tiết '-KAY'.",
+      "level": "A1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "hello",
+      "ipa": "/həˈləʊ/",
+      "pos": "interj",
+      "meaning": "a lô, xin chào",
+      "example": "Hello?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/həˈləʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, có mặt ở đó",
+      "example": "Hello, is Mary there?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "xin lỗi, rất tiếc",
+      "example": "I'm sorry, you have the wrong number.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l3",
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "v",
+      "meaning": "có, gặp phải (trong have the wrong number – gọi nhầm số)",
+      "example": "I'm sorry, you have the wrong number.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/hæv/"
+    },
+    {
+      "lineId": "l3",
+      "word": "wrong",
+      "ipa": "/rɔːŋ/",
+      "pos": "adj",
+      "meaning": "sai, nhầm",
+      "example": "I'm sorry, you have the wrong number.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/rɒŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "number",
+      "ipa": "/ˈnʌmbər/",
+      "pos": "n",
+      "meaning": "số, số điện thoại",
+      "example": "I'm sorry, you have the wrong number.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/ˈnʌmbə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "oh",
+      "ipa": "/əʊ/",
+      "pos": "interj",
+      "meaning": "ồ, à (biểu lộ sự ngạc nhiên hoặc nhận ra điều gì)",
+      "example": "Oh... is this 685-5290?",
+      "time": 8.73,
+      "level": "A1",
+      "ipaUk": "/əʊ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "this",
+      "ipa": "/ðɪs/",
+      "pos": "pron",
+      "meaning": "đây (dùng hỏi xác nhận số máy hoặc người nghe điện thoại)",
+      "example": "Oh... is this 685-5290?",
+      "time": 8.73,
+      "level": "A1",
+      "ipaUk": "/ðɪs/"
+    },
+    {
+      "lineId": "l5",
+      "word": "no",
+      "ipa": "/nəʊ/",
+      "pos": "interj",
+      "meaning": "không, không phải",
+      "example": "No, it's not.",
+      "time": 13.67,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "not",
+      "ipa": "/nɑːt/",
+      "pos": "adv",
+      "meaning": "không (từ phủ định)",
+      "example": "No, it's not.",
+      "time": 13.67,
+      "level": "A1",
+      "ipaUk": "/nɒt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "OK",
+      "ipa": "/əʊˈkeɪ/",
+      "pos": "adj",
+      "meaning": "ổn, không sao đâu",
+      "example": "That's OK.",
+      "time": 18.52,
+      "level": "A1",
+      "ipaUk": "/əʊˈkeɪ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "is ... there?",
+      "ipa": "/ɪz ... ðer/",
+      "pos": "cụm giao tiếp",
+      "meaning": "... có ở đó không? (dùng khi gọi điện hỏi gặp ai)",
+      "example": "Hello, is Mary there?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɪz ... ðeə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "I'm sorry",
+      "ipa": "/aɪm ˈsɑːri/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi xin lỗi / tôi rất tiếc",
+      "example": "I'm sorry, you have the wrong number.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/aɪm ˈsɒri/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "the wrong number",
+      "ipa": "/ðə rɔːŋ ˈnʌmbər/",
+      "pos": "cụm danh từ",
+      "meaning": "số điện thoại nhầm, gọi lộn số",
+      "example": "I'm sorry, you have the wrong number.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/ðə rɒŋ ˈnʌmbə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "is this ...?",
+      "ipa": "/ɪz ðɪs/",
+      "pos": "cụm giao tiếp",
+      "meaning": "đây có phải là ... không? (xác nhận số máy hoặc địa chỉ qua điện thoại)",
+      "example": "Oh... is this 685-5290?",
+      "time": 8.73,
+      "level": "A1",
+      "ipaUk": "/ɪz ðɪs/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "That's OK.",
+      "ipa": "/ðæts əʊˈkeɪ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Không sao đâu / Không có gì đâu.",
+      "example": "That's OK.",
+      "time": 18.52,
+      "level": "A1",
+      "ipaUk": "/ðæts əʊˈkeɪ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "Hello, is [Name] there?",
+      "meaning": "A lô, cho hỏi [Tên] có ở đó không ạ?",
+      "nuance": "Cách hỏi gặp người quen trên điện thoại thân thiện, thông dụng; trong bối cảnh trang trọng hơn có thể nói 'May I speak to [Name]?'.",
+      "quote": "Hello, is Mary there?",
+      "time": 2.42,
+      "examples": [
+        "Hello, is David there? This is Linh calling.",
+        "Hello, is Dr. Kim there? I'm calling about my appointment."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "I'm sorry, you have the wrong [noun].",
+      "meaning": "Xin lỗi, bạn nhầm [số / phòng / địa chỉ] rồi.",
+      "nuance": "Mở đầu bằng 'I'm sorry' giúp lời từ chối hoặc thông báo sai sót nghe mềm mỏng và lịch sự hơn hẳn.",
+      "quote": "I'm sorry, you have the wrong number.",
+      "time": 5.56,
+      "examples": [
+        "I'm sorry, you have the wrong email address.",
+        "I'm sorry, you have the wrong extension. Let me transfer you."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "Oh, is this [phone number / company name]?",
+      "meaning": "Ồ, đây có phải là [số điện thoại / công ty] không ạ?",
+      "nuance": "Dùng 'is this' để kiểm tra nhanh xem mình có bấm đúng số hoặc gọi đúng nơi cần tìm hay không.",
+      "quote": "Oh... is this 685-5290?",
+      "time": 8.73,
+      "examples": [
+        "Oh, is this the customer service desk?",
+        "Oh, is this 555-0148?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "No, it's not.",
+      "meaning": "Không, không phải đâu.",
+      "nuance": "Câu phủ định ngắn gọn và tự nhiên để đáp lại câu hỏi 'Is this...?' hoặc 'Is that...?'.",
+      "quote": "No, it's not.",
+      "time": 13.67,
+      "examples": [
+        "Is this the right invoice? — No, it's not.",
+        "Is this seat taken? — No, it's not. Go ahead."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "That's OK.",
+      "meaning": "Không sao đâu.",
+      "nuance": "Câu đáp cực kỳ hữu ích khi ai đó xin lỗi vì lỗi nhỏ (gọi nhầm số, đến muộn vài phút, va nhẹ vào bạn).",
+      "quote": "That's OK.",
+      "time": 18.52,
+      "examples": [
+        "I'm sorry I'm late. — That's OK, we just started.",
+        "I'm sorry for the trouble. — That's OK, no problem at all."
+      ],
+      "level": "A1"
+    }
+  ]
+}

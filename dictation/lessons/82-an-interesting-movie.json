@@ -1,0 +1,734 @@
+{
+  "id": "dd-82-an-interesting-movie",
+  "order": 74,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/82-an-interesting-movie.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/82-an-interesting-movie.480/listen-and-type",
+  "title": "82. An Interesting Movie — Một bộ phim thú vị",
+  "subtitle": "DailyDictation • Hội thoại B1 (7 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Phim ảnh & Thảo luận quan điểm",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 30.18,
+  "context": "Đoạn hội thoại ngắn giữa hai người bạn vừa xem xong một bộ phim giải trí (trình độ B1). Trong khi người A khen phim rất hay thì người B lại chê phim thiếu ý nghĩa và chủ đề trung tâm; cuối cùng A khuyên B nên thả lỏng để thưởng thức phim hài thỉnh thoảng và B cũng công nhận mình đôi khi hơi quá nghiêm túc.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.88,
+      "speaker": "A",
+      "text": "I thought that movie was terrific, didn't you?",
+      "vi": "Tớ thấy bộ phim đó tuyệt vời lắm, cậu có thấy thế không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "terrific",
+          "detail": "Tính từ nghĩa là tuyệt vời, xuất sắc (tránh nhầm với 'terrible' – kinh khủng)."
+        },
+        {
+          "type": "speech",
+          "phrase": "didn't you",
+          "detail": "Âm /t/ kết hợp /j/ đồng hóa thành âm /tʃ/, đọc rất tự nhiên thành /ˈdɪd.ən.tʃuː/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.43,
+      "end": 7.87,
+      "speaker": "B",
+      "text": "I don't know. It didn't seem to have any meaning.",
+      "vi": "Tớ không biết nữa. Bộ phim có vẻ chẳng mang ý nghĩa gì cả.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I don't know",
+          "detail": "Trong tranh luận, 'I don't know.' thường là cách mở đầu lịch sự để bày tỏ sự không đồng tình."
+        },
+        {
+          "type": "speech",
+          "phrase": "have any",
+          "detail": "Nối phụ âm cuối /v/ của 'have' sang nguyên âm của 'any' thành /hæv‿ˈen.i/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 8.42,
+      "end": 13.27,
+      "speaker": "A",
+      "text": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "vi": "Thôi nào. Có vẻ như cậu lúc nào cũng đòi hỏi sự kích thích trí tuệ từ mọi bộ phim vậy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "intellectual stimulation",
+          "detail": "Cụm danh từ trang trọng nghĩa là sự kích thích trí tuệ, những nội dung sâu sắc gợi suy ngẫm."
+        },
+        {
+          "type": "speech",
+          "phrase": "Come on",
+          "detail": "Nối âm /m/ sang 'on' nghe liền mạch thành /kʌˈmɑːn/ với ngữ điệu thúc giục, trêu nhẹ."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 13.82,
+      "end": 18.04,
+      "speaker": "B",
+      "text": "I just think that a good movie should have a central theme at least.",
+      "vi": "Tớ chỉ nghĩ rằng một bộ phim hay ít nhất cũng nên có một chủ đề trung tâm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "central theme",
+          "detail": "Chủ đề trung tâm, tư tưởng chủ đạo xuyên suốt một tác phẩm phim ảnh hoặc văn học."
+        },
+        {
+          "type": "speech",
+          "phrase": "at least",
+          "detail": "Giới từ 'at' giảm âm nhẹ thành /ət/, nối nhanh vào 'least' (/ət liːst/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 18.59,
+      "end": 22.84,
+      "speaker": "A",
+      "text": "Yes. But it doesn't hurt you to watch a funny movie once in a while.",
+      "vi": "Đúng rồi. Nhưng thỉnh thoảng xem một bộ phim hài hước cũng chẳng hại gì đến cậu đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "once in a while",
+          "detail": "Thành ngữ rất thông dụng nghĩa là thỉnh thoảng, đôi khi (không thường xuyên)."
+        },
+        {
+          "type": "speech",
+          "phrase": "once in a while",
+          "detail": "Cả cụm đọc dính liền như một từ dài: /wʌns‿ɪn‿ə waɪl/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 23.39,
+      "end": 25.26,
+      "speaker": "A",
+      "text": "Relax and enjoy it!",
+      "vi": "Thư giãn và tận hưởng đi nào!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Relax and enjoy it",
+          "detail": "'and' giảm âm thành /ən/ nối sau âm /s/ của 'Relax'; chèn bán nguyên âm /j/ giữa 'enjoy' và 'it'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 25.81,
+      "end": 30.18,
+      "speaker": "B",
+      "text": "You're right. I'm too serious sometimes.",
+      "vi": "Cậu nói đúng. Đôi khi tớ cũng hơi nghiêm túc quá thật.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "too serious",
+          "detail": "Quá nghiêm túc, hay để tâm chuyện lớn mà ít khi thả lỏng."
+        },
+        {
+          "type": "speech",
+          "phrase": "You're right",
+          "detail": "Âm /r/ cuối 'You're' hòa làm một với âm /r/ đầu 'right' (/jʊr‿raɪt/)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "thought that movie was terrific",
+      "pronounced": "thawt ðæt MOO-vee wəz tə-RIF-ɪk",
+      "explain": "'was' đọc giảm âm thành /wəz/; 'terrific' nhấn trọng âm vào âm tiết thứ 2 (/təˈrɪf.ɪk/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "didn't you?",
+      "pronounced": "DID-ən-choo",
+      "explain": "Âm /t/ cuối 'didn't' gặp /j/ của 'you' tạo thành âm đồng hóa /tʃ/ rất đặc trưng trong câu hỏi đuôi tiếng Mỹ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.43,
+      "phrase": "I don't know.",
+      "pronounced": "ay dohn-NOH",
+      "explain": "Âm /t/ trong 'don't' biến mất hoàn toàn trước âm mũi /n/ của 'know', nghe liền mạch như 'don-know'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.43,
+      "phrase": "didn't seem to have any",
+      "pronounced": "DID-ən seem tə hæ-VEN-ee",
+      "explain": "Nuốt /t/ ở 'didn't', giảm 'to' thành /tə/, và nối /v/ từ 'have' sang 'any' (/hæv‿ˈen.i/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 8.42,
+      "phrase": "Come on. It seems that you",
+      "pronounced": "kʌ-MON / ɪt seemz ðə-choo",
+      "explain": "Nối /m/ ở 'Come on'; liên từ 'that' giảm âm thành /ðət/ rồi đồng hóa nhẹ với 'you' thành /ðətʃuː/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 8.42,
+      "phrase": "intellectual stimulation",
+      "pronounced": "ɪn-t̬ə-LEK-choo-əl stɪm-yə-LAY-shən",
+      "explain": "Cụm từ dài nhiều âm tiết: chú ý trọng âm phụ và chính ở 'LEK' (/ˌɪn.t̬əlˈek.tʃu.əl/) và 'LAY' (/ˌstɪm.jəˈleɪ.ʃən/).",
+      "level": "B2"
+    },
+    {
+      "lineId": "l4",
+      "time": 13.82,
+      "phrase": "a central theme at least",
+      "pronounced": "ə SEN-trəl theem ət leest",
+      "explain": "Âm /θ/ vô thanh ở 'theme' cần đặt đầu lưỡi nhẹ giữa hai hàm răng; nối nhẹ 'at least' (/ət liːst/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 18.59,
+      "phrase": "it doesn't hurt you",
+      "pronounced": "ɪt DʌZ-ən HER-choo",
+      "explain": "Chặn hơi âm /t/ ở 'doesn't'; nối đồng hóa /t/ cuối 'hurt' với /j/ của 'you' nghe thành /hɜːr.tʃuː/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 18.59,
+      "phrase": "once in a while",
+      "pronounced": "wʌn-sɪn-ə wayl",
+      "explain": "Nối âm /s/ của 'once' sang 'in' và tiếp sang 'a' không nhấn thành một cụm liền mạch /wʌns‿ɪn‿ə waɪl/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 23.39,
+      "phrase": "Relax and enjoy it!",
+      "pronounced": "rɪ-LÆK-sən ɪn-JOY-yɪt",
+      "explain": "'and' giảm âm thành /ən/ nối sau /ks/ của 'Relax'; nối bán nguyên âm /j/ giữa 'enjoy' và 'it'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "thought",
+      "ipa": "/θɔːt/",
+      "pos": "v",
+      "meaning": "đã nghĩ, thấy rằng (quá khứ của think)",
+      "example": "I thought that movie was terrific, didn't you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/θɔːt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "movie",
+      "ipa": "/ˈmuːvi/",
+      "pos": "n",
+      "meaning": "bộ phim",
+      "example": "I thought that movie was terrific, didn't you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈmuːvi/"
+    },
+    {
+      "lineId": "l1",
+      "word": "terrific",
+      "ipa": "/təˈrɪfɪk/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, xuất sắc",
+      "example": "I thought that movie was terrific, didn't you?",
+      "time": 0.0,
+      "level": "B2",
+      "ipaUk": "/təˈrɪfɪk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I don't know. It didn't seem to have any meaning.",
+      "time": 3.43,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "seem",
+      "ipa": "/siːm/",
+      "pos": "v",
+      "meaning": "dường như, có vẻ như",
+      "example": "I don't know. It didn't seem to have any meaning.",
+      "time": 3.43,
+      "level": "A2",
+      "ipaUk": "/siːm/"
+    },
+    {
+      "lineId": "l2",
+      "word": "any",
+      "ipa": "/ˈeni/",
+      "pos": "det",
+      "meaning": "bất kỳ, chút nào (dùng trong câu phủ định)",
+      "example": "I don't know. It didn't seem to have any meaning.",
+      "time": 3.43,
+      "level": "A1",
+      "ipaUk": "/ˈeni/"
+    },
+    {
+      "lineId": "l2",
+      "word": "meaning",
+      "ipa": "/ˈmiːnɪŋ/",
+      "pos": "n",
+      "meaning": "ý nghĩa, thông điệp",
+      "example": "I don't know. It didn't seem to have any meaning.",
+      "time": 3.43,
+      "level": "A1",
+      "ipaUk": "/ˈmiːnɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "Come",
+      "ipa": "/kʌm/",
+      "pos": "v",
+      "meaning": "đến (trong cụm giao tiếp Come on – thôi nào)",
+      "example": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "time": 8.42,
+      "level": "A1",
+      "ipaUk": "/kʌm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v",
+      "meaning": "mong đợi, kỳ vọng, đòi hỏi",
+      "example": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "time": 8.42,
+      "level": "A2",
+      "ipaUk": "/ɪkˈspekt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "intellectual",
+      "ipa": "/ˌɪntəˈlektʃuəl/",
+      "pos": "adj",
+      "meaning": "thuộc về trí tuệ, sâu sắc về mặt tư duy",
+      "example": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "time": 8.42,
+      "level": "B2",
+      "ipaUk": "/ˌɪntəˈlektʃuəl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "stimulation",
+      "ipa": "/ˌstɪmjuˈleɪʃn/",
+      "pos": "n",
+      "meaning": "sự kích thích, sự khơi gợi hứng thú",
+      "example": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "time": 8.42,
+      "level": "B2",
+      "ipaUk": "/ˌstɪmjuˈleɪʃn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "every",
+      "ipa": "/ˈevri/",
+      "pos": "det",
+      "meaning": "mỗi, mọi",
+      "example": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "time": 8.42,
+      "level": "A1",
+      "ipaUk": "/ˈevri/"
+    },
+    {
+      "lineId": "l4",
+      "word": "just",
+      "ipa": "/dʒʌst/",
+      "pos": "adv",
+      "meaning": "chỉ, chỉ là",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "A1",
+      "ipaUk": "/dʒʌst/"
+    },
+    {
+      "lineId": "l4",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, cho rằng",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "hay, tốt",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "modal",
+      "meaning": "nên, cần phải",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "central",
+      "ipa": "/ˈsentrəl/",
+      "pos": "adj",
+      "meaning": "trung tâm, cốt lõi, chủ đạo",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "B1",
+      "ipaUk": "/ˈsentrəl/"
+    },
+    {
+      "lineId": "l4",
+      "word": "theme",
+      "ipa": "/θiːm/",
+      "pos": "n",
+      "meaning": "chủ đề, đề tài",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "B1",
+      "ipaUk": "/θiːm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "least",
+      "ipa": "/liːst/",
+      "pos": "adv",
+      "meaning": "ít nhất (trong cụm at least)",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "A2",
+      "ipaUk": "/liːst/"
+    },
+    {
+      "lineId": "l5",
+      "word": "hurt",
+      "ipa": "/hɜːrt/",
+      "pos": "v",
+      "meaning": "gây hại, làm tổn thương",
+      "example": "Yes. But it doesn't hurt you to watch a funny movie once in a while.",
+      "time": 18.59,
+      "level": "A2",
+      "ipaUk": "/hɜːt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "watch",
+      "ipa": "/wɑːtʃ/",
+      "pos": "v",
+      "meaning": "xem (phim, chương trình)",
+      "example": "Yes. But it doesn't hurt you to watch a funny movie once in a while.",
+      "time": 18.59,
+      "level": "A1",
+      "ipaUk": "/wɒtʃ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "funny",
+      "ipa": "/ˈfʌni/",
+      "pos": "adj",
+      "meaning": "hài hước, buồn cười",
+      "example": "Yes. But it doesn't hurt you to watch a funny movie once in a while.",
+      "time": 18.59,
+      "level": "A1",
+      "ipaUk": "/ˈfʌni/"
+    },
+    {
+      "lineId": "l5",
+      "word": "once",
+      "ipa": "/wʌns/",
+      "pos": "adv",
+      "meaning": "một lần (trong cụm once in a while – thỉnh thoảng)",
+      "example": "Yes. But it doesn't hurt you to watch a funny movie once in a while.",
+      "time": 18.59,
+      "level": "A2",
+      "ipaUk": "/wʌns/"
+    },
+    {
+      "lineId": "l5",
+      "word": "while",
+      "ipa": "/waɪl/",
+      "pos": "n",
+      "meaning": "một khoảng thời gian (trong cụm once in a while)",
+      "example": "Yes. But it doesn't hurt you to watch a funny movie once in a while.",
+      "time": 18.59,
+      "level": "A2",
+      "ipaUk": "/waɪl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "Relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "v",
+      "meaning": "thư giãn, thả lỏng",
+      "example": "Relax and enjoy it!",
+      "time": 23.39,
+      "level": "A2",
+      "ipaUk": "/rɪˈlæks/"
+    },
+    {
+      "lineId": "l6",
+      "word": "enjoy",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "pos": "v",
+      "meaning": "tận hưởng, thưởng thức",
+      "example": "Relax and enjoy it!",
+      "time": 23.39,
+      "level": "A1",
+      "ipaUk": "/ɪnˈdʒɔɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "đúng, chính xác",
+      "example": "You're right. I'm too serious sometimes.",
+      "time": 25.81,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "quá (mức bình thường)",
+      "example": "You're right. I'm too serious sometimes.",
+      "time": 25.81,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l7",
+      "word": "serious",
+      "ipa": "/ˈsɪriəs/",
+      "pos": "adj",
+      "meaning": "nghiêm túc, căng thẳng",
+      "example": "You're right. I'm too serious sometimes.",
+      "time": 25.81,
+      "level": "A2",
+      "ipaUk": "/ˈsɪəriəs/"
+    },
+    {
+      "lineId": "l7",
+      "word": "sometimes",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "pos": "adv",
+      "meaning": "đôi khi, thỉnh thoảng",
+      "example": "You're right. I'm too serious sometimes.",
+      "time": 25.81,
+      "level": "A1",
+      "ipaUk": "/ˈsʌmtaɪmz/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "seem to",
+      "ipa": "/siːm tuː/",
+      "pos": "cụm động từ",
+      "meaning": "có vẻ như là, dường như",
+      "example": "I don't know. It didn't seem to have any meaning.",
+      "time": 3.43,
+      "level": "A2",
+      "ipaUk": "/siːm tuː/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "Come on",
+      "ipa": "/kʌm ɑːn/",
+      "pos": "cụm giao tiếp",
+      "meaning": "thôi nào, đừng thế nữa mà",
+      "example": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "time": 8.42,
+      "level": "A2",
+      "ipaUk": "/kʌm ɒn/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "intellectual stimulation",
+      "ipa": "/ˌɪntəˈlektʃuəl ˌstɪmjuˈleɪʃn/",
+      "pos": "cụm danh từ",
+      "meaning": "sự kích thích trí tuệ",
+      "example": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "time": 8.42,
+      "level": "B2",
+      "ipaUk": "/ˌɪntəˈlektʃuəl ˌstɪmjuˈleɪʃn/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "central theme",
+      "ipa": "/ˈsentrəl θiːm/",
+      "pos": "cụm danh từ",
+      "meaning": "chủ đề trung tâm, tư tưởng chủ đạo",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "B1",
+      "ipaUk": "/ˈsentrəl θiːm/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "at least",
+      "ipa": "/ət liːst/",
+      "pos": "cụm trạng từ",
+      "meaning": "ít nhất, tối thiểu",
+      "example": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "level": "A2",
+      "ipaUk": "/ət liːst/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "once in a while",
+      "ipa": "/wʌns ɪn ə waɪl/",
+      "pos": "thành ngữ",
+      "meaning": "thỉnh thoảng, đôi khi",
+      "example": "Yes. But it doesn't hurt you to watch a funny movie once in a while.",
+      "time": 18.59,
+      "level": "B1",
+      "ipaUk": "/wʌns ɪn ə waɪl/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "You're right",
+      "ipa": "/jʊr raɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "cậu nói đúng đấy",
+      "example": "You're right. I'm too serious sometimes.",
+      "time": 25.81,
+      "level": "A1",
+      "ipaUk": "/jʊə raɪt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "I thought [something] was [adj], didn't you?",
+      "meaning": "Tôi thấy [cái gì] rất [tính từ], bạn có thấy thế không?",
+      "nuance": "Cách đưa ra cảm nhận về trải nghiệm vừa qua (phim, buổi họp, món ăn) kèm câu hỏi đuôi để rủ đối phương đồng tình.",
+      "quote": "I thought that movie was terrific, didn't you?",
+      "time": 0.0,
+      "examples": [
+        "I thought the presentation was clear, didn't you?",
+        "I thought that restaurant was amazing, didn't you?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "It didn't seem to have any [noun].",
+      "meaning": "Nó có vẻ chẳng có chút [danh từ] nào cả.",
+      "nuance": "Cách chê hoặc nhận xét lịch sự, mềm mại hơn nhờ dùng 'seem to' thay vì khẳng định gay gắt.",
+      "quote": "I don't know. It didn't seem to have any meaning.",
+      "time": 3.43,
+      "examples": [
+        "The proposal didn't seem to have any clear timeline.",
+        "The meeting didn't seem to have any real agenda."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "It seems that you expect [noun] from every [noun].",
+      "meaning": "Có vẻ như bạn lúc nào cũng đòi hỏi [danh từ] từ mọi [danh từ].",
+      "nuance": "Dùng khi muốn góp ý vui hoặc chỉ ra tiêu chuẩn hơi khắt khe của ai đó.",
+      "quote": "Come on. It seems that you expect intellectual stimulation from every movie.",
+      "time": 8.42,
+      "examples": [
+        "It seems that you expect perfection from every first draft.",
+        "It seems that you expect a big discount from every store."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "I just think that a good [noun] should have [noun] at least.",
+      "meaning": "Tôi chỉ nghĩ rằng một [danh từ] hay/tốt thì ít nhất nên có [danh từ].",
+      "nuance": "Dùng 'I just think...' và 'at least' để bảo vệ quan điểm cá nhân một cách nhã nhặn, có chừng mực.",
+      "quote": "I just think that a good movie should have a central theme at least.",
+      "time": 13.82,
+      "examples": [
+        "I just think that a good hotel should have clean rooms at least.",
+        "I just think that a good report should have an executive summary at least."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l5",
+      "chunk": "It doesn't hurt you to [verb] once in a while.",
+      "meaning": "Thỉnh thoảng [làm gì] cũng chẳng hại gì đến bạn đâu.",
+      "nuance": "Rất tự nhiên khi khuyên ai đó bớt cứng nhắc hoặc thử thư giãn, đổi gió đôi chút.",
+      "quote": "Yes. But it doesn't hurt you to watch a funny movie once in a while.",
+      "time": 18.59,
+      "examples": [
+        "It doesn't hurt you to take a real lunch break once in a while.",
+        "It doesn't hurt you to unplug from work emails once in a while."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l7",
+      "chunk": "You're right. I'm too [adj] sometimes.",
+      "meaning": "Bạn nói đúng. Đôi khi tôi cũng hơi quá [tính từ] thật.",
+      "nuance": "Cách thừa nhận góp ý một cách cởi mở và thân thiện, giúp giữ không khí trò chuyện thoải mái.",
+      "quote": "You're right. I'm too serious sometimes.",
+      "time": 25.81,
+      "examples": [
+        "You're right. I'm too impatient sometimes.",
+        "You're right. I'm too picky about small details sometimes."
+      ],
+      "level": "A2"
+    }
+  ]
+}

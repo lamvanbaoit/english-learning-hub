@@ -1,0 +1,948 @@
+{
+  "id": "dd-79-buying-a-present-in-a-toy-shop",
+  "order": 72,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/79-buying-a-present-in-a-toy-shop.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/79-buying-a-present---in-a-toy-shop.477/listen-and-type",
+  "title": "79. Buying a Present - In a Toy Shop — Mua quà ở cửa hàng đồ chơi",
+  "subtitle": "DailyDictation • Hội thoại B1 (13 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Mua sắm quà tặng & Đồ chơi",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 44.3,
+  "context": "Đoạn hội thoại vui nhộn tại cửa hàng đồ chơi (trình độ B1): người khách nữ muốn nhờ tư vấn mua quà sinh nhật cho cháu gái sắp tròn 7 tuổi và lần lượt từ chối ván trượt vì sợ nguy hiểm lẫn búp bê Barbie vì bé đã có nhiều. Khi bà hỏi mua món đồ mang tính giáo dục cho cô bé thông minh, nhân viên liền hóm hỉnh giới thiệu bộ tự lắp ráp búp bê Barbie trượt ván.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.24,
+      "speaker": "A",
+      "text": "Good morning. Perhaps you can advise me...",
+      "vi": "Chào buổi sáng. Có lẽ anh có thể tư vấn giúp tôi...",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "advise",
+          "detail": "Động từ 'advise' (/ædˈvaɪz/, đuôi /z/) nghĩa là khuyên bảo, tư vấn — khác với danh từ 'advice' (/ædˈvaɪs/, đuôi /s/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Perhaps you can",
+          "detail": "Giảm âm nhanh 'you can' thành /jə kən/ sau từ nhấn trọng âm 'Perhaps'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.79,
+      "end": 5.95,
+      "speaker": "B",
+      "text": "Yes, ma'am.",
+      "vi": "Vâng, thưa bà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "ma'am",
+          "detail": "Cách gọi tắt lịch sự của 'madam' (/mæm/), dùng để xưng hô trang trọng với khách hàng nữ."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.5,
+      "end": 8.76,
+      "speaker": "A",
+      "text": "I'm looking for a toy for my niece.",
+      "vi": "Tôi đang tìm một món đồ chơi cho cháu gái tôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "niece",
+          "detail": "Cháu gái (con gái của anh, chị hoặc em; đối lập với 'nephew' là cháu trai)."
+        },
+        {
+          "type": "speech",
+          "phrase": "for a",
+          "detail": "Giảm âm và nối mượt 'for a' thành /fər‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.31,
+      "end": 12.52,
+      "speaker": "B",
+      "text": "Oh, yes... how old is she?",
+      "vi": "Ồ, vâng... cháu bé mấy tuổi rồi ạ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "how old is she",
+          "detail": "Nối /w/ giữa 'how' và 'old', nối /d/ của 'old' sang 'is' (/oʊld‿ɪz/), đọc rất liền mạch."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 13.07,
+      "end": 15.4,
+      "speaker": "A",
+      "text": "She'll be seven years old on Sunday.",
+      "vi": "Chủ Nhật này con bé sẽ tròn bảy tuổi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "on Sunday",
+          "detail": "Luôn dùng giới từ 'on' trước các thứ trong tuần và ngày cụ thể."
+        },
+        {
+          "type": "speech",
+          "phrase": "years old",
+          "detail": "Nối âm /z/ cuối 'years' sang nguyên âm của 'old' thành /jɪrz‿oʊld/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.95,
+      "end": 19.05,
+      "speaker": "B",
+      "text": "Skateboards are still very popular.",
+      "vi": "Ván trượt hiện vẫn đang rất được ưa chuộng đấy ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "popular",
+          "detail": "Phổ biến, được nhiều người thích (lưu ý đọc 3 âm tiết /ˈpɑːp.jə.lər/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Skateboards are",
+          "detail": "Nối âm /z/ cuối 'Skateboards' sang động từ 'are' giảm âm thành /ˈskeɪt.bɔːrdz‿ər/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.6,
+      "end": 22.4,
+      "speaker": "A",
+      "text": "Hmm, I don't want her to hurt herself.",
+      "vi": "Ừm, tôi không muốn con bé tự làm mình bị thương đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "hurt herself",
+          "detail": "Tự làm mình bị đau / bị thương; dùng đại từ phản thân 'herself' khi chủ thể và đối tượng chịu tác động là cùng một người."
+        },
+        {
+          "type": "speech",
+          "phrase": "want her to",
+          "detail": "Giảm nhẹ /t/ của 'want' và lược /h/ trong 'her', đọc lướt thành /wɑːn.ər tə/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 22.95,
+      "end": 25.57,
+      "speaker": "B",
+      "text": "What about a Barbie Doll set?",
+      "vi": "Thế còn một bộ búp bê Barbie thì sao ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What about ...?",
+          "detail": "Mẫu câu gợi ý quen thuộc, tương đương 'How about ...?' (Thế còn ... thì sao?)."
+        },
+        {
+          "type": "speech",
+          "phrase": "What about a",
+          "detail": "Hai lần nối flap T liên tiếp thành /wʌt̬‿əˈbaʊt̬‿ə/ nghe rất mượt trong giọng Mỹ."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.12,
+      "end": 29.62,
+      "speaker": "A",
+      "text": "I don't think so. She has many Barbie Dolls.",
+      "vi": "Tôi không nghĩ vậy đâu. Con bé có nhiều búp bê Barbie lắm rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I don't think so.",
+          "detail": "Cách từ chối hoặc bày tỏ không đồng tình rất lịch sự và phổ biến trong tiếng Anh."
+        },
+        {
+          "type": "speech",
+          "phrase": "don't think",
+          "detail": "Âm /t/ ở cuối 'don't' thường nuốt nhẹ trước âm /θ/ của 'think'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 30.17,
+      "end": 32.24,
+      "speaker": "A",
+      "text": "Have you got anything educational?",
+      "vi": "Anh có món gì mang tính giáo dục không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "anything educational",
+          "detail": "Lưu ý quy tắc ngữ pháp: tính từ luôn đứng SAU các đại từ bất định như 'anything', 'something', 'nothing'."
+        },
+        {
+          "type": "speech",
+          "phrase": "got anything",
+          "detail": "Flap T nối 'got' sang 'anything' thành /ɡɑːt̬‿ˈen.i.θɪŋ/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 32.79,
+      "end": 35.74,
+      "speaker": "A",
+      "text": "You see, she's a very intelligent girl.",
+      "vi": "Anh thấy đấy, con bé là một cô bé rất thông minh.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "You see",
+          "detail": "Cụm mở lời dùng để giải thích thêm bối cảnh hoặc lý do ('Anh biết đấy / Thật ra là...')."
+        },
+        {
+          "type": "speech",
+          "phrase": "she's a",
+          "detail": "Nối âm /z/ của 'she's' sang mạo từ 'a' thành /ʃiːz‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 36.29,
+      "end": 38.64,
+      "speaker": "B",
+      "text": "I've got the perfect thing!",
+      "vi": "Tôi có món hoàn hảo luôn rồi đây!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "the perfect thing",
+          "detail": "Thứ hoàn hảo / đúng món đang tìm kiếm (rất tự nhiên khi nảy ra gợi ý đắc ý)."
+        },
+        {
+          "type": "speech",
+          "phrase": "perfect thing",
+          "detail": "Âm /t/ cuối 'perfect' chặn hơi nhẹ trước âm /θ/ của 'thing'."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 39.19,
+      "end": 44.3,
+      "speaker": "B",
+      "text": "A do-it-yourself kit where you can build your own Barbie Doll who rides a skateboard!",
+      "vi": "Một bộ tự lắp ráp để bé có thể tự tạo ra búp bê Barbie biết trượt ván của riêng mình!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "do-it-yourself kit",
+          "detail": "Bộ đồ tự tay lắp ráp (thường viết tắt là DIY kit) — cú chốt hài hước kết hợp cả 3 yêu cầu của khách."
+        },
+        {
+          "type": "speech",
+          "phrase": "do-it-yourself",
+          "detail": "Nối bán nguyên âm /w/ giữa 'do' và 'it', giảm 'your' thành /jər/ và nhấn trọng âm mạnh vào 'self'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Perhaps you can advise me",
+      "pronounced": "pər-HÆPS yə kən əd-VAYZ mee",
+      "explain": "'you can' giảm âm thành /jə kən/; động từ 'advise' nhấn âm 2 và kết thúc bằng âm hữu thanh /z/ (khác danh từ 'advice' /s/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.5,
+      "phrase": "looking for a toy for my niece",
+      "pronounced": "LʊK-ɪŋ fər-ə toy fər may nees",
+      "explain": "Giảm và nối 'for a' thành /fər‿ə/; chú ý nguyên âm dài /iː/ rõ trong từ 'niece' (/niːs/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.31,
+      "phrase": "how old is she?",
+      "pronounced": "how-WOHL-dɪz shee",
+      "explain": "Chèn âm nối /w/ giữa 'how' và 'old', nối /d/ của 'old' sang 'is' (/oʊld‿ɪz/), đồng hóa nhẹ /z/ trước /ʃ/ của 'she'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 13.07,
+      "phrase": "She'll be seven years old",
+      "pronounced": "sheel bee SEV-ən yɪrz ohld",
+      "explain": "Rút gọn 'She'll' (/ʃiːl/) đọc gọn một âm tiết; nối âm /z/ cuối 'years' sang 'old' thành /jɪrz‿oʊld/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 15.95,
+      "phrase": "Skateboards are still very popular.",
+      "pronounced": "SKAYT-bɔːrd-zər stɪl VER-ee PAHP-yə-lər",
+      "explain": "Nối âm /z/ của 'Skateboards' sang 'are' đọc yếu (/ər/); đọc rõ 3 âm tiết của 'popular' (/ˈpɑːp.jə.lər/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.6,
+      "phrase": "don't want her to hurt herself",
+      "pronounced": "dohn WAHN-ər tə hərt hər-SELF",
+      "explain": "Nuốt /t/ cuối 'don't', giảm 'want her' lược /h/ thành /wɑːn.ər/, và nhấn trọng âm vào âm tiết cuối của 'herself'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.95,
+      "phrase": "What about a Barbie Doll set?",
+      "pronounced": "wʌ-də-BOW-də BAR-bee dahl set",
+      "explain": "Hai chỗ flap T liên tiếp ở 'What about' và 'about a' tạo chuỗi nối âm đặc trưng giọng Mỹ (/wʌt̬‿əˈbaʊt̬‿ə/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 26.12,
+      "phrase": "I don't think so.",
+      "pronounced": "ay dohn θɪŋk soh",
+      "explain": "Âm /t/ trong 'don't' thường nuốt nhẹ trước âm /θ/ của 'think'; nhấn trọng âm vào từ 'think'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 30.17,
+      "phrase": "Have you got anything educational?",
+      "pronounced": "hæv-yə GAH-dEN-ee-θɪŋ edʒ-ə-KAY-ʃən-əl",
+      "explain": "Flap T nối 'got anything'; từ 'educational' nhấn âm 3 (/ˈkeɪ/) và âm tiết đầu đọc là /edʒ/.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l12",
+      "time": 36.29,
+      "phrase": "I've got the perfect thing!",
+      "pronounced": "ayv gaht ðə PƏR-fɪkt θɪŋ",
+      "explain": "Chặn hơi âm /t/ ở 'got' trước /ð/ và cuối 'perfect' trước /θ/; nhấn mạnh vào 'perfect' để tạo sự hào hứng.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 39.19,
+      "phrase": "A do-it-yourself kit where you can build",
+      "pronounced": "ə doo-wɪt-yər-SELF kɪt wer-yə kən bɪld",
+      "explain": "Nối /w/ trong 'do-it', giảm 'your' thành /jər/ và nhấn vào 'self'; đọc lướt 'you can' thành /jə kən/.",
+      "level": "B2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "Good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt lành (dùng trong lời chào Good morning)",
+      "example": "Good morning. Perhaps you can advise me...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi sáng",
+      "example": "Good morning. Perhaps you can advise me...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "Perhaps",
+      "ipa": "/pərˈhæps/",
+      "pos": "adv",
+      "meaning": "có lẽ",
+      "example": "Good morning. Perhaps you can advise me...",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/pəˈhæps/"
+    },
+    {
+      "lineId": "l1",
+      "word": "advise",
+      "ipa": "/ədˈvaɪz/",
+      "pos": "v",
+      "meaning": "tư vấn, khuyên bảo",
+      "example": "Good morning. Perhaps you can advise me...",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/ədˈvaɪz/"
+    },
+    {
+      "lineId": "l2",
+      "word": "ma'am",
+      "ipa": "/mæm/",
+      "pos": "n",
+      "meaning": "thưa bà, thưa cô (cách xưng hô lịch sự với khách nữ)",
+      "example": "Yes, ma'am.",
+      "time": 3.79,
+      "level": "B1",
+      "ipaUk": "/mæm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "looking",
+      "ipa": "/ˈlʊkɪŋ/",
+      "pos": "v",
+      "meaning": "đang tìm kiếm (trong cụm look for)",
+      "example": "I'm looking for a toy for my niece.",
+      "time": 6.5,
+      "level": "A1",
+      "ipaUk": "/ˈlʊkɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "toy",
+      "ipa": "/tɔɪ/",
+      "pos": "n",
+      "meaning": "đồ chơi",
+      "example": "I'm looking for a toy for my niece.",
+      "time": 6.5,
+      "level": "A2",
+      "ipaUk": "/tɔɪ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "niece",
+      "ipa": "/niːs/",
+      "pos": "n",
+      "meaning": "cháu gái (con của anh, chị hoặc em)",
+      "example": "I'm looking for a toy for my niece.",
+      "time": 6.5,
+      "level": "B1",
+      "ipaUk": "/niːs/"
+    },
+    {
+      "lineId": "l4",
+      "word": "old",
+      "ipa": "/əʊld/",
+      "pos": "adj",
+      "meaning": "tuổi, già (dùng trong how old)",
+      "example": "Oh, yes... how old is she?",
+      "time": 9.31,
+      "level": "A1",
+      "ipaUk": "/əʊld/"
+    },
+    {
+      "lineId": "l5",
+      "word": "seven",
+      "ipa": "/ˈsevn/",
+      "pos": "num",
+      "meaning": "bảy, số 7",
+      "example": "She'll be seven years old on Sunday.",
+      "time": 13.07,
+      "level": "A1",
+      "ipaUk": "/ˈsevn/"
+    },
+    {
+      "lineId": "l5",
+      "word": "years",
+      "ipa": "/jɪrz/",
+      "pos": "n",
+      "meaning": "năm, tuổi (số nhiều của year)",
+      "example": "She'll be seven years old on Sunday.",
+      "time": 13.07,
+      "level": "A1",
+      "ipaUk": "/jɪəz/"
+    },
+    {
+      "lineId": "l5",
+      "word": "Sunday",
+      "ipa": "/ˈsʌndeɪ/",
+      "pos": "n",
+      "meaning": "Chủ Nhật",
+      "example": "She'll be seven years old on Sunday.",
+      "time": 13.07,
+      "level": "A1",
+      "ipaUk": "/ˈsʌndeɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "Skateboards",
+      "ipa": "/ˈskeɪtbɔːrdz/",
+      "pos": "n",
+      "meaning": "những chiếc ván trượt (số nhiều của skateboard)",
+      "example": "Skateboards are still very popular.",
+      "time": 15.95,
+      "level": "B1",
+      "ipaUk": "/ˈskeɪtbɔːdz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "still",
+      "ipa": "/stɪl/",
+      "pos": "adv",
+      "meaning": "vẫn, vẫn còn",
+      "example": "Skateboards are still very popular.",
+      "time": 15.95,
+      "level": "A1",
+      "ipaUk": "/stɪl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất",
+      "example": "Skateboards are still very popular.",
+      "time": 15.95,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l6",
+      "word": "popular",
+      "ipa": "/ˈpɑːpjələr/",
+      "pos": "adj",
+      "meaning": "phổ biến, được ưa chuộng",
+      "example": "Skateboards are still very popular.",
+      "time": 15.95,
+      "level": "A2",
+      "ipaUk": "/ˈpɒpjələ(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "v",
+      "meaning": "muốn",
+      "example": "Hmm, I don't want her to hurt herself.",
+      "time": 19.6,
+      "level": "A1",
+      "ipaUk": "/wɒnt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "hurt",
+      "ipa": "/hɜːrt/",
+      "pos": "v",
+      "meaning": "làm đau, làm bị thương",
+      "example": "Hmm, I don't want her to hurt herself.",
+      "time": 19.6,
+      "level": "A2",
+      "ipaUk": "/hɜːt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "herself",
+      "ipa": "/hɜːrˈself/",
+      "pos": "pron",
+      "meaning": "chính bản thân cô bé (đại từ phản thân)",
+      "example": "Hmm, I don't want her to hurt herself.",
+      "time": 19.6,
+      "level": "A2",
+      "ipaUk": "/hɜːˈself/"
+    },
+    {
+      "lineId": "l8",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về, còn ... thì sao (trong mẫu gợi ý What about)",
+      "example": "What about a Barbie Doll set?",
+      "time": 22.95,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "Doll",
+      "ipa": "/dɑːl/",
+      "pos": "n",
+      "meaning": "búp bê",
+      "example": "What about a Barbie Doll set?",
+      "time": 22.95,
+      "level": "A2",
+      "ipaUk": "/dɒl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "set",
+      "ipa": "/set/",
+      "pos": "n",
+      "meaning": "bộ (đồ chơi, sản phẩm đi kèm nhau)",
+      "example": "What about a Barbie Doll set?",
+      "time": 22.95,
+      "level": "A2",
+      "ipaUk": "/set/"
+    },
+    {
+      "lineId": "l9",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, cho rằng",
+      "example": "I don't think so. She has many Barbie Dolls.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l9",
+      "word": "many",
+      "ipa": "/ˈmeni/",
+      "pos": "det",
+      "meaning": "nhiều (dùng với danh từ đếm được số nhiều)",
+      "example": "I don't think so. She has many Barbie Dolls.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/ˈmeni/"
+    },
+    {
+      "lineId": "l10",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "có (dùng trong cấu trúc have got)",
+      "example": "Have you got anything educational?",
+      "time": 30.17,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pos": "pron",
+      "meaning": "bất cứ thứ gì",
+      "example": "Have you got anything educational?",
+      "time": 30.17,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "educational",
+      "ipa": "/ˌedʒuˈkeɪʃənl/",
+      "pos": "adj",
+      "meaning": "mang tính giáo dục, giúp phát triển trí tuệ",
+      "example": "Have you got anything educational?",
+      "time": 30.17,
+      "level": "B1",
+      "ipaUk": "/ˌedʒuˈkeɪʃənl/"
+    },
+    {
+      "lineId": "l11",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "thấy, hiểu (trong cụm dẫn giải You see)",
+      "example": "You see, she's a very intelligent girl.",
+      "time": 32.79,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l11",
+      "word": "intelligent",
+      "ipa": "/ɪnˈtelɪdʒənt/",
+      "pos": "adj",
+      "meaning": "thông minh",
+      "example": "You see, she's a very intelligent girl.",
+      "time": 32.79,
+      "level": "A2",
+      "ipaUk": "/ɪnˈtelɪdʒənt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "girl",
+      "ipa": "/ɡɜːrl/",
+      "pos": "n",
+      "meaning": "cô bé, bé gái",
+      "example": "You see, she's a very intelligent girl.",
+      "time": 32.79,
+      "level": "A1",
+      "ipaUk": "/ɡɜːl/"
+    },
+    {
+      "lineId": "l12",
+      "word": "perfect",
+      "ipa": "/ˈpɜːrfɪkt/",
+      "pos": "adj",
+      "meaning": "hoàn hảo, lý tưởng",
+      "example": "I've got the perfect thing!",
+      "time": 36.29,
+      "level": "A2",
+      "ipaUk": "/ˈpɜːfɪkt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "thing",
+      "ipa": "/θɪŋ/",
+      "pos": "n",
+      "meaning": "thứ, món đồ",
+      "example": "I've got the perfect thing!",
+      "time": 36.29,
+      "level": "A1",
+      "ipaUk": "/θɪŋ/"
+    },
+    {
+      "lineId": "l13",
+      "word": "do-it-yourself",
+      "ipa": "/ˌduː ɪt jʊrˈself/",
+      "pos": "adj",
+      "meaning": "tự tay làm, tự lắp ráp (thường viết tắt là DIY)",
+      "example": "A do-it-yourself kit where you can build your own Barbie Doll who rides a skateboard!",
+      "time": 39.19,
+      "level": "B2",
+      "ipaUk": "/ˌduː ɪt jɔːˈself/"
+    },
+    {
+      "lineId": "l13",
+      "word": "kit",
+      "ipa": "/kɪt/",
+      "pos": "n",
+      "meaning": "bộ dụng cụ, bộ đồ lắp ráp",
+      "example": "A do-it-yourself kit where you can build your own Barbie Doll who rides a skateboard!",
+      "time": 39.19,
+      "level": "B1",
+      "ipaUk": "/kɪt/"
+    },
+    {
+      "lineId": "l13",
+      "word": "build",
+      "ipa": "/bɪld/",
+      "pos": "v",
+      "meaning": "lắp ráp, xây dựng, tạo nên",
+      "example": "A do-it-yourself kit where you can build your own Barbie Doll who rides a skateboard!",
+      "time": 39.19,
+      "level": "A1",
+      "ipaUk": "/bɪld/"
+    },
+    {
+      "lineId": "l13",
+      "word": "own",
+      "ipa": "/əʊn/",
+      "pos": "det",
+      "meaning": "của riêng mình (dùng sau tính từ sở hữu như your own)",
+      "example": "A do-it-yourself kit where you can build your own Barbie Doll who rides a skateboard!",
+      "time": 39.19,
+      "level": "A2",
+      "ipaUk": "/əʊn/"
+    },
+    {
+      "lineId": "l13",
+      "word": "rides",
+      "ipa": "/raɪdz/",
+      "pos": "v",
+      "meaning": "đi, trượt, cưỡi (ngôi 3 số ít của ride)",
+      "example": "A do-it-yourself kit where you can build your own Barbie Doll who rides a skateboard!",
+      "time": 39.19,
+      "level": "A1",
+      "ipaUk": "/raɪdz/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "Good morning",
+      "ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "chào buổi sáng",
+      "example": "Good morning. Perhaps you can advise me...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "look for",
+      "ipa": "/lʊk fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "tìm kiếm",
+      "example": "I'm looking for a toy for my niece.",
+      "time": 6.5,
+      "level": "A1",
+      "ipaUk": "/lʊk fɔː(r)/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "hurt oneself",
+      "ipa": "/hɜːrt wʌnˈself/",
+      "pos": "cụm động từ",
+      "meaning": "tự làm mình bị thương",
+      "example": "Hmm, I don't want her to hurt herself.",
+      "time": 19.6,
+      "level": "A2",
+      "ipaUk": "/hɜːt wʌnˈself/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "What about ...?",
+      "ipa": "/wʌt əˈbaʊt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Thế còn ... thì sao? (dùng để gợi ý)",
+      "example": "What about a Barbie Doll set?",
+      "time": 22.95,
+      "level": "A1",
+      "ipaUk": "/wɒt əˈbaʊt/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "I don't think so.",
+      "ipa": "/aɪ dəʊnt θɪŋk səʊ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi không nghĩ vậy (từ chối lịch sự)",
+      "example": "I don't think so. She has many Barbie Dolls.",
+      "time": 26.12,
+      "level": "A2",
+      "ipaUk": "/aɪ dəʊnt θɪŋk səʊ/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "You see, ...",
+      "ipa": "/juː siː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "anh/chị thấy đấy, thật ra là ... (dùng để giải thích lý do)",
+      "example": "You see, she's a very intelligent girl.",
+      "time": 32.79,
+      "level": "B1",
+      "ipaUk": "/juː siː/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "do-it-yourself kit",
+      "ipa": "/ˌduː ɪt jɔːrˈself kɪt/",
+      "pos": "cụm danh từ",
+      "meaning": "bộ đồ tự tay lắp ráp (bộ DIY)",
+      "example": "A do-it-yourself kit where you can build your own Barbie Doll who rides a skateboard!",
+      "time": 39.19,
+      "level": "B2",
+      "ipaUk": "/ˌduː ɪt jɔːˈself kɪt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Good morning. Perhaps you can advise me...",
+      "meaning": "Chào buổi sáng. Có lẽ anh/chị có thể tư vấn giúp tôi...",
+      "nuance": "Lời mở đầu lịch sự và trang nhã khi cần người bán hàng hoặc chuyên viên gợi ý lựa chọn phù hợp.",
+      "quote": "Good morning. Perhaps you can advise me...",
+      "time": 0.0,
+      "examples": [
+        "Good morning. Perhaps you can advise me on which camera suits beginners.",
+        "Good morning. Perhaps you can advise me on the best skincare routine for dry skin."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "I'm looking for a [item] for my [person].",
+      "meaning": "Tôi đang tìm mua một [món đồ] cho [người thân].",
+      "nuance": "Cấu trúc trực tiếp, rõ ràng giúp nhân viên nhanh chóng khoanh vùng sản phẩm phù hợp.",
+      "quote": "I'm looking for a toy for my niece.",
+      "time": 6.5,
+      "examples": [
+        "I'm looking for a backpack for my nephew.",
+        "I'm looking for a warm scarf for my mother."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "[Someone] will be [age] years old on [day].",
+      "meaning": "[Ai đó] sẽ tròn [số tuổi] vào [ngày/thứ].",
+      "nuance": "Dùng 'will be' để nói về tuổi sắp tới vào ngày sinh nhật sắp diễn ra; luôn đi kèm giới từ 'on' trước ngày.",
+      "quote": "She'll be seven years old on Sunday.",
+      "time": 13.07,
+      "examples": [
+        "My son will be five years old on Friday.",
+        "Our company will be ten years old on June 1st."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "I don't want [someone] to [verb].",
+      "meaning": "Tôi không muốn [ai đó] [làm gì / gặp chuyện gì].",
+      "nuance": "Cấu trúc 'want + tân ngữ + to V' ở dạng phủ định, cực kỳ phổ biến khi diễn tả nỗi lo hoặc giới hạn.",
+      "quote": "Hmm, I don't want her to hurt herself.",
+      "time": 19.6,
+      "examples": [
+        "I don't want you to worry too much about the deadline.",
+        "I don't want the kids to stay up too late on a school night."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "What about a [suggestion]?",
+      "meaning": "Thế còn một [gợi ý] thì sao?",
+      "nuance": "Cách đưa ra đề xuất ngắn gọn, thân thiện khi bàn kế hoạch hoặc tư vấn mua sắm.",
+      "quote": "What about a Barbie Doll set?",
+      "time": 22.95,
+      "examples": [
+        "What about a board game the whole family can play?",
+        "What about a quick lunch at the new noodle place?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "Have you got anything [adjective]?",
+      "meaning": "Anh/chị có món nào [tính từ] không?",
+      "nuance": "Nhớ đặt tính từ đứng SAU 'anything' (anything educational, anything cheaper, anything smaller).",
+      "quote": "Have you got anything educational?",
+      "time": 30.17,
+      "examples": [
+        "Have you got anything cheaper in a similar style?",
+        "Have you got anything vegetarian on the menu?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l12",
+      "chunk": "I've got the perfect thing!",
+      "meaning": "Tôi có món hoàn hảo luôn rồi đây!",
+      "nuance": "Câu cảm thán tràn đầy hứng khởi khi bạn vừa nghĩ ra giải pháp hoặc món quà trúng ý đối phương.",
+      "quote": "I've got the perfect thing!",
+      "time": 36.29,
+      "examples": [
+        "Looking for a weekend read? I've got the perfect thing!",
+        "You need a quiet spot to study? I've got the perfect thing!"
+      ],
+      "level": "B1"
+    }
+  ]
+}

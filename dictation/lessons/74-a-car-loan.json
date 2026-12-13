@@ -1,0 +1,798 @@
+{
+  "id": "dd-74-a-car-loan",
+  "order": 67,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/74-a-car-loan.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/74-a-car-loan.472/listen-and-type",
+  "title": "74. A Car Loan — Vay tiền mua ô tô",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Tài chính cá nhân & Mua sắm",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.12,
+  "context": "Đoạn hội thoại ngắn gọn giữa hai người bạn về kế hoạch tài chính (trình độ A2): người A muốn đến ngân hàng vào buổi chiều để làm hồ sơ vay tiền mua ô tô mới vì chiếc xe cũ đã dùng 10 năm và không thể khởi động được nữa. Người B sẵn sàng chở bạn đi và bất ngờ khi biết giá một chiếc xe mới vào khoảng 15.000 đô la.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.26,
+      "speaker": "A",
+      "text": "I want to go to the bank this afternoon.",
+      "vi": "Chiều nay tớ muốn đến ngân hàng.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "want to go to",
+          "detail": "Trong văn nói Mỹ, 'want to' giảm âm thành 'wanna' (/ˈwɑːn.ə/) và 'go to' đọc lướt thành /ɡoʊ.t̬ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "this afternoon",
+          "detail": "Chiều nay; không dùng giới từ 'in' trước 'this afternoon'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.81,
+      "end": 4.82,
+      "speaker": "B",
+      "text": "I'll drive you there.",
+      "vi": "Để tớ chở cậu tới đó nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "drive you there",
+          "detail": "'drive someone + địa điểm' nghĩa là lái ô tô chở ai đó đến nơi nào."
+        },
+        {
+          "type": "speech",
+          "phrase": "I'll drive you",
+          "detail": "'I'll' đọc gọn thành /ɑːl/ và 'you' giảm âm nhẹ thành /jə/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.37,
+      "end": 8.42,
+      "speaker": "A",
+      "text": "Thanks. I'm going to apply for a loan.",
+      "vi": "Cảm ơn cậu. Tớ định nộp đơn xin vay một khoản tiền.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "apply for a loan",
+          "detail": "Cụm từ chuyên dụng rất phổ biến: nộp hồ sơ xin vay vốn / vay ngân hàng."
+        },
+        {
+          "type": "speech",
+          "phrase": "going to apply for a",
+          "detail": "'going to' rút gọn thành 'gonna' (/ˈɡʌn.ə/); nối âm /r/ trong 'for a' thành /fər‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.97,
+      "end": 11.18,
+      "speaker": "B",
+      "text": "Why do you need a loan?",
+      "vi": "Sao cậu lại cần vay tiền thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "do you need a",
+          "detail": "'do you' đọc lướt thành /dəjə/; nối âm /d/ trong 'need a' thành /niːd‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.73,
+      "end": 13.6,
+      "speaker": "A",
+      "text": "I have to buy a new car.",
+      "vi": "Tớ phải mua một chiếc ô tô mới.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have to",
+          "detail": "Diễn tả sự bắt buộc do hoàn cảnh khách quan (vì xe cũ đã hỏng)."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to buy a",
+          "detail": "'have to' đọc thành /ˈhæf.tə/; nối bán nguyên âm /j/ giữa 'buy' và 'a' (/baɪ‿jə/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.15,
+      "end": 16.5,
+      "speaker": "B",
+      "text": "What's wrong with your car?",
+      "vi": "Xe của cậu bị làm sao thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What's wrong with ...?",
+          "detail": "Câu hỏi tự nhiên để hỏi thứ gì bị hỏng hóc hoặc ai đó đang gặp vấn đề gì."
+        },
+        {
+          "type": "speech",
+          "phrase": "wrong",
+          "detail": "Chữ 'w' câm hoàn toàn, phát âm bắt đầu bằng âm /r/: /rɔːŋ/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.05,
+      "end": 19.69,
+      "speaker": "A",
+      "text": "It won't start, and it's ten years old.",
+      "vi": "Nó không nổ máy được nữa, mà cũng cũ mười năm rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "won't start",
+          "detail": "Dùng 'won't' cho máy móc/xe cộ mang sắc thái 'nhất quyết không chịu hoạt động / nổ máy'."
+        },
+        {
+          "type": "speech",
+          "phrase": "years old",
+          "detail": "Nối phụ âm /z/ cuối 'years' sang nguyên âm /oʊ/ của 'old' nghe thành /jɪrz‿oʊld/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 20.24,
+      "end": 22.95,
+      "speaker": "B",
+      "text": "How much will a new car cost?",
+      "vi": "Một chiếc xe mới sẽ tốn khoảng bao nhiêu tiền?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "cost",
+          "detail": "Động từ 'tốn bao nhiêu tiền', thường đi với câu hỏi 'How much ... cost?'."
+        },
+        {
+          "type": "speech",
+          "phrase": "will a",
+          "detail": "Đọc nối nhanh thành /wɪl‿ə/ (nghe gần như 'wə-lə')."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 23.5,
+      "end": 25.81,
+      "speaker": "A",
+      "text": "About $15,000.",
+      "vi": "Khoảng 15.000 đô la.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "$15,000",
+          "detail": "Viết ký hiệu '$' trước con số nhưng khi đọc luôn nói 'dollars' ở sau: 'fifteen thousand dollars'."
+        },
+        {
+          "type": "speech",
+          "phrase": "fifteen",
+          "detail": "Nhấn trọng âm vào âm tiết thứ hai (-TEEN) để phân biệt rõ với 'fifty' (50)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 26.36,
+      "end": 29.98,
+      "speaker": "B",
+      "text": "Wow! That's a lot of money.",
+      "vi": "Chà! Đó là cả một khoản tiền lớn đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a lot of money",
+          "detail": "Rất nhiều tiền ('money' là danh từ không đếm được nên đi với 'a lot of', không thêm 's')."
+        },
+        {
+          "type": "speech",
+          "phrase": "a lot of",
+          "detail": "Đọc nối flap T thành /ə ˈlɑːt̬.ə/ khi nói nhanh."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 30.53,
+      "end": 33.12,
+      "speaker": "A",
+      "text": "I know. That's why I need a loan.",
+      "vi": "Tớ biết mà. Đó là lý do tớ cần vay ngân hàng đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That's why",
+          "detail": "Cụm nối dùng để dẫn ra kết quả từ nguyên nhân vừa nhắc ở câu trước ('Đó là lý do tại sao...')."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "want to go to the bank",
+      "pronounced": "Wɑː-nə GOH-də ðə bæŋk",
+      "explain": "'want to' giảm âm thành 'wanna' (/ˈwɑːn.ə/); 'go to' nối flap T đọc nhẹ thành /ɡoʊ.t̬ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "this afternoon",
+      "pronounced": "ðɪ-SÆF-tər-noon",
+      "explain": "Nối phụ âm /s/ cuối 'this' sang nguyên âm /æ/ của 'afternoon'; nhấn âm cuối '-NOON'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.81,
+      "phrase": "I'll drive you there.",
+      "pronounced": "ɑːl DRAYV-yə ðer",
+      "explain": "'I'll' đọc lướt thành /ɑːl/; 'you' không nhấn nên giảm thành /jə/ nối liền sau 'drive'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.37,
+      "phrase": "I'm going to apply for a loan.",
+      "pronounced": "aym gə-nə ə-PLAY fə-rə lohn",
+      "explain": "'going to' giảm thành 'gonna' (/ˈɡʌn.ə/); nối /r/ giữa 'for' và 'a' thành /fər‿ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.97,
+      "phrase": "Why do you need a loan?",
+      "pronounced": "way də-yə NEE-də lohn",
+      "explain": "'do you' đọc nhanh còn /dəjə/; nối phụ âm /d/ trong 'need a' nghe mượt thành /ˈniː.də/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.73,
+      "phrase": "I have to buy a new car.",
+      "pronounced": "ay HÆF-tə BAY-yə noo kar",
+      "explain": "'have to' đồng hóa thành /ˈhæf.tə/; chèn bán nguyên âm /j/ nối giữa 'buy' và 'a' (/baɪ‿jə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.15,
+      "phrase": "What's wrong with your car?",
+      "pronounced": "wʌts RɔːŊ wɪð-yər kar",
+      "explain": "'wrong' có âm 'w' câm (/rɔːŋ/); 'your' giảm âm còn /jər/ nối nhẹ sau 'with'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.05,
+      "phrase": "It won't start, and it's ten years old.",
+      "pronounced": "ɪʔ wohn start, ən ɪts ten yɪr-ZOHLD",
+      "explain": "Chặn âm /t/ ở 'It' và 'won't'; giảm 'and' thành /ən/; nối âm /z/ trong 'years old' (/jɪrz‿oʊld/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.24,
+      "phrase": "How much will a new car cost?",
+      "pronounced": "how mʌtʃ wə-lə noo kar kɔːst",
+      "explain": "Cụm 'will a' không mang trọng âm nên đọc lướt rất nhanh thành /wəl‿ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 23.5,
+      "phrase": "About $15,000.",
+      "pronounced": "ə-BOWT fɪf-TEEN THOW-zən Dɑː-lərz",
+      "explain": "Ký hiệu '$15,000' đọc thành 'fifteen thousand dollars'; nhấn âm 2 ở 'fifteen' và giảm nhẹ /d/ ở 'thousand' trước 'dollars'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 26.36,
+      "phrase": "That's a lot of money.",
+      "pronounced": "ðæt-sə Lɑː-də Mʌ-nee",
+      "explain": "Nối /s/ ở 'That's a' (/ðæts‿ə/), flap T + lược nhẹ /v/ trong 'lot of' trước phụ âm /m/ của 'money'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "v",
+      "meaning": "muốn",
+      "example": "I want to go to the bank this afternoon.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wɒnt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi, đến",
+      "example": "I want to go to the bank this afternoon.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "bank",
+      "ipa": "/bæŋk/",
+      "pos": "n",
+      "meaning": "ngân hàng",
+      "example": "I want to go to the bank this afternoon.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/bæŋk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "afternoon",
+      "ipa": "/ˌæftərˈnuːn/",
+      "pos": "n",
+      "meaning": "buổi chiều",
+      "example": "I want to go to the bank this afternoon.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˌɑːftəˈnuːn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "drive",
+      "ipa": "/draɪv/",
+      "pos": "v",
+      "meaning": "lái xe chở ai đó",
+      "example": "I'll drive you there.",
+      "time": 2.81,
+      "level": "A1",
+      "ipaUk": "/draɪv/"
+    },
+    {
+      "lineId": "l2",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, đến đó",
+      "example": "I'll drive you there.",
+      "time": 2.81,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "thanks",
+      "ipa": "/θæŋks/",
+      "pos": "excl",
+      "meaning": "cảm ơn (thân mật)",
+      "example": "Thanks. I'm going to apply for a loan.",
+      "time": 5.37,
+      "level": "A1",
+      "ipaUk": "/θæŋks/"
+    },
+    {
+      "lineId": "l3",
+      "word": "apply",
+      "ipa": "/əˈplaɪ/",
+      "pos": "v",
+      "meaning": "nộp đơn, đăng ký xin (vay tiền, việc làm...)",
+      "example": "Thanks. I'm going to apply for a loan.",
+      "time": 5.37,
+      "level": "A2",
+      "ipaUk": "/əˈplaɪ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "loan",
+      "ipa": "/ləʊn/",
+      "pos": "n",
+      "meaning": "khoản vay, tiền vay ngân hàng",
+      "example": "Thanks. I'm going to apply for a loan.",
+      "time": 5.37,
+      "level": "B2",
+      "ipaUk": "/ləʊn/"
+    },
+    {
+      "lineId": "l4",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần",
+      "example": "Why do you need a loan?",
+      "time": 8.97,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l5",
+      "word": "buy",
+      "ipa": "/baɪ/",
+      "pos": "v",
+      "meaning": "mua",
+      "example": "I have to buy a new car.",
+      "time": 11.73,
+      "level": "A1",
+      "ipaUk": "/baɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adj",
+      "meaning": "mới",
+      "example": "I have to buy a new car.",
+      "time": 11.73,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l5",
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "pos": "n",
+      "meaning": "xe ô tô",
+      "example": "I have to buy a new car.",
+      "time": 11.73,
+      "level": "A1",
+      "ipaUk": "/kɑː(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "wrong",
+      "ipa": "/rɔːŋ/",
+      "pos": "adj",
+      "meaning": "có vấn đề, hỏng hóc, sai",
+      "example": "What's wrong with your car?",
+      "time": 14.15,
+      "level": "A1",
+      "ipaUk": "/rɒŋ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "start",
+      "ipa": "/stɑːrt/",
+      "pos": "v",
+      "meaning": "khởi động, nổ máy (xe, động cơ)",
+      "example": "It won't start, and it's ten years old.",
+      "time": 17.05,
+      "level": "A1",
+      "ipaUk": "/stɑːt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "ten",
+      "ipa": "/ten/",
+      "pos": "num",
+      "meaning": "số mười (10)",
+      "example": "It won't start, and it's ten years old.",
+      "time": 17.05,
+      "level": "A1",
+      "ipaUk": "/ten/"
+    },
+    {
+      "lineId": "l7",
+      "word": "years",
+      "ipa": "/jɪrz/",
+      "pos": "n",
+      "meaning": "những năm (số nhiều của year)",
+      "example": "It won't start, and it's ten years old.",
+      "time": 17.05,
+      "level": "A1",
+      "ipaUk": "/jɪəz/"
+    },
+    {
+      "lineId": "l7",
+      "word": "old",
+      "ipa": "/əʊld/",
+      "pos": "adj",
+      "meaning": "cũ, lâu năm, ... tuổi",
+      "example": "It won't start, and it's ten years old.",
+      "time": 17.05,
+      "level": "A1",
+      "ipaUk": "/əʊld/"
+    },
+    {
+      "lineId": "l8",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "adv",
+      "meaning": "bao nhiêu (trong câu hỏi How much)",
+      "example": "How much will a new car cost?",
+      "time": 20.24,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "cost",
+      "ipa": "/kɔːst/",
+      "pos": "v",
+      "meaning": "có giá, tốn bao nhiêu tiền",
+      "example": "How much will a new car cost?",
+      "time": 20.24,
+      "level": "A1",
+      "ipaUk": "/kɒst/"
+    },
+    {
+      "lineId": "l9",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "adv",
+      "meaning": "khoảng chừng, xấp xỉ",
+      "example": "About $15,000.",
+      "time": 23.5,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "wow",
+      "ipa": "/waʊ/",
+      "pos": "excl",
+      "meaning": "chà, ồ (thán từ bày tỏ sự ngạc nhiên)",
+      "example": "Wow! That's a lot of money.",
+      "time": 26.36,
+      "level": "A2",
+      "ipaUk": "/waʊ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "n",
+      "meaning": "rất nhiều (trong cụm a lot of)",
+      "example": "Wow! That's a lot of money.",
+      "time": 26.36,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "money",
+      "ipa": "/ˈmʌni/",
+      "pos": "n",
+      "meaning": "tiền bạc",
+      "example": "Wow! That's a lot of money.",
+      "time": 26.36,
+      "level": "A1",
+      "ipaUk": "/ˈmʌni/"
+    },
+    {
+      "lineId": "l11",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I know. That's why I need a loan.",
+      "time": 30.53,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adv",
+      "meaning": "lý do tại sao (trong cụm That's why)",
+      "example": "I know. That's why I need a loan.",
+      "time": 30.53,
+      "level": "A1",
+      "ipaUk": "/waɪ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "this afternoon",
+      "ipa": "/ðɪs ˌæftərˈnuːn/",
+      "pos": "cụm trạng từ",
+      "meaning": "chiều nay",
+      "example": "I want to go to the bank this afternoon.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ðɪs ˌɑːftəˈnuːn/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "apply for",
+      "ipa": "/əˈplaɪ fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "nộp đơn xin, đăng ký xin",
+      "example": "Thanks. I'm going to apply for a loan.",
+      "time": 5.37,
+      "level": "A2",
+      "ipaUk": "/əˈplaɪ fɔː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "have to",
+      "ipa": "/hæv tuː/",
+      "pos": "cụm động từ",
+      "meaning": "phải, buộc phải làm gì",
+      "example": "I have to buy a new car.",
+      "time": 11.73,
+      "level": "A1",
+      "ipaUk": "/hæv tuː/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "What's wrong with ...?",
+      "ipa": "/wɑːts rɔːŋ wɪð/",
+      "pos": "cụm giao tiếp",
+      "meaning": "... bị làm sao / có vấn đề gì thế?",
+      "example": "What's wrong with your car?",
+      "time": 14.15,
+      "level": "A2",
+      "ipaUk": "/wɒts rɒŋ wɪð/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "won't start",
+      "ipa": "/wəʊnt stɑːrt/",
+      "pos": "cụm động từ",
+      "meaning": "không chịu nổ máy / không khởi động được",
+      "example": "It won't start, and it's ten years old.",
+      "time": 17.05,
+      "level": "A2",
+      "ipaUk": "/wəʊnt stɑːt/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "How much",
+      "ipa": "/haʊ mʌtʃ/",
+      "pos": "cụm nghi vấn",
+      "meaning": "bao nhiêu (hỏi giá tiền hoặc lượng không đếm được)",
+      "example": "How much will a new car cost?",
+      "time": 20.24,
+      "level": "A1",
+      "ipaUk": "/haʊ mʌtʃ/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "a lot of",
+      "ipa": "/ə lɑːt əv/",
+      "pos": "cụm lượng từ",
+      "meaning": "rất nhiều",
+      "example": "Wow! That's a lot of money.",
+      "time": 26.36,
+      "level": "A1",
+      "ipaUk": "/ə lɒt əv/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "That's why",
+      "ipa": "/ðæts waɪ/",
+      "pos": "cụm nối",
+      "meaning": "Đó là lý do tại sao",
+      "example": "I know. That's why I need a loan.",
+      "time": 30.53,
+      "level": "A2",
+      "ipaUk": "/ðæts waɪ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "I want to [base verb] [time].",
+      "meaning": "Tôi muốn [làm gì] vào [thời điểm].",
+      "nuance": "Cách nói trực tiếp, gần gũi khi chia sẻ kế hoạch hoặc dự định cá nhân trong ngày.",
+      "quote": "I want to go to the bank this afternoon.",
+      "time": 0.0,
+      "examples": [
+        "I want to finish this report this afternoon.",
+        "I want to stop by the post office tomorrow morning."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "I'll drive you [there / to + place].",
+      "meaning": "Để tôi chở bạn [tới đó / tới nơi nào].",
+      "nuance": "Dùng 'I'll' diễn tả lời đề nghị giúp đỡ nảy ra ngay tại thời điểm nói, nghe rất nhiệt tình và thân thiện.",
+      "quote": "I'll drive you there.",
+      "time": 2.81,
+      "examples": [
+        "I'll drive you to the airport early tomorrow.",
+        "It's pouring outside—I'll drive you home."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "I'm going to apply for [a loan / a job / a visa].",
+      "meaning": "Tôi định nộp đơn xin [khoản vay / việc làm / thị thực].",
+      "nuance": "Nhớ luôn đi kèm giới từ 'for' sau 'apply' trước thứ bạn muốn xin.",
+      "quote": "Thanks. I'm going to apply for a loan.",
+      "time": 5.37,
+      "examples": [
+        "I'm going to apply for a new credit card next week.",
+        "I'm going to apply for a senior designer role at that company."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "What's wrong with [something / someone]?",
+      "meaning": "[Thứ gì / Ai đó] bị làm sao thế?",
+      "nuance": "Mẫu câu siêu thông dụng khi hỏi sự cố của đồ vật, thiết bị hoặc hỏi thăm ai đó trông có vẻ không ổn.",
+      "quote": "What's wrong with your car?",
+      "time": 14.15,
+      "examples": [
+        "What's wrong with the office printer today?",
+        "What's wrong with your laptop? It's making a weird noise."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "[Machine / Device] won't [start / work / turn on].",
+      "meaning": "[Máy móc / Thiết bị] không chịu [nổ máy / chạy / bật lên].",
+      "nuance": "Dùng 'won't' cho đồ vật rất tự nhiên trong tiếng Anh bản xứ để diễn tả nó cứ trục trặc dù bạn đã thử.",
+      "quote": "It won't start, and it's ten years old.",
+      "time": 17.05,
+      "examples": [
+        "My phone won't charge even with a new cable.",
+        "The front door won't lock properly."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "How much will [noun] cost?",
+      "meaning": "[Món đồ / Dịch vụ] sẽ tốn bao nhiêu tiền?",
+      "nuance": "Dùng để hỏi chi phí dự kiến trước khi mua sắm, sửa chữa hoặc lập ngân sách.",
+      "quote": "How much will a new car cost?",
+      "time": 20.24,
+      "examples": [
+        "How much will the repair cost?",
+        "How much will a round-trip ticket to Tokyo cost?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l11",
+      "chunk": "That's why [clause].",
+      "meaning": "Đó là lý do tại sao [mệnh đề].",
+      "nuance": "Cực kỳ hữu ích để kết nối câu trả lời với nhận xét trước đó và giải thích nguyên nhân – kết quả thật mạch lạc.",
+      "quote": "I know. That's why I need a loan.",
+      "time": 30.53,
+      "examples": [
+        "Traffic is awful at 5 p.m.—that's why I take the subway.",
+        "We're launching early next month; that's why everyone is working overtime."
+      ],
+      "level": "A2"
+    }
+  ]
+}

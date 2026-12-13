@@ -1,0 +1,849 @@
+{
+  "id": "dd-72-on-the-phone",
+  "order": 65,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/72-on-the-phone.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/72-on-the-phone.470/listen-and-type",
+  "title": "72. On the Phone — Nói chuyện qua điện thoại",
+  "subtitle": "DailyDictation • Hội thoại A2 (14 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Giao tiếp qua điện thoại & Văn phòng",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 49.51,
+  "context": "Đoạn hội thoại giao tiếp văn phòng quen thuộc qua điện thoại (trình độ A2): nhân viên lễ tân văn phòng luật Scott and Smith tiếp nhận cuộc gọi từ bà Marjorie Vale muốn gặp ông David Waller. Vì ông Waller chưa đến văn phòng, lễ tân lịch sự xin ghi lại lời nhắn, hỏi cách đánh vần họ và xác nhận lại số điện thoại để chuyển lời.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 4.08,
+      "speaker": "A",
+      "text": "Good morning, Scott and Smith Law Office. May I help you?",
+      "vi": "Chào buổi sáng, Văn phòng Luật Scott và Smith xin nghe. Tôi có thể giúp gì cho quý khách ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "May I help you?",
+          "detail": "Câu chào lịch sự chuẩn mực trong môi trường công sở, lễ tân khi tiếp khách hoặc nghe điện thoại."
+        },
+        {
+          "type": "speech",
+          "phrase": "May I",
+          "detail": "Nối bán nguyên âm /j/ tự nhiên giữa 'May' và 'I' nghe thành /meɪ‿jaɪ/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 4.63,
+      "end": 9.41,
+      "speaker": "B",
+      "text": "Yes. May I speak to David Waller, please?",
+      "vi": "Vâng. Làm ơn cho tôi nói chuyện với ông David Waller được không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "speak to",
+          "detail": "Cụm động từ dùng khi muốn xin gặp hoặc nói chuyện với ai đó qua điện thoại."
+        },
+        {
+          "type": "speech",
+          "phrase": "speak to",
+          "detail": "Giới từ 'to' đọc lướt rất nhẹ thành /tə/ thay vì /tuː/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 9.96,
+      "end": 13.8,
+      "speaker": "A",
+      "text": "I'm sorry, he isn't here yet. May I take a message?",
+      "vi": "Tôi xin lỗi, ông ấy vẫn chưa đến ạ. Tôi có thể ghi lại lời nhắn giúp quý khách không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "take a message",
+          "detail": "Cụm cố định trong nghe trực điện thoại: ghi lại lời nhắn cho người vắng mặt."
+        },
+        {
+          "type": "speech",
+          "phrase": "take a",
+          "detail": "Nối phụ âm /k/ của 'take' sang mạo từ 'a' đọc mượt thành /teɪk‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 14.35,
+      "end": 18.83,
+      "speaker": "B",
+      "text": "Yes. Could you ask him to call Marjorie Vale?",
+      "vi": "Vâng. Bạn có thể nhắn ông ấy gọi lại cho Marjorie Vale được không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "ask him to call",
+          "detail": "Cấu trúc 'ask someone to do something' dùng để nhờ chuyển lời hoặc yêu cầu ai làm việc gì."
+        },
+        {
+          "type": "speech",
+          "phrase": "Could you ask him",
+          "detail": "'Could you' đọc nối hóa âm thành /ˈkʊdʒ.ə/; âm /h/ trong 'him' được lược nhẹ nối vào 'ask' thành /æsk‿ɪm/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 19.38,
+      "end": 21.26,
+      "speaker": "A",
+      "text": "How do you spell your last name?",
+      "vi": "Họ của bà đánh vần như thế nào ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "last name",
+          "detail": "Họ (trong tiếng Anh Mỹ; tiếng Anh Anh còn gọi là 'surname' hoặc 'family name')."
+        },
+        {
+          "type": "speech",
+          "phrase": "How do you",
+          "detail": "Nói tự nhiên trong giọng Mỹ, 'do you' giảm âm nhanh thành /dəjə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 21.81,
+      "end": 23.68,
+      "speaker": "B",
+      "text": "V-A-L-E.",
+      "vi": "V-A-L-E.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "V-A-L-E",
+          "detail": "Đọc rõ từng chữ cái với nhịp đều và xuống giọng ở chữ cuối: /viː - eɪ - el - iː/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 24.23,
+      "end": 27.32,
+      "speaker": "A",
+      "text": "What's your phone number? Does Mr. Waller have it?",
+      "vi": "Số điện thoại của bà là gì ạ? Ông Waller có số của bà chưa?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "phone number",
+          "detail": "Số điện thoại; dùng 'have it' để hỏi xem người kia đã lưu sẵn số chưa."
+        },
+        {
+          "type": "speech",
+          "phrase": "have it",
+          "detail": "Nối phụ âm /v/ cuối 'have' với nguyên âm /ɪ/ của 'it' thành /hæv‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 27.87,
+      "end": 30.66,
+      "speaker": "B",
+      "text": "Uh, no, he doesn't.",
+      "vi": "Ừm, không, ông ấy chưa có.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Uh",
+          "detail": "Từ đệm tự nhiên trong văn nói tiếng Anh khi người nói ngập ngừng một chút trước khi trả lời."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 31.21,
+      "end": 35.0,
+      "speaker": "B",
+      "text": "It's 680-5290.",
+      "vi": "Số của tôi là 680-5290.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "680-5290",
+          "detail": "Khi đọc số điện thoại tiếng Anh Mỹ, số 0 thường đọc là 'oh' (/oʊ/) và ngắt nhịp rõ sau cụm 3 số đầu: six-eight-oh, five-two-nine-oh."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 35.55,
+      "end": 38.0,
+      "speaker": "A",
+      "text": "I'm sorry, could you repeat that?",
+      "vi": "Tôi xin lỗi, bà có thể nhắc lại số đó được không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "repeat",
+          "detail": "Nhắc lại, nói lại; câu cực kỳ hữu ích khi bạn nghe chưa rõ thông tin qua điện thoại."
+        },
+        {
+          "type": "speech",
+          "phrase": "could you",
+          "detail": "Hóa âm /d/ + /j/ thành /dʒ/ nghe gọn là /ˈkʊdʒ.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 38.55,
+      "end": 42.24,
+      "speaker": "B",
+      "text": "680-5290.",
+      "vi": "680-5290.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "680-5290",
+          "detail": "Khi nhắc lại số điện thoại, người nói đọc chậm và rõ từng cụm số hơn một chút để đối phương ghi chính xác."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 42.79,
+      "end": 44.67,
+      "speaker": "A",
+      "text": "I'll give him the message.",
+      "vi": "Tôi sẽ chuyển lời nhắn cho ông ấy ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "give him the message",
+          "detail": "Chuyển lời nhắn cho ai (đi cặp với 'take a message' ở câu l3)."
+        },
+        {
+          "type": "speech",
+          "phrase": "give him",
+          "detail": "Lược âm /h/ của 'him' và nối liền sau /v/ thành /ɡɪv‿ɪm/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 45.22,
+      "end": 47.09,
+      "speaker": "B",
+      "text": "Thank you.",
+      "vi": "Cảm ơn bạn.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Thank you",
+          "detail": "Nối âm /k/ sang /j/ rất mượt thành /ˈθæŋk.juː/, nhấn nhẹ vào 'Thank'."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 47.64,
+      "end": 49.51,
+      "speaker": "A",
+      "text": "You're welcome.",
+      "vi": "Không có gì ạ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "You're welcome",
+          "detail": "'You're' đọc giảm âm nhẹ thành /jər/ trước trọng âm chính ở 'WEL-come'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Scott and Smith Law Office",
+      "pronounced": "SKɑː-dən smɪθ lɔː ɑː-fɪs",
+      "explain": "'and' giảm âm còn /ən/ nối sau flap T của 'Scott' (/ˈskɑːt̬‿ən/); nhấn rõ tên riêng và 'Law Office'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "May I help you?",
+      "pronounced": "may-yay HELP yoo",
+      "explain": "Chèn âm nối /j/ tự nhiên giữa 'May' và 'I' (/meɪ‿jaɪ/) giúp câu chào nghe trôi chảy.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 4.63,
+      "phrase": "May I speak to",
+      "pronounced": "may-yay SPEEK tə",
+      "explain": "Nối /j/ ở 'May I'; giới từ 'to' không mang trọng âm nên giảm thành /tə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 9.96,
+      "phrase": "he isn't here yet",
+      "pronounced": "hee IZ-ən hɪr yet",
+      "explain": "Âm /t/ cuối 'isn't' thường chặn hơi (glottal T) trước phụ âm /h/ của 'here' để không bị khựng giọng.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 9.96,
+      "phrase": "May I take a message?",
+      "pronounced": "may-yay TAY-kə MES-ɪdʒ",
+      "explain": "Nối phụ âm /k/ của 'take' sang 'a' (/teɪk‿ə/); trọng âm câu đặt rõ vào 'take' và 'message'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 14.35,
+      "phrase": "Could you ask him to call",
+      "pronounced": "Kʊ-dʒə ÆS-kɪm tə kɔːl",
+      "explain": "Hóa âm 'Could you' -> /ˈkʊdʒ.ə/, lược âm /h/ trong 'him' nối vào 'ask' (/æsk‿ɪm/), và giảm 'to' thành /tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 19.38,
+      "phrase": "How do you spell",
+      "pronounced": "how də-yə SPEL",
+      "explain": "Cụm 'do you' trong câu hỏi nói nhanh giảm âm rất gọn thành /dəjə/, dồn trọng âm vào 'spell'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 24.23,
+      "phrase": "Does Mr. Waller have it?",
+      "pronounced": "dəz MIS-tər Wɑː-lər HÆ-vɪt",
+      "explain": "'Does' giảm âm nhẹ /dəz/; nối âm /v/ trong 'have it' nghe liền thành /ˈhæv.ɪt/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 31.21,
+      "phrase": "It's 680-5290.",
+      "pronounced": "ɪts sɪks-ayt-oh, fayv-too-nayn-oh",
+      "explain": "Trong số điện thoại kiểu Mỹ, chữ số 0 thường đọc là 'oh' (/oʊ/) thay vì 'zero', có quãng nghỉ ngắn giữa 3 số đầu và 4 số sau.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 35.55,
+      "phrase": "could you repeat that?",
+      "pronounced": "kʊ-dʒə rɪ-PEET ðæt",
+      "explain": "'could you' nối hóa âm thành /ˈkʊdʒ.ə/; nhấn âm 2 từ 're-PEAT' và chặn nhẹ âm /t/ cuối câu.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l12",
+      "time": 42.79,
+      "phrase": "I'll give him the message.",
+      "pronounced": "ɑːl Gɪ-vɪm ðə MES-ɪdʒ",
+      "explain": "'I'll' đọc gọn thành /ɑːl/ khi nói nhanh; âm /h/ của 'him' biến mất và nối sau /v/ thành /ˈɡɪv.ɪm/.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt đẹp (trong lời chào Good morning)",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi sáng",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "law",
+      "ipa": "/lɔː/",
+      "pos": "n",
+      "meaning": "luật pháp, ngành luật",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/lɔː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "office",
+      "ipa": "/ˈɑːfɪs/",
+      "pos": "n",
+      "meaning": "văn phòng, cơ quan",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈɒfɪs/"
+    },
+    {
+      "lineId": "l1",
+      "word": "may",
+      "ipa": "/meɪ/",
+      "pos": "modal v",
+      "meaning": "có thể, xin phép (cách hỏi lịch sự)",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/meɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "v",
+      "meaning": "giúp đỡ, hỗ trợ",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/help/"
+    },
+    {
+      "lineId": "l2",
+      "word": "speak",
+      "ipa": "/spiːk/",
+      "pos": "v",
+      "meaning": "nói, nói chuyện",
+      "example": "Yes. May I speak to David Waller, please?",
+      "time": 4.63,
+      "level": "A1",
+      "ipaUk": "/spiːk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "excl",
+      "meaning": "làm ơn, vui lòng (tăng sự lịch sự khi nhờ vả)",
+      "example": "Yes. May I speak to David Waller, please?",
+      "time": 4.63,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "xin lỗi, rất tiếc",
+      "example": "I'm sorry, he isn't here yet. May I take a message?",
+      "time": 9.96,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l3",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây, có mặt tại đây",
+      "example": "I'm sorry, he isn't here yet. May I take a message?",
+      "time": 9.96,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "yet",
+      "ipa": "/jet/",
+      "pos": "adv",
+      "meaning": "vẫn chưa (dùng trong câu phủ định và câu hỏi)",
+      "example": "I'm sorry, he isn't here yet. May I take a message?",
+      "time": 9.96,
+      "level": "A2",
+      "ipaUk": "/jet/"
+    },
+    {
+      "lineId": "l3",
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "v",
+      "meaning": "nhận, ghi lại (trong cụm take a message)",
+      "example": "I'm sorry, he isn't here yet. May I take a message?",
+      "time": 9.96,
+      "level": "A1",
+      "ipaUk": "/teɪk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "message",
+      "ipa": "/ˈmesɪdʒ/",
+      "pos": "n",
+      "meaning": "lời nhắn, tin nhắn",
+      "example": "I'm sorry, he isn't here yet. May I take a message?",
+      "time": 9.96,
+      "level": "A1",
+      "ipaUk": "/ˈmesɪdʒ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "could",
+      "ipa": "/kʊd/",
+      "pos": "modal v",
+      "meaning": "có thể (dùng để đề nghị lịch sự hơn 'can')",
+      "example": "Yes. Could you ask him to call Marjorie Vale?",
+      "time": 14.35,
+      "level": "A1",
+      "ipaUk": "/kʊd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "ask",
+      "ipa": "/æsk/",
+      "pos": "v",
+      "meaning": "nhờ, yêu cầu, hỏi",
+      "example": "Yes. Could you ask him to call Marjorie Vale?",
+      "time": 14.35,
+      "level": "A1",
+      "ipaUk": "/ɑːsk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "v",
+      "meaning": "gọi điện thoại",
+      "example": "Yes. Could you ask him to call Marjorie Vale?",
+      "time": 14.35,
+      "level": "A1",
+      "ipaUk": "/kɔːl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "spell",
+      "ipa": "/spel/",
+      "pos": "v",
+      "meaning": "đánh vần",
+      "example": "How do you spell your last name?",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/spel/"
+    },
+    {
+      "lineId": "l5",
+      "word": "last",
+      "ipa": "/læst/",
+      "pos": "adj",
+      "meaning": "cuối cùng (trong cụm last name – họ)",
+      "example": "How do you spell your last name?",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/lɑːst/"
+    },
+    {
+      "lineId": "l5",
+      "word": "name",
+      "ipa": "/neɪm/",
+      "pos": "n",
+      "meaning": "tên",
+      "example": "How do you spell your last name?",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/neɪm/"
+    },
+    {
+      "lineId": "l7",
+      "word": "phone",
+      "ipa": "/fəʊn/",
+      "pos": "n",
+      "meaning": "điện thoại",
+      "example": "What's your phone number? Does Mr. Waller have it?",
+      "time": 24.23,
+      "level": "A1",
+      "ipaUk": "/fəʊn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "number",
+      "ipa": "/ˈnʌmbər/",
+      "pos": "n",
+      "meaning": "con số, số (điện thoại)",
+      "example": "What's your phone number? Does Mr. Waller have it?",
+      "time": 24.23,
+      "level": "A1",
+      "ipaUk": "/ˈnʌmbə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "Mr.",
+      "ipa": "/ˈmɪstər/",
+      "pos": "n",
+      "meaning": "ông (danh xưng trang trọng trước họ nam giới)",
+      "example": "What's your phone number? Does Mr. Waller have it?",
+      "time": 24.23,
+      "level": "A1",
+      "ipaUk": "/ˈmɪstə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "v",
+      "meaning": "có, đang giữ (số điện thoại)",
+      "example": "What's your phone number? Does Mr. Waller have it?",
+      "time": 24.23,
+      "level": "A1",
+      "ipaUk": "/hæv/"
+    },
+    {
+      "lineId": "l10",
+      "word": "repeat",
+      "ipa": "/rɪˈpiːt/",
+      "pos": "v",
+      "meaning": "nhắc lại, lặp lại",
+      "example": "I'm sorry, could you repeat that?",
+      "time": 35.55,
+      "level": "A1",
+      "ipaUk": "/rɪˈpiːt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "give",
+      "ipa": "/ɡɪv/",
+      "pos": "v",
+      "meaning": "đưa cho, chuyển cho",
+      "example": "I'll give him the message.",
+      "time": 42.79,
+      "level": "A1",
+      "ipaUk": "/ɡɪv/"
+    },
+    {
+      "lineId": "l13",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you.",
+      "time": 45.22,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    },
+    {
+      "lineId": "l14",
+      "word": "welcome",
+      "ipa": "/ˈwelkəm/",
+      "pos": "adj",
+      "meaning": "được chào đón (trong cụm You're welcome – không có gì)",
+      "example": "You're welcome.",
+      "time": 47.64,
+      "level": "A1",
+      "ipaUk": "/ˈwelkəm/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "Good morning",
+      "ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Chào buổi sáng",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "law office",
+      "ipa": "/lɔː ˈɑːfɪs/",
+      "pos": "cụm danh từ",
+      "meaning": "văn phòng luật sư",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/lɔː ˈɒfɪs/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "May I help you?",
+      "ipa": "/meɪ aɪ help juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi có thể giúp gì cho quý khách ạ?",
+      "example": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/meɪ aɪ help juː/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "speak to",
+      "ipa": "/spiːk tuː/",
+      "pos": "cụm động từ",
+      "meaning": "nói chuyện với ai đó",
+      "example": "Yes. May I speak to David Waller, please?",
+      "time": 4.63,
+      "level": "A1",
+      "ipaUk": "/spiːk tuː/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "take a message",
+      "ipa": "/teɪk ə ˈmesɪdʒ/",
+      "pos": "cụm động từ",
+      "meaning": "ghi lại lời nhắn giúp ai",
+      "example": "I'm sorry, he isn't here yet. May I take a message?",
+      "time": 9.96,
+      "level": "A2",
+      "ipaUk": "/teɪk ə ˈmesɪdʒ/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "last name",
+      "ipa": "/læst neɪm/",
+      "pos": "cụm danh từ",
+      "meaning": "họ (của một người)",
+      "example": "How do you spell your last name?",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/lɑːst neɪm/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "phone number",
+      "ipa": "/fəʊn ˈnʌmbər/",
+      "pos": "cụm danh từ",
+      "meaning": "số điện thoại",
+      "example": "What's your phone number? Does Mr. Waller have it?",
+      "time": 24.23,
+      "level": "A1",
+      "ipaUk": "/fəʊn ˈnʌmbə(r)/"
+    },
+    {
+      "lineId": "l14",
+      "phrase": "You're welcome",
+      "ipa": "/jʊr ˈwelkəm/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Không có gì (đáp lại lời cảm ơn)",
+      "example": "You're welcome.",
+      "time": 47.64,
+      "level": "A1",
+      "ipaUk": "/jʊə ˈwelkəm/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "May I [base verb]?",
+      "meaning": "Tôi có thể / xin phép [làm gì] được không ạ?",
+      "nuance": "Lịch sự và trang trọng hơn 'Can I...?'; rất phù hợp khi giao tiếp với khách hàng, đối tác hoặc người lạ.",
+      "quote": "Good morning, Scott and Smith Law Office. May I help you?",
+      "time": 0.0,
+      "examples": [
+        "May I ask who is calling?",
+        "May I leave my bag at the front desk?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "May I speak to [person], please?",
+      "meaning": "Làm ơn cho tôi nói chuyện với [ai đó] được không ạ?",
+      "nuance": "Mẫu câu chuẩn mực số 1 khi gọi điện đến công ty, văn phòng để xin gặp đích danh một người.",
+      "quote": "Yes. May I speak to David Waller, please?",
+      "time": 4.63,
+      "examples": [
+        "May I speak to the HR manager, please?",
+        "May I speak to Ms. Nguyen in the accounting department, please?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "[Person] isn't here yet. May I take a message?",
+      "meaning": "[Ai đó] vẫn chưa tới ạ. Tôi có thể ghi lại lời nhắn không?",
+      "nuance": "Dùng khi người được hỏi chưa có mặt nhưng dự kiến sẽ tới sau đó ('not ... yet' thể hiện kỳ vọng sắp đến).",
+      "quote": "I'm sorry, he isn't here yet. May I take a message?",
+      "time": 9.96,
+      "examples": [
+        "The doctor isn't here yet. May I take a message?",
+        "Sarah isn't at her desk yet. May I take a message for her?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "Could you ask [someone] to [base verb]?",
+      "meaning": "Bạn có thể nhắn / nhờ [ai đó] [làm gì] được không?",
+      "nuance": "Cách nhờ chuyển lời lịch sự, rõ ràng; rất hay dùng khi để lại lời nhắn qua lễ tân hoặc đồng nghiệp.",
+      "quote": "Yes. Could you ask him to call Marjorie Vale?",
+      "time": 14.35,
+      "examples": [
+        "Could you ask her to send me the updated invoice?",
+        "Could you ask the team to review the slides before 3 p.m.?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l5",
+      "chunk": "How do you spell [word / your last name]?",
+      "meaning": "Bạn đánh vần [từ đó / họ của bạn] như thế nào?",
+      "nuance": "Câu hỏi thiết yếu khi ghi tên riêng, địa chỉ email hoặc tên đường qua điện thoại để tránh sai chính tả.",
+      "quote": "How do you spell your last name?",
+      "time": 19.38,
+      "examples": [
+        "How do you spell your email address?",
+        "How do you spell the name of that street?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "I'm sorry, could you repeat [that / noun]?",
+      "meaning": "Tôi xin lỗi, bạn có thể nhắc lại [điều đó / thông tin đó] được không?",
+      "nuance": "Lịch sự và chuyên nghiệp hơn nhiều so với nói cộc lốc 'What?' hay 'Say again?' khi đường truyền kém.",
+      "quote": "I'm sorry, could you repeat that?",
+      "time": 35.55,
+      "examples": [
+        "I'm sorry, could you repeat your confirmation number?",
+        "I'm sorry, the line broke up—could you repeat the meeting time?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l12",
+      "chunk": "I'll give [someone] the message.",
+      "meaning": "Tôi sẽ chuyển lời nhắn cho [ai đó].",
+      "nuance": "Câu chốt lịch sự để xác nhận với người gọi rằng bạn đã ghi đầy đủ và sẽ chuyển lại thông tin.",
+      "quote": "I'll give him the message.",
+      "time": 42.79,
+      "examples": [
+        "I'll give your manager the message as soon as she gets back.",
+        "Don't worry, I'll give them the message right away."
+      ],
+      "level": "A2"
+    }
+  ]
+}

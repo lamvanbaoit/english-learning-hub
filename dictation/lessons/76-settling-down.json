@@ -1,0 +1,715 @@
+{
+  "id": "dd-76-settling-down",
+  "order": 69,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/76-settling-down.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/76-settling-down.474/listen-and-type",
+  "title": "76. Settling Down — Ổn định chỗ ở mới",
+  "subtitle": "DailyDictation • Hội thoại B1 (8 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Chuyển nhà & Ổn định cuộc sống",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.85,
+  "context": "Đoạn hội thoại thân mật giữa hai người bạn (trình độ B1): người A hỏi thăm Neal về việc ổn định cuộc sống sau khi chuyển sang ngôi nhà mới. Neal chia sẻ rằng nhà cửa vẫn còn hơi bừa bộn nhưng rất hài lòng vì có hồ bơi nhỏ cho bé Lisa vui chơi và trường học cho Jerry chỉ cách nhà 5 phút lái xe.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "How are you settling in?",
+      "vi": "Cậu ổn định chỗ ở mới thế nào rồi?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "settling in",
+          "detail": "Cụm động từ 'settle in' nghĩa là làm quen và ổn định cuộc sống ở nhà mới hoặc công việc mới."
+        },
+        {
+          "type": "speech",
+          "phrase": "How are you settling in",
+          "detail": "'How are you' đọc nối gọn thành /haʊ‿wər.jə/; âm /ŋ/ cuối 'settling' nối mượt sang 'in'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 7.37,
+      "speaker": "B",
+      "text": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "vi": "Ồ, nhà tớ vẫn còn hơi bừa bộn một chút, nhưng Lisa có vẻ thích ở đây lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in a bit of a mess",
+          "detail": "Cách nói tự nhiên, nhẹ nhàng chỉ tình trạng còn hơi bừa bộn, chưa sắp xếp xong đồ đạc."
+        },
+        {
+          "type": "speech",
+          "phrase": "a bit of a",
+          "detail": "Nối flap T ở 'bit of' và giảm âm 'of a' thành /ə ˈbɪt̬‿əv‿ə/, nghe rất nhanh và liền mạch."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.92,
+      "end": 11.08,
+      "speaker": "A",
+      "text": "That's good. Is there a garden for her to play in?",
+      "vi": "Thế thì tốt quá. Có sân vườn cho con bé chơi không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "play in",
+          "detail": "Giữ giới từ 'in' ở cuối câu để chỉ việc chơi ở trong khu vườn ('a garden for her to play in')."
+        },
+        {
+          "type": "speech",
+          "phrase": "for her to play in",
+          "detail": "Âm /h/ trong 'her' đọc rất nhẹ nối sau 'for' (/fər.ər/); nối bán nguyên âm /j/ giữa 'play' và 'in'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.63,
+      "end": 16.24,
+      "speaker": "B",
+      "text": "Yes, it's not very big, but we've got a small swimming pool.",
+      "vi": "Có, vườn không lớn lắm, nhưng nhà tớ lại có một cái hồ bơi nhỏ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "we've got",
+          "detail": "Cấu trúc 'have got' mang nghĩa 'có' (tương đương 'have'), rất phổ biến trong tiếng Anh giao tiếp."
+        },
+        {
+          "type": "speech",
+          "phrase": "got a",
+          "detail": "Trong giọng Mỹ, 'got a' đọc nối flap T thành /ˈɡɑːt̬‿ə/ (gần giống 'gotta')."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 16.79,
+      "end": 18.83,
+      "speaker": "A",
+      "text": "Have you found a school for Jerry?",
+      "vi": "Cậu đã tìm được trường học cho Jerry chưa?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Have you found",
+          "detail": "Thì hiện tại hoàn thành dùng để hỏi về một việc đã làm được tính đến hiện tại ('find – found – found')."
+        },
+        {
+          "type": "speech",
+          "phrase": "found a",
+          "detail": "Nối phụ âm cuối /d/ của 'found' sang mạo từ 'a' thành /faʊnd‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 19.38,
+      "end": 25.31,
+      "speaker": "B",
+      "text": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "vi": "Rồi, có một trường ngay gần đây. Đi ô tô chỉ mất 5 phút thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "It only takes 5 minutes by car",
+          "detail": "Cấu trúc 'It takes + thời gian + by + phương tiện' dùng để nói thời gian di chuyển."
+        },
+        {
+          "type": "speech",
+          "phrase": "It only",
+          "detail": "Âm /t/ cuối 'It' nằm giữa hai nguyên âm nên đọc nối flap T thành /ɪt̬‿ˈoʊn.li/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 25.86,
+      "end": 29.44,
+      "speaker": "A",
+      "text": "That's good. So you like it there, do you, Neal?",
+      "vi": "Thế thì hay quá. Vậy là cậu thích chỗ đó lắm hả, Neal?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "do you",
+          "detail": "Câu hỏi đuôi cùng chiều (khẳng định + khẳng định) thể hiện sự hào hứng, xác nhận lại điều vừa nghe."
+        },
+        {
+          "type": "speech",
+          "phrase": "like it there",
+          "detail": "Nối /k/ của 'like' sang 'it' (/laɪk‿ɪt/) và chặn nhẹ âm /t/ trước phụ âm /ð/ của 'there'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 29.99,
+      "end": 33.85,
+      "speaker": "B",
+      "text": "Yes, this is a very good place for my children.",
+      "vi": "Ừ, đây là một nơi rất tuyệt cho các con tớ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "children",
+          "detail": "Danh từ số nhiều bất quy tắc của 'child' (lưu ý âm đầu đọc là /ˈtʃɪl/, không đọc /tʃaɪl/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "this is a",
+          "detail": "Nối âm /s/ và /z/ liên tiếp qua ba từ ngắn thành /ðɪs‿ɪz‿ə/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "How are you settling in?",
+      "pronounced": "how-wər-yə SET-əl-ɪŋ-ɪn",
+      "explain": "Chèn âm nối /w/ giữa 'How' và 'are', giảm 'are you' thành /ər.jə/, đọc flap T trong 'settling' và nối /ŋ/ sang 'in'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "in a bit of a mess",
+      "pronounced": "ɪ-nə Bɪ-də-və mes",
+      "explain": "Cụm từ nối liên hoàn: 'in a' (/ɪn‿ə/), flap T ở 'bit of' (/bɪt̬‿əv/) và giảm âm 'of a' (/əv‿ə/), trọng âm rơi vào 'mess'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "seems to like it here",
+      "pronounced": "seemz tə LAY-kɪt hɪr",
+      "explain": "'to' giảm âm thành /tə/; nối /k/ của 'like' sang 'it' và chặn nhẹ âm /t/ cuối 'it' trước 'here'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.92,
+      "phrase": "Is there a garden",
+      "pronounced": "ɪz ðer-ə GAR-dən",
+      "explain": "Nối âm /r/ giữa 'there' và 'a' (/ðer‿ə/); âm tiết thứ hai của 'garden' đọc lướt nhẹ thành /dən/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.92,
+      "phrase": "for her to play in?",
+      "pronounced": "fər-ər tə play-yɪn",
+      "explain": "Giảm 'for' thành /fər/ và lược âm /h/ của 'her' thành /fər.ər/; nối bán nguyên âm /j/ giữa 'play' và 'in'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.63,
+      "phrase": "we've got a small",
+      "pronounced": "weev GAH-də smawl",
+      "explain": "Rút gọn 'we've' đọc nhanh; âm /t/ trong 'got a' biến thành flap T nối sang 'a' (/ɡɑːt̬‿ə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 16.79,
+      "phrase": "Have you found a school",
+      "pronounced": "hæv-yə FOWN-də skool",
+      "explain": "Giảm âm 'you' thành /jə/; nối phụ âm /d/ cuối 'found' sang mạo từ 'a' thành /faʊnd‿ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 19.38,
+      "phrase": "It only takes 5 minutes",
+      "pronounced": "ɪ-DOHN-lee tayks fayv MIN-ɪts",
+      "explain": "Flap T nối 'It only' (/ɪt̬‿ˈoʊn.li/); nhớ phát âm rõ đuôi /s/ ở 'takes' và 'minutes'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 25.86,
+      "phrase": "So you like it there, do you",
+      "pronounced": "soh yə LAY-kɪt ðer doo-yə",
+      "explain": "Nối 'like it' (/laɪk‿ɪt/), chặn /t/ trước /ð/ của 'there'; câu hỏi đuôi cùng chiều 'do you' lên giọng thân mật.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 29.99,
+      "phrase": "this is a very good place",
+      "pronounced": "ðɪ-sɪ-zə VER-ee gʊd plays",
+      "explain": "Nối liền ba từ chức năng 'this is a' (/ðɪs‿ɪz‿ə/) và chặn nhẹ âm /d/ cuối 'good' trước /p/ của 'place'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "settling",
+      "ipa": "/ˈsetlɪŋ/",
+      "pos": "v",
+      "meaning": "đang ổn định, đang làm quen nơi mới (V-ing của settle, dùng trong settle in)",
+      "example": "How are you settling in?",
+      "time": 0.0,
+      "level": "B2",
+      "ipaUk": "/ˈsetlɪŋ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "still",
+      "ipa": "/stɪl/",
+      "pos": "adv",
+      "meaning": "vẫn, vẫn còn",
+      "example": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/stɪl/"
+    },
+    {
+      "lineId": "l2",
+      "word": "bit",
+      "ipa": "/bɪt/",
+      "pos": "n",
+      "meaning": "một chút, một ít (trong cụm a bit of)",
+      "example": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/bɪt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "mess",
+      "ipa": "/mes/",
+      "pos": "n",
+      "meaning": "sự bừa bộn, tình trạng lộn xộn",
+      "example": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "level": "B1",
+      "ipaUk": "/mes/"
+    },
+    {
+      "lineId": "l2",
+      "word": "seems",
+      "ipa": "/siːmz/",
+      "pos": "v",
+      "meaning": "có vẻ, dường như (ngôi 3 số ít của seem)",
+      "example": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/siːmz/"
+    },
+    {
+      "lineId": "l2",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "thích",
+      "example": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây",
+      "example": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, hay",
+      "example": "That's good. Is there a garden for her to play in?",
+      "time": 7.92,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "garden",
+      "ipa": "/ˈɡɑːrdn/",
+      "pos": "n",
+      "meaning": "khu vườn, sân vườn",
+      "example": "That's good. Is there a garden for her to play in?",
+      "time": 7.92,
+      "level": "A1",
+      "ipaUk": "/ˈɡɑːdn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "play",
+      "ipa": "/pleɪ/",
+      "pos": "v",
+      "meaning": "chơi, vui chơi",
+      "example": "That's good. Is there a garden for her to play in?",
+      "time": 7.92,
+      "level": "A1",
+      "ipaUk": "/pleɪ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất",
+      "example": "Yes, it's not very big, but we've got a small swimming pool.",
+      "time": 11.63,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l4",
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "pos": "adj",
+      "meaning": "lớn, rộng",
+      "example": "Yes, it's not very big, but we've got a small swimming pool.",
+      "time": 11.63,
+      "level": "A1",
+      "ipaUk": "/bɪɡ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "có (dùng trong cấu trúc have got)",
+      "example": "Yes, it's not very big, but we've got a small swimming pool.",
+      "time": 11.63,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "small",
+      "ipa": "/smɔːl/",
+      "pos": "adj",
+      "meaning": "nhỏ",
+      "example": "Yes, it's not very big, but we've got a small swimming pool.",
+      "time": 11.63,
+      "level": "A1",
+      "ipaUk": "/smɔːl/"
+    },
+    {
+      "lineId": "l4",
+      "word": "swimming",
+      "ipa": "/ˈswɪmɪŋ/",
+      "pos": "n",
+      "meaning": "việc bơi lội (dùng trong cụm swimming pool)",
+      "example": "Yes, it's not very big, but we've got a small swimming pool.",
+      "time": 11.63,
+      "level": "A1",
+      "ipaUk": "/ˈswɪmɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "pool",
+      "ipa": "/puːl/",
+      "pos": "n",
+      "meaning": "hồ bơi, bể bơi",
+      "example": "Yes, it's not very big, but we've got a small swimming pool.",
+      "time": 11.63,
+      "level": "A1",
+      "ipaUk": "/puːl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "found",
+      "ipa": "/faʊnd/",
+      "pos": "v",
+      "meaning": "đã tìm thấy (quá khứ phân từ của find)",
+      "example": "Have you found a school for Jerry?",
+      "time": 16.79,
+      "level": "A1",
+      "ipaUk": "/faʊnd/"
+    },
+    {
+      "lineId": "l5",
+      "word": "school",
+      "ipa": "/skuːl/",
+      "pos": "n",
+      "meaning": "trường học",
+      "example": "Have you found a school for Jerry?",
+      "time": 16.79,
+      "level": "A1",
+      "ipaUk": "/skuːl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "near",
+      "ipa": "/nɪr/",
+      "pos": "prep",
+      "meaning": "gần",
+      "example": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/nɪə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "only",
+      "ipa": "/ˈəʊnli/",
+      "pos": "adv",
+      "meaning": "chỉ",
+      "example": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/ˈəʊnli/"
+    },
+    {
+      "lineId": "l6",
+      "word": "takes",
+      "ipa": "/teɪks/",
+      "pos": "v",
+      "meaning": "mất (bao nhiêu thời gian; ngôi 3 số ít của take)",
+      "example": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/teɪks/"
+    },
+    {
+      "lineId": "l6",
+      "word": "minutes",
+      "ipa": "/ˈmɪnɪts/",
+      "pos": "n",
+      "meaning": "phút (số nhiều của minute)",
+      "example": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/ˈmɪnɪts/"
+    },
+    {
+      "lineId": "l6",
+      "word": "by",
+      "ipa": "/baɪ/",
+      "pos": "prep",
+      "meaning": "bằng (phương tiện đi lại)",
+      "example": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/baɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "pos": "n",
+      "meaning": "ô tô, xe hơi",
+      "example": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/kɑː(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, nơi ấy",
+      "example": "That's good. So you like it there, do you, Neal?",
+      "time": 25.86,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "place",
+      "ipa": "/pleɪs/",
+      "pos": "n",
+      "meaning": "nơi, địa điểm, chỗ ở",
+      "example": "Yes, this is a very good place for my children.",
+      "time": 29.99,
+      "level": "A1",
+      "ipaUk": "/pleɪs/"
+    },
+    {
+      "lineId": "l8",
+      "word": "children",
+      "ipa": "/ˈtʃɪldrən/",
+      "pos": "n",
+      "meaning": "các con, trẻ em (số nhiều của child)",
+      "example": "Yes, this is a very good place for my children.",
+      "time": 29.99,
+      "level": "A1",
+      "ipaUk": "/ˈtʃɪldrən/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "settle in",
+      "ipa": "/ˈsetl ɪn/",
+      "pos": "cụm động từ",
+      "meaning": "ổn định chỗ ở, làm quen với môi trường sống hoặc làm việc mới",
+      "example": "How are you settling in?",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/ˈsetl ɪn/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "in a bit of a mess",
+      "ipa": "/ɪn ə bɪt əv ə mes/",
+      "pos": "cụm giới từ",
+      "meaning": "vẫn còn hơi bừa bộn, lộn xộn một chút",
+      "example": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "level": "B1",
+      "ipaUk": "/ɪn ə bɪt əv ə mes/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "seem to like",
+      "ipa": "/siːm tə laɪk/",
+      "pos": "cụm động từ",
+      "meaning": "có vẻ thích, dường như hài lòng",
+      "example": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/siːm tə laɪk/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "swimming pool",
+      "ipa": "/ˈswɪmɪŋ puːl/",
+      "pos": "cụm danh từ",
+      "meaning": "hồ bơi, bể bơi",
+      "example": "Yes, it's not very big, but we've got a small swimming pool.",
+      "time": 11.63,
+      "level": "A1",
+      "ipaUk": "/ˈswɪmɪŋ puːl/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "near here",
+      "ipa": "/nɪr hɪr/",
+      "pos": "cụm giới từ",
+      "meaning": "ở gần đây",
+      "example": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/nɪə hɪə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "by car",
+      "ipa": "/baɪ kɑːr/",
+      "pos": "cụm giới từ",
+      "meaning": "bằng ô tô, đi xe hơi",
+      "example": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/baɪ kɑː(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "How are you settling in [at / to + place]?",
+      "meaning": "Bạn ổn định / làm quen ở [nơi mới] thế nào rồi?",
+      "nuance": "Lời hỏi thăm rất ấm áp, tự nhiên khi bạn bè hoặc đồng nghiệp vừa chuyển nhà, đổi thành phố hay nhận việc mới.",
+      "quote": "How are you settling in?",
+      "time": 0.0,
+      "examples": [
+        "How are you settling in at your new office?",
+        "How are you settling in to the new neighborhood?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "We're still in a bit of a mess, but [positive update].",
+      "meaning": "Chỗ chúng tôi vẫn còn hơi bừa bộn, nhưng [điểm tích cực].",
+      "nuance": "Cách nói giảm nói tránh lịch sự khi vừa chuyển nhà hoặc đang sửa sang, kết hợp chuyển ý sang điểm vui vẻ.",
+      "quote": "Oh, we're still in a bit of a mess, but Lisa seems to like it here.",
+      "time": 2.42,
+      "examples": [
+        "We're still in a bit of a mess, but the kitchen is finally ready to use.",
+        "The desk is still in a bit of a mess, but I've already finished the main report."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "Is there a [place] for [someone] to [verb] in?",
+      "meaning": "Có [nơi nào] để [ai đó] [làm gì] không?",
+      "nuance": "Cấu trúc 'for + tân ngữ + to V' rất hữu ích khi hỏi về tiện ích phù hợp cho một đối tượng cụ thể.",
+      "quote": "That's good. Is there a garden for her to play in?",
+      "time": 7.92,
+      "examples": [
+        "Is there a quiet room for us to work in?",
+        "Is there a park nearby for the kids to run around in?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "It's not very [adj], but we've got [advantage].",
+      "meaning": "Nó không [tính từ] lắm, nhưng chúng tôi lại có [điểm cộng].",
+      "nuance": "Mẫu câu cân bằng khi miêu tả nhà cửa hoặc văn phòng: thừa nhận hạn chế nhỏ rồi nêu ngay ưu điểm bù lại.",
+      "quote": "Yes, it's not very big, but we've got a small swimming pool.",
+      "time": 11.63,
+      "examples": [
+        "It's not very spacious, but we've got a lovely balcony with a city view.",
+        "It's not very close to downtown, but we've got free parking."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l6",
+      "chunk": "It only takes [duration] by [transport].",
+      "meaning": "Chỉ mất [khoảng thời gian] đi bằng [phương tiện] thôi.",
+      "nuance": "Dùng 'only' để nhấn mạnh rằng quãng đường rất gần và thuận tiện; không dùng mạo từ trước phương tiện sau 'by' (by car, by bus, by train).",
+      "quote": "Yes, there's one near here. It only takes 5 minutes by car.",
+      "time": 19.38,
+      "examples": [
+        "It only takes 15 minutes by train to get to the airport.",
+        "It only takes 10 minutes by bike from my apartment to work."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l7",
+      "chunk": "So you [verb phrase], do you?",
+      "meaning": "Vậy là bạn [thích/làm gì đó], đúng không?",
+      "nuance": "Câu hỏi đuôi cùng chiều (khẳng định + do you) dùng để xác nhận lại điều mình vừa hiểu với giọng điệu thân mật, quan tâm.",
+      "quote": "That's good. So you like it there, do you, Neal?",
+      "time": 25.86,
+      "examples": [
+        "So you work from home on Fridays, do you?",
+        "So you enjoy living near the beach, do you?"
+      ],
+      "level": "B1"
+    }
+  ]
+}

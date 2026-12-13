@@ -1,0 +1,900 @@
+{
+  "id": "dd-97-weekend-plans",
+  "order": 88,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/97-weekend-plans.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/97-weekend-plans.1396/listen-and-type",
+  "title": "97. Weekend plans — Kế hoạch cuối tuần",
+  "subtitle": "DailyDictation • Hội thoại B1 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Thời tiết & Kế hoạch cuối tuần",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 35.72,
+  "context": "Đoạn hội thoại tự nhiên giữa hai người bạn trước dịp cuối tuần mưa dầm (trình độ B1): cả người A định đi biển lẫn người B muốn đi leo núi đều đứng trước nguy cơ phải hủy kế hoạch vì thời tiết xấu. Sau khi biết dự báo thời tiết khó có khả năng quang đãng, hai người bàn chuyển sang các hoạt động trong nhà như xem phim hoặc đọc sách.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "It's been raining all week.",
+      "vi": "Cả tuần nay trời cứ mưa suốt.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "It's been raining",
+          "detail": "Thì hiện tại hoàn thành tiếp diễn ('It has been raining') nhấn mạnh cơn mưa kéo dài liên tục từ đầu tuần đến tận bây giờ."
+        },
+        {
+          "type": "speech",
+          "phrase": "It's been",
+          "detail": "Trong tiếng Anh Mỹ, 'been' ở vị trí không nhấn luôn giảm âm thành /bɪn/ thay vì /biːn/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.29,
+      "speaker": "A",
+      "text": "Any plans for the weekend?",
+      "vi": "Cuối tuần này cậu có kế hoạch gì không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Any plans...?",
+          "detail": "Cách hỏi thân mật rút gọn từ 'Do you have any plans...?', rất phổ biến vào mỗi chiều thứ Năm, thứ Sáu."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.84,
+      "end": 7.41,
+      "speaker": "B",
+      "text": "I was hoping to go hiking,",
+      "vi": "Tớ đang hy vọng sẽ đi leo núi,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I was hoping to",
+          "detail": "Thì quá khứ tiếp diễn 'was hoping to' diễn tả mong muốn ban đầu nay có vẻ khó thành hiện thực."
+        },
+        {
+          "type": "speech",
+          "phrase": "was hoping to",
+          "detail": "Hai từ yếu 'was' và 'to' lướt rất nhẹ thành /wəz/ và /tə/, nhường trọng âm cho 'hoping' và 'hiking'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.96,
+      "end": 11.2,
+      "speaker": "B",
+      "text": "but it doesn't look promising with this weather.",
+      "vi": "nhưng với thời tiết này thì trông không khả quan lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "look promising",
+          "detail": "'promising' (/ˈprɑː.mɪ.sɪŋ/) nghĩa là đầy hứa hẹn, có triển vọng tốt; 'doesn't look promising' nghĩa là có vẻ không ổn/khó thực hiện."
+        },
+        {
+          "type": "speech",
+          "phrase": "doesn't look",
+          "detail": "Âm /t/ cuối 'doesn't' bị chặn hơi hoặc nuốt nhẹ trước phụ âm /l/ của 'look' (/ˈdʌz.ən lʊk/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.75,
+      "end": 13.7,
+      "speaker": "B",
+      "text": "How about you?",
+      "vi": "Còn cậu thì sao?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "How about you?",
+          "detail": "Nối /w/ giữa 'How-about' và đồng hóa /t/ + /j/ ở 'about you' thành âm /tʃ/, nghe mượt như /haʊ‿wəˈbaʊ.tʃuː/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.25,
+      "end": 18.54,
+      "speaker": "A",
+      "text": "I had plans to visit the beach, but I might have to cancel, too.",
+      "vi": "Tớ đã lên kế hoạch đi biển, nhưng chắc tớ cũng đành phải hủy thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "might have to cancel",
+          "detail": "'might have to' nghĩa là có lẽ sẽ buộc phải làm gì; 'cancel' (/ˈkæn.səl/) nghĩa là hủy bỏ kế hoạch."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to",
+          "detail": "Khi đi liền với 'to', âm /v/ trong 'have' bị vô thanh hóa thành /f/, đọc thành /ˈhæf.tə/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.09,
+      "end": 21.66,
+      "speaker": "B",
+      "text": "Have you checked the forecast?",
+      "vi": "Cậu đã xem dự báo thời tiết chưa?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "forecast",
+          "detail": "'forecast' (/ˈfɔːr.kæst/) là bản dự báo (thường chỉ dự báo thời tiết – weather forecast)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Have you checked",
+          "detail": "'Have you' đọc gọn thành /hævjə/; đuôi '-ed' sau âm vô thanh /k/ của 'check' đọc là /t/ (/tʃekt/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 22.21,
+      "end": 24.66,
+      "speaker": "B",
+      "text": "Any chance it'll clear up?",
+      "vi": "Có khả năng nào trời sẽ quang đãng trở lại không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "clear up",
+          "detail": "Cụm động từ dùng cho thời tiết nghĩa là tạnh mưa, tan mây và trời sáng sủa trở lại."
+        },
+        {
+          "type": "speech",
+          "phrase": "it'll clear up",
+          "detail": "'it'll' đọc với flap T thành /ˈɪt̬.əl/; nối âm /r/ cuối 'clear' sang 'up' nghe liền mạch thành /klɪr‿ʌp/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 25.21,
+      "end": 27.08,
+      "speaker": "A",
+      "text": "Not really.",
+      "vi": "Không hẳn đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Not really.",
+          "detail": "Cách trả lời phủ định mềm mại, tự nhiên hơn nhiều so với nói thẳng 'No.'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 27.63,
+      "end": 31.33,
+      "speaker": "A",
+      "text": "Looks like we might need to find some indoor activities instead.",
+      "vi": "Có vẻ như chúng ta sẽ cần tìm vài hoạt động trong nhà thay thế rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "indoor activities instead",
+          "detail": "'indoor' (tính từ đứng trước danh từ, không có 's') nghĩa là trong nhà; 'instead' ở cuối câu nghĩa là 'thay vào đó'."
+        },
+        {
+          "type": "speech",
+          "phrase": "need to ... activities",
+          "detail": "'need to' gộp hai âm đầu lưỡi /d/ + /t/ nghe rất mượt; 'activities' đọc flap T thành /ækˈtɪv.ə.t̬iz/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 31.88,
+      "end": 35.72,
+      "speaker": "B",
+      "text": "Maybe we could just watch some movies or read a book.",
+      "vi": "Có lẽ mình cứ xem vài bộ phim hoặc đọc sách vậy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Maybe we could just",
+          "detail": "Cụm gợi ý nhẹ nhàng, mang sắc thái thoải mái 'hay là cứ làm vậy cho khỏe'."
+        },
+        {
+          "type": "speech",
+          "phrase": "or read a book",
+          "detail": "'or' đọc yếu thành /ər/; nối âm /d/ của 'read' sang 'a' nghe gọn thành /ˈriːd‿ə/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "It's been raining all week.",
+      "pronounced": "ɪts bɪn RAY-nɪŋ awl week",
+      "explain": "Trong tiếng Anh Mỹ tự nhiên, 'been' đọc ngắn là /bɪn/ chứ không kéo dài thành /biːn/; nhấn trọng âm vào 'raining' và 'week'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "Any plans for the weekend?",
+      "pronounced": "EN-ee plænz fər ðə WEEK-end",
+      "explain": "'for' giảm âm nhanh thành /fər/; chú ý âm cuối hữu thanh /z/ ở từ số nhiều 'plans'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.84,
+      "phrase": "I was hoping to go hiking",
+      "pronounced": "ay wəz HOH-pɪŋ tə goh HY-kɪŋ",
+      "explain": "'was' (/wəz/) và 'to' (/tə/) đều đọc lướt cực nhẹ; giữ rõ nguyên âm đôi /oʊ/ trong 'hoping / go' và /aɪ/ trong 'hiking'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.96,
+      "phrase": "doesn't look promising",
+      "pronounced": "DʌZ-ən lʊk PRAH-mə-sɪŋ",
+      "explain": "Âm /t/ cuối 'doesn't' bị chặn hơi trước /l/ của 'look'; giọng Mỹ đọc âm đầu của 'promising' là nguyên âm mở /ɑː/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.75,
+      "phrase": "How about you?",
+      "pronounced": "how-wə-BOW-choo",
+      "explain": "Chèn âm nối /w/ giữa 'How' và 'about'; đồng hóa /t/ + /j/ trong 'about you' thành âm /tʃ/ rất đặc trưng của tiếng Anh nói.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.25,
+      "phrase": "might have to cancel, too",
+      "pronounced": "mayt HÆF-tə KÆN-səl too",
+      "explain": "'have to' luôn biến đổi /v/ thành /f/ khi nối với 'to' (/ˈhæf.tə/); âm /t/ ở cuối 'might' đọc chặn hơi trước /h/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.09,
+      "phrase": "Have you checked the forecast?",
+      "pronounced": "hæv-yə chekt ðə FOR-kæst",
+      "explain": "'Have you' đọc liền thành /hævjə/; đuôi '-ed' của 'checked' đọc là /t/ và hòa nhẹ vào âm /ð/ của 'the'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.21,
+      "phrase": "Any chance it'll clear up?",
+      "pronounced": "EN-ee chæns ɪ-dəl klɪr-ʌp",
+      "explain": "'it'll' biến /t/ thành flap T nghe như /ˈɪt̬.əl/; nối âm /r/ cuối 'clear' sang nguyên âm của 'up'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 27.63,
+      "phrase": "Looks like we might need to",
+      "pronounced": "lʊks layk wee mayt NEE-də",
+      "explain": "Âm /t/ cuối 'might' chặn hơi trước /n/; cụm 'need to' gom hai âm đầu lưỡi /d/ và /t/ vào một nhịp mượt.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 27.63,
+      "phrase": "some indoor activities instead",
+      "pronounced": "səm IN-dor æk-TIV-ə-deez ɪn-STED",
+      "explain": "'some' giảm âm còn /səm/; 'activities' có flap T (/t̬/) và nối âm /z/ cuối sang 'instead'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 31.88,
+      "phrase": "watch some movies or read a book",
+      "pronounced": "wahch səm MOO-veez ər REE-də bʊk",
+      "explain": "Cả 'some' (/səm/) lẫn 'or' (/ər/) đều đọc rất lướt; nối âm /d/ cuối 'read' sang mạo từ 'a' thành /ˈriːd‿ə/.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "raining",
+      "ipa": "/ˈreɪnɪŋ/",
+      "pos": "v",
+      "meaning": "đang mưa (V-ing của rain)",
+      "example": "It's been raining all week.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈreɪnɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "det",
+      "meaning": "suốt cả, toàn bộ",
+      "example": "It's been raining all week.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l1",
+      "word": "week",
+      "ipa": "/wiːk/",
+      "pos": "n",
+      "meaning": "tuần lễ",
+      "example": "It's been raining all week.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wiːk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "Any",
+      "ipa": "/ˈeni/",
+      "pos": "det",
+      "meaning": "bất kỳ, nào",
+      "example": "Any plans for the weekend?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈeni/"
+    },
+    {
+      "lineId": "l2",
+      "word": "plans",
+      "ipa": "/plænz/",
+      "pos": "n",
+      "meaning": "các kế hoạch, dự định (số nhiều của plan)",
+      "example": "Any plans for the weekend?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/plænz/"
+    },
+    {
+      "lineId": "l2",
+      "word": "weekend",
+      "ipa": "/ˈwiːkend/",
+      "pos": "n",
+      "meaning": "cuối tuần",
+      "example": "Any plans for the weekend?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˌwiːkˈend/"
+    },
+    {
+      "lineId": "l3",
+      "word": "hoping",
+      "ipa": "/ˈhəʊpɪŋ/",
+      "pos": "v",
+      "meaning": "hy vọng, mong đợi (V-ing của hope)",
+      "example": "I was hoping to go hiking,",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ˈhəʊpɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi (dùng trước các hoạt động V-ing như go hiking)",
+      "example": "I was hoping to go hiking,",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "hiking",
+      "ipa": "/ˈhaɪkɪŋ/",
+      "pos": "n",
+      "meaning": "hoạt động đi bộ đường dài / leo núi dã ngoại",
+      "example": "I was hoping to go hiking,",
+      "time": 4.84,
+      "level": "A2",
+      "ipaUk": "/ˈhaɪkɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "look",
+      "ipa": "/lʊk/",
+      "pos": "v",
+      "meaning": "trông có vẻ, dường như",
+      "example": "but it doesn't look promising with this weather.",
+      "time": 7.96,
+      "level": "A1",
+      "ipaUk": "/lʊk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "promising",
+      "ipa": "/ˈprɑːmɪsɪŋ/",
+      "pos": "adj",
+      "meaning": "khả quan, đầy hứa hẹn, có triển vọng",
+      "example": "but it doesn't look promising with this weather.",
+      "time": 7.96,
+      "level": "B2",
+      "ipaUk": "/ˈprɒmɪsɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "weather",
+      "ipa": "/ˈweðər/",
+      "pos": "n",
+      "meaning": "thời tiết",
+      "example": "but it doesn't look promising with this weather.",
+      "time": 7.96,
+      "level": "A1",
+      "ipaUk": "/ˈweðə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về, còn ... thì sao (trong cụm How about)",
+      "example": "How about you?",
+      "time": 11.75,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "v",
+      "meaning": "ghé thăm, đi chơi tới (một địa điểm)",
+      "example": "I had plans to visit the beach, but I might have to cancel, too.",
+      "time": 14.25,
+      "level": "A1",
+      "ipaUk": "/ˈvɪzɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "pos": "n",
+      "meaning": "bãi biển",
+      "example": "I had plans to visit the beach, but I might have to cancel, too.",
+      "time": 14.25,
+      "level": "A1",
+      "ipaUk": "/biːtʃ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "might",
+      "ipa": "/maɪt/",
+      "pos": "modal v",
+      "meaning": "có thể, có lẽ",
+      "example": "I had plans to visit the beach, but I might have to cancel, too.",
+      "time": 14.25,
+      "level": "A2",
+      "ipaUk": "/maɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pos": "v",
+      "meaning": "hủy bỏ",
+      "example": "I had plans to visit the beach, but I might have to cancel, too.",
+      "time": 14.25,
+      "level": "B1",
+      "ipaUk": "/ˈkænsl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy",
+      "example": "I had plans to visit the beach, but I might have to cancel, too.",
+      "time": 14.25,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l7",
+      "word": "checked",
+      "ipa": "/tʃekt/",
+      "pos": "v",
+      "meaning": "đã kiểm tra, đã xem (quá khứ phân từ của check)",
+      "example": "Have you checked the forecast?",
+      "time": 19.09,
+      "level": "A1",
+      "ipaUk": "/tʃekt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "forecast",
+      "ipa": "/ˈfɔːrkæst/",
+      "pos": "n",
+      "meaning": "dự báo (thời tiết)",
+      "example": "Have you checked the forecast?",
+      "time": 19.09,
+      "level": "B2",
+      "ipaUk": "/ˈfɔːkɑːst/"
+    },
+    {
+      "lineId": "l8",
+      "word": "chance",
+      "ipa": "/tʃæns/",
+      "pos": "n",
+      "meaning": "khả năng, cơ hội",
+      "example": "Any chance it'll clear up?",
+      "time": 22.21,
+      "level": "A2",
+      "ipaUk": "/tʃɑːns/"
+    },
+    {
+      "lineId": "l8",
+      "word": "clear",
+      "ipa": "/klɪr/",
+      "pos": "v",
+      "meaning": "trở nên quang đãng, tạnh ráo (trong cụm clear up)",
+      "example": "Any chance it'll clear up?",
+      "time": 22.21,
+      "level": "B1",
+      "ipaUk": "/klɪə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "up",
+      "ipa": "/ʌp/",
+      "pos": "adv",
+      "meaning": "lên, hẳn (tiểu từ trong cụm động từ clear up)",
+      "example": "Any chance it'll clear up?",
+      "time": 22.21,
+      "level": "A1",
+      "ipaUk": "/ʌp/"
+    },
+    {
+      "lineId": "l9",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, hẳn (trong cụm Not really)",
+      "example": "Not really.",
+      "time": 25.21,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l10",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "prep",
+      "meaning": "như là, giống như (trong cụm Looks like)",
+      "example": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l10",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần",
+      "example": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "find",
+      "ipa": "/faɪnd/",
+      "pos": "v",
+      "meaning": "tìm kiếm, tìm ra",
+      "example": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "level": "A1",
+      "ipaUk": "/faɪnd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "some",
+      "ipa": "/sʌm/",
+      "pos": "det",
+      "meaning": "một vài, một số",
+      "example": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "level": "A1",
+      "ipaUk": "/sʌm/"
+    },
+    {
+      "lineId": "l10",
+      "word": "indoor",
+      "ipa": "/ˈɪndɔːr/",
+      "pos": "adj",
+      "meaning": "trong nhà",
+      "example": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "level": "B1",
+      "ipaUk": "/ˈɪndɔː(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "activities",
+      "ipa": "/ækˈtɪvətiz/",
+      "pos": "n",
+      "meaning": "các hoạt động (số nhiều của activity)",
+      "example": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "level": "A1",
+      "ipaUk": "/ækˈtɪvətiz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "instead",
+      "ipa": "/ɪnˈsted/",
+      "pos": "adv",
+      "meaning": "thay vào đó, thay thế",
+      "example": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "level": "A2",
+      "ipaUk": "/ɪnˈsted/"
+    },
+    {
+      "lineId": "l11",
+      "word": "Maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, biết đâu",
+      "example": "Maybe we could just watch some movies or read a book.",
+      "time": 31.88,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l11",
+      "word": "could",
+      "ipa": "/kʊd/",
+      "pos": "modal v",
+      "meaning": "có thể (dùng để đưa ra gợi ý nhẹ nhàng)",
+      "example": "Maybe we could just watch some movies or read a book.",
+      "time": 31.88,
+      "level": "A1",
+      "ipaUk": "/kʊd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "just",
+      "ipa": "/dʒʌst/",
+      "pos": "adv",
+      "meaning": "chỉ, cứ đơn giản là",
+      "example": "Maybe we could just watch some movies or read a book.",
+      "time": 31.88,
+      "level": "A1",
+      "ipaUk": "/dʒʌst/"
+    },
+    {
+      "lineId": "l11",
+      "word": "watch",
+      "ipa": "/wɑːtʃ/",
+      "pos": "v",
+      "meaning": "xem (phim, TV)",
+      "example": "Maybe we could just watch some movies or read a book.",
+      "time": 31.88,
+      "level": "A1",
+      "ipaUk": "/wɒtʃ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "movies",
+      "ipa": "/ˈmuːviz/",
+      "pos": "n",
+      "meaning": "các bộ phim (số nhiều của movie)",
+      "example": "Maybe we could just watch some movies or read a book.",
+      "time": 31.88,
+      "level": "A1",
+      "ipaUk": "/ˈmuːviz/"
+    },
+    {
+      "lineId": "l11",
+      "word": "read",
+      "ipa": "/riːd/",
+      "pos": "v",
+      "meaning": "đọc",
+      "example": "Maybe we could just watch some movies or read a book.",
+      "time": 31.88,
+      "level": "A1",
+      "ipaUk": "/riːd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "book",
+      "ipa": "/bʊk/",
+      "pos": "n",
+      "meaning": "cuốn sách",
+      "example": "Maybe we could just watch some movies or read a book.",
+      "time": 31.88,
+      "level": "A1",
+      "ipaUk": "/bʊk/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "all week",
+      "ipa": "/ɔːl wiːk/",
+      "pos": "cụm trạng từ",
+      "meaning": "suốt cả tuần",
+      "example": "It's been raining all week.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɔːl wiːk/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "go hiking",
+      "ipa": "/ɡəʊ ˈhaɪkɪŋ/",
+      "pos": "cụm động từ",
+      "meaning": "đi leo núi / đi bộ đường dài dã ngoại",
+      "example": "I was hoping to go hiking,",
+      "time": 4.84,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ ˈhaɪkɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "look promising",
+      "ipa": "/lʊk ˈprɑːmɪsɪŋ/",
+      "pos": "cụm động từ",
+      "meaning": "có vẻ khả quan, đầy hứa hẹn",
+      "example": "but it doesn't look promising with this weather.",
+      "time": 7.96,
+      "level": "B2",
+      "ipaUk": "/lʊk ˈprɒmɪsɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "How about you?",
+      "ipa": "/haʊ əˈbaʊt juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Còn bạn thì sao?",
+      "example": "How about you?",
+      "time": 11.75,
+      "level": "A1",
+      "ipaUk": "/haʊ əˈbaʊt juː/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "clear up",
+      "ipa": "/klɪr ʌp/",
+      "pos": "cụm động từ",
+      "meaning": "(thời tiết) tạnh ráo, quang đãng trở lại",
+      "example": "Any chance it'll clear up?",
+      "time": 22.21,
+      "level": "B1",
+      "ipaUk": "/klɪər ʌp/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "Not really.",
+      "ipa": "/nɑːt ˈriːəli/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Không hẳn đâu / Chắc là không.",
+      "example": "Not really.",
+      "time": 25.21,
+      "level": "A2",
+      "ipaUk": "/nɒt ˈriːəli/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "indoor activities",
+      "ipa": "/ˈɪndɔːr ækˈtɪvətiz/",
+      "pos": "cụm danh từ",
+      "meaning": "các hoạt động trong nhà",
+      "example": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "level": "B1",
+      "ipaUk": "/ˈɪndɔːr ækˈtɪvətiz/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "It's been [V-ing] all [time period].",
+      "meaning": "Trời / Tình trạng cứ [đang diễn ra] suốt cả [khoảng thời gian].",
+      "nuance": "Dùng hiện tại hoàn thành tiếp diễn để mở đầu câu chuyện (small talk) về thời tiết hoặc nhịp độ công việc kéo dài.",
+      "quote": "It's been raining all week.",
+      "time": 0.0,
+      "examples": [
+        "It's been snowing all morning, so the roads are slippery.",
+        "It's been pouring all afternoon since we got to the office."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "I was hoping to [base verb], but [contrast].",
+      "meaning": "Tôi đã hy vọng được [làm gì], nhưng mà [trở ngại].",
+      "nuance": "Cách nói cực kỳ bản xứ khi chia sẻ một kế hoạch từng mong đợi nhưng hiện gặp vướng mắc.",
+      "quote": "I was hoping to go hiking,",
+      "time": 4.84,
+      "examples": [
+        "I was hoping to finish the report by noon, but two urgent calls came in.",
+        "I was hoping to grab a window seat, but the café was already full."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "It doesn't look promising with [noun].",
+      "meaning": "Tình hình trông không khả quan lắm với [yếu tố cản trở].",
+      "nuance": "Diễn đạt lịch sự, tự nhiên khi đánh giá khả năng thành công của kế hoạch hay dự án khá thấp.",
+      "quote": "but it doesn't look promising with this weather.",
+      "time": 7.96,
+      "examples": [
+        "It doesn't look promising with the current budget.",
+        "It doesn't look promising with all this heavy traffic ahead."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "I had plans to [base verb], but I might have to [base verb].",
+      "meaning": "Tôi đã có kế hoạch [làm gì], nhưng có lẽ sẽ phải [thay đổi/hủy].",
+      "nuance": "Rất hợp dùng khi cần thông báo khả năng đổi lịch mà vẫn giữ thái độ linh hoạt, nhẹ nhàng.",
+      "quote": "I had plans to visit the beach, but I might have to cancel, too.",
+      "time": 14.25,
+      "examples": [
+        "I had plans to meet my college friends tonight, but I might have to reschedule.",
+        "I had plans to drive up to the mountains, but I might have to stay home."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "Any chance [clause]?",
+      "meaning": "Có khả năng nào [mệnh đề] không?",
+      "nuance": "Cách hỏi rút gọn từ 'Is there any chance...?', rất thông dụng cả khi hỏi về thời tiết lẫn nhờ vả đồng nghiệp.",
+      "quote": "Any chance it'll clear up?",
+      "time": 22.21,
+      "examples": [
+        "Any chance we can move the meeting to 3 p.m.?",
+        "Any chance you could review my slides before lunch?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "Looks like we might need to [base verb] instead.",
+      "meaning": "Có vẻ như chúng ta sẽ cần [làm gì] thay thế rồi.",
+      "nuance": "Lược bỏ 'It' trước 'Looks like' là phong cách giao tiếp tự nhiên để chuyển hướng sang phương án B.",
+      "quote": "Looks like we might need to find some indoor activities instead.",
+      "time": 27.63,
+      "examples": [
+        "Looks like we might need to take the subway instead.",
+        "Looks like we might need to hold the workshop online instead."
+      ],
+      "level": "B1"
+    }
+  ]
+}

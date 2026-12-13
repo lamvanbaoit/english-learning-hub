@@ -1,0 +1,808 @@
+{
+  "id": "dd-91-giving-directions",
+  "order": 82,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/91-giving-directions.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/91-giving-directions.490/listen-and-type",
+  "title": "91. Giving Directions — Chỉ đường",
+  "subtitle": "DailyDictation • Hội thoại A2 (13 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Chỉ đường & Di chuyển trong thành phố",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 48.89,
+  "context": "Đoạn hội thoại hài hước khi người bạn đồng hành nhờ Diana chỉ đường tới phố Jay nhưng liên tục rẽ nhầm sang phố Bridge rồi phố College (trình độ A2). Vì đã muộn 4 giờ 20 nên anh sốt ruột phàn nàn đáng lẽ mình nên đi taxi, khiến Diana đành đáp lại đầy mỉa mai.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.74,
+      "speaker": "A",
+      "text": "Now let's see... Vine Street is that way...",
+      "vi": "Để xem nào... phố Vine ở hướng kia...",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "let's see",
+          "detail": "Cụm mở lời quen thuộc khi đang suy nghĩ, định hướng hoặc tra cứu điều gì đó ('Để xem nào...')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "that way",
+          "detail": "Cụm chỉ phương hướng cực gọn nghĩa là 'hướng đó, đằng kia' (đi kèm cử chỉ chỉ tay)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 4.29,
+      "end": 7.58,
+      "speaker": "B",
+      "text": "Yes, just turn left at this corner.",
+      "vi": "Đúng rồi, cứ rẽ trái ở góc đường này đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "turn left at this corner",
+          "detail": "Mẫu câu chỉ đường cơ bản: 'turn left/right' (rẽ trái/phải) + 'at this/the corner' (tại góc đường)."
+        },
+        {
+          "type": "speech",
+          "phrase": "left at",
+          "detail": "Âm /t/ cuối 'left' nối sang nguyên âm /æ/ của 'at' tạo thành /left‿ət/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 8.13,
+      "end": 10.0,
+      "speaker": "A",
+      "text": "To Bridge Street?",
+      "vi": "Sang phố Bridge à?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "To Bridge Street?",
+          "detail": "Câu hỏi ngắn xác nhận lại thông tin nên lên giọng rõ ở cuối từ 'Street'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.55,
+      "end": 12.43,
+      "speaker": "A",
+      "text": "Is that street Bridge Street?",
+      "vi": "Con phố đó là phố Bridge phải không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "that street",
+          "detail": "Âm /t/ cuối 'that' đọc chặn hơi nhẹ trước cụm phụ âm /str/ của 'street'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.98,
+      "end": 18.42,
+      "speaker": "B",
+      "text": "Yes. There is a sign. Can you see that?",
+      "vi": "Ừ. Có biển tên đường kìa. Cậu có nhìn thấy không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "sign",
+          "detail": "Biển báo, biển chỉ đường hoặc bảng tên phố (chữ 'g' câm, đọc là /saɪn/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "There is a",
+          "detail": "Nối liên tiếp /r/ sang 'is' rồi /z/ sang 'a' nghe gọn thành /ðer‿ɪz‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 18.97,
+      "end": 23.15,
+      "speaker": "A",
+      "text": "Oh, you're right. Well, I have to go to Jay Street.",
+      "vi": "Ồ, cậu nói đúng. Nhưng mà mình cần đến phố Jay cơ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "you're right",
+          "detail": "Cách đồng tình, thừa nhận đối phương nói đúng ('Bạn nói đúng đấy')."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to go to",
+          "detail": "'have to' đồng hóa thành /ˈhæf.tə/; 'go to' giảm 'to' thành /tə/ hoặc flap T /ɡoʊt̬.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 23.7,
+      "end": 26.7,
+      "speaker": "B",
+      "text": "I think the next one is Jay Street.",
+      "vi": "Mình nghĩ con phố tiếp theo chính là phố Jay đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "the next one",
+          "detail": "Dùng đại từ 'one' để tránh lặp lại danh từ 'street' vừa nhắc ở câu trước."
+        },
+        {
+          "type": "speech",
+          "phrase": "next one is",
+          "detail": "Nuốt nhẹ âm /t/ giữa cụm phụ âm trong 'next' (/neks wʌn/), rồi nối /n/ sang 'is' (/wʌn‿ɪz/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 27.25,
+      "end": 30.99,
+      "speaker": "A",
+      "text": "Oh, right. Let's turn left at the next corner.",
+      "vi": "À, đúng rồi. Vậy rẽ trái ở góc đường kế tiếp nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "at the next corner",
+          "detail": "Ở góc ngã tư kế tiếp (dùng giới từ 'at' đi với 'corner' khi chỉ điểm rẽ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "next corner",
+          "detail": "Âm /t/ cuối 'next' thường bị lược nhẹ trước /k/ của 'corner' nghe mượt thành /neks ˈkɔːr.nər/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 31.54,
+      "end": 35.65,
+      "speaker": "A",
+      "text": "Diana! This street is College Street, not Jay Street.",
+      "vi": "Diana! Đường này là phố College chứ có phải phố Jay đâu.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "This street is",
+          "detail": "Hai âm /s/ liền nhau ở 'This street' nhập thành một âm /s/ kéo dài nhẹ; nối /t/ sang 'is' bằng flap T /striːt̬‿ɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 36.2,
+      "end": 40.09,
+      "speaker": "B",
+      "text": "Oh... uh, go straight ahead one more block!",
+      "vi": "Ồ... ừm, đi thẳng thêm một dãy nhà nữa đi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "go straight ahead",
+          "detail": "Cụm chỉ đường kinh điển nghĩa là 'cứ đi thẳng về phía trước'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "one more block",
+          "detail": "'block' là một ô phố / dãy nhà giữa hai ngã tư (đơn vị đo khoảng cách phổ biến nhất ở Bắc Mỹ)."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 40.64,
+      "end": 43.49,
+      "speaker": "A",
+      "text": "Are you sure? It's already 4:20!",
+      "vi": "Cậu có chắc không đấy? Đã 4 giờ 20 rồi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Are you sure?",
+          "detail": "Câu hỏi xác nhận sự chắc chắn (trong ngữ cảnh này mang sắc thái hơi sốt ruột, nghi ngờ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "4:20",
+          "detail": "Đọc giờ tự nhiên là 'four twenty' (/fɔːr ˈtwen.t̬i/ hoặc đọc lướt kiểu Mỹ /fɔːr ˈtwen.i/)."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 44.04,
+      "end": 45.91,
+      "speaker": "A",
+      "text": "I should have taken a cab!",
+      "vi": "Đáng lẽ ra mình nên bắt taxi mới phải!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "should have taken",
+          "detail": "Cấu trúc 'should have + V3' diễn tả sự hối tiếc về một việc đáng lẽ nên làm trong quá khứ nhưng đã không làm."
+        },
+        {
+          "type": "speech",
+          "phrase": "should have taken a",
+          "detail": "'should have' đọc giảm rất nhanh thành 'shoulda' (/ˈʃʊd.ə/); nối /n/ sang 'a' (/ˈteɪ.kən‿ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 46.46,
+      "end": 48.89,
+      "speaker": "B",
+      "text": "That's gratitude for you!",
+      "vi": "Đúng là cậu biết ơn ghê cơ đấy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That's gratitude for you!",
+          "detail": "Câu cảm thán mang tính châm biếm, đùa cợt khi mình có lòng giúp đỡ nhưng lại bị đối phương phàn nàn ('Ơn nghĩa kiểu đó đấy!')."
+        },
+        {
+          "type": "speech",
+          "phrase": "gratitude for you",
+          "detail": "'gratitude' đọc flap T ở âm tiết thứ hai /ˈɡræt̬.ə.tuːd/; 'for you' giảm thành /fər.jə/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Now let's see... Vine Street is that way",
+      "pronounced": "now lets see... vayn stree-dɪz ðæt way",
+      "explain": "Nối flap T từ 'Street' sang 'is' (/striːt̬‿ɪz/); chặn hơi âm /t/ cuối 'that' trước /w/ của 'way'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 4.29,
+      "phrase": "just turn left at this corner",
+      "pronounced": "jʌs tərn lef-tət ðɪs KOR-nər",
+      "explain": "Nuốt /t/ cuối 'just' trước /t/ của 'turn'; nối /t/ của 'left' sang giới từ giảm âm 'at' (/left‿ət/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.98,
+      "phrase": "There is a sign. Can you see that?",
+      "pronounced": "ðer-ɪ-zə sayn. kən-yə see ðæt",
+      "explain": "Nối 'There is a' (/ðer‿ɪz‿ə/); 'sign' có chữ 'g' câm (/saɪn/); 'Can you' đọc lướt thành /kən.jə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 18.97,
+      "phrase": "I have to go to Jay Street.",
+      "pronounced": "ay HÆF-tə goh-də jay street",
+      "explain": "'have to' đồng hóa vô thanh thành /ˈhæf.tə/; 'go to' nối nhẹ kiểu Mỹ thành /ˈɡoʊt̬.ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 23.7,
+      "phrase": "the next one is Jay Street",
+      "pronounced": "ðə neks wʌ-nɪz jay street",
+      "explain": "Lược âm /t/ ở cuối 'next' trước /w/ của 'one' cho dễ phát âm, rồi nối /n/ của 'one' sang 'is' (/wʌn‿ɪz/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 27.25,
+      "phrase": "turn left at the next corner",
+      "pronounced": "tərn lef-tət ðə neks KOR-nər",
+      "explain": "Nối /t/ trong 'left at', đọc nhẹ 'at the', và lược /t/ cuối 'next' trước phụ âm /k/ của 'corner'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 31.54,
+      "phrase": "This street is College Street",
+      "pronounced": "ðɪs stree-dɪz KOL-ɪj street",
+      "explain": "Nhập hai âm /s/ liên tiếp giữa 'This' và 'street' thành một luồng hơi; nối flap T 'street is' (/striːt̬‿ɪz/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 36.2,
+      "phrase": "go straight ahead one more block",
+      "pronounced": "goh stray-də-HED wʌn mor blok",
+      "explain": "Flap T nối cực mượt giữa 'straight' và 'ahead' thành /streɪt̬‿əˈhed/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 40.64,
+      "phrase": "Are you sure? It's already 4:20!",
+      "pronounced": "ər-yə shʊr? ɪts awl-RED-ee for TWEN-ee",
+      "explain": "'Are you' lướt nhẹ thành /ər.jə/; '4:20' trong giọng Mỹ thường bỏ /t/ sau /n/ trong 'twenty' thành /ˈtwen.i/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l12",
+      "time": 44.04,
+      "phrase": "I should have taken a cab!",
+      "pronounced": "ay SHʊ-də TAY-kə-nə kæb",
+      "explain": "'should have' rút gọn kinh điển thành 'shoulda' (/ˈʃʊd.ə/); nối /n/ cuối 'taken' sang 'a' (/ˈteɪ.kən‿ə/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 46.46,
+      "phrase": "That's gratitude for you!",
+      "pronounced": "ðæts GRÆ-də-tood fər-yoo",
+      "explain": "'gratitude' nhấn âm đầu và đọc flap T ở âm giữa (/ˈɡræt̬.ə.tuːd/); 'for' giảm thành /fər/.",
+      "level": "B2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "nào, bây giờ (dùng mở đầu câu để chuyển hướng suy nghĩ)",
+      "example": "Now let's see... Vine Street is that way...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "xem, nhìn thấy",
+      "example": "Now let's see... Vine Street is that way...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "street",
+      "ipa": "/striːt/",
+      "pos": "n",
+      "meaning": "đường phố, con phố",
+      "example": "Now let's see... Vine Street is that way...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/striːt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "way",
+      "ipa": "/weɪ/",
+      "pos": "n",
+      "meaning": "hướng, lối đi (that way – hướng kia)",
+      "example": "Now let's see... Vine Street is that way...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/weɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "just",
+      "ipa": "/dʒʌst/",
+      "pos": "adv",
+      "meaning": "cứ, chỉ việc",
+      "example": "Yes, just turn left at this corner.",
+      "time": 4.29,
+      "level": "A1",
+      "ipaUk": "/dʒʌst/"
+    },
+    {
+      "lineId": "l2",
+      "word": "turn",
+      "ipa": "/tɜːrn/",
+      "pos": "v",
+      "meaning": "rẽ, quẹo",
+      "example": "Yes, just turn left at this corner.",
+      "time": 4.29,
+      "level": "A1",
+      "ipaUk": "/tɜːn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "left",
+      "ipa": "/left/",
+      "pos": "adv",
+      "meaning": "sang trái, bên trái",
+      "example": "Yes, just turn left at this corner.",
+      "time": 4.29,
+      "level": "A1",
+      "ipaUk": "/left/"
+    },
+    {
+      "lineId": "l2",
+      "word": "corner",
+      "ipa": "/ˈkɔːrnər/",
+      "pos": "n",
+      "meaning": "góc đường, góc ngã tư",
+      "example": "Yes, just turn left at this corner.",
+      "time": 4.29,
+      "level": "A2",
+      "ipaUk": "/ˈkɔːnə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "sign",
+      "ipa": "/saɪn/",
+      "pos": "n",
+      "meaning": "biển báo, biển tên đường",
+      "example": "Yes. There is a sign. Can you see that?",
+      "time": 12.98,
+      "level": "A2",
+      "ipaUk": "/saɪn/"
+    },
+    {
+      "lineId": "l6",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "đúng, chính xác",
+      "example": "Oh, you're right. Well, I have to go to Jay Street.",
+      "time": 18.97,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "à, nhưng mà, thôi được rồi (từ đệm mở câu)",
+      "example": "Oh, you're right. Well, I have to go to Jay Street.",
+      "time": 18.97,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l6",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi, đi tới",
+      "example": "Oh, you're right. Well, I have to go to Jay Street.",
+      "time": 18.97,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, cho rằng",
+      "example": "I think the next one is Jay Street.",
+      "time": 23.7,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "next",
+      "ipa": "/nekst/",
+      "pos": "adj",
+      "meaning": "tiếp theo, kế tiếp",
+      "example": "I think the next one is Jay Street.",
+      "time": 23.7,
+      "level": "A1",
+      "ipaUk": "/nekst/"
+    },
+    {
+      "lineId": "l7",
+      "word": "one",
+      "ipa": "/wʌn/",
+      "pos": "pron",
+      "meaning": "cái / con đường (thay cho danh từ vừa nhắc)",
+      "example": "I think the next one is Jay Street.",
+      "time": 23.7,
+      "level": "A1",
+      "ipaUk": "/wʌn/"
+    },
+    {
+      "lineId": "l10",
+      "word": "straight",
+      "ipa": "/streɪt/",
+      "pos": "adv",
+      "meaning": "thẳng, đi thẳng",
+      "example": "Oh... uh, go straight ahead one more block!",
+      "time": 36.2,
+      "level": "A2",
+      "ipaUk": "/streɪt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "ahead",
+      "ipa": "/əˈhed/",
+      "pos": "adv",
+      "meaning": "về phía trước",
+      "example": "Oh... uh, go straight ahead one more block!",
+      "time": 36.2,
+      "level": "B1",
+      "ipaUk": "/əˈhed/"
+    },
+    {
+      "lineId": "l10",
+      "word": "more",
+      "ipa": "/mɔːr/",
+      "pos": "det",
+      "meaning": "thêm nữa",
+      "example": "Oh... uh, go straight ahead one more block!",
+      "time": 36.2,
+      "level": "A1",
+      "ipaUk": "/mɔː(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "block",
+      "ipa": "/blɑːk/",
+      "pos": "n",
+      "meaning": "dãy nhà, ô phố (giữa hai ngã tư)",
+      "example": "Oh... uh, go straight ahead one more block!",
+      "time": 36.2,
+      "level": "A2",
+      "ipaUk": "/blɒk/"
+    },
+    {
+      "lineId": "l11",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adj",
+      "meaning": "chắc chắn",
+      "example": "Are you sure? It's already 4:20!",
+      "time": 40.64,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l11",
+      "word": "already",
+      "ipa": "/ɔːlˈredi/",
+      "pos": "adv",
+      "meaning": "đã ... rồi",
+      "example": "Are you sure? It's already 4:20!",
+      "time": 40.64,
+      "level": "A2",
+      "ipaUk": "/ɔːlˈredi/"
+    },
+    {
+      "lineId": "l12",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "v",
+      "meaning": "nên, đáng lẽ nên (trong should have + V3)",
+      "example": "I should have taken a cab!",
+      "time": 44.04,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "taken",
+      "ipa": "/ˈteɪkən/",
+      "pos": "v",
+      "meaning": "đã bắt / đi (phân từ 2 của take, dùng với phương tiện)",
+      "example": "I should have taken a cab!",
+      "time": 44.04,
+      "level": "A1",
+      "ipaUk": "/ˈteɪkən/"
+    },
+    {
+      "lineId": "l12",
+      "word": "cab",
+      "ipa": "/kæb/",
+      "pos": "n",
+      "meaning": "xe taxi (từ rất phổ biến trong tiếng Anh-Mỹ)",
+      "example": "I should have taken a cab!",
+      "time": 44.04,
+      "level": "B1",
+      "ipaUk": "/kæb/"
+    },
+    {
+      "lineId": "l13",
+      "word": "gratitude",
+      "ipa": "/ˈɡrætɪtuːd/",
+      "pos": "n",
+      "meaning": "lòng biết ơn, sự cảm kích",
+      "example": "That's gratitude for you!",
+      "time": 46.46,
+      "level": "B2",
+      "ipaUk": "/ˈɡrætɪtjuːd/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "let's see",
+      "ipa": "/lets siː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "để xem nào (khi đang suy nghĩ, định hướng)",
+      "example": "Now let's see... Vine Street is that way...",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/lets siː/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "that way",
+      "ipa": "/ðæt weɪ/",
+      "pos": "cụm trạng ngữ",
+      "meaning": "hướng đó, lối đằng kia",
+      "example": "Now let's see... Vine Street is that way...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ðæt weɪ/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "turn left",
+      "ipa": "/tɜːrn left/",
+      "pos": "cụm động từ",
+      "meaning": "rẽ trái",
+      "example": "Yes, just turn left at this corner.",
+      "time": 4.29,
+      "level": "A1",
+      "ipaUk": "/tɜːn left/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "you're right",
+      "ipa": "/jʊr raɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "bạn nói đúng đấy",
+      "example": "Oh, you're right. Well, I have to go to Jay Street.",
+      "time": 18.97,
+      "level": "A1",
+      "ipaUk": "/jʊə raɪt/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "go straight ahead",
+      "ipa": "/ɡəʊ streɪt əˈhed/",
+      "pos": "cụm động từ",
+      "meaning": "đi thẳng về phía trước",
+      "example": "Oh... uh, go straight ahead one more block!",
+      "time": 36.2,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ streɪt əˈhed/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "Are you sure?",
+      "ipa": "/ɑːr juː ʃʊr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Bạn có chắc chắn không?",
+      "example": "Are you sure? It's already 4:20!",
+      "time": 40.64,
+      "level": "A1",
+      "ipaUk": "/ɑː juː ʃʊə(r)/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "take a cab",
+      "ipa": "/teɪk ə kæb/",
+      "pos": "cụm động từ",
+      "meaning": "bắt taxi, đi taxi",
+      "example": "I should have taken a cab!",
+      "time": 44.04,
+      "level": "A2",
+      "ipaUk": "/teɪk ə kæb/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "That's gratitude for you!",
+      "ipa": "/ðæts ˈɡrætɪtuːd fər juː/",
+      "pos": "thành ngữ",
+      "meaning": "Đúng là ơn nghĩa kiểu đó đấy! (nói mỉa mai khi giúp mà bị trách)",
+      "example": "That's gratitude for you!",
+      "time": 46.46,
+      "level": "B2",
+      "ipaUk": "/ðæts ˈɡrætɪtjuːd fə juː/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "Just turn [left / right] at [this / the next] corner.",
+      "meaning": "Cứ rẽ [trái / phải] ở góc đường [này / kế tiếp] nhé.",
+      "nuance": "Thêm 'Just' đầu câu mệnh lệnh giúp lời chỉ đường nghe nhẹ nhàng, thân thiện hơn nhiều.",
+      "quote": "Yes, just turn left at this corner.",
+      "time": 4.29,
+      "examples": [
+        "Just turn right at the next corner and you'll see the pharmacy.",
+        "Just turn left at this corner to get onto the main avenue."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l7",
+      "chunk": "I think the next one is [place / stop / street].",
+      "meaning": "Tôi nghĩ [địa điểm / trạm / con phố] tiếp theo chính là [tên].",
+      "nuance": "Dùng cực tiện khi đi xe buýt, tàu điện ngầm hoặc đang tìm đường cùng bạn bè.",
+      "quote": "I think the next one is Jay Street.",
+      "time": 23.7,
+      "examples": [
+        "I think the next one is Central Station—let's get ready to get off.",
+        "I think the next one is our exit on the highway."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l10",
+      "chunk": "Go straight ahead [number] more [block / blocks / meters].",
+      "meaning": "Đi thẳng về phía trước thêm [số lượng] [dãy nhà / mét] nữa.",
+      "nuance": "Mẫu câu chỉ đường rõ ràng, ngắn gọn và cực kỳ dễ hiểu với người bản xứ.",
+      "quote": "Oh... uh, go straight ahead one more block!",
+      "time": 36.2,
+      "examples": [
+        "Go straight ahead two more blocks and the hotel will be on your left.",
+        "Go straight ahead one more block until you reach the traffic light."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l11",
+      "chunk": "Are you sure? It's already [time]!",
+      "meaning": "Bạn có chắc không đấy? Đã [mấy giờ] rồi kìa!",
+      "nuance": "Thể hiện sự lo lắng hoặc thúc giục nhẹ khi sắp trễ hẹn hay trễ giờ.",
+      "quote": "Are you sure? It's already 4:20!",
+      "time": 40.64,
+      "examples": [
+        "Are you sure? It's already 8:45 and our meeting starts at 9!",
+        "Are you sure? It's already midnight—the subway might be closed."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l12",
+      "chunk": "I should have [V3 / past participle]!",
+      "meaning": "Đáng lẽ ra tôi nên [làm gì đó] mới phải!",
+      "nuance": "Cấu trúc vàng để bày tỏ sự tiếc nuối muộn màng về một quyết định sai lầm trong quá khứ.",
+      "quote": "I should have taken a cab!",
+      "time": 44.04,
+      "examples": [
+        "I should have left home ten minutes earlier!",
+        "I should have checked the map before we started walking!"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l13",
+      "chunk": "That's [noun] for you!",
+      "meaning": "Đúng là [danh từ] với cậu đấy! / Đúng là bản chất của [danh từ] mà!",
+      "nuance": "Cấu trúc cảm thán rất bản xứ, thường mang sắc thái hài hước hoặc mỉa mai nhẹ (That's luck for you, That's life for you).",
+      "quote": "That's gratitude for you!",
+      "time": 46.46,
+      "examples": [
+        "It started raining right after I washed the car—that's luck for you!",
+        "You win some, you lose some—that's life for you!"
+      ],
+      "level": "B2"
+    }
+  ]
+}

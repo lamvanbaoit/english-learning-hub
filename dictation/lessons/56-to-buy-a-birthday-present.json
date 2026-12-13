@@ -1,0 +1,766 @@
+{
+  "id": "dd-56-to-buy-a-birthday-present",
+  "order": 51,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/56-to-buy-a-birthday-present.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/56-to-buy-a-birthday-present.454/listen-and-type",
+  "title": "56. To Buy a Birthday Present — Mua quà sinh nhật",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Quà tặng & Sinh nhật",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 31.73,
+  "context": "Đoạn hội thoại tự nhiên giữa hai người bạn (trình độ A2): người A hỏi người B định mua quà gì nhân dịp sinh nhật của Jim nhưng người B vẫn chưa chọn được món gì mới mẻ. Sau khi loại bỏ ý tưởng tặng áo sơ mi vì năm ngoái đã tặng rồi, người A gợi ý mua một chiếc cặp công sở — món quà vừa thiết thực vừa giúp Jim dùng hằng ngày.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.11,
+      "speaker": "A",
+      "text": "What are you getting Jim for his birthday?",
+      "vi": "Cậu định mua gì tặng Jim nhân dịp sinh nhật anh ấy thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "getting Jim",
+          "detail": "Trong ngữ cảnh quà tặng, 'get someone something' có nghĩa là mua/tặng ai đó món gì; thì hiện tại tiếp diễn diễn tả dự định sắp tới."
+        },
+        {
+          "type": "speech",
+          "phrase": "What are you",
+          "detail": "Nói nhanh giọng Mỹ nối thành /ˈwʌt̬.ər.jə/ với âm T vỗ (flap T) và 'you' giảm âm thành /jə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.66,
+      "end": 4.68,
+      "speaker": "B",
+      "text": "I don't know yet.",
+      "vi": "Tớ vẫn chưa biết nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "yet",
+          "detail": "Phó từ đứng cuối câu phủ định, mang nghĩa 'vẫn chưa (tính đến lúc này)'."
+        },
+        {
+          "type": "speech",
+          "phrase": "don't know",
+          "detail": "Âm /t/ cuối 'don't' thường biến mất trước phụ âm /n/ của 'know', nghe liền mạch như /doʊn noʊ/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.23,
+      "end": 7.17,
+      "speaker": "A",
+      "text": "You can always get him a shirt.",
+      "vi": "Cậu lúc nào cũng có thể mua tặng anh ấy một chiếc áo sơ mi mà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "You can always",
+          "detail": "Cách gợi ý một lựa chọn an toàn, quen thuộc ('Lúc nào cậu cũng có thể chọn phương án...')."
+        },
+        {
+          "type": "speech",
+          "phrase": "get him a",
+          "detail": "Âm /h/ trong 'him' bị lược khi nói nhanh, kết hợp flap T tạo chuỗi nối /ɡet̬‿ɪm‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.72,
+      "end": 10.39,
+      "speaker": "B",
+      "text": "But I got him one last year.",
+      "vi": "Nhưng năm ngoái tớ đã mua tặng anh ấy một chiếc rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "one",
+          "detail": "Đại từ thay thế cho danh từ đếm được số ít đã nhắc trước đó ('a shirt') để tránh lặp từ."
+        },
+        {
+          "type": "speech",
+          "phrase": "got him",
+          "detail": "Lược âm /h/ của 'him' và chuyển /t/ thành flap T nghe gọn thành /ɡɑːt̬‿ɪm/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.94,
+      "end": 13.62,
+      "speaker": "A",
+      "text": "Oh, that's right. Let me think.",
+      "vi": "Ồ, đúng rồi nhỉ. Để tớ nghĩ xem nào.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Let me think",
+          "detail": "Câu giao tiếp tự nhiên để câu giờ một chút khi đang suy nghĩ tìm ý tưởng khác."
+        },
+        {
+          "type": "speech",
+          "phrase": "Let me",
+          "detail": "Trong hội thoại tự nhiên, 'Let me' thường rút gọn thành 'lemme' (/ˈlem.i/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.17,
+      "end": 17.03,
+      "speaker": "B",
+      "text": "I want to get him something different.",
+      "vi": "Tớ muốn mua cho anh ấy thứ gì đó khác biệt một chút.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "something different",
+          "detail": "Tính từ luôn đứng SAU đại từ bất định (something, anything, nothing), không nói 'different something'."
+        },
+        {
+          "type": "speech",
+          "phrase": "want to",
+          "detail": "'want to' trong văn nói thường giảm âm thành 'wanna' (/ˈwɑːn.ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.58,
+      "end": 19.45,
+      "speaker": "A",
+      "text": "How about a briefcase?",
+      "vi": "Thế còn một chiếc cặp công sở thì sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "briefcase",
+          "detail": "Chiếc cặp xách công sở (thường dùng để đựng tài liệu hoặc laptop khi đi làm)."
+        },
+        {
+          "type": "speech",
+          "phrase": "How about a",
+          "detail": "Chèn âm nối /w/ giữa 'How' và 'about', rồi dùng flap T nối 'about' sang 'a' thành /haʊ‿wəˈbaʊt̬‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 20.0,
+      "end": 24.44,
+      "speaker": "B",
+      "text": "Good idea! His briefcase is getting old.",
+      "vi": "Ý kiến hay đấy! Cặp công sở của anh ấy cũng đang cũ dần rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "getting old",
+          "detail": "Cấu trúc 'get + tính từ' mang nghĩa 'trở nên / dần chuyển sang trạng thái...', khác với nghĩa 'mua/tặng' ở câu 1."
+        },
+        {
+          "type": "speech",
+          "phrase": "Good idea",
+          "detail": "Nối phụ âm cuối /d/ của 'Good' sang nguyên âm đầu của 'idea' thành /ɡʊd‿aɪˈdiː.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 24.99,
+      "end": 27.1,
+      "speaker": "A",
+      "text": "And it's something he'll use every day.",
+      "vi": "Và đó là thứ mà anh ấy sẽ dùng hằng ngày.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "every day",
+          "detail": "Viết tách hai từ đóng vai trò trạng ngữ thời gian ('mỗi ngày'), phân biệt với tính từ viết liền 'everyday'."
+        },
+        {
+          "type": "speech",
+          "phrase": "he'll use",
+          "detail": "'he'll' (he will) đọc gọn một âm tiết /hiːl/ (nói nhanh giảm thành /hɪl/), nối mượt sang 'use'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 27.65,
+      "end": 31.73,
+      "speaker": "B",
+      "text": "Of course! Why didn't I think of that?",
+      "vi": "Đúng quá đi chứ! Sao tớ lại không nghĩ ra chuyện đó nhỉ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "think of",
+          "detail": "Cụm động từ mang nghĩa 'nghĩ ra, nảy ra ý tưởng về điều gì đó'."
+        },
+        {
+          "type": "speech",
+          "phrase": "didn't I",
+          "detail": "Khi nói nhanh, âm /t/ trong 'didn't' đọc rất mềm hoặc lướt thành /ˈdɪd.ən‿aɪ/ nối liền vào 'I'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "What are you getting",
+      "pronounced": "wʌ-dər-yə GE-dɪŋ",
+      "explain": "'What are you' nối bằng flap T và giảm âm thành /ˈwʌt̬.ər.jə/; 'tt' trong 'getting' cũng đọc flap T kiểu Mỹ (/ˈɡet̬.ɪŋ/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "for his birthday",
+      "pronounced": "fər-ɪz BƏRTH-day",
+      "explain": "'for' giảm âm thành /fər/ và lược /h/ của 'his', nối liền thành /fər‿ɪz/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.66,
+      "phrase": "I don't know yet.",
+      "pronounced": "ay dohn-NOH yet",
+      "explain": "Âm /t/ trong 'don't' bị nuốt trước âm mũi /n/ của 'know', nghe mượt như 'don-know'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.23,
+      "phrase": "get him a shirt",
+      "pronounced": "GE-dɪm-ə shərt",
+      "explain": "Âm /h/ của 'him' biến mất, /t/ của 'get' thành flap T nối sang 'him' rồi sang 'a' thành một nhịp liền mạch.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.72,
+      "phrase": "got him one last year",
+      "pronounced": "GAH-dɪm wʌn læs cheer",
+      "explain": "Lược /h/ trong 'got him'; âm /t/ cuối 'last' đồng hóa với /j/ đầu 'year' nghe gần như /tʃɪr/ hoặc nuốt nhẹ /t/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.94,
+      "phrase": "Let me think.",
+      "pronounced": "LEM-ee thɪŋk",
+      "explain": "Cụm 'Let me' rút gọn tự nhiên thành 'lemme' (/ˈlem.i/), chú ý đặt đầu lưỡi chạm răng khi đọc âm /θ/ của 'think'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.17,
+      "phrase": "I want to get him",
+      "pronounced": "ay WAH-nə GE-dɪm",
+      "explain": "'want to' đọc lướt thành 'wanna' (/ˈwɑːn.ə/), sau đó nối ngay sang 'get him' bỏ /h/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.58,
+      "phrase": "How about a briefcase?",
+      "pronounced": "how-wə-BOW-də BREEF-kays",
+      "explain": "Chèn bán nguyên âm /w/ giữa 'How' và 'about', đồng thời dùng flap T nối 'about a' thành /əˈbaʊt̬‿ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.0,
+      "phrase": "Good idea!",
+      "pronounced": "gʊ-day-DEE-ə",
+      "explain": "Nối phụ âm cuối /d/ của 'Good' sang nguyên âm đôi /aɪ/ của 'idea', nhấn mạnh vào âm tiết thứ 2 của 'idea'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 27.65,
+      "phrase": "Why didn't I think of that?",
+      "pronounced": "way DID-ən-ay THɪŋ-kəv ðæt",
+      "explain": "Giảm /t/ trong 'didn't I' và nối phụ âm /k/ của 'think' sang 'of' giảm âm (/θɪŋk‿əv/).",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "getting",
+      "ipa": "/ˈɡetɪŋ/",
+      "pos": "v",
+      "meaning": "đang định mua, tặng (V-ing của get)",
+      "example": "What are you getting Jim for his birthday?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈɡetɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "birthday",
+      "ipa": "/ˈbɜːrθdeɪ/",
+      "pos": "n",
+      "meaning": "ngày sinh nhật",
+      "example": "What are you getting Jim for his birthday?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈbɜːθdeɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết, rõ",
+      "example": "I don't know yet.",
+      "time": 2.66,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "yet",
+      "ipa": "/jet/",
+      "pos": "adv",
+      "meaning": "vẫn chưa (dùng cuối câu phủ định hoặc câu hỏi)",
+      "example": "I don't know yet.",
+      "time": 2.66,
+      "level": "A2",
+      "ipaUk": "/jet/"
+    },
+    {
+      "lineId": "l3",
+      "word": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pos": "adv",
+      "meaning": "luôn luôn, lúc nào cũng",
+      "example": "You can always get him a shirt.",
+      "time": 5.23,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlweɪz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "mua, kiếm cho ai đó",
+      "example": "You can always get him a shirt.",
+      "time": 5.23,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l3",
+      "word": "shirt",
+      "ipa": "/ʃɜːrt/",
+      "pos": "n",
+      "meaning": "áo sơ mi",
+      "example": "You can always get him a shirt.",
+      "time": 5.23,
+      "level": "A1",
+      "ipaUk": "/ʃɜːt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "đã mua, đã tặng (quá khứ của get)",
+      "example": "But I got him one last year.",
+      "time": 7.72,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "one",
+      "ipa": "/wʌn/",
+      "pos": "pron",
+      "meaning": "một cái / một chiếc (thay cho danh từ số ít đã nhắc trước)",
+      "example": "But I got him one last year.",
+      "time": 7.72,
+      "level": "A1",
+      "ipaUk": "/wʌn/"
+    },
+    {
+      "lineId": "l4",
+      "word": "last",
+      "ipa": "/læst/",
+      "pos": "det",
+      "meaning": "trước, vừa qua (trong last year – năm ngoái)",
+      "example": "But I got him one last year.",
+      "time": 7.72,
+      "level": "A1",
+      "ipaUk": "/lɑːst/"
+    },
+    {
+      "lineId": "l4",
+      "word": "year",
+      "ipa": "/jɪr/",
+      "pos": "n",
+      "meaning": "năm",
+      "example": "But I got him one last year.",
+      "time": 7.72,
+      "level": "A1",
+      "ipaUk": "/jɪə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "đúng, chính xác",
+      "example": "Oh, that's right. Let me think.",
+      "time": 10.94,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "let",
+      "ipa": "/let/",
+      "pos": "v",
+      "meaning": "để, cho phép",
+      "example": "Oh, that's right. Let me think.",
+      "time": 10.94,
+      "level": "A1",
+      "ipaUk": "/let/"
+    },
+    {
+      "lineId": "l5",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "suy nghĩ, nghĩ ngợi",
+      "example": "Oh, that's right. Let me think.",
+      "time": 10.94,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l6",
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "v",
+      "meaning": "muốn",
+      "example": "I want to get him something different.",
+      "time": 14.17,
+      "level": "A1",
+      "ipaUk": "/wɒnt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "something",
+      "ipa": "/ˈsʌmθɪŋ/",
+      "pos": "pron",
+      "meaning": "một thứ gì đó, cái gì đó",
+      "example": "I want to get him something different.",
+      "time": 14.17,
+      "level": "A1",
+      "ipaUk": "/ˈsʌmθɪŋ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "different",
+      "ipa": "/ˈdɪfrənt/",
+      "pos": "adj",
+      "meaning": "khác, khác biệt",
+      "example": "I want to get him something different.",
+      "time": 14.17,
+      "level": "A1",
+      "ipaUk": "/ˈdɪfrənt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về (trong mẫu câu gợi ý How about...?)",
+      "example": "How about a briefcase?",
+      "time": 17.58,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "briefcase",
+      "ipa": "/ˈbriːfkeɪs/",
+      "pos": "n",
+      "meaning": "cặp xách công sở (đựng tài liệu, laptop)",
+      "example": "How about a briefcase?",
+      "time": 17.58,
+      "level": "B1",
+      "ipaUk": "/ˈbriːfkeɪs/"
+    },
+    {
+      "lineId": "l8",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "hay, tốt",
+      "example": "Good idea! His briefcase is getting old.",
+      "time": 20.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l8",
+      "word": "idea",
+      "ipa": "/aɪˈdiːə/",
+      "pos": "n",
+      "meaning": "ý tưởng, ý kiến",
+      "example": "Good idea! His briefcase is getting old.",
+      "time": 20.0,
+      "level": "A1",
+      "ipaUk": "/aɪˈdɪə/"
+    },
+    {
+      "lineId": "l8",
+      "word": "old",
+      "ipa": "/əʊld/",
+      "pos": "adj",
+      "meaning": "cũ, cũ kỹ",
+      "example": "Good idea! His briefcase is getting old.",
+      "time": 20.0,
+      "level": "A1",
+      "ipaUk": "/əʊld/"
+    },
+    {
+      "lineId": "l9",
+      "word": "use",
+      "ipa": "/juːz/",
+      "pos": "v",
+      "meaning": "sử dụng, dùng",
+      "example": "And it's something he'll use every day.",
+      "time": 24.99,
+      "level": "A1",
+      "ipaUk": "/juːz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "every",
+      "ipa": "/ˈevri/",
+      "pos": "det",
+      "meaning": "mỗi, hằng",
+      "example": "And it's something he'll use every day.",
+      "time": 24.99,
+      "level": "A1",
+      "ipaUk": "/ˈevri/"
+    },
+    {
+      "lineId": "l9",
+      "word": "day",
+      "ipa": "/deɪ/",
+      "pos": "n",
+      "meaning": "ngày",
+      "example": "And it's something he'll use every day.",
+      "time": 24.99,
+      "level": "A1",
+      "ipaUk": "/deɪ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "course",
+      "ipa": "/kɔːrs/",
+      "pos": "n",
+      "meaning": "lẽ dĩ nhiên (trong cụm of course – tất nhiên rồi)",
+      "example": "Of course! Why didn't I think of that?",
+      "time": 27.65,
+      "level": "A1",
+      "ipaUk": "/kɔːs/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "get someone something",
+      "ipa": "/ɡet ˈsʌmwʌn ˈsʌmθɪŋ/",
+      "pos": "cụm động từ",
+      "meaning": "mua hoặc tặng cho ai đó món gì",
+      "example": "What are you getting Jim for his birthday?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ɡet ˈsʌmwʌn ˈsʌmθɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "You can always ...",
+      "ipa": "/juː kən ˈɔːlweɪz/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Cậu lúc nào cũng có thể... (đưa ra gợi ý an toàn, dự phòng)",
+      "example": "You can always get him a shirt.",
+      "time": 5.23,
+      "level": "B1",
+      "ipaUk": "/juː kən ˈɔːlweɪz/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "last year",
+      "ipa": "/læst jɪr/",
+      "pos": "cụm trạng từ",
+      "meaning": "năm ngoái",
+      "example": "But I got him one last year.",
+      "time": 7.72,
+      "level": "A1",
+      "ipaUk": "/lɑːst jɪə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "Let me think.",
+      "ipa": "/let miː θɪŋk/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Để tớ nghĩ xem nào.",
+      "example": "Oh, that's right. Let me think.",
+      "time": 10.94,
+      "level": "A1",
+      "ipaUk": "/let miː θɪŋk/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "How about ...?",
+      "ipa": "/haʊ əˈbaʊt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Thế còn ... thì sao? / Hay là ... nhé?",
+      "example": "How about a briefcase?",
+      "time": 17.58,
+      "level": "A2",
+      "ipaUk": "/haʊ əˈbaʊt/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "get old",
+      "ipa": "/ɡet əʊld/",
+      "pos": "cụm động từ",
+      "meaning": "trở nên cũ kỹ, sờn cũ (hoặc già đi)",
+      "example": "Good idea! His briefcase is getting old.",
+      "time": 20.0,
+      "level": "A2",
+      "ipaUk": "/ɡet əʊld/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "every day",
+      "ipa": "/ˈevri deɪ/",
+      "pos": "cụm trạng từ",
+      "meaning": "mỗi ngày, hằng ngày",
+      "example": "And it's something he'll use every day.",
+      "time": 24.99,
+      "level": "A1",
+      "ipaUk": "/ˈevri deɪ/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "think of",
+      "ipa": "/θɪŋk əv/",
+      "pos": "cụm động từ",
+      "meaning": "nghĩ ra, nảy ra ý tưởng về điều gì đó",
+      "example": "Of course! Why didn't I think of that?",
+      "time": 27.65,
+      "level": "A2",
+      "ipaUk": "/θɪŋk əv/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "What are you getting [someone] for [occasion]?",
+      "meaning": "Bạn định mua quà gì tặng [ai đó] nhân dịp [sự kiện]?",
+      "nuance": "Dùng thì hiện tại tiếp diễn 'are getting' để hỏi về kế hoạch mua quà sắp diễn ra, nghe thân mật và tự nhiên hơn 'will buy'.",
+      "quote": "What are you getting Jim for his birthday?",
+      "time": 0.0,
+      "examples": [
+        "What are you getting your mom for Mother's Day?",
+        "What are you getting our manager for his farewell party?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "You can always [base verb] [something].",
+      "meaning": "Bạn lúc nào cũng có thể [làm gì đó] mà.",
+      "nuance": "Cách đề xuất phương án đơn giản hoặc phương án dự phòng không tạo áp lực cho người nghe.",
+      "quote": "You can always get him a shirt.",
+      "time": 5.23,
+      "examples": [
+        "You can always send her a gift card if you're unsure.",
+        "You can always reschedule the call if you're busy."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "I want to get [someone] something [adj].",
+      "meaning": "Tôi muốn mua cho [ai đó] thứ gì đó [tính từ].",
+      "nuance": "Nhớ đặt tính từ ngay sau 'something' (something special, something useful, something practical).",
+      "quote": "I want to get him something different.",
+      "time": 14.17,
+      "examples": [
+        "I want to get my sister something practical for her new apartment.",
+        "I want to get the client something memorable from Vietnam."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "How about [a/an + noun]?",
+      "meaning": "Thế còn [một món gì đó] thì sao?",
+      "nuance": "Mẫu câu ngắn gọn, thông dụng nhất để nêu gợi ý về quà tặng, địa điểm hay kế hoạch.",
+      "quote": "How about a briefcase?",
+      "time": 17.58,
+      "examples": [
+        "How about a wireless mouse for his desk?",
+        "How about a quick lunch near the office?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "Good idea! [Possessive + noun] is getting [adj].",
+      "meaning": "Ý kiến hay đấy! [Đồ vật] của [ai] cũng đang dần trở nên [tính từ] rồi.",
+      "nuance": "Dùng 'is getting + adj' để mô tả sự thay đổi dần theo thời gian (old, slow, worn out, crowded).",
+      "quote": "Good idea! His briefcase is getting old.",
+      "time": 20.0,
+      "examples": [
+        "Good idea! My laptop is getting slow anyway.",
+        "Good idea! Her running shoes are getting worn out."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "Of course! Why didn't I think of [noun / that]?",
+      "meaning": "Đúng quá đi chứ! Sao tôi lại không nghĩ ra [điều đó] nhỉ?",
+      "nuance": "Thể hiện sự tâm đắc bất ngờ trước một gợi ý hiển nhiên mà trước đó mình quên mất.",
+      "quote": "Of course! Why didn't I think of that?",
+      "time": 27.65,
+      "examples": [
+        "Of course! Why didn't I think of automating that report?",
+        "Of course! Why didn't I think of checking the spam folder?"
+      ],
+      "level": "B1"
+    }
+  ]
+}

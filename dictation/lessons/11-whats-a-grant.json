@@ -1,0 +1,788 @@
+{
+  "id": "dd-11-whats-a-grant",
+  "order": 10,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/11-whats-a-grant.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/11-whats-a-grant.409/listen-and-type",
+  "title": "11. What's A Grant? — Trợ cấp là gì?",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Học tập & Tài chính",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 34.54,
+  "context": "Đoạn hội thoại thực tế (trình độ A2) xoay quanh chi phí học đại học: người A chia sẻ con gái sắp vào đại học và nhận được khoản trợ cấp (grant) của chính phủ cùng một khoản vay (loan), rồi giải thích sự khác biệt cốt lõi giữa 'grant' và 'loan'.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.14,
+      "speaker": "A",
+      "text": "My daughter is going to college.",
+      "vi": "Con gái tôi sắp vào đại học rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "going to college",
+          "detail": "Ở Mỹ, 'go to college' nghĩa là đi học đại học (không dùng mạo từ 'the' trước 'college')."
+        },
+        {
+          "type": "speech",
+          "phrase": "daughter is",
+          "detail": "Chữ 't' trong 'daughter' giọng Mỹ đọc mềm như /d/ (/ˈdɔː.tər/), nối /r/ sang 'is'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.69,
+      "end": 6.19,
+      "speaker": "B",
+      "text": "That's great, but it must be expensive.",
+      "vi": "Tuyệt quá, nhưng chắc là tốn kém lắm nhỉ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "must be",
+          "detail": "Âm /t/ cuối 'must' thường nuốt nhẹ trước phụ âm /b/, nghe mượt thành /məs biː/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "must be",
+          "detail": "Không mang nghĩa 'phải', mà dùng để suy đoán chắc chắn ('chắc hẳn là...')."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.74,
+      "end": 9.07,
+      "speaker": "A",
+      "text": "Yes, but she has a grant.",
+      "vi": "Đúng vậy, nhưng con bé có khoản trợ cấp.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "has a",
+          "detail": "Nối âm /z/ cuối 'has' sang 'a' thành /hæz‿ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "grant",
+          "detail": "Khoản tài trợ / trợ cấp (của chính phủ hoặc tổ chức) không cần phải hoàn trả."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.62,
+      "end": 13.1,
+      "speaker": "B",
+      "text": "A grant? What's a grant?",
+      "vi": "Trợ cấp á? Trợ cấp là gì vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What's a",
+          "detail": "Nối âm /s/ của 'What's' sang 'a' đọc gọn thành /wʌts‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 13.65,
+      "end": 15.76,
+      "speaker": "A",
+      "text": "The government is giving her money.",
+      "vi": "Chính phủ cấp tiền cho con bé.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "government",
+          "detail": "Trong văn nói Mỹ, âm /n/ đầu thường đọc rất mờ hoặc bỏ qua: /ˈɡʌv.ər.mənt/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 16.31,
+      "end": 18.78,
+      "speaker": "B",
+      "text": "To pay for her education?",
+      "vi": "Để chi trả cho việc học của con bé à?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "pay for",
+          "detail": "Động từ 'pay' luôn đi với giới từ 'for' trước thứ bạn chi trả tiền (pay for education / dinner / tickets)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.33,
+      "end": 21.2,
+      "speaker": "A",
+      "text": "That's right.",
+      "vi": "Đúng rồi đó.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That's right",
+          "detail": "Cách xác nhận người nghe hiểu đúng ý cực tự nhiên và phổ biến."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.75,
+      "end": 24.08,
+      "speaker": "B",
+      "text": "Does it pay for everything?",
+      "vi": "Nó có chi trả cho tất cả mọi thứ không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Does it",
+          "detail": "Âm /z/ cuối 'Does' nối sang 'it' nghe liền thành /dʌz‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 24.63,
+      "end": 26.84,
+      "speaker": "A",
+      "text": "No, she has a loan, too.",
+      "vi": "Không, con bé cũng có thêm một khoản vay nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "loan",
+          "detail": "Khoản vay (thường là student loan – khoản vay sinh viên), phải trả lại sau khi tốt nghiệp."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 27.39,
+      "end": 30.7,
+      "speaker": "B",
+      "text": "What's the difference between a loan and a grant?",
+      "vi": "Sự khác biệt giữa khoản vay và khoản trợ cấp là gì?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "difference",
+          "detail": "Thường đọc gọn chỉ 2 âm tiết /ˈdɪf.rəns/ thay vì 3 âm tiết."
+        },
+        {
+          "type": "vocab",
+          "phrase": "difference between A and B",
+          "detail": "Mẫu câu chuẩn để hỏi hoặc nêu sự khác nhau giữa hai khái niệm."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 31.25,
+      "end": 34.54,
+      "speaker": "A",
+      "text": "You have to pay back a loan; a grant is a gift.",
+      "vi": "Bạn phải trả lại khoản vay; còn trợ cấp thì giống như một món quà tặng vậy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "have to",
+          "detail": "Khi mang nghĩa 'phải làm gì', 'have to' chuyển âm /v/ thành /f/ và đọc gọn là /ˈhæf.tə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "pay back",
+          "detail": "Cụm động từ nghĩa là hoàn trả tiền đã vay (pay back a loan / pay someone back)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "My daughter is going to college",
+      "pronounced": "my daw-der-iz gonna college",
+      "explain": "'daughter' giọng Mỹ có flap T (/ˈdɔːt̬ər/), nối sang 'is'; 'going to' đọc nhanh thành 'gonna'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.69,
+      "phrase": "it must be expensive",
+      "pronounced": "it məs bee ik-SPEN-siv /ɪt məst biː ɪkˈspen.sɪv/",
+      "explain": "Âm /t/ ở cuối 'must' thường được nuốt nhẹ trước phụ âm /b/ của 'be' để câu nói trôi chảy hơn.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.74,
+      "phrase": "she has a grant",
+      "pronounced": "shee haz-uh grant /hæz‿ə/",
+      "explain": "Âm /z/ cuối 'has' nối sang mạo từ 'a' đọc yếu /ə/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.62,
+      "phrase": "What's a grant?",
+      "pronounced": "wʌt-sə grænt /wʌts‿ə ɡrænt/",
+      "explain": "Âm /s/ của 'What's' nối liền vào mạo từ 'a' tạo thành cụm nhịp 'wʌt-sə', trọng âm rơi vào 'grant'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 13.65,
+      "phrase": "The government is giving her",
+      "pronounced": "ðə GUV-ər-mənt iz GIV-iŋ-ər",
+      "explain": "'government' hay lược âm /n/ đầu; chữ 'h' trong 'her' khi nói nhanh thường rất nhẹ và nối sau 'giving'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.31,
+      "phrase": "To pay for her education",
+      "pronounced": "tuh pay fer-er ed-joo-KAY-shun",
+      "explain": "Nuốt âm /h/ của 'her' → 'for her' dính lại thành /fər‿ər/ rất đặc trưng tiếng Anh nói!",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.33,
+      "phrase": "That's right",
+      "pronounced": "thats right",
+      "explain": "Âm /t/ cuối 'right' đọc chặn hơi (glottal/unreleased T), trọng âm rơi vào 'right'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.75,
+      "phrase": "Does it pay for",
+      "pronounced": "dəz-it pay fər /dʌz‿ɪt peɪ fər/",
+      "explain": "Nối /z/ của 'Does' sang 'it', còn giới từ 'for' giảm âm không nhấn thành /fər/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 24.63,
+      "phrase": "she has a loan, too",
+      "pronounced": "shee haz-uh loan too",
+      "explain": "Nối âm /z/ của 'has' sang 'a' (/hæz‿ə/).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l10",
+      "time": 27.39,
+      "phrase": "the difference between",
+      "pronounced": "ðə DIF-rəns bi-TWEEN /ðə ˈdɪf.rəns bɪˈtwiːn/",
+      "explain": "Đọc 'difference' gọn 2 âm tiết /ˈdɪf.rəns/ (bỏ âm giữa); 'between' nhấn mạnh vào âm tiết thứ 2.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 31.25,
+      "phrase": "have to pay back a loan",
+      "pronounced": "HÆF-tə pay bæk-ə lohn /ˈhæf.tə peɪ bæk‿ə loʊn/",
+      "explain": "'have to' luôn đọc là /ˈhæf.tə/ khi đứng trước động từ; nối âm /k/ của 'back' sang 'a'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "daughter",
+      "ipa": "/ˈdɔːtər/",
+      "pos": "n",
+      "meaning": "con gái",
+      "example": "My daughter is going to college.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈdɔːtə(r)/"
+    },
+    {
+      "lineId": "l1",
+      "word": "college",
+      "ipa": "/ˈkɑːlɪdʒ/",
+      "pos": "n",
+      "meaning": "trường đại học, cao đẳng",
+      "example": "My daughter is going to college.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈkɒlɪdʒ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "sắp / đang chuẩn bị đi học (go to college)",
+      "example": "My daughter is going to college.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "expensive",
+      "ipa": "/ɪkˈspensɪv/",
+      "pos": "adj",
+      "meaning": "đắt đỏ, tốn kém",
+      "example": "That's great, but it must be expensive.",
+      "time": 2.69,
+      "level": "A1",
+      "ipaUk": "/ɪkˈspensɪv/"
+    },
+    {
+      "lineId": "l2",
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, rất hay",
+      "example": "That's great, but it must be expensive.",
+      "time": 2.69,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "must",
+      "ipa": "/mʌst/",
+      "pos": "v",
+      "meaning": "chắc hẳn là, hẳn phải (suy đoán)",
+      "example": "That's great, but it must be expensive.",
+      "time": 2.69,
+      "level": "A2",
+      "ipaUk": "/mʌst/"
+    },
+    {
+      "lineId": "l3",
+      "word": "grant",
+      "ipa": "/ɡrænt/",
+      "pos": "n",
+      "meaning": "khoản trợ cấp, tài trợ không hoàn lại",
+      "example": "Yes, but she has a grant.",
+      "time": 6.74,
+      "level": "B2",
+      "ipaUk": "/ɡrɑːnt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "government",
+      "ipa": "/ˈɡʌvərnmənt/",
+      "pos": "n",
+      "meaning": "chính phủ, nhà nước",
+      "example": "The government is giving her money.",
+      "time": 13.65,
+      "level": "A2",
+      "ipaUk": "/ˈɡʌvənmənt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "giving",
+      "ipa": "/ˈɡɪvɪŋ/",
+      "pos": "v",
+      "meaning": "đang cho, cấp cho (V-ing của give)",
+      "example": "The government is giving her money.",
+      "time": 13.65,
+      "level": "A1",
+      "ipaUk": "/ˈɡɪvɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "money",
+      "ipa": "/ˈmʌni/",
+      "pos": "n",
+      "meaning": "tiền bạc",
+      "example": "The government is giving her money.",
+      "time": 13.65,
+      "level": "A1",
+      "ipaUk": "/ˈmʌni/"
+    },
+    {
+      "lineId": "l6",
+      "word": "education",
+      "ipa": "/ˌedʒuˈkeɪʃn/",
+      "pos": "n",
+      "meaning": "giáo dục, việc học hành",
+      "example": "To pay for her education?",
+      "time": 16.31,
+      "level": "A2",
+      "ipaUk": "/ˌedʒuˈkeɪʃn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "everything",
+      "ipa": "/ˈevriθɪŋ/",
+      "pos": "pron",
+      "meaning": "mọi thứ, tất cả",
+      "example": "Does it pay for everything?",
+      "time": 21.75,
+      "level": "A1",
+      "ipaUk": "/ˈevriθɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "loan",
+      "ipa": "/ləʊn/",
+      "pos": "n",
+      "meaning": "khoản vay (phải trả lại)",
+      "example": "No, she has a loan, too.",
+      "time": 24.63,
+      "level": "B2",
+      "ipaUk": "/ləʊn/"
+    },
+    {
+      "lineId": "l10",
+      "word": "difference",
+      "ipa": "/ˈdɪfrəns/",
+      "pos": "n",
+      "meaning": "sự khác biệt",
+      "example": "What's the difference between a loan and a grant?",
+      "time": 27.39,
+      "level": "A2",
+      "ipaUk": "/ˈdɪfrəns/"
+    },
+    {
+      "lineId": "l10",
+      "word": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pos": "prep",
+      "meaning": "ở giữa (hai vật / hai khái niệm)",
+      "example": "What's the difference between a loan and a grant?",
+      "time": 27.39,
+      "level": "A1",
+      "ipaUk": "/bɪˈtwiːn/"
+    },
+    {
+      "lineId": "l11",
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "pos": "n",
+      "meaning": "món quà, khoản tặng không hoàn lại",
+      "example": "You have to pay back a loan; a grant is a gift.",
+      "time": 31.25,
+      "level": "A2",
+      "ipaUk": "/ɡɪft/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "go to college",
+      "ipa": "/ɡəʊ tə ˈkɑːlɪdʒ/",
+      "pos": "cụm động từ",
+      "meaning": "đi học đại học",
+      "example": "My daughter is going to college.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ tə ˈkɒlɪdʒ/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "pay for",
+      "ipa": "/peɪ fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "chi trả cho, trả tiền cho",
+      "example": "To pay for her education?",
+      "time": 16.31,
+      "level": "A2",
+      "ipaUk": "/peɪ fɔː(r)/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "That's right",
+      "ipa": "/ðæts raɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "đúng rồi, chính xác",
+      "example": "That's right.",
+      "time": 19.33,
+      "level": "A1",
+      "ipaUk": "/ðæts raɪt/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "the difference between",
+      "ipa": "/ðə ˈdɪfrəns bɪˈtwiːn/",
+      "pos": "cụm danh từ",
+      "meaning": "sự khác biệt giữa (A và B)",
+      "example": "What's the difference between a loan and a grant?",
+      "time": 27.39,
+      "level": "A2",
+      "ipaUk": "/ðə ˈdɪfrəns bɪˈtwiːn/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "pay back",
+      "ipa": "/peɪ bæk/",
+      "pos": "cụm động từ",
+      "meaning": "trả lại, hoàn trả (tiền đã vay)",
+      "example": "You have to pay back a loan; a grant is a gift.",
+      "time": 31.25,
+      "level": "B1",
+      "ipaUk": "/peɪ bæk/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "have to",
+      "ipa": "/hæv tuː/",
+      "pos": "cụm động từ",
+      "meaning": "phải (làm gì đó — bắt buộc)",
+      "example": "You have to pay back a loan; a grant is a gift.",
+      "time": 31.25,
+      "level": "A1",
+      "ipaUk": "/hæv tuː/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c6",
+      "lineId": "l1",
+      "chunk": "[Someone] is going to [college / place].",
+      "meaning": "[Ai đó] sắp / đang đi [học đại học / đến nơi nào đó].",
+      "nuance": "Dùng hiện tại tiếp diễn 'is going to' để báo kế hoạch gần đã chốt.",
+      "quote": "My daughter is going to college.",
+      "time": 0.0,
+      "examples": [
+        "My brother is going to London next month.",
+        "Our team is going to an AI conference."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "That's great, but it must be [adj].",
+      "meaning": "Tuyệt quá, nhưng chắc hẳn là [tính từ] lắm nhỉ.",
+      "nuance": "Cấu trúc phản hồi cực khéo: khen trước ('That's great') rồi đưa ra suy đoán đồng cảm bằng 'must be + tính từ'.",
+      "quote": "That's great, but it must be expensive.",
+      "time": 2.69,
+      "examples": [
+        "That's great, but it must be tiring to commute every day.",
+        "That's great, but it must be stressful before launch day."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l3",
+      "chunk": "Yes, but [he / she] has [a / an + noun].",
+      "meaning": "Đúng vậy, nhưng [anh ấy / cô ấy] có [giải pháp / thứ gì đó].",
+      "nuance": "Mẫu xác nhận rồi đưa ngay thông tin tích cực bổ sung để làm dịu lo ngại.",
+      "quote": "Yes, but she has a grant.",
+      "time": 6.74,
+      "examples": [
+        "Yes, but we have a backup plan.",
+        "Yes, but he has a scholarship."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "What's a [noun]?",
+      "meaning": "[Thuật ngữ / khái niệm] là gì vậy?",
+      "nuance": "Câu hỏi ngắn gọn, tự nhiên khi bạn nghe thấy một từ mới và muốn người nói giải thích ngay.",
+      "quote": "A grant? What's a grant?",
+      "time": 9.62,
+      "examples": [
+        "What's a deductible in health insurance?",
+        "What's a sprint retrospective?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "pay for [something]",
+      "meaning": "chi trả tiền cho [cái gì]",
+      "nuance": "Luôn nhớ giới từ 'for' trước khoản chi phí hoặc món đồ (không nói 'pay her education' mà phải nói 'pay for her education').",
+      "quote": "To pay for her education? / Does it pay for everything?",
+      "time": 16.31,
+      "examples": [
+        "The company will pay for our flight and hotel.",
+        "I'm saving up to pay for an online course."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l8",
+      "chunk": "Does it [pay for / cover] [everything / X]?",
+      "meaning": "Nó có chi trả / bao gồm [mọi thứ / X] không?",
+      "nuance": "Câu hỏi cực hữu ích khi hỏi về gói bảo hiểm, học bổng, ngân sách dự án.",
+      "quote": "Does it pay for everything?",
+      "time": 21.75,
+      "examples": [
+        "Does the warranty cover water damage?",
+        "Does this plan include cloud storage?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l10",
+      "chunk": "What's the difference between [A] and [B]?",
+      "meaning": "Sự khác biệt giữa [A] và [B] là gì?",
+      "nuance": "Một trong những mẫu câu hữu ích nhất khi học ngoại ngữ, mua sắm hoặc làm việc để so sánh hai khái niệm hay gói dịch vụ.",
+      "quote": "What's the difference between a loan and a grant?",
+      "time": 27.39,
+      "examples": [
+        "What's the difference between the basic plan and the pro plan?",
+        "What's the difference between 'borrow' and 'lend'?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l11",
+      "chunk": "You have to [base verb] ...",
+      "meaning": "Bạn phải [làm hành động gì đó]...",
+      "nuance": "Dùng 'You' với nghĩa chung chung ('người ta / ai cũng phải') để giải thích quy tắc; nhớ đọc 'have to' thành /ˈhæf.tə/.",
+      "quote": "You have to pay back a loan; a grant is a gift.",
+      "time": 31.25,
+      "examples": [
+        "You have to pay back the loan within five years.",
+        "You have to submit the application before Friday."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Con gái tôi sắp vào đại học rồi.",
+      "en": "My daughter is going to college.",
+      "tip": "Không thêm 'the' trước 'college'; nhấn âm 1 ở 'daughter' và 'college'.",
+      "backchain": [
+        "to college.",
+        "going to college.",
+        "My daughter is going to college."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Tuyệt quá, nhưng chắc là tốn kém lắm nhỉ.",
+      "en": "That's great, but it must be expensive.",
+      "tip": "Nuốt nhẹ /t/ của 'must' trước 'be': /məs biː/.",
+      "backchain": [
+        "must be expensive.",
+        "but it must be expensive.",
+        "That's great, but it must be expensive."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Trợ cấp là gì vậy?",
+      "en": "What's a grant?",
+      "tip": "Nối 'What's_a' thành /wʌts‿ə/.",
+      "backchain": [
+        "a grant?",
+        "What's a grant?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Chính phủ cấp tiền cho con bé để chi trả việc học.",
+      "en": "The government is giving her money to pay for her education.",
+      "tip": "Nhớ giới từ 'for' sau 'pay'; đọc gọn 'government' (/ˈɡʌv.ər.mənt/).",
+      "backchain": [
+        "pay for her education.",
+        "giving her money to pay for her education.",
+        "The government is giving her money to pay for her education."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Nó có chi trả cho tất cả mọi thứ không?",
+      "en": "Does it pay for everything?",
+      "tip": "Nối 'Does_it' (/dʌz‿ɪt/), đọc lướt 'for' thành /fər/.",
+      "backchain": [
+        "for everything?",
+        "pay for everything?",
+        "Does it pay for everything?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Sự khác biệt giữa khoản vay và khoản trợ cấp là gì?",
+      "en": "What's the difference between a loan and a grant?",
+      "tip": "Đọc 'difference' 2 âm tiết /ˈdɪf.rəns/, nhấn âm 2 của 'between'.",
+      "backchain": [
+        "between a loan and a grant?",
+        "the difference between a loan and a grant?",
+        "What's the difference between a loan and a grant?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Bạn phải trả lại khoản vay; còn trợ cấp là một món quà.",
+      "en": "You have to pay back a loan; a grant is a gift.",
+      "tip": "Đọc 'have to' thành /ˈhæf.tə/, nối 'back_a' (/bæk‿ə/).",
+      "backchain": [
+        "a grant is a gift.",
+        "pay back a loan; a grant is a gift.",
+        "You have to pay back a loan; a grant is a gift."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Sự khác biệt giữa gói cơ bản và gói cao cấp là gì?",
+      "en": "What's the difference between the basic plan and the pro plan?",
+      "tip": "Áp dụng mẫu 'What's the difference between [A] and [B]?' vào công việc.",
+      "backchain": [
+        "between the basic plan and the pro plan?",
+        "What's the difference between the basic plan and the pro plan?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn bè hỏi chuyện học đại học (College Costs)",
+      "scenario": "Bạn kể rằng người thân sắp đi du học/vào đại học và có học bổng trợ cấp; bạn của bạn chưa rõ sự khác nhau giữa grant và loan.",
+      "question": "Wait, I always mix those two up. What's the difference between a loan and a grant?",
+      "targetChunks": [
+        "You have to [base verb] ...",
+        "pay for [something]"
+      ],
+      "sampleAnswer": "It's simple: you have to pay back a loan after you finish school, while a grant is like a gift to help pay for your education."
+    },
+    {
+      "id": "rp2",
+      "role": "Đồng nghiệp chia sẻ tin vui (Office Chat)",
+      "scenario": "Đồng nghiệp khoe vừa đăng ký học cao học vào buổi tối và bạn muốn chúc mừng kèm suy đoán đồng cảm.",
+      "question": "Guess what? I'm going back to school for my master's degree this fall!",
+      "targetChunks": [
+        "That's great, but it must be [adj].",
+        "pay for [something]"
+      ],
+      "sampleAnswer": "That's great, but it must be expensive and tiring! Does the company help pay for your tuition?"
+    },
+    {
+      "id": "rp3",
+      "role": "Nhân viên tư vấn dịch vụ (Customer Support)",
+      "scenario": "Bạn đang cân nhắc giữa hai gói phần mềm hoặc gói tập gym và muốn hỏi sự khác nhau cũng như gói đó bao gồm những gì.",
+      "question": "We have both a Standard membership and a Premium membership. Do you have any questions?",
+      "targetChunks": [
+        "What's the difference between [A] and [B]?",
+        "Does it pay for everything?"
+      ],
+      "sampleAnswer": "Yes, what's the difference between the Standard and Premium plans? Does the Premium fee cover everything, or do I have to pay for classes separately?"
+    }
+  ],
+  "step5Prompts": [
+    "Dùng mẫu 'What's the difference between ... and ...?' để đặt 2 câu hỏi so sánh những thứ bạn hay gặp trong học tập hoặc công việc.",
+    "Tự giải thích lại bằng tiếng Anh sự khác nhau giữa 'a loan' và 'a grant' có sử dụng 'pay for' và 'have to pay back'.",
+    "Phản hồi một tin vui của bạn bè bằng mẫu 'That's great, but it must be ...' với 2 tính từ khác nhau (ví dụ: expensive, busy, challenging)."
+  ]
+}

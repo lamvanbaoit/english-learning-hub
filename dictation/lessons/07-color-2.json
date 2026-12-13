@@ -1,0 +1,478 @@
+{
+  "id": "dd-07-color-2",
+  "order": 7,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/07-color-2.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/7-color-2.405/listen-and-type",
+  "title": "7. Color (2) — Nhầm chiếc ô",
+  "subtitle": "DailyDictation • Hội thoại A1 (5 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Đời sống hàng ngày",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 15.52,
+  "context": "Đoạn hội thoại ngắn (trình độ A1) về tình huống hỏi xác nhận đồ bị bỏ quên: người A hỏi xem chiếc ô màu nâu có phải của người B không, và người B khẳng định chắc chắn không phải vì ô của mình màu vàng.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.54,
+      "speaker": "A",
+      "text": "Excuse me? Is this your umbrella?",
+      "vi": "Xin lỗi? Đây có phải là chiếc ô của bạn không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Excuse me",
+          "detail": "Nhấn trọng âm vào âm tiết thứ 2 /ɪkˈskjuːz/, chữ 's' đọc rung thành /z/ khi dùng làm động từ xin phép."
+        },
+        {
+          "type": "vocab",
+          "phrase": "umbrella",
+          "detail": "Chiếc ô / cây dù, nhấn trọng âm ở âm tiết thứ 2: /ʌmˈbrel.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.09,
+      "end": 5.42,
+      "speaker": "B",
+      "text": "No, it isn't.",
+      "vi": "Không, không phải đâu.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "it isn't",
+          "detail": "Âm /t/ của 'it' nối sang nguyên âm /ɪ/ của 'isn't' biến thành âm flap /d/ nhẹ trong giọng Mỹ: /ɪd‿ˈɪz.ənt/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.97,
+      "end": 7.84,
+      "speaker": "A",
+      "text": "Are you sure?",
+      "vi": "Bạn có chắc không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Are you sure",
+          "detail": "'Are you' đọc lướt nhanh /ər jə/, trọng âm chính và ngữ điệu lên rơi vào chữ 'sure' /ʃʊr/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.39,
+      "end": 10.87,
+      "speaker": "B",
+      "text": "Yes, I am sure.",
+      "vi": "Vâng, tôi chắc chắn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I am sure",
+          "detail": "Dùng dạng đầy đủ 'I am' thay vì 'I'm' để nhấn mạnh sự khẳng định chắc chắn."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.42,
+      "end": 15.52,
+      "speaker": "B",
+      "text": "That umbrella is brown, and my umbrella is yellow.",
+      "vi": "Chiếc ô kia màu nâu, còn chiếc ô của tôi màu vàng.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "and my umbrella",
+          "detail": "Chữ 'and' đọc yếu lướt thành /ən/, bỏ âm /d/ khi đứng trước phụ âm /m/ của 'my'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "That ... / my ...",
+          "detail": "Đặt đối lập giữa 'that umbrella' (chiếc ô kia) và 'my umbrella' (ô của tôi) để phân biệt bằng màu sắc."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Excuse me?",
+      "pronounced": "ik-SKYOOZ-mee /ɪkˈskjuːz miː/",
+      "explain": "Nhấn mạnh âm 2 'skyooz' với âm cuối /z/; lên giọng nhẹ ở cuối câu để mở lời lịch sự thu hút sự chú ý.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Is this your umbrella",
+      "pronounced": "iz this yər əm-BREL-ə /ɪz ðɪs jər ʌmˈbrel.ə/",
+      "explain": "Từ 'your' trong câu nói tự nhiên đọc lướt thành /jər/ và nối liền sang 'umbrella' (nhấn âm 2).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.09,
+      "phrase": "it isn't",
+      "pronounced": "id-IZ-ənt /ɪd‿ˈɪz.ənt/",
+      "explain": "Giọng Mỹ làm mềm /t/ cuối 'it' khi nối sang 'isn't' thành /d/ nhẹ; âm /t/ cuối 'isn't' thường chặn hơi chứ không bật mạnh.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.97,
+      "phrase": "Are you sure?",
+      "pronounced": "ər-yə SHʊR /ər jə ʃʊr/",
+      "explain": "Hai từ chức năng 'Are you' đọc rất nhẹ và nhanh, tập trung âm /ʃ/ tròn môi rõ ở 'sure'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.39,
+      "phrase": "Yes, I am sure",
+      "pronounced": "yes, I-yam shoor /aɪ‿jæm/",
+      "explain": "Nối nhẹ âm lướt /j/ giữa 'I' và 'am', nhấn giọng vào 'am' hoặc 'sure' để khẳng định.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.42,
+      "phrase": "and my umbrella is",
+      "pronounced": "ən mai əm-BREL-ə ɪz /ən maɪ ʌmˈbrel.ə ɪz/",
+      "explain": "'and' giảm âm thành /ən/ khi nối hai vế câu; nhấn mạnh hai từ đối lập 'brown' và 'yellow'.",
+      "level": "A1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "excuse",
+      "ipa": "/ɪkˈskjuːz/",
+      "pos": "v",
+      "meaning": "tha thứ, cho phép (dùng trong 'Excuse me' để mở lời lịch sự)",
+      "example": "Excuse me? Is this your umbrella?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ɪkˈskjuːz/"
+    },
+    {
+      "lineId": "l1",
+      "word": "this",
+      "ipa": "/ðɪs/",
+      "pos": "pron",
+      "meaning": "cái này, đây (chỉ vật ở gần người nói)",
+      "example": "Excuse me? Is this your umbrella?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ðɪs/"
+    },
+    {
+      "lineId": "l1",
+      "word": "your",
+      "ipa": "/jʊr/",
+      "pos": "det",
+      "meaning": "của bạn",
+      "example": "Excuse me? Is this your umbrella?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/jɔː(r)/"
+    },
+    {
+      "lineId": "l1",
+      "word": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pos": "n",
+      "meaning": "chiếc ô, cây dù",
+      "example": "Excuse me? Is this your umbrella?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ʌmˈbrelə/"
+    },
+    {
+      "lineId": "l2",
+      "word": "isn't",
+      "ipa": "/ˈɪznt/",
+      "pos": "v",
+      "meaning": "không phải là (dạng viết tắt của 'is not')",
+      "example": "No, it isn't.",
+      "time": 3.09,
+      "level": "A1",
+      "ipaUk": "/ˈɪznt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adj",
+      "meaning": "chắc chắn, yên tâm",
+      "example": "Are you sure?",
+      "time": 5.97,
+      "level": "A2",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "that",
+      "ipa": "/ðæt/",
+      "pos": "det",
+      "meaning": "kia, đó (chỉ vật ở xa người nói)",
+      "example": "That umbrella is brown, and my umbrella is yellow.",
+      "time": 11.42,
+      "level": "A1",
+      "ipaUk": "/ðæt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "brown",
+      "ipa": "/braʊn/",
+      "pos": "adj",
+      "meaning": "màu nâu",
+      "example": "That umbrella is brown, and my umbrella is yellow.",
+      "time": 11.42,
+      "level": "A1",
+      "ipaUk": "/braʊn/"
+    },
+    {
+      "lineId": "l5",
+      "word": "yellow",
+      "ipa": "/ˈjeləʊ/",
+      "pos": "adj",
+      "meaning": "màu vàng",
+      "example": "That umbrella is brown, and my umbrella is yellow.",
+      "time": 11.42,
+      "level": "A1",
+      "ipaUk": "/ˈjeləʊ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "Excuse me",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "xin lỗi (dùng để mở lời hỏi hoặc gọi người lạ một cách lịch sự)",
+      "example": "Excuse me? Is this your umbrella?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪkˈskjuːz miː/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "No, it isn't",
+      "ipa": "/nəʊ ɪt ˈɪznt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "không, không phải đâu (câu trả lời phủ định ngắn cho vật số ít)",
+      "example": "No, it isn't.",
+      "time": 3.09,
+      "level": "A1",
+      "ipaUk": "/nəʊ ɪt ˈɪznt/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "Are you sure?",
+      "ipa": "/ɑːr juː ʃʊr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "bạn có chắc không?",
+      "example": "Are you sure?",
+      "time": 5.97,
+      "level": "A2",
+      "ipaUk": "/ɑː juː ʃʊə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "I am sure",
+      "ipa": "/aɪ əm ʃʊr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi chắc chắn",
+      "example": "Yes, I am sure.",
+      "time": 8.39,
+      "level": "A1",
+      "ipaUk": "/aɪ əm ʃʊə(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Excuse me? Is this your [item]?",
+      "meaning": "Xin lỗi? Đây có phải là [món đồ] của bạn không?",
+      "nuance": "Mẫu câu cực kỳ lịch sự và phổ biến khi bạn nhặt được đồ rơi hoặc hỏi xác nhận chủ nhân của một món đồ số ít.",
+      "quote": "Excuse me? Is this your umbrella?",
+      "time": 0.0,
+      "examples": [
+        "Excuse me? Is this your phone on the table?",
+        "Excuse me? Is this your badge?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "No, [it / he / she] isn't.",
+      "meaning": "Không, [nó / anh ấy / cô ấy] không phải đâu.",
+      "nuance": "Câu trả lời phủ định ngắn tự nhiên cho câu hỏi 'Is this/that/he/she...?'. Với đồ vật số ít, luôn thay 'this/that' bằng đại từ 'it' khi trả lời.",
+      "quote": "No, it isn't.",
+      "time": 3.09,
+      "examples": [
+        "Is this your coffee cup? — No, it isn't.",
+        "Is she at the office today? — No, she isn't."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "Are you sure? — [Yes, I am / No, I'm not] sure.",
+      "meaning": "Bạn có chắc không? — [Vâng, tôi chắc chắn / Không, tôi không chắc].",
+      "nuance": "Cặp hỏi–đáp dùng trong mọi tình huống cần xác nhận lại thông tin (đồ đạc, lịch hẹn, số liệu công việc).",
+      "quote": "Are you sure? / Yes, I am sure.",
+      "time": 5.97,
+      "examples": [
+        "Are you sure the meeting starts at two? — Yes, I am sure.",
+        "Are you sure that's his car? — No, I'm not sure."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "That [item] is [color], and my [item] is [color].",
+      "meaning": "[Món đồ] kia màu [màu 1], còn [món đồ] của tôi màu [màu 2].",
+      "nuance": "Cách giải thích ngắn gọn và trực quan khi phân biệt đồ của mình với đồ của người khác dựa vào màu sắc hoặc đặc điểm.",
+      "quote": "That umbrella is brown, and my umbrella is yellow.",
+      "time": 11.42,
+      "examples": [
+        "That jacket is blue, and my jacket is black.",
+        "That notebook is red, and my notebook is green."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Xin lỗi? Đây có phải là chiếc ô của bạn không?",
+      "en": "Excuse me? Is this your umbrella?",
+      "tip": "Nhấn âm 2 ở 'Excuse' (/ɪkˈskjuːz/) và 'umbrella' (/ʌmˈbrel.ə/).",
+      "backchain": [
+        "your umbrella?",
+        "Is this your umbrella?",
+        "Excuse me? Is this your umbrella?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Không, không phải đâu.",
+      "en": "No, it isn't.",
+      "tip": "Nối nhẹ it_isn't thành /ɪd‿ˈɪz.ənt/.",
+      "backchain": [
+        "it isn't.",
+        "No, it isn't."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Bạn có chắc không?",
+      "en": "Are you sure?",
+      "tip": "Đọc lướt 'Are you' và nhấn rõ chữ 'sure' (/ʃʊr/).",
+      "backchain": [
+        "sure?",
+        "you sure?",
+        "Are you sure?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Vâng, tôi chắc chắn.",
+      "en": "Yes, I am sure.",
+      "tip": "Nhấn nhẹ chữ 'am' hoặc 'sure' để tỏ rõ sự quả quyết.",
+      "backchain": [
+        "am sure.",
+        "I am sure.",
+        "Yes, I am sure."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Chiếc ô kia màu nâu, còn chiếc ô của tôi màu vàng.",
+      "en": "That umbrella is brown, and my umbrella is yellow.",
+      "tip": "Nhấn mạnh cặp màu đối lập 'brown' và 'yellow', đọc lướt 'and' thành /ən/.",
+      "backchain": [
+        "my umbrella is yellow.",
+        "and my umbrella is yellow.",
+        "That umbrella is brown, and my umbrella is yellow."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Xin lỗi? Đây có phải là điện thoại của bạn không?",
+      "en": "Excuse me? Is this your phone?",
+      "tip": "Áp dụng mẫu 'Excuse me? Is this your [item]?' vào tình huống thực tế.",
+      "backchain": [
+        "your phone?",
+        "Is this your phone?",
+        "Excuse me? Is this your phone?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Chiếc áo khoác kia màu xanh dương, còn áo của tôi màu đen.",
+      "en": "That jacket is blue, and my jacket is black.",
+      "tip": "Áp dụng mẫu câu đối lập màu sắc 'That ... is ..., and my ... is ...'.",
+      "backchain": [
+        "my jacket is black.",
+        "and my jacket is black.",
+        "That jacket is blue, and my jacket is black."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Nhân viên quán cà phê (Coffee Shop)",
+      "scenario": "Bạn rời khỏi bàn và nhân viên cầm một chiếc ô màu nâu chạy theo hỏi xem có phải của bạn không.",
+      "question": "Excuse me? Is this your umbrella? You left it near your chair.",
+      "targetChunks": [
+        "No, it isn't.",
+        "That [item] is [color], and my [item] is [color]."
+      ],
+      "sampleAnswer": "No, it isn't. That umbrella is brown, and my umbrella is yellow. Thank you for asking!"
+    },
+    {
+      "id": "rp2",
+      "role": "Đồng nghiệp ở phòng họp (Meeting Room)",
+      "scenario": "Sau cuộc họp, đồng nghiệp cầm nhầm một chiếc bình nước màu đỏ và hỏi lại xem bạn có chắc nó không phải của bạn không.",
+      "question": "Are you sure this red water bottle isn't yours?",
+      "targetChunks": [
+        "Yes, I am sure.",
+        "That [item] is [color], and my [item] is [color]."
+      ],
+      "sampleAnswer": "Yes, I am sure. That bottle is red, and my bottle is silver."
+    },
+    {
+      "id": "rp3",
+      "role": "Khách ở sảnh công ty (Office Lobby)",
+      "scenario": "Bạn thấy một người vừa đứng dậy bỏ quên một chiếc ba lô màu đen trên ghế và muốn gọi họ lại để hỏi.",
+      "question": "Oh, did I forget something?",
+      "targetChunks": [
+        "Excuse me? Is this your [item]?",
+        "Are you sure?"
+      ],
+      "sampleAnswer": "Excuse me? Is this your black backpack on the chair? Just checking to make sure!"
+    }
+  ],
+  "step5Prompts": [
+    "Chọn 2 đồ vật trên bàn của bạn và đặt câu hỏi lịch sự bằng mẫu 'Excuse me? Is this your ...?'.",
+    "Mô tả sự khác biệt màu sắc giữa đồ của bạn và một món đồ khác bằng mẫu 'That ... is ..., and my ... is ...'.",
+    "Thực hành phản xạ nhanh cặp đối đáp 'Are you sure? — Yes, I am sure.' với 1 thông tin thật trong ngày hôm nay."
+  ]
+}

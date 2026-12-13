@@ -1,0 +1,660 @@
+{
+  "id": "dd-09-short-answer",
+  "order": 9,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/09-short-answer.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/9-short-answer.407/listen-and-type",
+  "title": "9. Short Answer — Câu trả lời ngắn",
+  "subtitle": "DailyDictation • Hội thoại A1 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Mô tả & Hỏi đáp",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 26.12,
+  "context": "Đoạn hội thoại cơ bản (trình độ A1) luyện câu hỏi lựa chọn với 'or' (trẻ hay già, cao hay thấp, to hay nhỏ, dễ hay khó, kết hôn hay độc thân) ở cả thì hiện tại và quá khứ ('Were...'), cùng cách trả lời ngắn gọn, trực tiếp.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.9,
+      "speaker": "A",
+      "text": "Is Alice young or old?",
+      "vi": "Alice trẻ hay già?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "young or old",
+          "detail": "Câu hỏi lựa chọn 'A or B' luôn lên giọng ở lựa chọn 1 ('young' ↗) và xuống giọng ở lựa chọn 2 ('old' ↘)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.45,
+      "end": 4.34,
+      "speaker": "B",
+      "text": "She is young.",
+      "vi": "Cô ấy còn trẻ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "She is",
+          "detail": "Thay tên riêng 'Alice' bằng đại từ 'She' khi trả lời ngắn gọn."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.89,
+      "end": 6.76,
+      "speaker": "A",
+      "text": "Is Bill tall or short?",
+      "vi": "Bill cao hay thấp?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "tall or short",
+          "detail": "Cặp tính từ tả chiều cao của người: 'tall' (cao) – 'short' (thấp)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.31,
+      "end": 9.21,
+      "speaker": "B",
+      "text": "He is short.",
+      "vi": "Anh ấy thấp.",
+      "notes": []
+    },
+    {
+      "id": "l5",
+      "start": 9.76,
+      "end": 12.16,
+      "speaker": "A",
+      "text": "Is Albert's apartment big or little?",
+      "vi": "Căn hộ của Albert to hay nhỏ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Albert's apartment",
+          "detail": "Nối âm /s/ sở hữu cách sang nguyên âm /ə/ đầu từ 'apartment' (nhấn âm 2: /əˈpɑːrt.mənt/)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Albert's",
+          "detail": "Sở hữu cách ('s) đứng sau tên người: 'Albert's apartment' = căn hộ của Albert."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 12.71,
+      "end": 14.58,
+      "speaker": "B",
+      "text": "It's small.",
+      "vi": "Nó nhỏ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "small / little",
+          "detail": "Câu hỏi dùng 'little' nhưng câu trả lời dùng 'small' vì 'small' tự nhiên hơn nhiều khi đứng một mình sau 'is'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 15.13,
+      "end": 18.42,
+      "speaker": "A",
+      "text": "Were the last examinations easy or difficult?",
+      "vi": "Các kỳ thi vừa rồi dễ hay khó?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "examinations",
+          "detail": "Dạng đầy đủ và trang trọng của 'exams' (kỳ thi), nhấn trọng âm chính ở âm tiết thứ 4: /ɪɡˌzæm.əˈneɪ.ʃənz/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Were",
+          "detail": "Quá khứ số nhiều của động từ 'to be', dùng vì 'the last examinations' đã xảy ra và ở dạng số nhiều."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 18.97,
+      "end": 21.01,
+      "speaker": "B",
+      "text": "They were difficult.",
+      "vi": "Chúng khá khó.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "They were",
+          "detail": "'were' đọc lướt nhẹ thành /wər/, dồn trọng âm vào 'difficult' /ˈdɪf.ɪ.kəlt/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 21.56,
+      "end": 23.6,
+      "speaker": "A",
+      "text": "Is Julie married or single?",
+      "vi": "Julie đã kết hôn hay còn độc thân?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "married or single",
+          "detail": "Lên giọng ở 'married' ↗, đọc lướt 'or' thành /ər/, rồi xuống giọng ở 'single' ↘."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 24.15,
+      "end": 26.12,
+      "speaker": "B",
+      "text": "She is single.",
+      "vi": "Cô ấy còn độc thân.",
+      "notes": []
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Is Alice",
+      "pronounced": "iz-AL-əs /ɪz‿ˈæl.ɪs/",
+      "explain": "Âm /z/ cuối 'Is' nối liền sang nguyên âm đầu /æ/ của tên riêng 'Alice'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "young or old?",
+      "pronounced": "yʌŋ-ər-ohld /jʌŋ‿ər‿oʊld/",
+      "explain": "Liên từ 'or' trong câu hỏi lựa chọn đọc lướt thành /ər/; nhớ ngữ điệu lên ở 'young' và hạ xuống ở 'old'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.89,
+      "phrase": "tall or short?",
+      "pronounced": "taw-lor short /tɔːl‿ər/",
+      "explain": "Âm /l/ cuối 'tall' nối sang 'or' đọc lướt thành /ər/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.31,
+      "phrase": "He is short",
+      "pronounced": "hee-yiz short",
+      "explain": "Nối nhẹ nguyên âm /iː/ của 'He' sang 'is'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l5",
+      "time": 9.76,
+      "phrase": "Albert's apartment",
+      "pronounced": "AL-bərts ə-PART-mənt /ˈæl.bərts‿əˈpɑːrt.mənt/",
+      "explain": "Nối âm /s/ của 'Albert's' sang âm /ə/ đầu 'apartment'; cẩn thận đừng bỏ quên âm /s/ sở hữu cách.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 9.76,
+      "phrase": "big or little?",
+      "pronounced": "big-ər LID-əl /bɪɡ‿ər ˈlɪt.əl/",
+      "explain": "Trong giọng Anh–Mỹ, cụm 'tt' của 'little' biến thành âm bật nhẹ /d/ (flap T) nghe như 'LID-əl'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 12.71,
+      "phrase": "It's small",
+      "pronounced": "its-small /ɪts‿smɔːl/",
+      "explain": "Hai âm /s/ liền nhau ('It's' + 'small') gộp thành 1 âm /s/ kéo dài mượt.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 15.13,
+      "phrase": "last examinations",
+      "pronounced": "læst ig-zam-ə-NAY-shənz /læst ɪɡˌzæm.əˈneɪ.ʃənz/",
+      "explain": "Từ dài 5 âm tiết 'examinations' có trọng âm chính ở '-NAY-' và trọng âm phụ ở '-zam-'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 18.97,
+      "phrase": "They were difficult",
+      "pronounced": "they wər DIF-ə-kəlt /ðeɪ wər ˈdɪf.ɪ.kəlt/",
+      "explain": "Chữ 'were' không nhấn nên đọc nhẹ thành /wər/, tránh đọc quá nặng hay nhầm với 'where'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l9",
+      "time": 21.56,
+      "phrase": "married or single?",
+      "pronounced": "mar-reed-or single /ˈmer.id‿ər/",
+      "explain": "Âm /d/ cuối 'married' nối thẳng sang 'or' đọc yếu /ər/.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "young",
+      "ipa": "/jʌŋ/",
+      "pos": "adj",
+      "meaning": "trẻ, trẻ tuổi",
+      "example": "Is Alice young or old?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/jʌŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "old",
+      "ipa": "/əʊld/",
+      "pos": "adj",
+      "meaning": "già, lớn tuổi (hoặc cũ)",
+      "example": "Is Alice young or old?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/əʊld/"
+    },
+    {
+      "lineId": "l3",
+      "word": "tall",
+      "ipa": "/tɔːl/",
+      "pos": "adj",
+      "meaning": "cao (về chiều cao)",
+      "example": "Is Bill tall or short?",
+      "time": 4.89,
+      "level": "A1",
+      "ipaUk": "/tɔːl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "short",
+      "ipa": "/ʃɔːrt/",
+      "pos": "adj",
+      "meaning": "thấp, lùn (hoặc ngắn)",
+      "example": "Is Bill tall or short?",
+      "time": 4.89,
+      "level": "A1",
+      "ipaUk": "/ʃɔːt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "apartment",
+      "ipa": "/əˈpɑːrtmənt/",
+      "pos": "n",
+      "meaning": "căn hộ, chung cư",
+      "example": "Is Albert's apartment big or little?",
+      "time": 9.76,
+      "level": "A1",
+      "ipaUk": "/əˈpɑːtmənt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "pos": "adj",
+      "meaning": "to, lớn",
+      "example": "Is Albert's apartment big or little?",
+      "time": 9.76,
+      "level": "A1",
+      "ipaUk": "/bɪɡ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "little",
+      "ipa": "/ˈlɪtl/",
+      "pos": "adj",
+      "meaning": "nhỏ, bé",
+      "example": "Is Albert's apartment big or little?",
+      "time": 9.76,
+      "level": "A1",
+      "ipaUk": "/ˈlɪtl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "small",
+      "ipa": "/smɔːl/",
+      "pos": "adj",
+      "meaning": "nhỏ (tự nhiên hơn 'little' khi đứng sau 'be')",
+      "example": "It's small.",
+      "time": 12.71,
+      "level": "A1",
+      "ipaUk": "/smɔːl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "were",
+      "ipa": "/wɜːr/",
+      "pos": "v",
+      "meaning": "đã là, đã (quá khứ số nhiều của 'be')",
+      "example": "Were the last examinations easy or difficult?",
+      "time": 15.13,
+      "level": "A1",
+      "ipaUk": "/wɜː(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "last",
+      "ipa": "/læst/",
+      "pos": "adj",
+      "meaning": "vừa rồi, gần nhất, cuối cùng",
+      "example": "Were the last examinations easy or difficult?",
+      "time": 15.13,
+      "level": "A1",
+      "ipaUk": "/lɑːst/"
+    },
+    {
+      "lineId": "l7",
+      "word": "examinations",
+      "ipa": "/ɪɡˌzæmɪˈneɪʃnz/",
+      "pos": "n",
+      "meaning": "các kỳ thi, bài kiểm tra (dạng trang trọng của 'exams')",
+      "example": "Were the last examinations easy or difficult?",
+      "time": 15.13,
+      "level": "A2",
+      "ipaUk": "/ɪɡˌzæmɪˈneɪʃnz/"
+    },
+    {
+      "lineId": "l7",
+      "word": "easy",
+      "ipa": "/ˈiːzi/",
+      "pos": "adj",
+      "meaning": "dễ dàng",
+      "example": "Were the last examinations easy or difficult?",
+      "time": 15.13,
+      "level": "A1",
+      "ipaUk": "/ˈiːzi/"
+    },
+    {
+      "lineId": "l7",
+      "word": "difficult",
+      "ipa": "/ˈdɪfɪkəlt/",
+      "pos": "adj",
+      "meaning": "khó, khó khăn",
+      "example": "Were the last examinations easy or difficult?",
+      "time": 15.13,
+      "level": "A1",
+      "ipaUk": "/ˈdɪfɪkəlt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "married",
+      "ipa": "/ˈmærid/",
+      "pos": "adj",
+      "meaning": "đã kết hôn",
+      "example": "Is Julie married or single?",
+      "time": 21.56,
+      "level": "A1",
+      "ipaUk": "/ˈmærid/"
+    },
+    {
+      "lineId": "l9",
+      "word": "single",
+      "ipa": "/ˈsɪŋɡl/",
+      "pos": "adj",
+      "meaning": "độc thân",
+      "example": "Is Julie married or single?",
+      "time": 21.56,
+      "level": "A2",
+      "ipaUk": "/ˈsɪŋɡl/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "young or old",
+      "ipa": "/jʌŋ ɔːr əʊld/",
+      "pos": "cụm giao tiếp",
+      "meaning": "trẻ hay già",
+      "example": "Is Alice young or old?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/jʌŋ ɔːr əʊld/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "tall or short",
+      "ipa": "/tɔːl ɔːr ʃɔːrt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "cao hay thấp",
+      "example": "Is Bill tall or short?",
+      "time": 4.89,
+      "level": "A1",
+      "ipaUk": "/tɔːl ɔː ʃɔːt/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "Albert's apartment",
+      "ipa": "/ˈælbərts əˈpɑːrtmənt/",
+      "pos": "cụm danh từ",
+      "meaning": "căn hộ của Albert",
+      "example": "Is Albert's apartment big or little?",
+      "time": 9.76,
+      "level": "A1",
+      "ipaUk": "/ˈælbəts əˈpɑːtmənt/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "the last examinations",
+      "ipa": "/ðə læst ɪɡˌzæmɪˈneɪʃnz/",
+      "pos": "cụm danh từ",
+      "meaning": "những kỳ thi vừa qua",
+      "example": "Were the last examinations easy or difficult?",
+      "time": 15.13,
+      "level": "A2",
+      "ipaUk": "/ðə lɑːst ɪɡˌzæmɪˈneɪʃnz/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Is [someone] [adj 1] or [adj 2]?",
+      "meaning": "[Ai đó] thì [tính từ 1] hay [tính từ 2]?",
+      "nuance": "Câu hỏi lựa chọn (alternative question): KHÔNG trả lời Yes/No mà chọn thẳng một phương án. Nhớ lên giọng ở lựa chọn 1 và xuống giọng ở lựa chọn 2.",
+      "quote": "Is Alice young or old? / Is Bill tall or short?",
+      "time": 0.0,
+      "examples": [
+        "Is your new manager strict or easygoing?",
+        "Is Minh married or single?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "[He / She] is [adj].",
+      "meaning": "[Anh ấy / Cô ấy] thì [tính từ].",
+      "nuance": "Câu trả lời ngắn chuẩn mực cho câu hỏi lựa chọn về một người; khi nói tự nhiên có thể rút gọn thành 'He's / She's [adj].'.",
+      "quote": "She is young. / He is short. / She is single.",
+      "time": 2.45,
+      "examples": [
+        "He is very tall.",
+        "She is young and energetic."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "Is [someone's + noun] [adj 1] or [adj 2]?",
+      "meaning": "[Đồ vật / nơi ở] của [ai đó] thì [tính từ 1] hay [tính từ 2]?",
+      "nuance": "Kết hợp sở hữu cách ('s) vào câu hỏi lựa chọn để hỏi đặc điểm tài sản, nhà cửa, công việc của ai đó.",
+      "quote": "Is Albert's apartment big or little?",
+      "time": 9.76,
+      "examples": [
+        "Is Sarah's office near or far?",
+        "Is David's new phone cheap or expensive?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "It's [adj].",
+      "meaning": "Nó thì [tính từ].",
+      "nuance": "Dùng đại từ 'It's' để trả lời nhanh cho mọi danh từ số ít không phải người (căn hộ, căn phòng, bộ phim, thời tiết).",
+      "quote": "It's small.",
+      "time": 12.71,
+      "examples": [
+        "It's small, but very clean.",
+        "It's pretty quiet in the morning."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "Were [plural noun] [adj 1] or [adj 2]? — They were [adj].",
+      "meaning": "Những [sự việc] đó đã [tính từ 1] hay [tính từ 2]? — Chúng đã [tính từ].",
+      "nuance": "Mẫu câu hỏi–đáp quá khứ đơn với 'were' cho chủ ngữ số nhiều (kỳ thi, cuộc họp, bài tập đã diễn ra).",
+      "quote": "Were the last examinations easy or difficult? / They were difficult.",
+      "time": 15.13,
+      "examples": [
+        "Were the meetings long or short? — They were short.",
+        "Were the interview questions easy or difficult? — They were difficult."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Alice trẻ hay già? — Cô ấy còn trẻ.",
+      "en": "Is Alice young or old? She is young.",
+      "tip": "Nối 'Is_Alice', lên giọng ở 'young' ↗ và xuống giọng ở 'old' ↘.",
+      "backchain": [
+        "young or old?",
+        "Is Alice young or old?",
+        "Is Alice young or old? She is young."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Bill cao hay thấp? — Anh ấy thấp.",
+      "en": "Is Bill tall or short? He is short.",
+      "tip": "Đọc lướt 'or' thành /ər/, phát âm rõ âm /ʃ/ của 'short'.",
+      "backchain": [
+        "tall or short?",
+        "Is Bill tall or short?",
+        "Is Bill tall or short? He is short."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Căn hộ của Albert to hay nhỏ?",
+      "en": "Is Albert's apartment big or little?",
+      "tip": "Nối /s/ của 'Albert's' sang 'apartment' (/əˈpɑːrt.mənt/).",
+      "backchain": [
+        "big or little?",
+        "Albert's apartment big or little?",
+        "Is Albert's apartment big or little?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Nó nhỏ.",
+      "en": "It's small.",
+      "tip": "Dùng 'small' sau 'It's' sẽ tự nhiên hơn 'little'.",
+      "backchain": [
+        "small.",
+        "It's small."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Các kỳ thi vừa rồi dễ hay khó?",
+      "en": "Were the last examinations easy or difficult?",
+      "tip": "Nhấn âm tiết thứ 4 ở 'examinations' (/ɪɡˌzæm.əˈneɪ.ʃənz/).",
+      "backchain": [
+        "easy or difficult?",
+        "last examinations easy or difficult?",
+        "Were the last examinations easy or difficult?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Chúng khá khó.",
+      "en": "They were difficult.",
+      "tip": "Đọc nhẹ 'were' thành /wər/, nhấn vào 'difficult'.",
+      "backchain": [
+        "difficult.",
+        "were difficult.",
+        "They were difficult."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Julie đã kết hôn hay còn độc thân? — Cô ấy còn độc thân.",
+      "en": "Is Julie married or single? She is single.",
+      "tip": "Lên giọng ở 'married' ↗, xuống giọng ở 'single' ↘.",
+      "backchain": [
+        "married or single?",
+        "Is Julie married or single?",
+        "Is Julie married or single? She is single."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Các cuộc họp hôm qua dài hay ngắn? — Chúng ngắn thôi.",
+      "en": "Were yesterday's meetings long or short? They were short.",
+      "tip": "Áp dụng mẫu 'Were ... or ...? — They were ...' vào công việc.",
+      "backchain": [
+        "long or short? They were short.",
+        "Were yesterday's meetings long or short? They were short."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Đồng nghiệp hỏi về thành viên mới (New Teammate)",
+      "scenario": "Nhóm bạn vừa có thành viên mới tên Bill và đồng nghiệp chưa gặp anh ấy nên hỏi thăm ngoại hình và tình trạng hôn nhân.",
+      "question": "I haven't met Bill yet. Is he tall or short? And is he married or single?",
+      "targetChunks": [
+        "[He / She] is [adj]."
+      ],
+      "sampleAnswer": "He is short, and he is very friendly. As far as I know, he is single."
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn thân hỏi về chỗ ở mới (New Apartment)",
+      "scenario": "Bạn vừa qua thăm căn hộ của Albert và bạn thân hỏi xem nó rộng hay nhỏ.",
+      "question": "You visited Albert yesterday, right? Is Albert's apartment big or little?",
+      "targetChunks": [
+        "It's [adj]."
+      ],
+      "sampleAnswer": "It's small, but it's bright and close to the subway."
+    },
+    {
+      "id": "rp3",
+      "role": "Người nhà hỏi về kỳ thi (After Exams)",
+      "scenario": "Bạn vừa hoàn thành đợt thi cuối kỳ và người nhà gọi hỏi xem đề thi thế nào.",
+      "question": "How did it go? Were the last examinations easy or difficult?",
+      "targetChunks": [
+        "They were [adj]."
+      ],
+      "sampleAnswer": "They were difficult, especially the writing part, but I think I passed."
+    }
+  ],
+  "step5Prompts": [
+    "Đặt 2 câu hỏi lựa chọn bằng 'Is [someone] [adj 1] or [adj 2]?' (chú ý ngữ điệu lên ở vế 1, xuống ở vế 2).",
+    "Hỏi về đồ vật hoặc căn phòng của một người bạn bằng sở hữu cách: 'Is [name]'s [noun] ... or ...?' và tự trả lời bằng 'It's ...'.",
+    "Dùng 'Were ... easy or difficult?' để hỏi về một kỳ thi hoặc buổi họp gần đây và trả lời bằng 'They were ...'."
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "id": "dd-05-location-2",
+  "order": 5,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/05-location-2.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/5-location-2.403/listen-and-type",
+  "title": "5. Location (2) — Chỉ đường ra ngân hàng",
+  "subtitle": "DailyDictation • Hội thoại A1 (6 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Chỉ đường & Giao tiếp xã giao",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 19.86,
+  "context": "Tình huống hỏi đường lịch sự ngoài phố: một người hỏi đường tới ngân hàng gần nhất và gặp người đi đường thân thiện tình cờ cũng đi hướng phố Geneva nên đề nghị dẫn đi cùng.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.19,
+      "speaker": "A",
+      "text": "Excuse me? Can you tell me the way to the nearest bank?",
+      "vi": "Xin lỗi? Bạn có thể chỉ giúp tôi đường tới ngân hàng gần nhất không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Can you tell me",
+          "detail": "'Can' đọc lướt nhẹ thành /kən/ (không nhấn mạnh), nối sang 'you' nghe nhanh như /kən jə ˈtel mi/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "the way to / nearest",
+          "detail": "'the way to...' là đường đi tới đâu; 'nearest' là dạng so sánh nhất của 'near' (gần nhất)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.74,
+      "end": 6.69,
+      "speaker": "B",
+      "text": "Yes, it's on Geneva Street.",
+      "vi": "Được chứ, nó nằm trên phố Geneva.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "on Geneva Street",
+          "detail": "Luôn dùng giới từ 'on' (không dùng 'in') trước tên đường/phố trong tiếng Anh Mỹ."
+        },
+        {
+          "type": "speech",
+          "phrase": "it's on",
+          "detail": "Âm /s/ cuối 'it's' nối liền sang 'on' thành /ɪts‿ɑːn/; 'Geneva' nhấn âm 2 /dʒəˈniː.və/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.24,
+      "end": 11.18,
+      "speaker": "B",
+      "text": "As a matter of fact, I'm going that way myself.",
+      "vi": "Thực ra thì chính tôi cũng đang đi hướng đó đây.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "As a matter of fact",
+          "detail": "Cụm nối siêu tự nhiên của người bản xứ, đọc liền một mạch /æz‿ə ˈmæt̬.ər‿əv fækt/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "that way / myself",
+          "detail": "'going that way' là đi về hướng đó; thêm 'myself' ở cuối để nhấn mạnh 'chính tôi cũng vậy'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.73,
+      "end": 15.02,
+      "speaker": "B",
+      "text": "So if you come with me, I will show you.",
+      "vi": "Nên nếu bạn đi cùng tôi, tôi sẽ chỉ cho bạn.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "if you come with me",
+          "detail": "Nối 'if you' nhẹ thành /ɪf jə/, chú ý âm /ð/ của 'with' trước âm môi /m/ của 'me'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 15.57,
+      "end": 17.44,
+      "speaker": "A",
+      "text": "Thanks very much.",
+      "vi": "Cảm ơn bạn rất nhiều.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Thanks very much",
+          "detail": "Cách cảm ơn thân thiện và trang trọng hơn 'Thanks' một chút (tương đương 'Thank you very much')."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.99,
+      "end": 19.86,
+      "speaker": "B",
+      "text": "You're welcome.",
+      "vi": "Không có gì đâu.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "You're welcome",
+          "detail": "'You're' đọc lướt thành /jʊr/ hoặc /jər/, dồn trọng âm vào âm tiết đầu của 'WEL-come'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Can you tell me",
+      "pronounced": "kun-yuh TELL me /kən jə ˈtel mi/",
+      "explain": "Khi nói 'Can you...', người bản xứ đọc giảm 'Can' thành /kən/ và 'you' thành /jə/, nhấn vào động từ chính 'tell'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "the nearest bank",
+      "pronounced": "da NEER-is bank /ðə ˈnɪr.ɪst bæŋk/",
+      "explain": "Âm /t/ cuối cụm phụ âm 'st' trong 'nearest' thường bị chặn hơi nhẹ khi đứng ngay trước phụ âm /b/ của 'bank'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.74,
+      "phrase": "it's on Geneva Street",
+      "pronounced": "its-on juh-NEE-vuh street /ɪts‿ɑːn/",
+      "explain": "Âm /s/ cuối 'it's' nối thẳng sang nguyên âm /ɑː/ của 'on'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.24,
+      "phrase": "As a matter of fact",
+      "pronounced": "az-uh MAD-er-uv fakt /æz‿ə ˈmæt̬.ər‿əv fækt/",
+      "explain": "Nối liên hoàn 5 từ thành một khối âm thanh; 'tt' trong 'matter' đọc thành flap /d/ và 'of' giảm thành /əv/.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.73,
+      "phrase": "come with me",
+      "pronounced": "kum with-mee /kʌm wɪð miː/",
+      "explain": "Đặt nhẹ đầu lưỡi ra giữa hai răng cho âm 'th' của 'with' rồi khép môi ngay sang chữ 'me'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.73,
+      "phrase": "if you come with me",
+      "pronounced": "if-yoo come with-me /ɪf‿juː/",
+      "explain": "Nối /f/ của 'if' sang 'you'; 'will' ở vế sau nói tự nhiên thường rút nhẹ /əl/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 15.57,
+      "phrase": "Thanks very much",
+      "pronounced": "thanks very much",
+      "explain": "Chú ý giữ âm cuối /ks/ của 'Thanks' và âm /tʃ/ rõ ở cuối 'much'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.99,
+      "phrase": "You're welcome",
+      "pronounced": "yer WEL-kum /jʊr ˈwel.kəm/",
+      "explain": "Không đọc nặng 'You are'; rút gọn nhanh 'You're' thành /jʊr/ hoặc /jər/ và nhấn rõ vào 'WEL'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "excuse",
+      "ipa": "/ɪkˈskjuːz/",
+      "pos": "v",
+      "meaning": "xin lỗi, thứ lỗi (dùng để mở lời lịch sự)",
+      "example": "Excuse me? Can you tell me the way to the nearest bank?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ɪkˈskjuːz/"
+    },
+    {
+      "lineId": "l1",
+      "word": "way",
+      "ipa": "/weɪ/",
+      "pos": "n",
+      "meaning": "con đường, lối đi, hướng đi",
+      "example": "Excuse me? Can you tell me the way to the nearest bank?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/weɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "nearest",
+      "ipa": "/ˈnɪrɪst/",
+      "pos": "adj",
+      "meaning": "gần nhất (so sánh nhất của near)",
+      "example": "Excuse me? Can you tell me the way to the nearest bank?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈnɪərɪst/"
+    },
+    {
+      "lineId": "l1",
+      "word": "tell",
+      "ipa": "/tel/",
+      "pos": "v",
+      "meaning": "nói cho biết, chỉ cho biết",
+      "example": "Excuse me? Can you tell me the way to the nearest bank?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/tel/"
+    },
+    {
+      "lineId": "l1",
+      "word": "bank",
+      "ipa": "/bæŋk/",
+      "pos": "n",
+      "meaning": "ngân hàng",
+      "example": "Excuse me? Can you tell me the way to the nearest bank?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/bæŋk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "street",
+      "ipa": "/striːt/",
+      "pos": "n",
+      "meaning": "con phố, đường phố",
+      "example": "Yes, it's on Geneva Street.",
+      "time": 3.74,
+      "level": "A1",
+      "ipaUk": "/striːt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "fact",
+      "ipa": "/fækt/",
+      "pos": "n",
+      "meaning": "sự thật, thực tế",
+      "example": "As a matter of fact, I'm going that way myself.",
+      "time": 7.24,
+      "level": "A1",
+      "ipaUk": "/fækt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "myself",
+      "ipa": "/maɪˈself/",
+      "pos": "pron",
+      "meaning": "chính tôi, tự tôi",
+      "example": "As a matter of fact, I'm going that way myself.",
+      "time": 7.24,
+      "level": "A2",
+      "ipaUk": "/maɪˈself/"
+    },
+    {
+      "lineId": "l3",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi, sắp (đi đâu / làm gì)",
+      "example": "As a matter of fact, I'm going that way myself.",
+      "time": 7.24,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "show",
+      "ipa": "/ʃəʊ/",
+      "pos": "v",
+      "meaning": "chỉ cho thấy, dẫn đường",
+      "example": "So if you come with me, I will show you.",
+      "time": 11.73,
+      "level": "A1",
+      "ipaUk": "/ʃəʊ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "adv",
+      "meaning": "nhiều (dùng với 'very much', 'so much')",
+      "example": "Thanks very much.",
+      "time": 15.57,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "welcome",
+      "ipa": "/ˈwelkəm/",
+      "pos": "adj",
+      "meaning": "được chào đón (trong 'You're welcome': không có gì)",
+      "example": "You're welcome.",
+      "time": 17.99,
+      "level": "A1",
+      "ipaUk": "/ˈwelkəm/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "Excuse me",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "xin lỗi (khi muốn gọi ai đó để hỏi đường hoặc nhờ giúp)",
+      "example": "Excuse me? Can you tell me the way to the nearest bank?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪkˈskjuːz miː/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "the way to",
+      "ipa": "/ðə weɪ tuː/",
+      "pos": "cụm danh từ",
+      "meaning": "đường đi tới (một địa điểm)",
+      "example": "Excuse me? Can you tell me the way to the nearest bank?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ðə weɪ tuː/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "As a matter of fact",
+      "ipa": "/əz ə ˈmætər əv fækt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "thực ra thì, trên thực tế là",
+      "example": "As a matter of fact, I'm going that way myself.",
+      "time": 7.24,
+      "level": "B2",
+      "ipaUk": "/əz ə ˈmætər əv fækt/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "come with me",
+      "ipa": "/kʌm wɪð miː/",
+      "pos": "cụm động từ",
+      "meaning": "đi cùng với tôi",
+      "example": "So if you come with me, I will show you.",
+      "time": 11.73,
+      "level": "A1",
+      "ipaUk": "/kʌm wɪð miː/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "You're welcome",
+      "ipa": "/jʊr ˈwelkəm/",
+      "pos": "cụm giao tiếp",
+      "meaning": "không có gì (đáp lại lời cảm ơn)",
+      "example": "You're welcome.",
+      "time": 17.99,
+      "level": "A1",
+      "ipaUk": "/jʊə ˈwelkəm/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Excuse me? Can you tell me the way to [the place]?",
+      "meaning": "Xin lỗi? Bạn có thể chỉ cho tôi đường tới [địa điểm] được không?",
+      "nuance": "Mẫu câu hỏi đường lịch sự chuẩn mực nhất khi nhờ người lạ giúp đỡ ở nơi công cộng.",
+      "quote": "Excuse me? Can you tell me the way to the nearest bank?",
+      "time": 0.0,
+      "examples": [
+        "Excuse me? Can you tell me the way to the nearest subway station?",
+        "Excuse me? Can you tell me the way to the HR office?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "It's on [Name] Street.",
+      "meaning": "Nó nằm trên phố [Tên phố].",
+      "nuance": "Dùng giới từ 'on' với tên đường không có số nhà (còn có số nhà cụ thể thì dùng 'at', ví dụ: at 70 Maple Street).",
+      "quote": "Yes, it's on Geneva Street.",
+      "time": 3.74,
+      "examples": [
+        "The bookstore is on Le Loi Street.",
+        "Our new clinic is on Nguyen Hue Street."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "As a matter of fact, I'm [doing something] myself.",
+      "meaning": "Thực ra thì chính tôi cũng đang [làm việc đó] đây.",
+      "nuance": "Cụm mở đầu cực hay để bổ sung thông tin bất ngờ hoặc trùng hợp, nghe rất tự nhiên và bản xứ.",
+      "quote": "As a matter of fact, I'm going that way myself.",
+      "time": 7.24,
+      "examples": [
+        "As a matter of fact, I'm heading to the airport myself.",
+        "As a matter of fact, I'm working on that same project myself."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "If you come with me, I will [help / show you].",
+      "meaning": "Nếu bạn đi cùng tôi, tôi sẽ [giúp / chỉ cho bạn].",
+      "nuance": "Câu điều kiện loại 1 dùng để đưa ra lời đề nghị giúp đỡ thân thiện ngay lập tức.",
+      "quote": "So if you come with me, I will show you.",
+      "time": 11.73,
+      "examples": [
+        "If you come with me, I will show you the conference room.",
+        "If you wait two minutes, I will give you a ride."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l5",
+      "chunk": "Thanks very much [for + N / V-ing]. — You're welcome.",
+      "meaning": "Cảm ơn rất nhiều [vì điều gì]. — Không có gì đâu.",
+      "nuance": "Cặp giao tiếp lịch sự kinh điển; nhớ dùng 'Thanks very much' (không nói 'Thanks you').",
+      "quote": "Thanks very much. / You're welcome.",
+      "time": 15.57,
+      "examples": [
+        "Thanks very much for showing me the way! — You're welcome.",
+        "Thanks very much for your help today. — You're welcome."
+      ],
+      "level": "A1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Xin lỗi? Bạn có thể chỉ giúp tôi đường tới ngân hàng gần nhất không?",
+      "en": "Excuse me? Can you tell me the way to the nearest bank?",
+      "tip": "Đọc lướt 'Can you' → 'kun-yuh', nhấn 'tell', 'way' và 'nearest bank'.",
+      "backchain": [
+        "the nearest bank?",
+        "the way to the nearest bank?",
+        "Can you tell me the way to the nearest bank?",
+        "Excuse me? Can you tell me the way to the nearest bank?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Được chứ, nó nằm trên phố Geneva.",
+      "en": "Yes, it's on Geneva Street.",
+      "tip": "Dùng giới từ 'on' trước tên phố, nối it's_on → /ɪts‿ɑːn/.",
+      "backchain": [
+        "on Geneva Street.",
+        "Yes, it's on Geneva Street."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Thực ra thì chính tôi cũng đang đi hướng đó đây.",
+      "en": "As a matter of fact, I'm going that way myself.",
+      "tip": "Nối liền cả cụm 'As a matter of fact' thành một nhịp.",
+      "backchain": [
+        "that way myself.",
+        "I'm going that way myself.",
+        "As a matter of fact, I'm going that way myself."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Nên nếu bạn đi cùng tôi, tôi sẽ chỉ cho bạn.",
+      "en": "So if you come with me, I will show you.",
+      "tip": "Đọc rõ âm /ð/ của 'with' trước 'me'.",
+      "backchain": [
+        "I will show you.",
+        "if you come with me, I will show you.",
+        "So if you come with me, I will show you."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Cảm ơn bạn rất nhiều.",
+      "en": "Thanks very much.",
+      "tip": "Có âm /s/ cuối 'Thanks' (khác với 'Thank you very much').",
+      "backchain": [
+        "very much.",
+        "Thanks very much."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Không có gì đâu.",
+      "en": "You're welcome.",
+      "tip": "Lướt nhanh 'You're' thành /jʊr/ và nhấn 'WEL'.",
+      "backchain": [
+        "welcome.",
+        "You're welcome."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Xin lỗi? Bạn có thể chỉ cho tôi đường tới hiệu thuốc gần nhất không?",
+      "en": "Excuse me? Can you tell me the way to the nearest pharmacy?",
+      "tip": "Áp dụng mẫu hỏi đường lịch sự vào tình huống thực tế.",
+      "backchain": [
+        "the nearest pharmacy?",
+        "the way to the nearest pharmacy?",
+        "Excuse me? Can you tell me the way to the nearest pharmacy?"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Thực ra thì tôi cũng đang đi lên tầng 5 đây; đi cùng tôi, tôi sẽ chỉ phòng họp cho bạn.",
+      "en": "As a matter of fact, I'm going to the fifth floor myself; if you come with me, I will show you the meeting room.",
+      "tip": "Kết hợp 2 mẫu câu 'As a matter of fact' + 'If you come with me, I will show you'.",
+      "backchain": [
+        "I will show you the meeting room.",
+        "if you come with me, I will show you the meeting room.",
+        "As a matter of fact, I'm going to the fifth floor myself; if you come with me, I will show you the meeting room."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Người đi đường hỏi thăm (Street)",
+      "scenario": "Một người nước ngoài chặn bạn lại trên phố để hỏi đường tới cây ATM hoặc ngân hàng gần nhất, và bạn cũng đang đi cùng hướng.",
+      "question": "Excuse me? Can you tell me the way to the nearest bank?",
+      "targetChunks": [
+        "It's on [Name] Street",
+        "As a matter of fact, I'm going that way myself",
+        "If you come with me, I will show you"
+      ],
+      "sampleAnswer": "Yes, it's on Le Loi Street. As a matter of fact, I'm going that way myself. So if you come with me, I will show you."
+    },
+    {
+      "id": "rp2",
+      "role": "Khách đến thăm văn phòng (Office Visitor)",
+      "scenario": "Khách đến công ty lần đầu và hỏi đường tới phòng họp hoặc quầy lễ tân ở tòa nhà bên cạnh.",
+      "question": "Excuse me, could you help me? I'm looking for the main conference room.",
+      "targetChunks": [
+        "As a matter of fact, I'm going [there] myself",
+        "If you come with me, I will show you"
+      ],
+      "sampleAnswer": "Sure! As a matter of fact, I'm going that way myself. If you come with me, I will show you right now."
+    },
+    {
+      "id": "rp3",
+      "role": "Người bản địa nhiệt tình giúp đỡ (Traveler Asking)",
+      "scenario": "Bạn đang du lịch ở thành phố mới và muốn hỏi đường tới ga tàu gần nhất rồi cảm ơn người chỉ đường.",
+      "question": "Hi there, do you need any help finding something around here?",
+      "targetChunks": [
+        "Can you tell me the way to [the place]?",
+        "Thanks very much"
+      ],
+      "sampleAnswer": "Yes, please! Can you tell me the way to the nearest train station? Thanks very much for your help!"
+    }
+  ],
+  "step5Prompts": [
+    "Luyện đọc trôi chảy câu hỏi đường lịch sự 'Excuse me? Can you tell me the way to the nearest ...?' với 3 địa điểm khác nhau (bank, pharmacy, coffee shop).",
+    "Đặt 1 câu tình huống ngoài đời hoặc công sở có chứa cụm 'As a matter of fact, I'm ... myself'.",
+    "Đóng vai người nhiệt tình giúp khách tìm đường tới phòng họp bằng mẫu 'If you come with me, I will show you...'."
+  ]
+}

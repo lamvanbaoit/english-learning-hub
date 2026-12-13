@@ -1,0 +1,804 @@
+{
+  "id": "dd-51-its-beginning-to-snow",
+  "order": 46,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/51-its-beginning-to-snow.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/51-its-beginning-to-snow.449/listen-and-type",
+  "title": "51. It's Beginning to Snow. — Trời bắt đầu có tuyết rồi.",
+  "subtitle": "DailyDictation • Hội thoại A2 (12 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Thời tiết mùa đông & Lái xe trời tuyết",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 39.75,
+  "context": "Đoạn hội thoại hài hước ở trình độ A2 về thời tiết mùa đông: người A khen tuyết rơi rất đẹp nhưng người B lại cực kỳ ghét vì phải lái xe đi làm quãng đường 6 dặm trong trận tuyết dự báo dày tới 12 inch. Sau khi nhận lời dặn dò lái xe cẩn thận, người B bất ngờ hỏi mượn luôn chiếc ô tô của người A.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Do you like snow?",
+      "vi": "Bạn có thích tuyết không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Do you",
+          "detail": "Đọc nối lướt thành /dəjə/ trong giao tiếp thường ngày."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.59,
+      "speaker": "B",
+      "text": "No! I hate it!",
+      "vi": "Không! Mình ghét tuyết lắm!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "hate it",
+          "detail": "Âm /t/ nằm giữa hai nguyên âm chuyển thành flap T giọng Mỹ: /ˈheɪt̬.ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.14,
+      "end": 8.66,
+      "speaker": "A",
+      "text": "Why? Snow is so pretty.",
+      "vi": "Sao thế? Tuyết đẹp lắm mà.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Snow is",
+          "detail": "Chèn bán nguyên âm /w/ tự nhiên giữa 'Snow' và 'is' thành /snoʊ‿wɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.21,
+      "end": 12.38,
+      "speaker": "B",
+      "text": "Yes, but I don't like to drive in it.",
+      "vi": "Ừ, nhưng mình không thích lái xe dưới trời tuyết.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "drive in it",
+          "detail": "Giới từ 'in' dùng với các điều kiện thời tiết: 'drive in the snow / in the rain' (lái xe dưới trời tuyết/mưa)."
+        },
+        {
+          "type": "speech",
+          "phrase": "drive in it",
+          "detail": "Nối phụ âm sang nguyên âm liên hoàn thành /draɪv‿ɪn‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.93,
+      "end": 15.02,
+      "speaker": "A",
+      "text": "Well, it's beginning to snow.",
+      "vi": "À, trời đang bắt đầu có tuyết rồi đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "it's beginning to snow",
+          "detail": "Dùng chủ ngữ giả 'it' cho thời tiết; ở đây 'snow' đóng vai trò động từ (tuyết rơi)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.57,
+      "end": 18.09,
+      "speaker": "B",
+      "text": "And I have to drive to work.",
+      "vi": "Mà mình lại phải lái xe đi làm nữa chứ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "have to",
+          "detail": "Khi mang nghĩa 'phải làm gì', âm /v/ trong 'have' biến thành âm vô thanh /f/ nối liền với 'to': /ˈhæf.tə/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.64,
+      "end": 20.51,
+      "speaker": "A",
+      "text": "How far is it to work?",
+      "vi": "Từ đây đến chỗ làm bao xa?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How far is it to ...?",
+          "detail": "Mẫu câu chuẩn để hỏi khoảng cách từ chỗ hiện tại đến một địa điểm."
+        },
+        {
+          "type": "speech",
+          "phrase": "far is it",
+          "detail": "Nối âm liên tiếp /r/ và /z/ trong 'far is it' nghe mượt thành /fɑːr‿ɪz‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.06,
+      "end": 25.55,
+      "speaker": "B",
+      "text": "Six miles. Are we going to get much snow?",
+      "vi": "Sáu dặm. Liệu chỗ mình có nhiều tuyết không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "miles / get much snow",
+          "detail": "1 dặm (mile) ≈ 1,6 km (6 miles ≈ 9,6 km); 'get snow/rain' là cách nói tự nhiên chỉ việc một khu vực đón tuyết/mưa."
+        },
+        {
+          "type": "speech",
+          "phrase": "going to",
+          "detail": "Thường rút gọn thành 'gonna' (/ˈɡʌn.ə/) trong tiếng Anh nói tự nhiên."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.1,
+      "end": 28.35,
+      "speaker": "A",
+      "text": "About twelve inches, they say.",
+      "vi": "Người ta bảo khoảng 12 inch (khoảng 30 cm).",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "twelve inches / they say",
+          "detail": "12 inches = 1 foot ≈ 30,5 cm tuyết (khá dày!); 'they say' nghĩa là 'người ta/bản tin dự báo nói vậy'."
+        },
+        {
+          "type": "speech",
+          "phrase": "twelve inches",
+          "detail": "Nối âm /v/ cuối 'twelve' sang 'inches' thành /twelv‿ˈɪn.tʃɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 28.9,
+      "end": 33.01,
+      "speaker": "B",
+      "text": "Oh no! Driving will be dangerous!",
+      "vi": "Ôi không! Lái xe thế thì nguy hiểm lắm!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Driving",
+          "detail": "Danh động từ (gerund) đóng vai trò chủ ngữ của câu: 'Việc lái xe sẽ rất nguy hiểm'."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 33.56,
+      "end": 35.43,
+      "speaker": "A",
+      "text": "Please be careful!",
+      "vi": "Làm ơn lái xe cẩn thận nhé!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "be careful",
+          "detail": "Câu dặn dò quan tâm phổ biến trước khi ai đó ra đường hoặc làm việc có rủi ro."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 35.98,
+      "end": 39.75,
+      "speaker": "B",
+      "text": "I will, by the way, can I borrow your car?",
+      "vi": "Mình sẽ cẩn thận, à nhân tiện, mình mượn xe ô tô của bạn được không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "by the way",
+          "detail": "Cụm chuyển ý kinh điển ('à nhân tiện / à mà này') để khéo léo chen thêm một yêu cầu hay chủ đề mới."
+        },
+        {
+          "type": "speech",
+          "phrase": "can I borrow",
+          "detail": "'can' giảm âm và nối /n/ sang 'I' thành /kən‿aɪ/; giọng Mỹ đọc 'borrow' là /ˈbɑːr.oʊ/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Do you like snow?",
+      "pronounced": "də-yə layk snoh",
+      "explain": "'Do you' đọc lướt gọn thành /dəjə/; chú ý phát âm rõ âm cuối /k/ của 'like' trước cụm phụ âm /sn/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "No! I hate it!",
+      "pronounced": "noh | ay HAY-dɪt",
+      "explain": "Nối âm flap T giọng Mỹ giữa 'hate' và 'it' thành /ˈheɪt̬.ɪt/, nhấn mạnh rõ chữ 'hate'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.14,
+      "phrase": "Snow is so pretty.",
+      "pronounced": "snoh-wɪz soh PRɪ-dee",
+      "explain": "Chèn bán nguyên âm /w/ giữa 'Snow' và 'is' (/snoʊ‿wɪz/); 'pretty' phát âm với nguyên âm /ɪ/ và flap T (/ˈprɪt̬.i/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.21,
+      "phrase": "but I don't like to drive in it.",
+      "pronounced": "bʌ-day dohn layk tə dray-vɪ-nɪt",
+      "explain": "Nối flap T 'but I' (/bʌt̬‿aɪ/), nuốt nhẹ /t/ cuối 'don't', giảm 'to' thành /tə/, và nối liên hoàn 'drive in it' (/draɪv‿ɪn‿ɪt/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.93,
+      "phrase": "it's beginning to snow.",
+      "pronounced": "ɪts bɪ-GIN-ɪŋ tə snoh",
+      "explain": "'beginning' nhấn trọng âm 2 (/bɪˈɡɪn.ɪŋ/); giới từ 'to' giảm âm nhanh thành /tə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 15.57,
+      "phrase": "I have to drive to work.",
+      "pronounced": "ay HÆF-tə drayv tə wərk",
+      "explain": "Cụm 'have to' (phải làm gì) luôn vô thanh hóa /v/ thành /f/ và giảm 'to' thành /ˈhæf.tə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.64,
+      "phrase": "How far is it to work?",
+      "pronounced": "how FA-rɪ-zɪt tə wərk",
+      "explain": "Nối âm liên tiếp /r/ và /z/ trong 'far is it' (/fɑːr‿ɪz‿ɪt/), giữ nhịp 'to' nhẹ /tə/ trước 'work'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.06,
+      "phrase": "Are we going to get much snow?",
+      "pronounced": "ər wee gən-ə get mʌch snoh",
+      "explain": "'going to' rút gọn tự nhiên thành 'gonna' (/ˈɡʌn.ə/); âm /t/ cuối 'get' chặn hơi trước /m/ của 'much'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 26.1,
+      "phrase": "About twelve inches, they say.",
+      "pronounced": "ə-bowt twel-VIN-chəz ðay say",
+      "explain": "Nối âm /v/ cuối 'twelve' sang nguyên âm đầu của 'inches' (/twelv‿ˈɪn.tʃɪz/); nhớ phát âm rõ đuôi số nhiều /-ɪz/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 28.9,
+      "phrase": "Driving will be dangerous!",
+      "pronounced": "DRAY-vɪŋ wəl bee DAYN-jə-rəs",
+      "explain": "Trợ động từ 'will' đọc lướt thành /wəl/; từ 'dangerous' gồm 3 âm tiết nhấn âm đầu (/ˈdeɪn.dʒər.əs/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l12",
+      "time": 35.98,
+      "phrase": "by the way, can I borrow your car?",
+      "pronounced": "bay ðə way kə-nay BAR-oh yər kar",
+      "explain": "Nối âm giảm nhẹ 'can I' (/kən‿aɪ/); giọng Mỹ đọc 'borrow' với nguyên âm mở /ɑː/ (/ˈbɑːr.oʊ/) và giảm 'your' còn /jər/.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "thích",
+      "example": "Do you like snow?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "snow",
+      "ipa": "/snəʊ/",
+      "pos": "n",
+      "meaning": "tuyết (danh từ không đếm được)",
+      "example": "Do you like snow?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/snəʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "hate",
+      "ipa": "/heɪt/",
+      "pos": "v",
+      "meaning": "ghét, cực kỳ không thích",
+      "example": "No! I hate it!",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/heɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adv",
+      "meaning": "tại sao",
+      "example": "Why? Snow is so pretty.",
+      "time": 6.14,
+      "level": "A1",
+      "ipaUk": "/waɪ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "so",
+      "ipa": "/səʊ/",
+      "pos": "adv",
+      "meaning": "rất, quá, đến thế",
+      "example": "Why? Snow is so pretty.",
+      "time": 6.14,
+      "level": "A1",
+      "ipaUk": "/səʊ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "pretty",
+      "ipa": "/ˈprɪti/",
+      "pos": "adj",
+      "meaning": "đẹp mắt, xinh đẹp",
+      "example": "Why? Snow is so pretty.",
+      "time": 6.14,
+      "level": "A1",
+      "ipaUk": "/ˈprɪti/"
+    },
+    {
+      "lineId": "l4",
+      "word": "but",
+      "ipa": "/bʌt/",
+      "pos": "conj",
+      "meaning": "nhưng, tuy nhiên",
+      "example": "Yes, but I don't like to drive in it.",
+      "time": 9.21,
+      "level": "A1",
+      "ipaUk": "/bʌt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "drive",
+      "ipa": "/draɪv/",
+      "pos": "v",
+      "meaning": "lái xe (ô tô)",
+      "example": "Yes, but I don't like to drive in it.",
+      "time": 9.21,
+      "level": "A1",
+      "ipaUk": "/draɪv/"
+    },
+    {
+      "lineId": "l5",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "à, ừm (từ đệm mở đầu câu nói)",
+      "example": "Well, it's beginning to snow.",
+      "time": 12.93,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l5",
+      "word": "beginning",
+      "ipa": "/bɪˈɡɪnɪŋ/",
+      "pos": "v",
+      "meaning": "đang bắt đầu (V-ing của begin)",
+      "example": "Well, it's beginning to snow.",
+      "time": 12.93,
+      "level": "A1",
+      "ipaUk": "/bɪˈɡɪnɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "snow",
+      "ipa": "/snəʊ/",
+      "pos": "v",
+      "meaning": "đổ tuyết, có tuyết rơi (dạng động từ của snow)",
+      "example": "Well, it's beginning to snow.",
+      "time": 12.93,
+      "level": "A1",
+      "ipaUk": "/snəʊ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "work",
+      "ipa": "/wɜːrk/",
+      "pos": "n",
+      "meaning": "chỗ làm, nơi làm việc",
+      "example": "And I have to drive to work.",
+      "time": 15.57,
+      "level": "A1",
+      "ipaUk": "/wɜːk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "far",
+      "ipa": "/fɑːr/",
+      "pos": "adv",
+      "meaning": "xa (trong câu hỏi khoảng cách How far)",
+      "example": "How far is it to work?",
+      "time": 18.64,
+      "level": "A1",
+      "ipaUk": "/fɑː(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "six",
+      "ipa": "/sɪks/",
+      "pos": "num",
+      "meaning": "số sáu (6)",
+      "example": "Six miles. Are we going to get much snow?",
+      "time": 21.06,
+      "level": "A1",
+      "ipaUk": "/sɪks/"
+    },
+    {
+      "lineId": "l8",
+      "word": "miles",
+      "ipa": "/maɪlz/",
+      "pos": "n",
+      "meaning": "dặm (đơn vị đo khoảng cách, 1 dặm ≈ 1,6 km; số nhiều của mile)",
+      "example": "Six miles. Are we going to get much snow?",
+      "time": 21.06,
+      "level": "A1",
+      "ipaUk": "/maɪlz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "có, hứng chịu (mưa, tuyết, thời tiết)",
+      "example": "Six miles. Are we going to get much snow?",
+      "time": 21.06,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l8",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "det",
+      "meaning": "nhiều (dùng trước danh từ không đếm được trong câu hỏi/phủ định)",
+      "example": "Six miles. Are we going to get much snow?",
+      "time": 21.06,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "adv",
+      "meaning": "khoảng chừng, xấp xỉ",
+      "example": "About twelve inches, they say.",
+      "time": 26.1,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "twelve",
+      "ipa": "/twelv/",
+      "pos": "num",
+      "meaning": "mười hai (12)",
+      "example": "About twelve inches, they say.",
+      "time": 26.1,
+      "level": "A1",
+      "ipaUk": "/twelv/"
+    },
+    {
+      "lineId": "l9",
+      "word": "inches",
+      "ipa": "/ɪntʃɪz/",
+      "pos": "n",
+      "meaning": "inch (đơn vị đo độ dài, 1 inch ≈ 2,54 cm; số nhiều của inch)",
+      "example": "About twelve inches, they say.",
+      "time": 26.1,
+      "level": "B2",
+      "ipaUk": "/ɪntʃɪz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "v",
+      "meaning": "nói, đưa tin, dự báo",
+      "example": "About twelve inches, they say.",
+      "time": 26.1,
+      "level": "A1",
+      "ipaUk": "/seɪ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "driving",
+      "ipa": "/ˈdraɪvɪŋ/",
+      "pos": "n",
+      "meaning": "việc lái xe (danh động từ của drive)",
+      "example": "Oh no! Driving will be dangerous!",
+      "time": 28.9,
+      "level": "A2",
+      "ipaUk": "/ˈdraɪvɪŋ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "dangerous",
+      "ipa": "/ˈdeɪndʒərəs/",
+      "pos": "adj",
+      "meaning": "nguy hiểm",
+      "example": "Oh no! Driving will be dangerous!",
+      "time": 28.9,
+      "level": "A1",
+      "ipaUk": "/ˈdeɪndʒərəs/"
+    },
+    {
+      "lineId": "l11",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "interj",
+      "meaning": "làm ơn, xin hãy",
+      "example": "Please be careful!",
+      "time": 33.56,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l11",
+      "word": "careful",
+      "ipa": "/ˈkerfl/",
+      "pos": "adj",
+      "meaning": "cẩn thận, thận trọng",
+      "example": "Please be careful!",
+      "time": 33.56,
+      "level": "A2",
+      "ipaUk": "/ˈkeəfl/"
+    },
+    {
+      "lineId": "l12",
+      "word": "way",
+      "ipa": "/weɪ/",
+      "pos": "n",
+      "meaning": "đường, cách (dùng trong cụm by the way – nhân tiện)",
+      "example": "I will, by the way, can I borrow your car?",
+      "time": 35.98,
+      "level": "A1",
+      "ipaUk": "/weɪ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "borrow",
+      "ipa": "/ˈbɔːrəʊ/",
+      "pos": "v",
+      "meaning": "mượn (của ai đó)",
+      "example": "I will, by the way, can I borrow your car?",
+      "time": 35.98,
+      "level": "A2",
+      "ipaUk": "/ˈbɒrəʊ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "pos": "n",
+      "meaning": "xe ô tô",
+      "example": "I will, by the way, can I borrow your car?",
+      "time": 35.98,
+      "level": "A1",
+      "ipaUk": "/kɑː(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l4",
+      "phrase": "drive in it",
+      "ipa": "/draɪv ɪn ɪt/",
+      "pos": "cụm động từ",
+      "meaning": "lái xe trong điều kiện thời tiết đó (trời tuyết/mưa)",
+      "example": "Yes, but I don't like to drive in it.",
+      "time": 9.21,
+      "level": "A2",
+      "ipaUk": "/draɪv ɪn ɪt/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "begin to snow",
+      "ipa": "/bɪˈɡɪn tə snəʊ/",
+      "pos": "cụm động từ",
+      "meaning": "bắt đầu có tuyết rơi",
+      "example": "Well, it's beginning to snow.",
+      "time": 12.93,
+      "level": "A2",
+      "ipaUk": "/bɪˈɡɪn tə snəʊ/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "have to",
+      "ipa": "/hæv tuː/",
+      "pos": "cụm động từ",
+      "meaning": "phải làm gì (do hoàn cảnh bắt buộc)",
+      "example": "And I have to drive to work.",
+      "time": 15.57,
+      "level": "A1",
+      "ipaUk": "/hæv tuː/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "How far ...?",
+      "ipa": "/haʊ fɑːr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Bao xa? (hỏi khoảng cách)",
+      "example": "How far is it to work?",
+      "time": 18.64,
+      "level": "A1",
+      "ipaUk": "/haʊ fɑː(r)/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "they say",
+      "ipa": "/ðeɪ seɪ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "người ta bảo / theo dự báo thì là vậy",
+      "example": "About twelve inches, they say.",
+      "time": 26.1,
+      "level": "B1",
+      "ipaUk": "/ðeɪ seɪ/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "be careful",
+      "ipa": "/biː ˈkerfl/",
+      "pos": "cụm động từ",
+      "meaning": "hãy cẩn thận",
+      "example": "Please be careful!",
+      "time": 33.56,
+      "level": "A1",
+      "ipaUk": "/biː ˈkeəfl/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "by the way",
+      "ipa": "/baɪ ðə weɪ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "nhân tiện, à mà này (dùng để chuyển ý tự nhiên)",
+      "example": "I will, by the way, can I borrow your car?",
+      "time": 35.98,
+      "level": "A2",
+      "ipaUk": "/baɪ ðə weɪ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l4",
+      "chunk": "I don't like to [base verb] in [weather / condition].",
+      "meaning": "Tôi không thích [làm gì] dưới [thời tiết / hoàn cảnh đó].",
+      "nuance": "Diễn đạt thói quen hoặc sự ngại ngùng trước một điều kiện thời tiết hay môi trường cụ thể.",
+      "quote": "Yes, but I don't like to drive in it.",
+      "time": 9.21,
+      "examples": [
+        "I don't like to drive in heavy rain at night.",
+        "I don't like to run outside in freezing weather."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l5",
+      "chunk": "It's beginning to [weather verb].",
+      "meaning": "Trời đang bắt đầu [mưa / đổ tuyết / ...].",
+      "nuance": "Dùng để thông báo hiện tượng thời tiết vừa mới khởi phát ngay lúc nói (rain, snow, get dark, cool down).",
+      "quote": "Well, it's beginning to snow.",
+      "time": 12.93,
+      "examples": [
+        "Let's head inside—it's beginning to rain.",
+        "It's beginning to get cold; you should wear a jacket."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "I have to [base verb] to [place].",
+      "meaning": "Tôi phải [làm gì] tới [địa điểm].",
+      "nuance": "Nói về việc đi lại bắt buộc theo lịch trình hằng ngày; nhớ phát âm gọn 'have to' là /ˈhæf.tə/.",
+      "quote": "And I have to drive to work.",
+      "time": 15.57,
+      "examples": [
+        "I have to drive to the airport at 5 a.m. tomorrow.",
+        "I have to walk to the station because my bike has a flat tire."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "How far is it to [place]?",
+      "meaning": "Từ đây tới [địa điểm] bao xa?",
+      "nuance": "Cực kỳ hữu dụng khi hỏi đường, hỏi quãng đường đi làm hay ước lượng thời gian di chuyển.",
+      "quote": "How far is it to work?",
+      "time": 18.64,
+      "examples": [
+        "How far is it to the nearest subway station?",
+        "How far is it from your hotel to the beach?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "Are we going to get much [uncountable noun]?",
+      "meaning": "Liệu chỗ mình có sắp có nhiều [tuyết / mưa / ...] không?",
+      "nuance": "Cách hỏi dự báo thời tiết hoặc lượng công việc rất tự nhiên của người bản xứ Mỹ.",
+      "quote": "Six miles. Are we going to get much snow?",
+      "time": 21.06,
+      "examples": [
+        "Are we going to get much rain this weekend?",
+        "Are we going to get much traffic at this hour?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "[V-ing] will be [adj]!",
+      "meaning": "Việc [làm gì] sẽ rất [tính từ] đấy!",
+      "nuance": "Dùng danh động từ (V-ing) làm chủ ngữ để nhận xét hoặc dự đoán về một hoạt động sắp diễn ra.",
+      "quote": "Oh no! Driving will be dangerous!",
+      "time": 28.9,
+      "examples": [
+        "Walking home in this storm will be impossible!",
+        "Finding a parking spot downtown will be tricky tonight."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l12",
+      "chunk": "By the way, can I borrow your [noun]?",
+      "meaning": "À nhân tiện, mình mượn [đồ vật] của bạn được không?",
+      "nuance": "Dùng 'by the way' làm bước đệm mềm mại trước khi đưa ra lời nhờ vả hoặc hỏi mượn đồ một cách thân mật.",
+      "quote": "I will, by the way, can I borrow your car?",
+      "time": 35.98,
+      "examples": [
+        "By the way, can I borrow your umbrella? I forgot mine.",
+        "By the way, can I borrow your phone charger for ten minutes?"
+      ],
+      "level": "A2"
+    }
+  ]
+}

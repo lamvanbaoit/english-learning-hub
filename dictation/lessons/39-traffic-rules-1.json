@@ -1,0 +1,735 @@
+{
+  "id": "dd-39-traffic-rules-1",
+  "order": 36,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/39-traffic-rules-1.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/39-traffic-rules-1.437/listen-and-type",
+  "title": "39. Traffic Rules (1) — Luật giao thông (1)",
+  "subtitle": "DailyDictation • Hội thoại B1 (7 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Giao thông & Đời sống",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 28.93,
+  "context": "Đoạn hội thoại hài hước (trình độ B1) về luật đỗ xe: người bạn (A) nhắc Sara (B) không được đỗ xe ở trạm xe buýt vì sẽ bị phạt, nhưng Sara tự tin rằng đã 5 giờ 30 chiều nên các nhân viên kiểm soát đỗ xe đều về nhà hết rồi. Ngay giây tiếp theo, cú ngoặt bất ngờ xảy ra khi một nhân viên kiểm soát đỗ xe xuất hiện và hỏi lịch sự: 'Đây có phải xe của cô không ạ?'.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.6,
+      "speaker": "A",
+      "text": "Sara, you can't park here! It's a bus stop.",
+      "vi": "Sara, cậu không được đỗ xe ở đây đâu! Đây là trạm xe buýt mà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "can't park here",
+          "detail": "'can't' ở đây mang nghĩa cấm đoán theo quy định ('không được phép'), không phải thiếu khả năng."
+        },
+        {
+          "type": "speech",
+          "phrase": "bus stop",
+          "detail": "Hai âm /s/ liền nhau ở cuối 'bus' và đầu 'stop' gộp lại thành một âm /s/ kéo dài mượt mà."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 4.15,
+      "end": 9.05,
+      "speaker": "B",
+      "text": "Oh, we'll be back in a few minutes. It's OK.",
+      "vi": "Ôi, tụi mình sẽ quay lại sau vài phút thôi. Không sao đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in a few minutes",
+          "detail": "Giới từ 'in' + khoảng thời gian dùng để nói 'trong vòng / sau bao lâu nữa' tính từ hiện tại."
+        },
+        {
+          "type": "speech",
+          "phrase": "back in a",
+          "detail": "Chuỗi nối âm rất nhanh: /bæk‿ɪn‿ə/, nghe dính liền như 'ba-ki-nə'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 9.6,
+      "end": 14.04,
+      "speaker": "A",
+      "text": "Oh, no, it isn't. You'll get a parking ticket if you leave it here.",
+      "vi": "Ồ, không ổn chút nào đâu. Cậu sẽ bị phạt đỗ xe nếu để xe ở đây đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get a parking ticket",
+          "detail": "Cụm động từ cực thông dụng nghĩa là 'bị ghi giấy phạt đỗ xe sai quy định'."
+        },
+        {
+          "type": "speech",
+          "phrase": "get a",
+          "detail": "Chữ 't' cuối 'get' kẹp giữa hai nguyên âm biến thành flap T (/t̬/ nghe như /d/): /ɡet̬‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 14.59,
+      "end": 21.67,
+      "speaker": "B",
+      "text": "No, I won't. It's 5:30. All the traffic wardens have gone home.",
+      "vi": "Không bị đâu. 5 giờ 30 rồi. Tất cả nhân viên kiểm soát đỗ xe đều về nhà hết rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "traffic wardens",
+          "detail": "Nhân viên kiểm soát đỗ xe / tuần tra giao thông chuyên đi kiểm tra và lập biên bản xe đỗ sai nơi quy định (Mỹ cũng hay gọi là 'parking enforcement officers')."
+        },
+        {
+          "type": "speech",
+          "phrase": "wardens have",
+          "detail": "Trợ động từ 'have' không nhấn bị nuốt âm /h/ và rút gọn thành /əv/, nối ngay sau 'wardens'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 22.22,
+      "end": 24.09,
+      "speaker": "A",
+      "text": "Sara!",
+      "vi": "Sara ơi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Sara!",
+          "detail": "Tiếng gọi giật giọng cảnh báo khi người bạn vừa trông thấy nhân viên kiểm soát đỗ xe đi tới."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 24.64,
+      "end": 26.51,
+      "speaker": "B",
+      "text": "Yes?",
+      "vi": "Gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Yes?",
+          "detail": "Ngữ điệu lên cao ngắn gọn dùng để đáp lại khi có người gọi tên mình ('Dạ? / Gì vậy?')."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 27.06,
+      "end": 28.93,
+      "speaker": "A",
+      "text": "Is this your car, ma'am?",
+      "vi": "Thưa cô, đây có phải là xe của cô không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "ma'am",
+          "detail": "Cú ngoặt hài hước: đây là lời nhân viên kiểm soát đỗ xe vừa xuất hiện; 'ma'am' (/mæm/) là cách gọi lịch sự với phụ nữ (viết tắt của 'madam')."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "you can't park here",
+      "pronounced": "yə kænt pɑːrk hɪr /jə kænt pɑːrk hɪr/",
+      "explain": "Âm /t/ cuối 'can't' đọc chặn hơi (glottal stop) trước /p/ của 'park'; giữ nguyên âm /æ/ rõ và nhấn mạnh để người nghe phân biệt với 'can' (/kən/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "It's a bus stop.",
+      "pronounced": "ɪt-sə BʌS-tɑːp /ɪts‿ə ˈbʌsˌstɑːp/",
+      "explain": "Nối /s/ của 'It's' sang 'a'; hai âm /s/ giáp nhau giữa 'bus' và 'stop' hòa thành một âm /s/ kéo dài tự nhiên.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 4.15,
+      "phrase": "we'll be back in a few minutes",
+      "pronounced": "weel bee bæk-ɪn-ə fyoo MIN-ɪts /wiːl biː bæk‿ɪn‿ə fjuː ˈmɪn.ɪts/",
+      "explain": "Nối liên hoàn 3 từ 'back_in_a' thành 'bæ-kɪ-nə'; chú ý 'minutes' đọc là /ˈmɪn.ɪts/ (không đọc /maɪˈnuːts/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 9.6,
+      "phrase": "Oh, no, it isn't.",
+      "pronounced": "oh noh, ɪ-t̬ɪ-zənt /oʊ noʊ ɪt̬‿ˈɪz.ənt/",
+      "explain": "Âm /t/ cuối 'it' nằm giữa hai nguyên âm biến thành flap T (/t̬/ nghe như /d/) nối sang 'isn't': 'ɪ-dɪ-zənt'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 9.6,
+      "phrase": "You'll get a parking ticket",
+      "pronounced": "yool GE-t̬ə Pɑːr-kɪŋ TIK-ɪt /juːl ˈɡet̬‿ə ˈpɑːr.kɪŋ ˈtɪk.ɪt/",
+      "explain": "'You'll' đọc gọn 1 âm tiết; flap T nối 'get_a' thành 'ge-də'; âm /t/ cuối 'ticket' đọc chặn nhẹ.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 9.6,
+      "phrase": "if you leave it here",
+      "pronounced": "ɪf yə LEE-vɪt hɪr /ɪf jə ˈliːv‿ɪt hɪr/",
+      "explain": "Âm /v/ cuối 'leave' nối thẳng sang nguyên âm 'it' tạo thành nhịp 'LEE-vɪt'; âm /t/ cuối 'it' chặn hơi nhẹ trước 'here'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 14.59,
+      "phrase": "It's 5:30.",
+      "pronounced": "ɪts faɪv THUR-t̬ee /ɪts faɪv ˈθɜːr.t̬i/",
+      "explain": "Đọc giờ '5:30' là 'five thirty' với âm /θ/ đầu lưỡi đặt nhẹ giữa hai răng và flap T ở 'thirty' (/ˈθɜːr.t̬i/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 14.59,
+      "phrase": "All the traffic wardens have gone home.",
+      "pronounced": "ɔːl ðə TRÆF-ɪk WOR-dənz-əv gɔːn hohm",
+      "explain": "Trợ động từ 'have' trong thì hiện tại hoàn thành thường bị nuốt âm /h/ và đọc yếu thành /əv/ nối ngay sau 'wardens'.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l7",
+      "time": 27.06,
+      "phrase": "Is this your car, ma'am?",
+      "pronounced": "ɪz ðɪs yər kɑːr, mæm /ɪz ðɪs jər kɑːr mæm/",
+      "explain": "'your' giảm âm còn /jər/; 'ma'am' đọc gọn đúng 1 âm tiết /mæm/ kèm ngữ điệu lên giọng lịch sự cuối câu hỏi.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "park",
+      "ipa": "/pɑːrk/",
+      "pos": "v",
+      "meaning": "đỗ xe, đậu xe",
+      "example": "Sara, you can't park here! It's a bus stop.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/pɑːk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây",
+      "example": "Sara, you can't park here! It's a bus stop.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l1",
+      "word": "bus",
+      "ipa": "/bʌs/",
+      "pos": "n",
+      "meaning": "xe buýt",
+      "example": "Sara, you can't park here! It's a bus stop.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/bʌs/"
+    },
+    {
+      "lineId": "l1",
+      "word": "stop",
+      "ipa": "/stɑːp/",
+      "pos": "n",
+      "meaning": "trạm dừng, điểm dừng (xe buýt)",
+      "example": "Sara, you can't park here! It's a bus stop.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/stɒp/"
+    },
+    {
+      "lineId": "l2",
+      "word": "back",
+      "ipa": "/bæk/",
+      "pos": "adv",
+      "meaning": "quay lại, trở về",
+      "example": "Oh, we'll be back in a few minutes. It's OK.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/bæk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "few",
+      "ipa": "/fjuː/",
+      "pos": "det",
+      "meaning": "một vài, ít (dùng với danh từ đếm được số nhiều)",
+      "example": "Oh, we'll be back in a few minutes. It's OK.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/fjuː/"
+    },
+    {
+      "lineId": "l2",
+      "word": "minutes",
+      "ipa": "/ˈmɪnɪts/",
+      "pos": "n",
+      "meaning": "phút (số nhiều của minute)",
+      "example": "Oh, we'll be back in a few minutes. It's OK.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/ˈmɪnɪts/"
+    },
+    {
+      "lineId": "l2",
+      "word": "OK",
+      "ipa": "/əʊˈkeɪ/",
+      "pos": "adj",
+      "meaning": "ổn, không sao, được",
+      "example": "Oh, we'll be back in a few minutes. It's OK.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/əʊˈkeɪ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "bị, nhận phải (giấy phạt)",
+      "example": "Oh, no, it isn't. You'll get a parking ticket if you leave it here.",
+      "time": 9.6,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l3",
+      "word": "parking",
+      "ipa": "/ˈpɑːrkɪŋ/",
+      "pos": "n",
+      "meaning": "việc đỗ xe, chỗ đậu xe",
+      "example": "Oh, no, it isn't. You'll get a parking ticket if you leave it here.",
+      "time": 9.6,
+      "level": "A2",
+      "ipaUk": "/ˈpɑːkɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "pos": "n",
+      "meaning": "giấy phạt giao thông, biên bản phạt (ngoài nghĩa vé)",
+      "example": "Oh, no, it isn't. You'll get a parking ticket if you leave it here.",
+      "time": 9.6,
+      "level": "B1",
+      "ipaUk": "/ˈtɪkɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "leave",
+      "ipa": "/liːv/",
+      "pos": "v",
+      "meaning": "để lại, bỏ lại (xe cộ / đồ vật)",
+      "example": "Oh, no, it isn't. You'll get a parking ticket if you leave it here.",
+      "time": 9.6,
+      "level": "A1",
+      "ipaUk": "/liːv/"
+    },
+    {
+      "lineId": "l4",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "det",
+      "meaning": "tất cả, toàn bộ",
+      "example": "No, I won't. It's 5:30. All the traffic wardens have gone home.",
+      "time": 14.59,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l4",
+      "word": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "pos": "n",
+      "meaning": "giao thông, xe cộ đi lại",
+      "example": "No, I won't. It's 5:30. All the traffic wardens have gone home.",
+      "time": 14.59,
+      "level": "A1",
+      "ipaUk": "/ˈtræfɪk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "wardens",
+      "ipa": "/ˈwɔːrdnz/",
+      "pos": "n",
+      "meaning": "nhân viên kiểm soát, giám thị (số nhiều của warden)",
+      "example": "No, I won't. It's 5:30. All the traffic wardens have gone home.",
+      "time": 14.59,
+      "level": "B2",
+      "ipaUk": "/ˈwɔːdnz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "gone",
+      "ipa": "/ɡɔːn/",
+      "pos": "v",
+      "meaning": "đã đi rồi (quá khứ phân từ của go)",
+      "example": "No, I won't. It's 5:30. All the traffic wardens have gone home.",
+      "time": 14.59,
+      "level": "A2",
+      "ipaUk": "/ɡɒn/"
+    },
+    {
+      "lineId": "l4",
+      "word": "home",
+      "ipa": "/həʊm/",
+      "pos": "adv",
+      "meaning": "về nhà, ở nhà",
+      "example": "No, I won't. It's 5:30. All the traffic wardens have gone home.",
+      "time": 14.59,
+      "level": "A1",
+      "ipaUk": "/həʊm/"
+    },
+    {
+      "lineId": "l7",
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "pos": "n",
+      "meaning": "xe ô tô",
+      "example": "Is this your car, ma'am?",
+      "time": 27.06,
+      "level": "A1",
+      "ipaUk": "/kɑː(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "ma'am",
+      "ipa": "/mæm/",
+      "pos": "n",
+      "meaning": "thưa bà, thưa cô (cách xưng hô trang trọng với phụ nữ)",
+      "example": "Is this your car, ma'am?",
+      "time": 27.06,
+      "level": "B1",
+      "ipaUk": "/mæm/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "bus stop",
+      "ipa": "/bʌs stɑːp/",
+      "pos": "cụm danh từ",
+      "meaning": "trạm dừng xe buýt",
+      "example": "Sara, you can't park here! It's a bus stop.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/bʌs stɒp/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "be back",
+      "ipa": "/biː bæk/",
+      "pos": "cụm động từ",
+      "meaning": "quay trở lại",
+      "example": "Oh, we'll be back in a few minutes. It's OK.",
+      "time": 4.15,
+      "level": "A1",
+      "ipaUk": "/biː bæk/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "in a few minutes",
+      "ipa": "/ɪn ə fjuː ˈmɪnɪts/",
+      "pos": "cụm giới từ",
+      "meaning": "trong vài phút nữa, chỉ vài phút thôi",
+      "example": "Oh, we'll be back in a few minutes. It's OK.",
+      "time": 4.15,
+      "level": "A2",
+      "ipaUk": "/ɪn ə fjuː ˈmɪnɪts/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "Oh, no, it isn't",
+      "ipa": "/əʊ nəʊ ɪt ˈɪznt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Ồ, không phải đâu / Không ổn chút nào đâu",
+      "example": "Oh, no, it isn't. You'll get a parking ticket if you leave it here.",
+      "time": 9.6,
+      "level": "A2",
+      "ipaUk": "/əʊ nəʊ ɪt ˈɪznt/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "get a parking ticket",
+      "ipa": "/ɡet ə ˈpɑːrkɪŋ ˈtɪkɪt/",
+      "pos": "cụm động từ",
+      "meaning": "bị phạt đỗ xe trái phép (nhận giấy phạt đỗ xe)",
+      "example": "Oh, no, it isn't. You'll get a parking ticket if you leave it here.",
+      "time": 9.6,
+      "level": "B1",
+      "ipaUk": "/ɡet ə ˈpɑːkɪŋ ˈtɪkɪt/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "traffic wardens",
+      "ipa": "/ˈtræfɪk ˈwɔːrdnz/",
+      "pos": "cụm danh từ",
+      "meaning": "nhân viên kiểm soát đỗ xe / tuần tra giao thông",
+      "example": "No, I won't. It's 5:30. All the traffic wardens have gone home.",
+      "time": 14.59,
+      "level": "B2",
+      "ipaUk": "/ˈtræfɪk ˈwɔːdnz/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "go home",
+      "ipa": "/ɡəʊ həʊm/",
+      "pos": "cụm động từ",
+      "meaning": "về nhà (không dùng giới từ 'to' trước 'home')",
+      "example": "No, I won't. It's 5:30. All the traffic wardens have gone home.",
+      "time": 14.59,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ həʊm/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "You can't [base verb] here! It's a [zone/place].",
+      "meaning": "Bạn không được [làm gì] ở đây đâu! Đây là [khu vực quy định].",
+      "nuance": "Dùng 'can't' để nhắc nhở quy định cấm đoán nhanh và trực tiếp; luôn nêu lý do ngay phía sau bằng 'It's a...'.",
+      "quote": "Sara, you can't park here! It's a bus stop.",
+      "time": 0.0,
+      "examples": [
+        "You can't smoke here! It's a nonsmoking area.",
+        "You can't take photos here! It's a restricted gallery."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "We'll be back in [a few minutes / an hour].",
+      "meaning": "Tụi mình sẽ quay lại sau [vài phút / một tiếng] thôi.",
+      "nuance": "Rất hay dùng khi rời bàn làm việc, cửa hàng hay bãi xe trong chốc lát; nhớ dùng giới từ 'in' (không dùng 'after') cho khoảng thời gian tới.",
+      "quote": "Oh, we'll be back in a few minutes. It's OK.",
+      "time": 4.15,
+      "examples": [
+        "I'll be back in a few minutes—just grabbing a quick coffee.",
+        "We'll be back in half an hour for the client call."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "Oh, no, it isn't.",
+      "meaning": "Ồ, không phải thế đâu / Không ổn chút nào đâu.",
+      "nuance": "Phản bác ngay lập tức một câu khẳng định có 'It's...' trước đó; giữ nhịp nối flap T 'it_isn't' (/ɪt̬‿ˈɪz.ənt/).",
+      "quote": "Oh, no, it isn't.",
+      "time": 9.6,
+      "examples": [
+        "A: It's fine to skip the backup. — B: Oh, no, it isn't!",
+        "A: It's totally free to park on this street. — B: Oh, no, it isn't."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l3",
+      "chunk": "You'll [future consequence] if you [present verb].",
+      "meaning": "Bạn sẽ [gặp hậu quả] nếu bạn [làm việc gì đó].",
+      "nuance": "Câu điều kiện loại 1 chuẩn mực để cảnh báo hậu quả thực tế có thể xảy ra ngay: vế 'if' luôn chia thì hiện tại đơn.",
+      "quote": "You'll get a parking ticket if you leave it here.",
+      "time": 9.6,
+      "examples": [
+        "You'll miss the train if you don't leave now.",
+        "You'll get a fine if you return the rental car late."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l4",
+      "chunk": "No, I won't.",
+      "meaning": "Không đâu, tôi sẽ không bị / không làm thế đâu.",
+      "nuance": "Câu trả lời ngắn phủ định lại một dự đoán dùng 'will / You'll'; chú ý phát âm rõ nguyên âm đôi /oʊ/ trong 'won't' (/woʊnt/) để tránh nhầm với 'want'.",
+      "quote": "No, I won't.",
+      "time": 14.59,
+      "examples": [
+        "A: You'll regret staying up so late. — B: No, I won't!",
+        "A: You'll forget to lock the door. — B: No, I won't, I promise."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l4",
+      "chunk": "All the [people] have gone [home / out / away].",
+      "meaning": "Tất cả [những người đó] đã [về nhà / ra ngoài / đi mất] hết rồi.",
+      "nuance": "Thì hiện tại hoàn thành 'have gone' nhấn mạnh kết quả ngay lúc này là không còn ai ở đây nữa.",
+      "quote": "All the traffic wardens have gone home.",
+      "time": 14.59,
+      "examples": [
+        "It's past six—all the managers have gone home.",
+        "The office is empty; everyone has gone out for lunch."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l7",
+      "chunk": "Is this your [item], [ma'am / sir]?",
+      "meaning": "Thưa [cô / ông], đây có phải là [đồ vật] của [cô / ông] không ạ?",
+      "nuance": "Cách mở lời lịch sự, chuyên nghiệp của nhân viên dịch vụ, bảo vệ hoặc cảnh sát khi xác minh chủ sở hữu.",
+      "quote": "Is this your car, ma'am?",
+      "time": 27.06,
+      "examples": [
+        "Excuse me, is this your suitcase, sir?",
+        "Is this your credit card, ma'am? You left it at the counter."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Sara, cậu không được đỗ xe ở đây đâu! Đây là trạm xe buýt mà.",
+      "en": "Sara, you can't park here! It's a bus stop.",
+      "tip": "Nhấn rõ 'can't' (/kænt/) và gộp âm /s/ mượt giữa 'bus' và 'stop'.",
+      "backchain": [
+        "It's a bus stop.",
+        "you can't park here! It's a bus stop.",
+        "Sara, you can't park here! It's a bus stop."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Ôi, tụi mình sẽ quay lại sau vài phút thôi. Không sao đâu.",
+      "en": "Oh, we'll be back in a few minutes. It's OK.",
+      "tip": "Nối liền 'back_in_a' (/bæk‿ɪn‿ə/), đọc 'minutes' là /ˈmɪn.ɪts/.",
+      "backchain": [
+        "in a few minutes. It's OK.",
+        "we'll be back in a few minutes. It's OK.",
+        "Oh, we'll be back in a few minutes. It's OK."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Ồ, không ổn chút nào đâu.",
+      "en": "Oh, no, it isn't.",
+      "tip": "Nối flap T 'it_isn't' nghe thành /ɪt̬‿ˈɪz.ənt/.",
+      "backchain": [
+        "it isn't.",
+        "Oh, no, it isn't."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Cậu sẽ bị phạt đỗ xe nếu để xe ở đây đấy.",
+      "en": "You'll get a parking ticket if you leave it here.",
+      "tip": "Flap T 'get_a' (/ɡet̬‿ə/) và nối âm 'leave_it' (/liːv‿ɪt/).",
+      "backchain": [
+        "if you leave it here.",
+        "a parking ticket if you leave it here.",
+        "You'll get a parking ticket if you leave it here."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Không bị đâu. 5 giờ 30 rồi.",
+      "en": "No, I won't. It's 5:30.",
+      "tip": "Đọc rõ /woʊnt/ cho 'won't' và flap T ở 'thirty' (/ˈθɜːr.t̬i/).",
+      "backchain": [
+        "It's 5:30.",
+        "No, I won't. It's 5:30."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Tất cả nhân viên kiểm soát đỗ xe đều về nhà hết rồi.",
+      "en": "All the traffic wardens have gone home.",
+      "tip": "Nuốt nhẹ /h/ ở 'have' nối sau 'wardens' (/ˈwɔːr.dənz‿əv/), không thêm 'to' trước 'home'.",
+      "backchain": [
+        "have gone home.",
+        "the traffic wardens have gone home.",
+        "All the traffic wardens have gone home."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Thưa cô, đây có phải là xe của cô không ạ?",
+      "en": "Is this your car, ma'am?",
+      "tip": "Đọc gọn 'ma'am' 1 âm tiết (/mæm/) với ngữ điệu lên giọng cuối câu hỏi.",
+      "backchain": [
+        "your car, ma'am?",
+        "Is this your car, ma'am?"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Bạn sẽ bị lỡ chuyến tàu nếu không rời đi ngay bây giờ.",
+      "en": "You'll miss the train if you don't leave now.",
+      "tip": "Vận dụng câu điều kiện loại 1 'You'll ... if you ...' vào tình huống hằng ngày.",
+      "backchain": [
+        "if you don't leave now.",
+        "You'll miss the train if you don't leave now."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Người ngồi cùng xe cảnh báo quy định đỗ xe (Parking Warning)",
+      "scenario": "Bạn của bạn định tấp xe vào khu vực cấm đỗ ngay trước cửa hàng để vào mua cà phê nhanh; bạn nhắc họ sẽ bị phạt.",
+      "question": "Relax, I'm just running inside to grab a coffee. We'll be back in a few minutes—it's OK!",
+      "targetChunks": [
+        "Oh, no, it isn't.",
+        "You'll [future consequence] if you [present verb]."
+      ],
+      "sampleAnswer": "Oh, no, it isn't! You can't park here—it's a bus stop, and you'll get a parking ticket if you leave it here even for five minutes."
+    },
+    {
+      "id": "rp2",
+      "role": "Nhân viên kiểm soát đỗ xe (Traffic Warden Encounter)",
+      "scenario": "Bạn vừa tấp xe sai chỗ và nhân viên kiểm soát đỗ xe tiến tới hỏi; bạn lịch sự xác nhận và lập tức xin lỗi để di chuyển xe đi ngay.",
+      "question": "Excuse me—is this your car, ma'am? You're parked right in a bus stop.",
+      "targetChunks": [
+        "We'll be back in [a few minutes / an hour].",
+        "You can't [base verb] here! It's a [zone/place]."
+      ],
+      "sampleAnswer": "Yes, officer, I'm so sorry! I thought I'd only be a minute, but I know I can't park here. I'll move it right away."
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp ở văn phòng sau giờ làm (After Office Hours)",
+      "scenario": "Đồng nghiệp định chạy sang phòng nhân sự hỏi giấy tờ lúc 6 giờ tối, nhưng bạn biết mọi người đã về hết rồi.",
+      "question": "I'll walk over to HR right now to get my form signed. I'll be back in a few minutes.",
+      "targetChunks": [
+        "All the [people] have gone [home / out / away].",
+        "You'll [future consequence] if you [present verb]."
+      ],
+      "sampleAnswer": "It's already 6:00, so all the HR staff have gone home. You'll save yourself a trip if you email them and stop by tomorrow morning."
+    }
+  ],
+  "step5Prompts": [
+    "Đặt 2 câu cảnh báo thực tế bằng cấu trúc 'You can't ... here! It's a ...' kết hợp 'You'll ... if you ...' (ví dụ về đỗ xe, hút thuốc, hoặc chụp ảnh).",
+    "Kể lại ngắn gọn câu chuyện hài hước của Sara trong 4 câu tiếng Anh có dùng 'bus stop', 'in a few minutes', 'get a parking ticket', và 'have gone home'.",
+    "Luyện đọc nối âm trôi chảy cho 3 cụm nói tự nhiên: 'back in a few minutes', 'get a parking ticket if you leave it here', và 'wardens have gone home'."
+  ]
+}

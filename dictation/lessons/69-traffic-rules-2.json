@@ -1,0 +1,847 @@
+{
+  "id": "dd-69-traffic-rules-2",
+  "order": 63,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/69-traffic-rules-2.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/69-traffic-rules-2.467/listen-and-type",
+  "title": "69. Traffic Rules (2) — Luật giao thông (2)",
+  "subtitle": "DailyDictation • Hội thoại B1 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Giao thông & Tình huống hài hước",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 42.1,
+  "context": "Đoạn hội thoại hài hước giữa một cảnh sát giao thông và nữ tài xế bị chặn lại kiểm tra (trình độ B1): người lái xe quên bằng lái ở nhà và phân bua rằng mình chỉ chạy 75 km/h trên đoạn đường giới hạn 70 km/h vì không thấy biển báo. Khi bà vặn lại rằng xe cảnh sát bám theo chắc cũng chạy 75 km/h, viên cảnh sát liền tung cú chốt khiến ai cũng bật cười: họ đã chạy tận 90 km/h mà vẫn không đuổi kịp bà.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.93,
+      "speaker": "A",
+      "text": "Excuse me. May I see your licence?",
+      "vi": "Xin lỗi. Tôi có thể xem giấy phép lái xe của bà được không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "licence",
+          "detail": "Giấy phép lái xe (chính tả Anh-Anh/Canada là 'licence'; tiếng Anh-Mỹ viết là 'license')."
+        },
+        {
+          "type": "speech",
+          "phrase": "May I see your",
+          "detail": "Nối bán nguyên âm /j/ giữa 'May' và 'I' (/meɪ‿jaɪ/), giảm 'your' thành /jər/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.48,
+      "end": 6.17,
+      "speaker": "B",
+      "text": "I'm afraid I've left it at home.",
+      "vi": "Tôi e là mình để quên ở nhà mất rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "left it at home",
+          "detail": "Dùng 'leave something at home' (để quên ở nhà) thay vì 'forget something at home' khi nêu rõ địa điểm."
+        },
+        {
+          "type": "speech",
+          "phrase": "left it at home",
+          "detail": "Nối flap T liên tiếp ở 'left it at' (/left‿ɪt̬‿ət/) rồi đẩy hơi rõ âm /h/ của 'home'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.72,
+      "end": 11.11,
+      "speaker": "A",
+      "text": "In that case, you'll have to take it to the police station within five days.",
+      "vi": "Trong trường hợp đó, bà sẽ phải mang nó đến đồn cảnh sát trong vòng năm ngày.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "In that case",
+          "detail": "Cụm liên kết cực hữu ích nghĩa là 'Trong trường hợp đó / Nếu vậy thì'."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to take it to",
+          "detail": "'have to' đọc vô thanh thành 'hafta' (/ˈhæf.tə/); 'take it to' nối /k/ và chặn /t/ nhẹ (/teɪk‿ɪt tə/)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.66,
+      "end": 13.53,
+      "speaker": "B",
+      "text": "But why?",
+      "vi": "Nhưng tại sao chứ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "But why?",
+          "detail": "Âm /t/ ở cuối 'But' đọc chặn hơi nhẹ (glottal stop) trước âm /w/ của 'why', lên giọng ngạc nhiên."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 14.08,
+      "end": 15.95,
+      "speaker": "A",
+      "text": "You were speeding, ma'am.",
+      "vi": "Bà đã chạy quá tốc độ, thưa bà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "speeding / ma'am",
+          "detail": "'speed' (v) là chạy quá tốc độ quy định; 'ma'am' (/mæm/) là cách xưng hô lịch sự với phụ nữ (rút gọn của madam)."
+        },
+        {
+          "type": "speech",
+          "phrase": "You were speeding",
+          "detail": "'You were' giảm âm rất gọn thành /jə wər/, trọng âm chính rơi mạnh vào 'speeding' (/ˈspiː.dɪŋ/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 16.5,
+      "end": 19.53,
+      "speaker": "B",
+      "text": "But I was only doing 75!",
+      "vi": "Nhưng tôi chỉ chạy có 75 thôi mà!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "doing 75",
+          "detail": "Trong ngữ cảnh lái xe, 'do + con số' có nghĩa là đang chạy xe ở vận tốc bao nhiêu (km/h hoặc mph)."
+        },
+        {
+          "type": "speech",
+          "phrase": "But I was only",
+          "detail": "Flap T nối 'But I' (/bʌt̬‿aɪ/), giảm 'was' thành /wəz/ và nối /z/ sang 'only' (/wəz‿ˈoʊn.li/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 20.08,
+      "end": 24.4,
+      "speaker": "A",
+      "text": "There's a 70km/h speed limit on this road, ma'am.",
+      "vi": "Đoạn đường này có giới hạn tốc độ 70 km/giờ, thưa bà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "70km/h speed limit",
+          "detail": "Đọc đầy đủ là 'seventy kilometers per hour speed limit' (giới hạn tốc độ 70 km mỗi giờ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "speed limit on",
+          "detail": "Chặn nhẹ âm /d/ ở cuối 'speed' trước /l/ của 'limit', rồi nối flap T từ 'limit' sang 'on' (/ˈlɪm.ɪt̬‿ɑːn/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 24.95,
+      "end": 28.67,
+      "speaker": "B",
+      "text": "Is there? I didn't see a sign...",
+      "vi": "Thế à? Tôi chẳng nhìn thấy biển báo nào cả...",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Is there?",
+          "detail": "Câu hỏi đuôi ngắn dùng để tỏ vẻ ngạc nhiên, xác nhận lại câu 'There's...' vừa nghe."
+        },
+        {
+          "type": "speech",
+          "phrase": "didn't see a",
+          "detail": "Âm /t/ trong 'didn't' chặn hơi trước /s/, nối bán nguyên âm /j/ giữa 'see' và 'a' (/siː‿jə/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 29.22,
+      "end": 32.26,
+      "speaker": "A",
+      "text": "Well, ma'am. We've been following you.",
+      "vi": "À, thưa bà. Chúng tôi đã bám theo bà suốt đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "We've been following you",
+          "detail": "Thì hiện tại hoàn thành tiếp diễn nhấn mạnh hành động bám theo liên tục cho đến ngay lúc chặn xe."
+        },
+        {
+          "type": "speech",
+          "phrase": "We've been following",
+          "detail": "'been' trong giọng Mỹ đọc ngắn là /bɪn/; đọc rõ 3 âm tiết 'following' (/ˈfɑː.loʊ.ɪŋ/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 32.81,
+      "end": 36.08,
+      "speaker": "B",
+      "text": "So you were doing 75, too.",
+      "vi": "Vậy các anh cũng chạy 75 luôn chứ gì.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "too",
+          "detail": "Đứng cuối câu với dấu phẩy phía trước để nhấn mạnh 'cũng vậy' nhằm bắt bẻ ngược lại cảnh sát."
+        },
+        {
+          "type": "speech",
+          "phrase": "you were doing",
+          "detail": "Lướt nhanh 'you were' (/jə wər/) và nhấn mạnh vào con số '75' cùng từ 'too'."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 36.63,
+      "end": 42.1,
+      "speaker": "A",
+      "text": "No, ma'am. We were doing 90km/h... and we couldn't catch you!",
+      "vi": "Không, thưa bà. Chúng tôi chạy tới 90 km/giờ... mà còn không đuổi kịp bà cơ!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "couldn't catch you",
+          "detail": "'catch someone' ở đây mang nghĩa 'đuổi kịp, bắt kịp ai đó'."
+        },
+        {
+          "type": "speech",
+          "phrase": "couldn't catch you",
+          "detail": "'couldn't' đọc tắc âm mũi (/ˈkʊd.ənt/) và nối /tʃ/ của 'catch' sang 'you' (/kætʃ‿juː/)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "May I see your licence?",
+      "pronounced": "may-yay see yər LAY-səns",
+      "explain": "Nối bán nguyên âm /j/ giữa 'May' và 'I'; giảm 'your' thành /jər/; nhấn âm đầu của 'licence' (/ˈlaɪ.səns/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.48,
+      "phrase": "I'm afraid I've left it at home.",
+      "pronounced": "ay-mə-FRAYD ayv LEF-tɪ-dət hohm",
+      "explain": "Nối /m/ sang 'afraid', rồi nối 'left it at' thành chuỗi mượt với flap T (/left‿ɪt̬‿ət/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.72,
+      "phrase": "In that case, you'll have to",
+      "pronounced": "ɪn ðæt kays, yəl HÆF-tə",
+      "explain": "'you'll' đọc lướt thành /jəl/; 'have to' luôn biến đổi âm /v/ thành /f/ nghe như 'hafta' (/ˈhæf.tə/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.72,
+      "phrase": "take it to the police station",
+      "pronounced": "TAY-kɪt tə ðə pə-LEES STAY-shən",
+      "explain": "Nối 'take it' (/teɪk‿ɪt/); âm /s/ cuối 'police' ghép liền sang /s/ đầu 'station' (gemination).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.72,
+      "phrase": "within five days",
+      "pronounced": "wɪ-ÐɪN fayv dayz",
+      "explain": "Âm 'th' trong 'within' là âm hữu thanh /ð/ rung cổ họng; nhấn âm tiết thứ hai /wɪˈðɪn/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 14.08,
+      "phrase": "You were speeding, ma'am.",
+      "pronounced": "yə wər SPEE-dɪŋ, mæm",
+      "explain": "Đọc 'ma'am' gọn một âm tiết với nguyên âm mở /æ/ giống 'jam' (/mæm/), không đọc tách hai âm.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.5,
+      "phrase": "But I was only doing 75!",
+      "pronounced": "bʌ-day wə-ZOHN-lee DOO-ɪŋ SEV-ən-dee-fayv",
+      "explain": "Flap T nối 'But I' (/bʌt̬‿aɪ/), nối /z/ trong 'was only' (/wəz‿ˈoʊn.li/), âm /t/ trong 'seventy' đọc flap T.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 20.08,
+      "phrase": "70km/h speed limit on this road",
+      "pronounced": "SEV-ən-dee kɪ-Lɑ-mə-dərz pər OWR speed LIM-ɪ-dɑn ðɪs rohd",
+      "explain": "Chú ý 'kilometers' nhấn âm 2 (/kɪˈlɑː.mə.t̬ərz/), 'hour' câm chữ 'h' (/aʊər/), nối flap T ở 'limit on'.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l8",
+      "time": 24.95,
+      "phrase": "I didn't see a sign...",
+      "pronounced": "ay DID-ən see-yə sayn",
+      "explain": "'didn't' thường chặn âm /t/ trước /s/ (/ˈdɪd.ən/); nối /j/ giữa 'see' và 'a'; 'sign' câm chữ 'g' (/saɪn/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 29.22,
+      "phrase": "We've been following you.",
+      "pronounced": "weev bɪn Fɑ-loh-ɪŋ yoo",
+      "explain": "Đọc 'been' ngắn là /bɪn/ thay vì kéo dài; hạ giọng cuối câu khẳng định dứt khoát.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 36.63,
+      "phrase": "and we couldn't catch you!",
+      "pronounced": "ən wee KʊD-ən KÆCH-yoo",
+      "explain": "'and' giảm âm thành /ən/; âm /t/ trong 'couldn't' chặn hơi nhẹ trước /k/ của 'catch'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "excuse",
+      "ipa": "/ɪkˈskjuːz/",
+      "pos": "v",
+      "meaning": "xin lỗi, thứ lỗi (trong cụm Excuse me)",
+      "example": "Excuse me. May I see your licence?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪkˈskjuːz/"
+    },
+    {
+      "lineId": "l1",
+      "word": "may",
+      "ipa": "/meɪ/",
+      "pos": "modal",
+      "meaning": "có thể ... không (xin phép trang trọng, lịch sự)",
+      "example": "Excuse me. May I see your licence?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/meɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "xem, kiểm tra",
+      "example": "Excuse me. May I see your licence?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "licence",
+      "ipa": "/ˈlaɪsns/",
+      "pos": "n",
+      "meaning": "giấy phép lái xe, bằng lái (chính tả Anh-Anh/Canada; Anh-Mỹ: license)",
+      "example": "Excuse me. May I see your licence?",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/ˈlaɪsns/"
+    },
+    {
+      "lineId": "l2",
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "meaning": "e rằng, rất tiếc là (cách nói lịch sự khi báo tin bất lợi)",
+      "example": "I'm afraid I've left it at home.",
+      "time": 3.48,
+      "level": "A2",
+      "ipaUk": "/əˈfreɪd/"
+    },
+    {
+      "lineId": "l2",
+      "word": "left",
+      "ipa": "/left/",
+      "pos": "v",
+      "meaning": "đã để quên, bỏ lại (quá khứ phân từ của leave)",
+      "example": "I'm afraid I've left it at home.",
+      "time": 3.48,
+      "level": "A1",
+      "ipaUk": "/left/"
+    },
+    {
+      "lineId": "l2",
+      "word": "home",
+      "ipa": "/həʊm/",
+      "pos": "n",
+      "meaning": "nhà",
+      "example": "I'm afraid I've left it at home.",
+      "time": 3.48,
+      "level": "A1",
+      "ipaUk": "/həʊm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "case",
+      "ipa": "/keɪs/",
+      "pos": "n",
+      "meaning": "trường hợp, tình huống (trong cụm in that case)",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "A2",
+      "ipaUk": "/keɪs/"
+    },
+    {
+      "lineId": "l3",
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "v",
+      "meaning": "mang, đem tới",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "A1",
+      "ipaUk": "/teɪk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "police",
+      "ipa": "/pəˈliːs/",
+      "pos": "n",
+      "meaning": "cảnh sát",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "A1",
+      "ipaUk": "/pəˈliːs/"
+    },
+    {
+      "lineId": "l3",
+      "word": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "pos": "n",
+      "meaning": "đồn, trạm (trong cụm police station – đồn cảnh sát)",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "A1",
+      "ipaUk": "/ˈsteɪʃn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "within",
+      "ipa": "/wɪˈðɪn/",
+      "pos": "prep",
+      "meaning": "trong vòng (một khoảng thời gian cho phép)",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "B1",
+      "ipaUk": "/wɪˈðɪn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "five",
+      "ipa": "/faɪv/",
+      "pos": "num",
+      "meaning": "năm (5)",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "A1",
+      "ipaUk": "/faɪv/"
+    },
+    {
+      "lineId": "l3",
+      "word": "days",
+      "ipa": "/deɪz/",
+      "pos": "n",
+      "meaning": "ngày (số nhiều của day)",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "A1",
+      "ipaUk": "/deɪz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "but",
+      "ipa": "/bʌt/",
+      "pos": "conj",
+      "meaning": "nhưng",
+      "example": "But why?",
+      "time": 11.66,
+      "level": "A1",
+      "ipaUk": "/bʌt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adv",
+      "meaning": "tại sao",
+      "example": "But why?",
+      "time": 11.66,
+      "level": "A1",
+      "ipaUk": "/waɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "speeding",
+      "ipa": "/ˈspiːdɪŋ/",
+      "pos": "v",
+      "meaning": "chạy xe quá tốc độ quy định (V-ing của speed)",
+      "example": "You were speeding, ma'am.",
+      "time": 14.08,
+      "level": "B1",
+      "ipaUk": "/ˈspiːdɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "ma'am",
+      "ipa": "/mæm/",
+      "pos": "n",
+      "meaning": "thưa bà, thưa cô (cách gọi lịch sự với phụ nữ)",
+      "example": "You were speeding, ma'am.",
+      "time": 14.08,
+      "level": "B1",
+      "ipaUk": "/mæm/"
+    },
+    {
+      "lineId": "l6",
+      "word": "only",
+      "ipa": "/ˈəʊnli/",
+      "pos": "adv",
+      "meaning": "chỉ, chỉ có",
+      "example": "But I was only doing 75!",
+      "time": 16.5,
+      "level": "A1",
+      "ipaUk": "/ˈəʊnli/"
+    },
+    {
+      "lineId": "l6",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "đang chạy với vận tốc (V-ing của do trong ngữ cảnh tốc độ)",
+      "example": "But I was only doing 75!",
+      "time": 16.5,
+      "level": "B1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "speed",
+      "ipa": "/spiːd/",
+      "pos": "n",
+      "meaning": "tốc độ",
+      "example": "There's a 70km/h speed limit on this road, ma'am.",
+      "time": 20.08,
+      "level": "A2",
+      "ipaUk": "/spiːd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "limit",
+      "ipa": "/ˈlɪmɪt/",
+      "pos": "n",
+      "meaning": "giới hạn, mức tối đa",
+      "example": "There's a 70km/h speed limit on this road, ma'am.",
+      "time": 20.08,
+      "level": "B1",
+      "ipaUk": "/ˈlɪmɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "road",
+      "ipa": "/rəʊd/",
+      "pos": "n",
+      "meaning": "con đường, tuyến đường",
+      "example": "There's a 70km/h speed limit on this road, ma'am.",
+      "time": 20.08,
+      "level": "A1",
+      "ipaUk": "/rəʊd/"
+    },
+    {
+      "lineId": "l8",
+      "word": "sign",
+      "ipa": "/saɪn/",
+      "pos": "n",
+      "meaning": "biển báo giao thông, bảng chỉ dẫn",
+      "example": "Is there? I didn't see a sign...",
+      "time": 24.95,
+      "level": "A2",
+      "ipaUk": "/saɪn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "à, chà (mở đầu lời giải thích)",
+      "example": "Well, ma'am. We've been following you.",
+      "time": 29.22,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l9",
+      "word": "following",
+      "ipa": "/ˈfɑːləʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi theo, bám theo sau (V-ing của follow)",
+      "example": "Well, ma'am. We've been following you.",
+      "time": 29.22,
+      "level": "A1",
+      "ipaUk": "/ˈfɒləʊɪŋ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "so",
+      "ipa": "/səʊ/",
+      "pos": "conj",
+      "meaning": "vậy thì, thế nên",
+      "example": "So you were doing 75, too.",
+      "time": 32.81,
+      "level": "A1",
+      "ipaUk": "/səʊ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng, cũng vậy",
+      "example": "So you were doing 75, too.",
+      "time": 32.81,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l11",
+      "word": "no",
+      "ipa": "/nəʊ/",
+      "pos": "interj",
+      "meaning": "không",
+      "example": "No, ma'am. We were doing 90km/h... and we couldn't catch you!",
+      "time": 36.63,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "couldn't",
+      "ipa": "/ˈkʊdnt/",
+      "pos": "modal",
+      "meaning": "đã không thể (phủ định quá khứ của can)",
+      "example": "No, ma'am. We were doing 90km/h... and we couldn't catch you!",
+      "time": 36.63,
+      "level": "A1",
+      "ipaUk": "/ˈkʊdnt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "catch",
+      "ipa": "/kætʃ/",
+      "pos": "v",
+      "meaning": "đuổi kịp, bắt kịp",
+      "example": "No, ma'am. We were doing 90km/h... and we couldn't catch you!",
+      "time": 36.63,
+      "level": "A2",
+      "ipaUk": "/kætʃ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "Excuse me",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "xin lỗi (dùng để mở lời lịch sự với người lạ)",
+      "example": "Excuse me. May I see your licence?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪkˈskjuːz miː/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "leave something at home",
+      "ipa": "/liːv ˈsʌmθɪŋ ət həʊm/",
+      "pos": "cụm động từ",
+      "meaning": "để quên thứ gì đó ở nhà",
+      "example": "I'm afraid I've left it at home.",
+      "time": 3.48,
+      "level": "A2",
+      "ipaUk": "/liːv ˈsʌmθɪŋ ət həʊm/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "in that case",
+      "ipa": "/ɪn ðæt keɪs/",
+      "pos": "cụm giới từ",
+      "meaning": "trong trường hợp đó, nếu vậy thì",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "B1",
+      "ipaUk": "/ɪn ðæt keɪs/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "have to",
+      "ipa": "/hæv tuː/",
+      "pos": "cụm động từ",
+      "meaning": "phải làm gì (do quy định hoặc hoàn cảnh bắt buộc)",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "A1",
+      "ipaUk": "/hæv tuː/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "police station",
+      "ipa": "/pəˈliːs ˈsteɪʃn/",
+      "pos": "cụm danh từ",
+      "meaning": "đồn cảnh sát",
+      "example": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "level": "A1",
+      "ipaUk": "/pəˈliːs ˈsteɪʃn/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "do [a speed]",
+      "ipa": "/duː/",
+      "pos": "cụm động từ",
+      "meaning": "chạy xe với tốc độ bao nhiêu",
+      "example": "But I was only doing 75!",
+      "time": 16.5,
+      "level": "B1",
+      "ipaUk": "/duː/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "speed limit",
+      "ipa": "/spiːd ˈlɪmɪt/",
+      "pos": "cụm danh từ",
+      "meaning": "giới hạn tốc độ tối đa cho phép",
+      "example": "There's a 70km/h speed limit on this road, ma'am.",
+      "time": 20.08,
+      "level": "B1",
+      "ipaUk": "/spiːd ˈlɪmɪt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Excuse me. May I see your [document / item]?",
+      "meaning": "Xin lỗi. Tôi có thể xem [giấy tờ / vật gì] của anh/chị được không?",
+      "nuance": "Cách yêu cầu kiểm tra giấy tờ trang trọng, lịch sự (ở sân bay, lễ tân, kiểm tra vé hoặc cảnh sát).",
+      "quote": "Excuse me. May I see your licence?",
+      "time": 0.0,
+      "examples": [
+        "Excuse me. May I see your boarding pass and passport?",
+        "Excuse me. May I see your receipt before you leave the store?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "I'm afraid I've left [something] at [place].",
+      "meaning": "Tôi e là mình để quên [thứ gì] ở [nơi nào] mất rồi.",
+      "nuance": "Mở đầu bằng 'I'm afraid' giúp giảm sự căng thẳng khi thừa nhận sai sót; luôn dùng 'leave' (không dùng 'forget') khi có địa điểm.",
+      "quote": "I'm afraid I've left it at home.",
+      "time": 3.48,
+      "examples": [
+        "I'm afraid I've left my laptop charger at the office.",
+        "I'm afraid I've left my access badge at home today."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "In that case, you'll have to [base verb] within [time].",
+      "meaning": "Trong trường hợp đó, bạn sẽ phải [làm gì] trong vòng [thời hạn].",
+      "nuance": "Cấu trúc giải thích quy trình và hạn chót cực rõ ràng trong hành chính, bảo hành và dịch vụ khách hàng.",
+      "quote": "In that case, you'll have to take it to the police station within five days.",
+      "time": 6.72,
+      "examples": [
+        "In that case, you'll have to return the item within fourteen days.",
+        "In that case, you'll have to submit the signed form within 48 hours."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "But I was only [V-ing]!",
+      "meaning": "Nhưng tôi chỉ đang [làm gì] thôi mà!",
+      "nuance": "Dùng để phân bua, giảm nhẹ sự việc khi bị nhắc nhở hoặc hiểu lầm.",
+      "quote": "But I was only doing 75!",
+      "time": 16.5,
+      "examples": [
+        "But I was only trying to help fix the formatting!",
+        "But I was only parking here for two minutes!"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "There's a [rule / limit] on [this road / here].",
+      "meaning": "Ở [con đường này / đây] có quy định / giới hạn [gì đó].",
+      "nuance": "Cách nhắc quy định khách quan, tránh công kích cá nhân nhờ dùng cấu trúc 'There's a...'.",
+      "quote": "There's a 70km/h speed limit on this road, ma'am.",
+      "time": 20.08,
+      "examples": [
+        "There's a two-hour parking limit on this street.",
+        "There's a 10-megabyte size limit on email attachments here."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "We've been [V-ing] [object].",
+      "meaning": "Chúng tôi đã liên tục [làm gì] suốt từ nãy đến giờ.",
+      "nuance": "Thì hiện tại hoàn thành tiếp diễn nhấn mạnh quá trình diễn ra liên tục cho tới hiện tại.",
+      "quote": "Well, ma'am. We've been following you.",
+      "time": 29.22,
+      "examples": [
+        "We've been waiting for the delivery truck since 8 a.m.",
+        "We've been monitoring the server traffic all morning."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l11",
+      "chunk": "We were [V-ing], and we couldn't [base verb]!",
+      "meaning": "Chúng tôi đã [làm gì], thế mà vẫn không thể [làm được gì]!",
+      "nuance": "Tạo sự tương phản mạnh giữa nỗ lực đang diễn ra trong quá khứ và kết quả bất ngờ không đạt được.",
+      "quote": "No, ma'am. We were doing 90km/h... and we couldn't catch you!",
+      "time": 36.63,
+      "examples": [
+        "We were running as fast as we could, and we still couldn't catch the last train!",
+        "We were shouting his name, and he couldn't hear us over the music!"
+      ],
+      "level": "B1"
+    }
+  ]
+}

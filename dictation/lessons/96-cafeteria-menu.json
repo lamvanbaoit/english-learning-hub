@@ -1,0 +1,886 @@
+{
+  "id": "dd-96-cafeteria-menu",
+  "order": 87,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/96-cafeteria-menu.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/96-cafeteria-menu.1400/listen-and-type",
+  "title": "96. Cafeteria menu — Thực đơn căn-tin",
+  "subtitle": "DailyDictation • Hội thoại A2 (13 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Ăn uống & Thực đơn căn-tin",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 39.94,
+  "context": "Đoạn hội thoại ngắn gọn trong giờ ăn trưa (trình độ A2): người A hỏi thực đơn hôm nay của căn-tin và muốn biết có món nào không chứa gluten không vì đang kiêng. Người B kiểm tra giúp và gợi ý gà nướng cùng salad hạt diêm mạch, đồng thời đoán món súp trong ngày là súp nấm nhưng khuyên A nên hỏi lại nhân viên cho chắc.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.71,
+      "speaker": "A",
+      "text": "Do you know what's on the menu at the cafeteria today?",
+      "vi": "Cậu có biết hôm nay thực đơn ở căn-tin có món gì không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "on the menu",
+          "detail": "Cụm giới từ chuẩn để nói các món đang được phục vụ trong thực đơn hôm nay (dùng giới từ 'on', không dùng 'in')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Do you know what's on",
+          "detail": "'Do you' đọc lướt thành /dəjə/; nối âm /s/ của 'what's' sang 'on' nghe như /wʌtˈsɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.26,
+      "end": 5.52,
+      "speaker": "B",
+      "text": "They have grilled chicken,",
+      "vi": "Họ có gà nướng,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "grilled chicken",
+          "detail": "'grilled' (/ɡrɪld/) nghĩa là nướng vỉ hoặc áp chảo có vân nướng; đuôi '-ed' sau /l/ đọc là /d/."
+        },
+        {
+          "type": "speech",
+          "phrase": "grilled chicken",
+          "detail": "Âm /d/ cuối 'grilled' đọc chặn hơi nhẹ trước âm /tʃ/ của 'chicken' để chuyển âm mượt."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.07,
+      "end": 8.59,
+      "speaker": "B",
+      "text": "a vegetarian pasta,",
+      "vi": "mì Ý chay,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "vegetarian pasta",
+          "detail": "'vegetarian' (/ˌvedʒ.əˈter.i.ən/) là đồ ăn chay không thịt cá; trong tiếng Anh Mỹ, 'pasta' đọc với nguyên âm mở /ˈpɑːs.tə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.14,
+      "end": 11.39,
+      "speaker": "B",
+      "text": "and a soup of the day.",
+      "vi": "và món súp đặc biệt trong ngày.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "soup of the day",
+          "detail": "Cụm quen thuộc ở nhà hàng/căn-tin chỉ món súp thay đổi mỗi ngày."
+        },
+        {
+          "type": "speech",
+          "phrase": "and a soup of",
+          "detail": "'and a' giảm âm gọn thành /ən‿ə/; nối âm /p/ của 'soup' sang dạng yếu 'of' (/əv/) thành /suːp‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.94,
+      "end": 14.46,
+      "speaker": "A",
+      "text": "Do you know if they have any gluten-free options?",
+      "vi": "Cậu có biết họ có lựa chọn nào không chứa gluten không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "gluten-free options",
+          "detail": "'gluten-free' là tính từ ghép nghĩa là không chứa gluten (một loại protein có trong lúa mì, lúa mạch); 'options' nghĩa là các lựa chọn."
+        },
+        {
+          "type": "speech",
+          "phrase": "know if ... have any",
+          "detail": "Chèn bán nguyên âm /w/ nhẹ giữa 'know' và 'if' (/noʊ‿wɪf/), nối /v/ của 'have' sang 'any' (/hæv‿ˈen.i/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.01,
+      "end": 16.91,
+      "speaker": "A",
+      "text": "I'm trying to avoid gluten.",
+      "vi": "Tớ đang cố tránh ăn gluten.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "trying to avoid",
+          "detail": "'avoid' (/əˈvɔɪd/) nghĩa là tránh, kiêng (đi với danh từ hoặc V-ing: avoid gluten / avoid eating late)."
+        },
+        {
+          "type": "speech",
+          "phrase": "to avoid gluten",
+          "detail": "'to' giảm âm nối /w/ nhẹ sang 'avoid' (/tə‿wəˈvɔɪd/); âm /t/ trong 'gluten' thường đọc chặn hơi (glottal T) rồi sang âm mũi /n/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.46,
+      "end": 19.38,
+      "speaker": "B",
+      "text": "Let me check...",
+      "vi": "Để tớ xem thử...",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Let me",
+          "detail": "Trong hội thoại giọng Mỹ tự nhiên, 'Let me' thường đồng hóa nhanh thành 'Lemme' (/ˈlem.i/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.93,
+      "end": 23.39,
+      "speaker": "B",
+      "text": "Okay, the grilled chicken is gluten-free.",
+      "vi": "Được rồi, món gà nướng thì không có gluten.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Okay",
+          "detail": "Từ dẫn chuyện tự nhiên khi chuyển sang báo kết quả vừa kiểm tra được."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 23.94,
+      "end": 27.68,
+      "speaker": "B",
+      "text": "They also have a quinoa salad that should be safe.",
+      "vi": "Họ cũng có món salad hạt diêm mạch hẳn là an toàn đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "quinoa",
+          "detail": "Hạt diêm mạch (một loại ngũ cốc không chứa gluten rất phổ biến); lưu ý cách đọc đặc biệt là /ˈkiːn.wɑː/ ('KEEN-wah'), không đọc là 'kwi-no-a'."
+        },
+        {
+          "type": "speech",
+          "phrase": "that should be",
+          "detail": "Đại từ quan hệ 'that' đọc lướt rất nhẹ /ðət/; âm /d/ cuối 'should' chặn hơi trước /b/ của 'be'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 28.23,
+      "end": 30.1,
+      "speaker": "A",
+      "text": "Great, thanks!",
+      "vi": "Tuyệt quá, cảm ơn nhé!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Great, thanks!",
+          "detail": "Cách đáp lại ngắn gọn, thân thiện khi nhận được thông tin hữu ích từ bạn bè hoặc đồng nghiệp."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 30.65,
+      "end": 33.27,
+      "speaker": "A",
+      "text": "Do you have any idea what the soup of the day is?",
+      "vi": "Cậu có biết món súp trong ngày là súp gì không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have any idea",
+          "detail": "Cách hỏi lịch sự, tự nhiên hơn 'Do you know'; lưu ý mệnh đề phía sau giữ trật tự khẳng định ('what the soup of the day is', không đảo 'is' lên trước)."
+        },
+        {
+          "type": "speech",
+          "phrase": "have any idea",
+          "detail": "Nối /v/ sang 'any' (/hæv‿ˈen.i/), rồi chuyển mượt sang 'idea' nhấn âm hai /aɪˈdiː.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 33.82,
+      "end": 36.31,
+      "speaker": "B",
+      "text": "I think it's mushroom soup,",
+      "vi": "Tớ nghĩ là súp nấm,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "mushroom soup",
+          "detail": "'mushroom' (/ˈmʌʃ.ruːm/) nghĩa là nấm; dùng trực tiếp trước 'soup' để tạo danh từ ghép 'súp nấm'."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 36.86,
+      "end": 39.94,
+      "speaker": "B",
+      "text": "but you might want to ask them to be sure.",
+      "vi": "nhưng cậu nên hỏi lại họ cho chắc chắn nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "might want to",
+          "detail": "Cách khuyên nhẹ nhàng, lịch sự (nghĩa tương đương 'nên làm gì đó'), mềm mỏng hơn nhiều so với 'you should'."
+        },
+        {
+          "type": "speech",
+          "phrase": "want to ask them to",
+          "detail": "'want to' đọc rút gọn tự nhiên thành 'wanna' (/ˈwɑːn.ə/); 'them' giảm thành /ðəm/ và 'to' giảm thành /tə/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Do you know what's on",
+      "pronounced": "də-yə noh wʌt-sɑːn",
+      "explain": "'Do you' đọc lướt nhanh thành /dəjə/; âm /s/ cuối 'what's' nối liền sang nguyên âm của 'on' thành /wʌtˈsɑːn/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "at the cafeteria today",
+      "pronounced": "æt ðə kæf-ə-TIR-ee-ə tə-DAY",
+      "explain": "Âm /t/ trong 'at' chặn hơi trước 'the'; từ 'cafeteria' nhấn mạnh âm tiết thứ ba /ˈtɪr/, và 'today' giảm nguyên âm đầu thành /tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.26,
+      "phrase": "They have grilled chicken",
+      "pronounced": "ðey hæv grɪld CHIK-ən",
+      "explain": "Âm /d/ ở cuối 'grilled' đọc chặn hơi trước âm /tʃ/ của 'chicken'; âm tiết cuối của 'chicken' giảm nhẹ thành /ən/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.07,
+      "phrase": "a vegetarian pasta",
+      "pronounced": "ə vej-ə-TER-ee-ən PAHS-tə",
+      "explain": "'vegetarian' nhấn rõ ở âm tiết /ter/; trong giọng Mỹ, 'pasta' dùng nguyên âm mở /ɑː/ thay vì /æ/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.14,
+      "phrase": "and a soup of the day",
+      "pronounced": "ən-ə soo-pəv ðə day",
+      "explain": "Cụm 'and a' giảm âm còn /ən‿ə/; nối âm /p/ cuối 'soup' sang dạng đọc yếu 'of' (/əv/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.94,
+      "phrase": "Do you know if they have any",
+      "pronounced": "də-yə noh-wɪf ðey hæ-VEN-ee",
+      "explain": "Chèn bán nguyên âm /w/ mượt giữa 'know' và 'if' (/noʊ‿wɪf/), đồng thời nối /v/ của 'have' sang 'any'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 15.01,
+      "phrase": "trying to avoid gluten",
+      "pronounced": "TRY-ɪŋ tə-wə-VOYD GLOO-tən",
+      "explain": "'to' giảm thành /tə/ nối /w/ nhẹ vào 'avoid'; âm /t/ trong 'gluten' thường đọc chặn hơi (glottal T) ngay trước âm mũi /n/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.46,
+      "phrase": "Let me check...",
+      "pronounced": "LEM-ee chek",
+      "explain": "Hiện tượng đồng hóa âm rất phổ biến trong giọng Mỹ nói nhanh: 'Let me' thường rút gọn thành 'Lemme' (/ˈlem.i/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 23.94,
+      "phrase": "a quinoa salad that should be safe",
+      "pronounced": "ə KEEN-wah SÆL-əd ðət shʊd bee sayf",
+      "explain": "Lưu ý 'quinoa' đọc là /ˈkiːn.wɑː/ (2 âm tiết, KHÔNG đọc theo mặt chữ); 'that' giảm âm thành /ðət/ và /d/ của 'should' chặn hơi trước 'be'.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l11",
+      "time": 30.65,
+      "phrase": "Do you have any idea what",
+      "pronounced": "də-yə hæ-VEN-ee ay-DEE-ə wʌt",
+      "explain": "'Do you' lướt nhanh /dəjə/, nối /v/ trong 'have any', và nhấn rõ trọng âm thứ hai của 'idea' (/aɪˈdiː.ə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l13",
+      "time": 36.86,
+      "phrase": "might want to ask them to be sure",
+      "pronounced": "mayt WAHN-ə æsk ðəm tə bee shʊr",
+      "explain": "'want to' nối gọn thành 'wanna' (/ˈwɑːn.ə/); hai từ chức năng 'them' và 'to' đều đọc yếu lần lượt thành /ðəm/ và /tə/.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "Do you know what's on the menu at the cafeteria today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pos": "n",
+      "meaning": "thực đơn",
+      "example": "Do you know what's on the menu at the cafeteria today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈmenjuː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "cafeteria",
+      "ipa": "/ˌkæfəˈtɪriə/",
+      "pos": "n",
+      "meaning": "căn-tin, nhà ăn tự phục vụ (ở trường học hoặc công ty)",
+      "example": "Do you know what's on the menu at the cafeteria today?",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/ˌkæfəˈtɪəriə/"
+    },
+    {
+      "lineId": "l1",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm nay",
+      "example": "Do you know what's on the menu at the cafeteria today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "grilled",
+      "ipa": "/ɡrɪld/",
+      "pos": "adj",
+      "meaning": "nướng vỉ, áp chảo nướng",
+      "example": "They have grilled chicken,",
+      "time": 3.26,
+      "level": "B1",
+      "ipaUk": "/ɡrɪld/"
+    },
+    {
+      "lineId": "l2",
+      "word": "chicken",
+      "ipa": "/ˈtʃɪkɪn/",
+      "pos": "n",
+      "meaning": "thịt gà",
+      "example": "They have grilled chicken,",
+      "time": 3.26,
+      "level": "A1",
+      "ipaUk": "/ˈtʃɪkɪn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "vegetarian",
+      "ipa": "/ˌvedʒəˈteriən/",
+      "pos": "adj",
+      "meaning": "chay (không thịt cá)",
+      "example": "a vegetarian pasta,",
+      "time": 6.07,
+      "level": "A2",
+      "ipaUk": "/ˌvedʒəˈteəriən/"
+    },
+    {
+      "lineId": "l3",
+      "word": "pasta",
+      "ipa": "/ˈpɑːstə/",
+      "pos": "n",
+      "meaning": "mì Ý, nui",
+      "example": "a vegetarian pasta,",
+      "time": 6.07,
+      "level": "A1",
+      "ipaUk": "/ˈpæstə/"
+    },
+    {
+      "lineId": "l4",
+      "word": "soup",
+      "ipa": "/suːp/",
+      "pos": "n",
+      "meaning": "món súp, canh súp",
+      "example": "and a soup of the day.",
+      "time": 9.14,
+      "level": "A1",
+      "ipaUk": "/suːp/"
+    },
+    {
+      "lineId": "l4",
+      "word": "day",
+      "ipa": "/deɪ/",
+      "pos": "n",
+      "meaning": "ngày",
+      "example": "and a soup of the day.",
+      "time": 9.14,
+      "level": "A1",
+      "ipaUk": "/deɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "if",
+      "ipa": "/ɪf/",
+      "pos": "conj",
+      "meaning": "liệu xem (dùng trong câu hỏi gián tiếp)",
+      "example": "Do you know if they have any gluten-free options?",
+      "time": 11.94,
+      "level": "A1",
+      "ipaUk": "/ɪf/"
+    },
+    {
+      "lineId": "l5",
+      "word": "any",
+      "ipa": "/ˈeni/",
+      "pos": "det",
+      "meaning": "bất kỳ, nào (dùng trong câu hỏi và phủ định)",
+      "example": "Do you know if they have any gluten-free options?",
+      "time": 11.94,
+      "level": "A1",
+      "ipaUk": "/ˈeni/"
+    },
+    {
+      "lineId": "l5",
+      "word": "gluten-free",
+      "ipa": "/ˌɡluːtn ˈfriː/",
+      "pos": "adj",
+      "meaning": "không chứa gluten",
+      "example": "Do you know if they have any gluten-free options?",
+      "time": 11.94,
+      "level": "B2",
+      "ipaUk": "/ˌɡluːtn ˈfriː/"
+    },
+    {
+      "lineId": "l5",
+      "word": "options",
+      "ipa": "/ˈɑːpʃnz/",
+      "pos": "n",
+      "meaning": "các lựa chọn (số nhiều của option)",
+      "example": "Do you know if they have any gluten-free options?",
+      "time": 11.94,
+      "level": "A2",
+      "ipaUk": "/ˈɒpʃnz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "trying",
+      "ipa": "/ˈtraɪɪŋ/",
+      "pos": "v",
+      "meaning": "đang cố gắng (V-ing của try)",
+      "example": "I'm trying to avoid gluten.",
+      "time": 15.01,
+      "level": "A1",
+      "ipaUk": "/ˈtraɪɪŋ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "avoid",
+      "ipa": "/əˈvɔɪd/",
+      "pos": "v",
+      "meaning": "tránh, kiêng cữ",
+      "example": "I'm trying to avoid gluten.",
+      "time": 15.01,
+      "level": "A2",
+      "ipaUk": "/əˈvɔɪd/"
+    },
+    {
+      "lineId": "l6",
+      "word": "gluten",
+      "ipa": "/ˈɡluːtn/",
+      "pos": "n",
+      "meaning": "gluten (protein có trong lúa mì, lúa mạch)",
+      "example": "I'm trying to avoid gluten.",
+      "time": 15.01,
+      "level": "B2",
+      "ipaUk": "/ˈɡluːtn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "Let",
+      "ipa": "/let/",
+      "pos": "v",
+      "meaning": "để cho (trong cụm Let me...)",
+      "example": "Let me check...",
+      "time": 17.46,
+      "level": "A1",
+      "ipaUk": "/let/"
+    },
+    {
+      "lineId": "l7",
+      "word": "check",
+      "ipa": "/tʃek/",
+      "pos": "v",
+      "meaning": "kiểm tra, xem lại",
+      "example": "Let me check...",
+      "time": 17.46,
+      "level": "A1",
+      "ipaUk": "/tʃek/"
+    },
+    {
+      "lineId": "l8",
+      "word": "Okay",
+      "ipa": "/əʊˈkeɪ/",
+      "pos": "interj",
+      "meaning": "được rồi, rồi nhé",
+      "example": "Okay, the grilled chicken is gluten-free.",
+      "time": 19.93,
+      "level": "A1",
+      "ipaUk": "/əʊˈkeɪ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "also",
+      "ipa": "/ˈɔːlsəʊ/",
+      "pos": "adv",
+      "meaning": "cũng, ngoài ra còn",
+      "example": "They also have a quinoa salad that should be safe.",
+      "time": 23.94,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlsəʊ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "quinoa",
+      "ipa": "/ˈkiːnwɑː/",
+      "pos": "n",
+      "meaning": "hạt diêm mạch",
+      "example": "They also have a quinoa salad that should be safe.",
+      "time": 23.94,
+      "level": "B2",
+      "ipaUk": "/ˈkiːnwɑː/"
+    },
+    {
+      "lineId": "l9",
+      "word": "salad",
+      "ipa": "/ˈsæləd/",
+      "pos": "n",
+      "meaning": "món salad, rau trộn",
+      "example": "They also have a quinoa salad that should be safe.",
+      "time": 23.94,
+      "level": "A1",
+      "ipaUk": "/ˈsæləd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "modal v",
+      "meaning": "hẳn là, chắc là (diễn tả sự suy đoán hợp lý)",
+      "example": "They also have a quinoa salad that should be safe.",
+      "time": 23.94,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "safe",
+      "ipa": "/seɪf/",
+      "pos": "adj",
+      "meaning": "an toàn (không gây dị ứng hay ảnh hưởng sức khỏe)",
+      "example": "They also have a quinoa salad that should be safe.",
+      "time": 23.94,
+      "level": "A2",
+      "ipaUk": "/seɪf/"
+    },
+    {
+      "lineId": "l10",
+      "word": "Great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, hay quá",
+      "example": "Great, thanks!",
+      "time": 28.23,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "thanks",
+      "ipa": "/θæŋks/",
+      "pos": "interj",
+      "meaning": "cảm ơn",
+      "example": "Great, thanks!",
+      "time": 28.23,
+      "level": "A1",
+      "ipaUk": "/θæŋks/"
+    },
+    {
+      "lineId": "l11",
+      "word": "idea",
+      "ipa": "/aɪˈdiːə/",
+      "pos": "n",
+      "meaning": "ý niệm, thông tin biết được (trong cụm have any idea)",
+      "example": "Do you have any idea what the soup of the day is?",
+      "time": 30.65,
+      "level": "A1",
+      "ipaUk": "/aɪˈdɪə/"
+    },
+    {
+      "lineId": "l12",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, đoán rằng",
+      "example": "I think it's mushroom soup,",
+      "time": 33.82,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l12",
+      "word": "mushroom",
+      "ipa": "/ˈmʌʃrʊm/",
+      "pos": "n",
+      "meaning": "nấm",
+      "example": "I think it's mushroom soup,",
+      "time": 33.82,
+      "level": "A2",
+      "ipaUk": "/ˈmʌʃrʊm/"
+    },
+    {
+      "lineId": "l13",
+      "word": "might",
+      "ipa": "/maɪt/",
+      "pos": "modal v",
+      "meaning": "có lẽ, có thể (dùng làm mềm lời khuyên)",
+      "example": "but you might want to ask them to be sure.",
+      "time": 36.86,
+      "level": "A2",
+      "ipaUk": "/maɪt/"
+    },
+    {
+      "lineId": "l13",
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "v",
+      "meaning": "muốn, nên (trong cụm gợi ý might want to)",
+      "example": "but you might want to ask them to be sure.",
+      "time": 36.86,
+      "level": "A1",
+      "ipaUk": "/wɒnt/"
+    },
+    {
+      "lineId": "l13",
+      "word": "ask",
+      "ipa": "/æsk/",
+      "pos": "v",
+      "meaning": "hỏi",
+      "example": "but you might want to ask them to be sure.",
+      "time": 36.86,
+      "level": "A1",
+      "ipaUk": "/ɑːsk/"
+    },
+    {
+      "lineId": "l13",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adj",
+      "meaning": "chắc chắn",
+      "example": "but you might want to ask them to be sure.",
+      "time": 36.86,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "on the menu",
+      "ipa": "/ɑːn ðə ˈmenjuː/",
+      "pos": "cụm giới từ",
+      "meaning": "có trong thực đơn",
+      "example": "Do you know what's on the menu at the cafeteria today?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ɒn ðə ˈmenjuː/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "grilled chicken",
+      "ipa": "/ɡrɪld ˈtʃɪkɪn/",
+      "pos": "cụm danh từ",
+      "meaning": "gà nướng vỉ / ức gà nướng",
+      "example": "They have grilled chicken,",
+      "time": 3.26,
+      "level": "A2",
+      "ipaUk": "/ɡrɪld ˈtʃɪkɪn/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "soup of the day",
+      "ipa": "/suːp əv ðə deɪ/",
+      "pos": "cụm danh từ",
+      "meaning": "món súp đặc biệt trong ngày",
+      "example": "and a soup of the day.",
+      "time": 9.14,
+      "level": "A2",
+      "ipaUk": "/suːp əv ðə deɪ/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "gluten-free options",
+      "ipa": "/ˌɡluːtn ˈfriː ˈɑːpʃnz/",
+      "pos": "cụm danh từ",
+      "meaning": "các lựa chọn không chứa gluten",
+      "example": "Do you know if they have any gluten-free options?",
+      "time": 11.94,
+      "level": "B2",
+      "ipaUk": "/ˌɡluːtn ˈfriː ˈɒpʃnz/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "Let me check",
+      "ipa": "/let miː tʃek/",
+      "pos": "cụm giao tiếp",
+      "meaning": "để tôi kiểm tra xem sao",
+      "example": "Let me check...",
+      "time": 17.46,
+      "level": "A1",
+      "ipaUk": "/let miː tʃek/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "have any idea",
+      "ipa": "/hæv ˈeni aɪˈdiːə/",
+      "pos": "cụm động từ",
+      "meaning": "có biết chút thông tin nào không",
+      "example": "Do you have any idea what the soup of the day is?",
+      "time": 30.65,
+      "level": "A2",
+      "ipaUk": "/hæv ˈeni aɪˈdɪə/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "to be sure",
+      "ipa": "/tə biː ʃʊr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "để cho chắc chắn",
+      "example": "but you might want to ask them to be sure.",
+      "time": 36.86,
+      "level": "A2",
+      "ipaUk": "/tə biː ʃʊə(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Do you know what's on the menu at [place] today?",
+      "meaning": "Bạn có biết hôm nay thực đơn ở [địa điểm] có món gì không?",
+      "nuance": "Câu hỏi gián tiếp cực kỳ tự nhiên để bắt chuyện giờ ăn trưa với đồng nghiệp hoặc bạn học.",
+      "quote": "Do you know what's on the menu at the cafeteria today?",
+      "time": 0.0,
+      "examples": [
+        "Do you know what's on the menu at the office canteen today?",
+        "Do you know what's on the menu at that new bistro downstairs today?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l5",
+      "chunk": "Do you know if they have any [dietary / type] options?",
+      "meaning": "Bạn có biết họ có lựa chọn [ăn kiêng / loại nào đó] nào không?",
+      "nuance": "Rất hữu ích khi đặt đồ ăn, đi nhà hàng hay hỏi về chế độ ăn uống (vegan, dairy-free, sugar-free, vegetarian).",
+      "quote": "Do you know if they have any gluten-free options?",
+      "time": 11.94,
+      "examples": [
+        "Do you know if they have any dairy-free options for coffee?",
+        "Do you know if they have any vegetarian options for the team lunch?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "I'm trying to avoid [noun / V-ing].",
+      "meaning": "Tôi đang cố gắng tránh / kiêng [thứ gì / việc gì].",
+      "nuance": "Cách giải thích nhẹ nhàng, lịch sự khi từ chối đồ ăn hoặc nói về thói quen sống lành mạnh.",
+      "quote": "I'm trying to avoid gluten.",
+      "time": 15.01,
+      "examples": [
+        "I'm trying to avoid caffeine after 3 p.m. so I can sleep better.",
+        "I'm trying to avoid eating too much sugar this month."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l9",
+      "chunk": "They also have [item] that should be [adj].",
+      "meaning": "Họ cũng có [món/lựa chọn] hẳn là sẽ [tính từ].",
+      "nuance": "Dùng 'should be' khi bạn khá tin tưởng điều gì đó đúng nhưng vẫn chừa một khoảng thận trọng nhỏ.",
+      "quote": "They also have a quinoa salad that should be safe.",
+      "time": 23.94,
+      "examples": [
+        "They also have a fruit bowl that should be fresh and light.",
+        "They also have a meeting room upstairs that should be available."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l11",
+      "chunk": "Do you have any idea what [subject] is?",
+      "meaning": "Bạn có biết [chủ thể] là gì không?",
+      "nuance": "Nhớ giữ đúng trật tự câu trần thuật ở vế sau (what + S + is), không đảo 'is' lên trước chủ ngữ.",
+      "quote": "Do you have any idea what the soup of the day is?",
+      "time": 30.65,
+      "examples": [
+        "Do you have any idea what the Wi-Fi password is?",
+        "Do you have any idea what the dress code for the dinner is?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l13",
+      "chunk": "You might want to [base verb] to be sure.",
+      "meaning": "Bạn có lẽ nên [làm gì] để cho chắc chắn nhé.",
+      "nuance": "Mẫu khuyên nhủ tinh tế, không mang cảm giác ra lệnh, cực kỳ được ưa chuộng trong môi trường công sở và đời sống.",
+      "quote": "but you might want to ask them to be sure.",
+      "time": 36.86,
+      "examples": [
+        "You might want to double-check the departure time to be sure.",
+        "You might want to call the restaurant ahead to be sure they have a table."
+      ],
+      "level": "B1"
+    }
+  ]
+}

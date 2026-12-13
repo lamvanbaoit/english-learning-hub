@@ -1,0 +1,893 @@
+{
+  "id": "dd-29-washing-his-car",
+  "order": 27,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/29-washing-his-car.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/29-washing-his-car.427/listen-and-type",
+  "title": "29. Washing His Car — Rửa xe ô tô",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Gia đình & Sinh hoạt hằng ngày",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 32.69,
+  "context": "Đoạn hội thoại hài hước, rất đời thường (trình độ A2) trong gia đình xoay quanh cậu con trai tên Kevin: cậu ta chăm chút rửa xe ngoài cửa nhà vô cùng kỹ lưỡng nhưng lại chẳng bao giờ chịu dọn phòng ngủ, khiến hai người nói chuyện phải than phiền và đùa rằng có khi cậu nên dọn luôn vào xe mà ở.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Where's Kevin?",
+      "vi": "Kevin đâu rồi?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where's Kevin",
+          "detail": "'Where's' là viết tắt tự nhiên của 'Where is' (/wɛrz/), nhấn rõ âm tiết đầu của 'Kevin' (/ˈkev.ɪn/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.89,
+      "speaker": "B",
+      "text": "He's in front of the house.",
+      "vi": "Nó đang ở trước nhà ấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in front of",
+          "detail": "Cụm giới từ chỉ vị trí cực cơ bản nghĩa là 'ở phía trước của...'."
+        },
+        {
+          "type": "speech",
+          "phrase": "front of",
+          "detail": "Âm /t/ cuối 'front' gặp nguyên âm của 'of' đọc nhẹ/flap và 'of' giảm âm thành /əv/: /frʌnt‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.44,
+      "end": 7.32,
+      "speaker": "A",
+      "text": "What is he doing?",
+      "vi": "Nó đang làm gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What is he",
+          "detail": "Khi nói tự nhiên, 'What is' nối thành flap T (/wʌd‿ɪz/) rồi nuốt âm /h/ của 'he', nghe liền như 'wud-iz-ee'!"
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.87,
+      "end": 10.0,
+      "speaker": "B",
+      "text": "Washing his car.",
+      "vi": "Đang rửa xe ô tô.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Washing his",
+          "detail": "Trong văn nói Mỹ, chữ 'h' đầu của 'his' thường nuốt nhẹ khi đứng giữa câu: /ˈwɑː.ʃɪŋ‿ɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.55,
+      "end": 12.42,
+      "speaker": "A",
+      "text": "Not again?",
+      "vi": "Lại nữa sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Not again?",
+          "detail": "Câu cảm thán ngắn cực hay dùng khi chuyện gì đó lặp đi lặp lại khiến bạn ngán ngẩm hoặc buồn cười."
+        },
+        {
+          "type": "speech",
+          "phrase": "Not again",
+          "detail": "Âm /t/ cuối 'Not' nằm giữa 2 nguyên âm nên giọng Mỹ bật thành flap /d/ nối sang 'again': /nɑːd‿əˈɡen/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 12.97,
+      "end": 16.38,
+      "speaker": "B",
+      "text": "Yes, he takes good care of his car.",
+      "vi": "Ừ, nó giữ gìn cái xe của nó kỹ lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "takes good care of",
+          "detail": "Cụm động từ 'take good care of' = chăm sóc / giữ gìn rất cẩn thận (dùng cho cả người lẫn đồ vật)."
+        },
+        {
+          "type": "speech",
+          "phrase": "care of his",
+          "detail": "Nối liên hoàn 'care of' (/kɛr‿əv/) và nuốt /h/ ở 'his', nghe mượt thành 'care-uv-iz'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 16.93,
+      "end": 18.83,
+      "speaker": "A",
+      "text": "But he never cleans his room.",
+      "vi": "Nhưng nó chẳng bao giờ chịu dọn phòng cả.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "cleans his",
+          "detail": "Khi nuốt âm /h/ của 'his', âm /z/ cuối 'cleans' nối thẳng sang thành /kliːnz‿ɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.38,
+      "end": 23.07,
+      "speaker": "B",
+      "text": "I know. It's always dirty.",
+      "vi": "Tôi biết mà. Lúc nào phòng cũng bẩn.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "dirty",
+          "detail": "Trong giọng Mỹ, chữ 't' sau âm /r/ trong 'dirty' đọc mềm thành flap /d/: /ˈdɜːr.t̬i/ ('der-dee')."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 23.62,
+      "end": 25.5,
+      "speaker": "A",
+      "text": "And nothing is in order.",
+      "vi": "Mà chẳng có thứ gì gọn gàng ngăn nắp cả.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in order",
+          "detail": "Gọn gàng, ngăn nắp, đúng trật tự (trái nghĩa với 'out of order' / 'a mess')."
+        },
+        {
+          "type": "speech",
+          "phrase": "is in order",
+          "detail": "Nối liên hoàn 3 từ: /ɪz‿ɪn‿ˈɔːr.dər/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 26.05,
+      "end": 30.01,
+      "speaker": "B",
+      "text": "You're right. His room is a mess.",
+      "vi": "Bạn nói đúng đấy. Phòng của nó đúng là một bãi chiến trường.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a mess",
+          "detail": "Một đống bừa bộn, lộn xộn (hay dùng trong 'My room / desk is a mess!')."
+        },
+        {
+          "type": "speech",
+          "phrase": "room is a",
+          "detail": "Nối âm liên hoàn /m/ → /ɪz/ → /ə/ thành /ruːm‿ɪz‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 30.56,
+      "end": 32.69,
+      "speaker": "A",
+      "text": "Maybe he should move into the car!",
+      "vi": "Có khi nó nên dọn hẳn vào xe ô tô mà ở ấy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "move into",
+          "detail": "Cụm động từ nghĩa là dọn vào ở, chuyển vào sinh sống trong một nơi mới."
+        },
+        {
+          "type": "speech",
+          "phrase": "move into",
+          "detail": "Âm /v/ cuối 'move' nối trực tiếp sang nguyên âm đầu của 'into': /muːv‿ˈɪn.tuː/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Where's Kevin?",
+      "pronounced": "werz KE-vin /wɛrz ˈkev.ɪn/",
+      "explain": "Đọc gọn 'Where's' 1 âm tiết rõ âm /z/ cuối rồi nhấn vào âm tiết đầu của 'Kevin'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "He's in front of the house",
+      "pronounced": "hee-zin FRUN-tuv thuh hous /hiːz‿ɪn frʌnt‿əv ðə/",
+      "explain": "Nối âm /z/ của 'He's' sang 'in'; đọc lướt 'of' thành /əv/ nối dính sau 'front'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.44,
+      "phrase": "What is he doing?",
+      "pronounced": "wuh-di-zee DOO-ing /wʌd‿ɪz‿i ˈduː.ɪŋ/",
+      "explain": "Flap T biến 'What is' thành 'wuh-diz', sau đó nuốt âm /h/ của 'he' khiến cả cụm dính liền thành 'wuh-di-zee'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.87,
+      "phrase": "Washing his car",
+      "pronounced": "WAH-shing-iz kar /ˈwɑː.ʃɪŋ‿ɪz kɑːr/",
+      "explain": "Âm /h/ đầu 'his' thường được lược bỏ khi nói nhanh tự nhiên, nối thẳng sau đuôi /ŋ/ của 'Washing'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.55,
+      "phrase": "Not again?",
+      "pronounced": "nah-duh-GEN /nɑːd‿əˈɡen/",
+      "explain": "Âm /t/ cuối 'Not' nằm giữa hai nguyên âm biến thành flap T (/d/) nối sang 'again'; lên giọng nhẹ ở cuối câu để biểu lộ sự ngạc nhiên.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 12.97,
+      "phrase": "takes good care of his car",
+      "pronounced": "tayks good KE-ruh-viz kar /kɛr‿əv‿ɪz/",
+      "explain": "Chuỗi nối âm cực tự nhiên của người Mỹ: 'care of' → 'care-uv', nuốt /h/ ở 'his' → 'care-uv-iz'.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l7",
+      "time": 16.93,
+      "phrase": "never cleans his room",
+      "pronounced": "NE-ver kleen-ziz room /kliːnz‿ɪz ruːm/",
+      "explain": "Âm /z/ cuối 'cleans' nối thẳng sang 'his' (đã nuốt /h/) tạo nhịp liền 'kleen-ziz'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 19.38,
+      "phrase": "It's always dirty",
+      "pronounced": "it-SAWL-wayz DER-dee /ɪts‿ˈɔːl.weɪz ˈdɜːr.t̬i/",
+      "explain": "Nối /s/ của 'It's' sang 'always', còn 'dirty' giọng Mỹ có flap T nghe mềm như 'der-dee'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 23.62,
+      "phrase": "nothing is in order",
+      "pronounced": "NUH-thing-i-zi-NOR-der /ˈnʌθ.ɪŋ‿ɪz‿ɪn‿ˈɔːr.dər/",
+      "explain": "Nối liên hoàn 4 từ 'nothing is in order' mà không ngắt hơi, chú ý đặt đầu lưỡi giữa hai răng cho âm /θ/ của 'nothing'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 26.05,
+      "phrase": "His room is a mess",
+      "pronounced": "hiz roo-mi-zuh mes /ruːm‿ɪz‿ə mes/",
+      "explain": "Nối liên hoàn 'room is a' thành 'roo-mi-zuh', nhấn trọng âm chính vào 'room' và 'mess'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 30.56,
+      "phrase": "should move into the car",
+      "pronounced": "shuhd moo-VIN-tuh thuh kar /ʃəd muːv‿ˈɪn.tə/",
+      "explain": "'should' đọc yếu thành /ʃəd/, nối âm /v/ của 'move' sang 'into' và nhấn âm đầu của 'into'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l2",
+      "word": "front",
+      "ipa": "/frʌnt/",
+      "pos": "n",
+      "meaning": "phía trước, mặt trước",
+      "example": "He's in front of the house.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/frʌnt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "house",
+      "ipa": "/haʊs/",
+      "pos": "n",
+      "meaning": "ngôi nhà",
+      "example": "He's in front of the house.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/haʊs/"
+    },
+    {
+      "lineId": "l3",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "đang làm (V-ing của do)",
+      "example": "What is he doing?",
+      "time": 5.44,
+      "level": "A1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "washing",
+      "ipa": "/ˈwɑːʃɪŋ/",
+      "pos": "v",
+      "meaning": "đang rửa, giặt (V-ing của wash)",
+      "example": "Washing his car.",
+      "time": 7.87,
+      "level": "A1",
+      "ipaUk": "/ˈwɒʃɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "pos": "n",
+      "meaning": "xe ô tô, xe hơi",
+      "example": "Washing his car.",
+      "time": 7.87,
+      "level": "A1",
+      "ipaUk": "/kɑː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "again",
+      "ipa": "/əˈɡen/",
+      "pos": "adv",
+      "meaning": "lại nữa, một lần nữa",
+      "example": "Not again?",
+      "time": 10.55,
+      "level": "A1",
+      "ipaUk": "/əˈɡen/"
+    },
+    {
+      "lineId": "l6",
+      "word": "takes",
+      "ipa": "/teɪks/",
+      "pos": "v",
+      "meaning": "chăm sóc, giữ gìn (trong cụm 'take care of', ngôi 3 số ít của take)",
+      "example": "Yes, he takes good care of his car.",
+      "time": 12.97,
+      "level": "A1",
+      "ipaUk": "/teɪks/"
+    },
+    {
+      "lineId": "l6",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, cẩn thận, chu đáo",
+      "example": "Yes, he takes good care of his car.",
+      "time": 12.97,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l6",
+      "word": "care",
+      "ipa": "/ker/",
+      "pos": "n",
+      "meaning": "sự chăm sóc, giữ gìn",
+      "example": "Yes, he takes good care of his car.",
+      "time": 12.97,
+      "level": "A2",
+      "ipaUk": "/keə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "never",
+      "ipa": "/ˈnevər/",
+      "pos": "adv",
+      "meaning": "không bao giờ",
+      "example": "But he never cleans his room.",
+      "time": 16.93,
+      "level": "A1",
+      "ipaUk": "/ˈnevə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "cleans",
+      "ipa": "/kliːnz/",
+      "pos": "v",
+      "meaning": "dọn dẹp, lau chùi (ngôi 3 số ít của clean)",
+      "example": "But he never cleans his room.",
+      "time": 16.93,
+      "level": "A1",
+      "ipaUk": "/kliːnz/"
+    },
+    {
+      "lineId": "l7",
+      "word": "room",
+      "ipa": "/ruːm/",
+      "pos": "n",
+      "meaning": "căn phòng",
+      "example": "But he never cleans his room.",
+      "time": 16.93,
+      "level": "A1",
+      "ipaUk": "/ruːm/"
+    },
+    {
+      "lineId": "l8",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I know. It's always dirty.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pos": "adv",
+      "meaning": "luôn luôn, lúc nào cũng",
+      "example": "I know. It's always dirty.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlweɪz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "dirty",
+      "ipa": "/ˈdɜːrti/",
+      "pos": "adj",
+      "meaning": "bẩn, dơ",
+      "example": "I know. It's always dirty.",
+      "time": 19.38,
+      "level": "A1",
+      "ipaUk": "/ˈdɜːti/"
+    },
+    {
+      "lineId": "l9",
+      "word": "nothing",
+      "ipa": "/ˈnʌθɪŋ/",
+      "pos": "pron",
+      "meaning": "không có thứ gì",
+      "example": "And nothing is in order.",
+      "time": 23.62,
+      "level": "A1",
+      "ipaUk": "/ˈnʌθɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "order",
+      "ipa": "/ˈɔːrdər/",
+      "pos": "n",
+      "meaning": "trật tự, sự ngăn nắp (trong cụm 'in order')",
+      "example": "And nothing is in order.",
+      "time": 23.62,
+      "level": "A2",
+      "ipaUk": "/ˈɔːdə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "đúng, chính xác",
+      "example": "You're right. His room is a mess.",
+      "time": 26.05,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "mess",
+      "ipa": "/mes/",
+      "pos": "n",
+      "meaning": "mớ hỗn độn, sự bừa bộn",
+      "example": "You're right. His room is a mess.",
+      "time": 26.05,
+      "level": "B1",
+      "ipaUk": "/mes/"
+    },
+    {
+      "lineId": "l11",
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, biết đâu",
+      "example": "Maybe he should move into the car!",
+      "time": 30.56,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l11",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "v",
+      "meaning": "nên (động từ khuyết thiếu)",
+      "example": "Maybe he should move into the car!",
+      "time": 30.56,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "move",
+      "ipa": "/muːv/",
+      "pos": "v",
+      "meaning": "chuyển đến, dọn vào (ở)",
+      "example": "Maybe he should move into the car!",
+      "time": 30.56,
+      "level": "A1",
+      "ipaUk": "/muːv/"
+    },
+    {
+      "lineId": "l11",
+      "word": "into",
+      "ipa": "/ˈɪntə/",
+      "pos": "prep",
+      "meaning": "vào trong, vào bên trong",
+      "example": "Maybe he should move into the car!",
+      "time": 30.56,
+      "level": "A1",
+      "ipaUk": "/ˈɪntə/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "in front of",
+      "ipa": "/ɪn frʌnt əv/",
+      "pos": "cụm giới từ",
+      "meaning": "ở phía trước của",
+      "example": "He's in front of the house.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɪn frʌnt əv/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "wash his car",
+      "ipa": "/wɑːʃ hɪz kɑːr/",
+      "pos": "cụm động từ",
+      "meaning": "rửa xe ô tô của anh ấy",
+      "example": "Washing his car.",
+      "time": 7.87,
+      "level": "A1",
+      "ipaUk": "/wɒʃ hɪz kɑː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "Not again?",
+      "ipa": "/nɑːt əˈɡen/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Lại nữa sao? / Không phải lại thế chứ?",
+      "example": "Not again?",
+      "time": 10.55,
+      "level": "A2",
+      "ipaUk": "/nɒt əˈɡen/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "take good care of",
+      "ipa": "/teɪk ɡʊd ker əv/",
+      "pos": "cụm động từ",
+      "meaning": "chăm sóc, giữ gìn rất cẩn thận",
+      "example": "Yes, he takes good care of his car.",
+      "time": 12.97,
+      "level": "A2",
+      "ipaUk": "/teɪk ɡʊd keər əv/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "clean his room",
+      "ipa": "/kliːn hɪz ruːm/",
+      "pos": "cụm động từ",
+      "meaning": "dọn dẹp phòng của anh ấy",
+      "example": "But he never cleans his room.",
+      "time": 16.93,
+      "level": "A1",
+      "ipaUk": "/kliːn hɪz ruːm/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "in order",
+      "ipa": "/ɪn ˈɔːrdər/",
+      "pos": "cụm giới từ",
+      "meaning": "ngăn nắp, gọn gàng, đúng trật tự",
+      "example": "And nothing is in order.",
+      "time": 23.62,
+      "level": "B1",
+      "ipaUk": "/ɪn ˈɔːdə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "a mess",
+      "ipa": "/ə mes/",
+      "pos": "cụm danh từ",
+      "meaning": "một mớ hỗn độn, cảnh bừa bộn",
+      "example": "You're right. His room is a mess.",
+      "time": 26.05,
+      "level": "B1",
+      "ipaUk": "/ə mes/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "move into",
+      "ipa": "/muːv ˈɪntə/",
+      "pos": "cụm động từ",
+      "meaning": "dọn vào ở, chuyển vào sống tại",
+      "example": "Maybe he should move into the car!",
+      "time": 30.56,
+      "level": "A2",
+      "ipaUk": "/muːv ˈɪntə/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "[He / She]'s in front of [the place].",
+      "meaning": "[Anh ấy / Cô ấy] đang ở ngay trước [địa điểm].",
+      "nuance": "Mẫu chỉ vị trí cực hữu ích khi hẹn gặp bạn bè, gọi xe công nghệ hoặc chỉ đường.",
+      "quote": "He's in front of the house.",
+      "time": 2.42,
+      "examples": [
+        "I'm waiting in front of the coffee shop.",
+        "The delivery driver is in front of the office building."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l5",
+      "chunk": "Not again?",
+      "meaning": "Lại nữa sao? / Không phải lại thế nữa chứ?",
+      "nuance": "Câu phản xạ ngắn gọn, giàu biểu cảm khi thấy ai đó lặp lại thói quen cũ hay một sự cố quen thuộc lại xảy ra.",
+      "quote": "Not again?",
+      "time": 10.55,
+      "examples": [
+        "The printer jammed? Oh no, not again!",
+        "He forgot his keys at the office? Not again!"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "[Someone] takes good care of [something / someone].",
+      "meaning": "[Ai đó] chăm sóc / giữ gìn [cái gì / ai đó] rất cẩn thận.",
+      "nuance": "Dùng được trong rất nhiều ngữ cảnh: giữ đồ bền, chăm thú cưng, chăm sóc sức khỏe hay chăm lo cho khách hàng.",
+      "quote": "Yes, he takes good care of his car.",
+      "time": 12.97,
+      "examples": [
+        "She takes good care of her laptop—it still looks brand new.",
+        "Our support team takes good care of every customer."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "But [he / she] never [verb + s] [something].",
+      "meaning": "Nhưng [anh ấy / cô ấy] chẳng bao giờ chịu [làm gì đó].",
+      "nuance": "Cấu trúc đối lập với hiện tại đơn + 'never' để phàn nàn nhẹ nhàng về thói quen của ai đó.",
+      "quote": "But he never cleans his room.",
+      "time": 16.93,
+      "examples": [
+        "He cooks great food, but he never washes the dishes.",
+        "She checks Slack all day, but she never answers her phone."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "I know. It's always [adj].",
+      "meaning": "Tôi biết mà. Lúc nào nó cũng [tính từ].",
+      "nuance": "Cách đồng tình tức thì bằng 'I know.' rồi bồi thêm nhận xét rất tự nhiên trong hội thoại.",
+      "quote": "I know. It's always dirty.",
+      "time": 19.38,
+      "examples": [
+        "I know. It's always crowded on Friday nights.",
+        "I know. It's always freezing in that meeting room."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "And nothing is in order.",
+      "meaning": "Và chẳng có thứ gì gọn gàng đúng trật tự cả.",
+      "nuance": "Cụm 'in order' áp dụng tốt cho cả phòng ốc, hồ sơ giấy tờ lẫn quy trình làm việc.",
+      "quote": "And nothing is in order.",
+      "time": 23.62,
+      "examples": [
+        "Let's make sure all our travel documents are in order.",
+        "After the kids played all afternoon, nothing in the living room was in order."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "You're right. [Something] is a mess.",
+      "meaning": "Bạn nói đúng đấy. [Cái gì đó] đúng là một đống lộn xộn.",
+      "nuance": "Không chỉ dùng cho phòng bừa bộn mà còn dùng cho bàn làm việc, lịch trình hay code/dự án rối tung.",
+      "quote": "You're right. His room is a mess.",
+      "time": 26.05,
+      "examples": [
+        "You're right. My desk is a mess—I need to tidy it up today.",
+        "You're right. Our schedule this week is a complete mess."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c8",
+      "lineId": "l11",
+      "chunk": "Maybe [he / she] should [base verb] ...!",
+      "meaning": "Có lẽ / Có khi [anh ấy / cô ấy] nên [làm gì đó]!",
+      "nuance": "Dùng để gợi ý lịch sự hoặc pha trò châm biếm nhẹ nhàng như câu kết trong bài.",
+      "quote": "Maybe he should move into the car!",
+      "time": 30.56,
+      "examples": [
+        "Maybe you should take a short break before the next call.",
+        "He drinks so much coffee—maybe he should open a cafe!"
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Kevin đâu rồi? — Nó đang ở trước nhà ấy.",
+      "en": "Where's Kevin? — He's in front of the house.",
+      "tip": "Nối 'He's_in' (/hiːz‿ɪn/) và đọc gọn 'front of' thành /frʌnt‿əv/.",
+      "backchain": [
+        "in front of the house.",
+        "He's in front of the house.",
+        "Where's Kevin? — He's in front of the house."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Anh ấy đang làm gì thế? — Đang rửa xe ô tô.",
+      "en": "What is he doing? — Washing his car.",
+      "tip": "Nuốt /h/ tự nhiên trong 'What is_he' (/wʌd‿ɪz‿i/) và 'Washing_his' (/ˈwɑː.ʃɪŋ‿ɪz/).",
+      "backchain": [
+        "Washing his car.",
+        "What is he doing? — Washing his car."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Lại nữa sao? — Ừ, nó giữ gìn cái xe kỹ lắm.",
+      "en": "Not again? — Yes, he takes good care of his car.",
+      "tip": "Flap T nối 'Not_again' (/nɑːd‿əˈɡen/) và nối 'care_of_his' (/kɛr‿əv‿ɪz/).",
+      "backchain": [
+        "care of his car.",
+        "takes good care of his car.",
+        "Not again? — Yes, he takes good care of his car."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Nhưng anh ấy chẳng bao giờ chịu dọn phòng cả.",
+      "en": "But he never cleans his room.",
+      "tip": "Chia động từ số ít 'cleans' và nối 'cleans_his' (/kliːnz‿ɪz/).",
+      "backchain": [
+        "cleans his room.",
+        "never cleans his room.",
+        "But he never cleans his room."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Tôi biết mà. Lúc nào nó cũng bẩn.",
+      "en": "I know. It's always dirty.",
+      "tip": "Đọc 'dirty' theo giọng Mỹ có flap T (/ˈdɜːr.t̬i/).",
+      "backchain": [
+        "always dirty.",
+        "It's always dirty.",
+        "I know. It's always dirty."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Mà chẳng có thứ gì ngăn nắp đúng trật tự cả.",
+      "en": "And nothing is in order.",
+      "tip": "Nối mượt 'is_in_order' (/ɪz‿ɪn‿ˈɔːr.dər/).",
+      "backchain": [
+        "in order.",
+        "nothing is in order.",
+        "And nothing is in order."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Bạn nói đúng đấy. Phòng của anh ấy thật bừa bộn.",
+      "en": "You're right. His room is a mess.",
+      "tip": "Nối liên hoàn 'room_is_a' (/ruːm‿ɪz‿ə/) và nhấn vào 'mess'.",
+      "backchain": [
+        "is a mess.",
+        "His room is a mess.",
+        "You're right. His room is a mess."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Có khi anh ấy nên dọn hẳn vào xe ô tô mà ở ấy!",
+      "en": "Maybe he should move into the car!",
+      "tip": "Đọc lướt 'should' (/ʃəd/) và nối 'move_into' (/muːv‿ˈɪn.tuː/).",
+      "backchain": [
+        "into the car!",
+        "should move into the car!",
+        "Maybe he should move into the car!"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn cùng phòng than chuyện dọn dẹp (Roommate Chat)",
+      "scenario": "Bạn cùng phòng thấy bạn đang lau chùi bàn làm việc rất kỹ trong khi nhà bếp hay phòng khách vẫn đang bừa bộn.",
+      "question": "You're cleaning your keyboard again? You take good care of your laptop, but look at our living room!",
+      "targetChunks": [
+        "You're right. [Something] is a mess.",
+        "And nothing is in order."
+      ],
+      "sampleAnswer": "Haha, you're right. The living room is a mess, and nothing is in order. Give me ten minutes and I'll help clean it up."
+    },
+    {
+      "id": "rp2",
+      "role": "Thành viên gia đình tìm người thân (At Home)",
+      "scenario": "Bố hoặc mẹ bạn hỏi em trai/anh trai bạn đang ở đâu và đang làm gì ngoài sân.",
+      "question": "Hey, where's your brother? What is he doing out there?",
+      "targetChunks": [
+        "[He / She]'s in front of [the place].",
+        "[Someone] takes good care of [something / someone]."
+      ],
+      "sampleAnswer": "He's in front of the house washing his motorbike again! He really takes good care of it, even though he never cleans his room."
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp đùa vui ở văn phòng (Office Banter)",
+      "scenario": "Đồng nghiệp suốt ngày ở lì trong quán cà phê gần công ty hơn cả ngồi ở nhà và bạn muốn đùa lại một câu hài hước.",
+      "question": "Where's Minh? Is he at that coffee shop across the street again?",
+      "targetChunks": [
+        "Not again?",
+        "Maybe [he / she] should [base verb] ...!"
+      ],
+      "sampleAnswer": "Not again! Yes, he's always there. Maybe he should just move into that coffee shop!"
+    }
+  ],
+  "step5Prompts": [
+    "Dùng mẫu '[Someone] takes good care of ...' và 'But [he/she] never ...' để kể một thói quen trái ngược thú vị của bản thân hoặc người thân.",
+    "Mô tả góc làm việc hoặc căn phòng của bạn vào cuối tuần bận rộn có sử dụng 'in order' và 'is a mess'.",
+    "Đặt 2 câu pha trò hoặc góp ý nhẹ nhàng với mẫu 'Maybe [he/she/you] should ...!'."
+  ]
+}

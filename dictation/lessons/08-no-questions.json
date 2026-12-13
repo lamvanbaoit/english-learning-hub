@@ -1,0 +1,652 @@
+{
+  "id": "dd-08-no-questions",
+  "order": 8,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/08-no-questions.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/8-no-questions.406/listen-and-type",
+  "title": "8. No questions — Trả lời phủ định",
+  "subtitle": "DailyDictation • Hội thoại A1 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Mô tả & Hỏi đáp",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 34.3,
+  "context": "Đoạn hội thoại cơ bản (trình độ A1) luyện mẫu câu hỏi Yes/No với động từ 'to be' và cách trả lời phủ định ngắn kèm tính từ trái nghĩa về tình trạng hôn nhân, xe mới, bài tập tiếng Anh và hàng xóm mới.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Are you married?",
+      "vi": "Bạn đã kết hôn chưa?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Are you married",
+          "detail": "'Are you' đọc lướt nhanh /ər jə/, lên giọng ở cuối từ 'married' /ˈmer.id/ vì là câu hỏi Yes/No."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 6.45,
+      "speaker": "B",
+      "text": "No, I'm not. I'm single.",
+      "vi": "Chưa, tôi chưa kết hôn. Tôi vẫn độc thân.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "married / single",
+          "detail": "Cặp tính từ trái nghĩa cơ bản về tình trạng hôn nhân: đã kết hôn – độc thân."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.0,
+      "end": 9.86,
+      "speaker": "A",
+      "text": "Tell me about your new car. Is it large?",
+      "vi": "Kể tôi nghe về chiếc xe mới của bạn đi. Nó có lớn không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Tell me about",
+          "detail": "Nối mượt nguyên âm cuối 'me' /iː/ sang 'about' /ə/ nghe như /tel miː‿əˈbaʊt/."
+        },
+        {
+          "type": "speech",
+          "phrase": "Is it large",
+          "detail": "Nối âm /z/ của 'Is' sang 'it' thành /ɪz‿ɪt/, 'large' có âm /r/ cong lưỡi và âm cuối /dʒ/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.41,
+      "end": 14.54,
+      "speaker": "B",
+      "text": "No, it's not. It is small.",
+      "vi": "Không, nó không lớn. Nó nhỏ thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "No, it's not",
+          "detail": "Ngoài 'No, it isn't', người bản xứ rất hay nói 'No, it's not' để nhấn nhẹ vào chữ 'not'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 15.09,
+      "end": 17.63,
+      "speaker": "A",
+      "text": "Tell me about the questions in your English book.",
+      "vi": "Kể tôi nghe về các câu hỏi trong quyển sách tiếng Anh của bạn đi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "questions in your",
+          "detail": "Âm /z/ cuối 'questions' nối liền sang giới từ 'in' thành /ˈkwes.tʃənz‿ɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 18.18,
+      "end": 20.05,
+      "speaker": "A",
+      "text": "Are they difficult?",
+      "vi": "Chúng có khó không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "difficult",
+          "detail": "Nhấn trọng âm ở âm tiết đầu tiên: /ˈdɪf.ɪ.kəlt/ (3 âm tiết)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 20.6,
+      "end": 24.78,
+      "speaker": "B",
+      "text": "No, they're not. They are easy.",
+      "vi": "Không, không khó đâu. Chúng dễ lắm.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "they're not",
+          "detail": "'they're' đọc gọn thành 1 âm tiết /ðer/, nối nhanh sang 'not'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 25.33,
+      "end": 27.2,
+      "speaker": "A",
+      "text": "Tell me about your new neighbors?",
+      "vi": "Kể tôi nghe về những người hàng xóm mới của bạn nhé?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "neighbors",
+          "detail": "Chính tả Anh–Mỹ viết 'neighbors' (Anh–Anh là 'neighbours'), phát âm /ˈneɪ.bərz/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 27.75,
+      "end": 29.62,
+      "speaker": "A",
+      "text": "Are they quiet?",
+      "vi": "Họ có yên tĩnh không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "quiet",
+          "detail": "Chú ý phát âm 2 âm tiết /ˈkwaɪ.ət/ (yên tĩnh), tránh nhầm với 'quite' /kwaɪt/ (khá là)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 30.17,
+      "end": 34.3,
+      "speaker": "B",
+      "text": "No, they aren't. They are noisy.",
+      "vi": "Không, họ không yên tĩnh đâu. Họ ồn ào lắm.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "they aren't",
+          "detail": "'aren't' giọng Mỹ đọc có âm /r/ rõ thành 1 âm tiết /ɑːrnt/; đây là cách viết tắt song song với 'they're not'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Are you married?",
+      "pronounced": "ər-yə MAIR-eed /ər jə ˈmer.id/",
+      "explain": "'Are you' rút gọn không nhấn, trọng âm chính rơi vào âm 1 của 'married' và lên giọng ở cuối câu hỏi Yes/No.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "No, I'm not. I'm single.",
+      "pronounced": "no, I'm na(t). I'm single",
+      "explain": "Âm /t/ cuối 'not' thường đọc chặn hơi (unreleased T /nɑːt̚/), không bật mạnh ra ngoài.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.0,
+      "phrase": "Tell me about",
+      "pronounced": "tel mee-yuh-BAUT /tel miː‿əˈbaʊt/",
+      "explain": "Giữa nguyên âm /iː/ ('me') và /ə/ ('about') tự nhiên sinh ra âm lướt nhẹ /j/ để nối hai từ liền mạch.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.0,
+      "phrase": "Is it large?",
+      "pronounced": "iz-it larj /ɪz‿ɪt lɑːrdʒ/",
+      "explain": "Nối âm /z/ sang /ɪ/; nhớ phát âm đầy đủ âm cuối /dʒ/ của 'large' để không nghe giống từ khác.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 10.41,
+      "phrase": "No, it's not. It is small.",
+      "pronounced": "no, its na(t). id-iz small",
+      "explain": "'It is' nối thành /ɪd‿ɪz/ nhờ âm flap T, rồi âm /z/ trượt nhẹ vào /s/ của 'small'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 15.09,
+      "phrase": "questions in your English book",
+      "pronounced": "KWES-chənz-in yər ING-glish bʊk",
+      "explain": "Đuôi số nhiều /z/ của 'questions' nối sang 'in'; đọc gọn 'your' thành /jər/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l6",
+      "time": 18.18,
+      "phrase": "Are they difficult?",
+      "pronounced": "ar-they DIF-fi-cult",
+      "explain": "'Are' đọc nhẹ /ər/, lên giọng cuối câu vì là câu hỏi Yes/No.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l7",
+      "time": 20.6,
+      "phrase": "No, they're not",
+      "pronounced": "noh, ther naht /noʊ ðer nɑːt/",
+      "explain": "Dạng rút gọn 'they're' đọc chỉ 1 âm tiết /ðer/, nghe rất khác so với khi tách hai từ 'they are'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 25.33,
+      "phrase": "Tell me about your new neighbors",
+      "pronounced": "tell me-yuh-bout-cher new neighbors",
+      "explain": "'about your' nối nhanh thành /əˈbaʊtʃər/ (âm /t/ + /j/ hòa thành /tʃ/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 30.17,
+      "phrase": "No, they aren't",
+      "pronounced": "noh, they arnt /noʊ ðeɪ ɑːrnt/",
+      "explain": "So sánh 'they're not' (câu 7) và 'they aren't' (câu 10): cả hai đều đúng ngữ pháp và rất phổ biến trong giao tiếp.",
+      "level": "A1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "married",
+      "ipa": "/ˈmærid/",
+      "pos": "adj",
+      "meaning": "đã kết hôn, có gia đình",
+      "example": "Are you married?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈmærid/"
+    },
+    {
+      "lineId": "l2",
+      "word": "single",
+      "ipa": "/ˈsɪŋɡl/",
+      "pos": "adj",
+      "meaning": "độc thân",
+      "example": "No, I'm not. I'm single.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/ˈsɪŋɡl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "large",
+      "ipa": "/lɑːrdʒ/",
+      "pos": "adj",
+      "meaning": "lớn, rộng rãi",
+      "example": "Tell me about your new car. Is it large?",
+      "time": 7.0,
+      "level": "A1",
+      "ipaUk": "/lɑːdʒ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "small",
+      "ipa": "/smɔːl/",
+      "pos": "adj",
+      "meaning": "nhỏ, bé",
+      "example": "No, it's not. It is small.",
+      "time": 10.41,
+      "level": "A1",
+      "ipaUk": "/smɔːl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "questions",
+      "ipa": "/ˈkwestʃənz/",
+      "pos": "n",
+      "meaning": "các câu hỏi (số nhiều của 'question')",
+      "example": "Tell me about the questions in your English book.",
+      "time": 15.09,
+      "level": "A1",
+      "ipaUk": "/ˈkwestʃənz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "difficult",
+      "ipa": "/ˈdɪfɪkəlt/",
+      "pos": "adj",
+      "meaning": "khó, khó khăn",
+      "example": "Are they difficult?",
+      "time": 18.18,
+      "level": "A1",
+      "ipaUk": "/ˈdɪfɪkəlt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "easy",
+      "ipa": "/ˈiːzi/",
+      "pos": "adj",
+      "meaning": "dễ, dễ dàng",
+      "example": "No, they're not. They are easy.",
+      "time": 20.6,
+      "level": "A1",
+      "ipaUk": "/ˈiːzi/"
+    },
+    {
+      "lineId": "l8",
+      "word": "neighbors",
+      "ipa": "/ˈneɪbərz/",
+      "pos": "n",
+      "meaning": "hàng xóm (số nhiều của 'neighbor')",
+      "example": "Tell me about your new neighbors?",
+      "time": 25.33,
+      "level": "A2",
+      "ipaUk": "/ˈneɪbəz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "quiet",
+      "ipa": "/ˈkwaɪət/",
+      "pos": "adj",
+      "meaning": "yên tĩnh, trầm lắng",
+      "example": "Are they quiet?",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/ˈkwaɪət/"
+    },
+    {
+      "lineId": "l10",
+      "word": "noisy",
+      "ipa": "/ˈnɔɪzi/",
+      "pos": "adj",
+      "meaning": "ồn ào, náo nhiệt",
+      "example": "No, they aren't. They are noisy.",
+      "time": 30.17,
+      "level": "A2",
+      "ipaUk": "/ˈnɔɪzi/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "No, I'm not",
+      "ipa": "/nəʊ aɪm nɑːt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "không, tôi không phải vậy",
+      "example": "No, I'm not. I'm single.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/nəʊ aɪm nɒt/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "tell me about",
+      "ipa": "/tel miː əˈbaʊt/",
+      "pos": "cụm động từ",
+      "meaning": "kể cho tôi nghe về...",
+      "example": "Tell me about your new car. Is it large?",
+      "time": 7.0,
+      "level": "A1",
+      "ipaUk": "/tel miː əˈbaʊt/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "new car",
+      "ipa": "/nuː kɑːr/",
+      "pos": "cụm danh từ",
+      "meaning": "chiếc xe hơi mới",
+      "example": "Tell me about your new car. Is it large?",
+      "time": 7.0,
+      "level": "A1",
+      "ipaUk": "/njuː kɑː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "English book",
+      "ipa": "/ˈɪŋɡlɪʃ bʊk/",
+      "pos": "cụm danh từ",
+      "meaning": "quyển sách tiếng Anh",
+      "example": "Tell me about the questions in your English book.",
+      "time": 15.09,
+      "level": "A1",
+      "ipaUk": "/ˈɪŋɡlɪʃ bʊk/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "new neighbors",
+      "ipa": "/nuː ˈneɪbərz/",
+      "pos": "cụm danh từ",
+      "meaning": "những người hàng xóm mới",
+      "example": "Tell me about your new neighbors?",
+      "time": 25.33,
+      "level": "A1",
+      "ipaUk": "/njuː ˈneɪbəz/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Are you [adj]?",
+      "meaning": "Bạn có [tính từ] không?",
+      "nuance": "Mẫu câu hỏi Yes/No cơ bản về trạng thái, đặc điểm hoặc cảm xúc của người đối diện.",
+      "quote": "Are you married?",
+      "time": 0.0,
+      "examples": [
+        "Are you ready for the presentation?",
+        "Are you tired after the trip?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "No, I'm not. I'm [opposite adj].",
+      "meaning": "Không, tôi không vậy. Tôi [tính từ trái nghĩa].",
+      "nuance": "Phủ định ngắn gọn rồi bổ sung ngay thông tin đúng giúp câu trả lời tự nhiên và thân thiện hơn nhiều so với chỉ nói 'No'.",
+      "quote": "No, I'm not. I'm single.",
+      "time": 2.42,
+      "examples": [
+        "Are you busy right now? — No, I'm not. I'm free.",
+        "Are you nervous? — No, I'm not. I'm excited."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "Tell me about [your + noun / the + noun].",
+      "meaning": "Kể tôi nghe về [chủ đề / đồ vật / người] đi.",
+      "nuance": "Cách mở chủ đề trò chuyện cực tự nhiên trong đời sống lẫn phỏng vấn ('Tell me about yourself / your new job').",
+      "quote": "Tell me about your new car. / Tell me about the questions in your English book.",
+      "time": 7.0,
+      "examples": [
+        "Tell me about your new apartment.",
+        "Tell me about your weekend plans."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l3",
+      "chunk": "Is it [adj]?",
+      "meaning": "Nó có [tính từ] không?",
+      "nuance": "Câu hỏi Yes/No ngắn gọn hỏi đặc điểm của một sự vật/kế hoạch.",
+      "quote": "Is it large?",
+      "time": 7.0,
+      "examples": [
+        "Is it urgent?",
+        "Is it free to use?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "No, it's not. It is [adj].",
+      "meaning": "Không, nó không phải vậy. Nó [tính từ].",
+      "nuance": "Dùng cho danh từ số ít (xe, nhà, dự án...). Có thể thay 'No, it's not' bằng 'No, it isn't'.",
+      "quote": "No, it's not. It is small.",
+      "time": 10.41,
+      "examples": [
+        "Is the new office far? — No, it's not. It is close.",
+        "Is that laptop heavy? — No, it's not. It is very light."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l6",
+      "chunk": "Are they [adj]?",
+      "meaning": "Họ / Chúng có [tính từ] không?",
+      "nuance": "Câu hỏi Yes/No cho chủ ngữ số nhiều (người hoặc đồ vật).",
+      "quote": "Are they difficult? / Are they quiet?",
+      "time": 18.18,
+      "examples": [
+        "Are they ready for the demo?",
+        "Are they expensive?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l10",
+      "chunk": "No, they aren't. They are [adj].",
+      "meaning": "Không, họ/chúng không phải vậy. Họ/chúng [tính từ].",
+      "nuance": "Dùng cho danh từ số nhiều (câu hỏi, hàng xóm, đồng nghiệp...). Song song với 'No, they're not.' ở câu 7.",
+      "quote": "No, they aren't. They are noisy.",
+      "time": 30.17,
+      "examples": [
+        "Are the tests hard? — No, they aren't. They are pretty easy.",
+        "Are your coworkers strict? — No, they aren't. They are super friendly."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Bạn đã kết hôn chưa?",
+      "en": "Are you married?",
+      "tip": "Đọc lướt 'Are you' → /ər jə/, lên giọng cuối câu.",
+      "backchain": [
+        "married?",
+        "you married?",
+        "Are you married?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Chưa, tôi chưa. Tôi vẫn độc thân.",
+      "en": "No, I'm not. I'm single.",
+      "tip": "Ngắt nhịp rõ giữa hai câu ngắn, nhấn vào 'not' và 'single'.",
+      "backchain": [
+        "I'm single.",
+        "No, I'm not. I'm single."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Kể tôi nghe về chiếc xe mới của bạn đi. Nó có lớn không?",
+      "en": "Tell me about your new car. Is it large?",
+      "tip": "Nối mượt 'me_about' và 'Is_it'.",
+      "backchain": [
+        "Is it large?",
+        "your new car. Is it large?",
+        "Tell me about your new car. Is it large?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Không, nó không lớn. Nó nhỏ thôi.",
+      "en": "No, it's not. It is small.",
+      "tip": "Đọc rõ âm /s/ trong 'it's' và âm /l/ cuối 'small'.",
+      "backchain": [
+        "It is small.",
+        "No, it's not. It is small."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Những câu hỏi có khó không? — Không, chúng dễ lắm.",
+      "en": "Are they difficult? No, they're not. They are easy.",
+      "tip": "Nhấn âm 1 của 'difficult' (/ˈdɪf.ɪ.kəlt/), đọc gọn 'they're' 1 âm tiết.",
+      "backchain": [
+        "They are easy.",
+        "No, they're not. They are easy.",
+        "Are they difficult? No, they're not. They are easy."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Những người hàng xóm mới của bạn có yên tĩnh không?",
+      "en": "Are your new neighbors quiet?",
+      "tip": "Chú ý 'quiet' đọc 2 âm tiết /ˈkwaɪ.ət/.",
+      "backchain": [
+        "quiet?",
+        "new neighbors quiet?",
+        "Are your new neighbors quiet?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Không, họ không yên tĩnh đâu. Họ ồn ào lắm.",
+      "en": "No, they aren't. They are noisy.",
+      "tip": "Đọc 'aren't' gọn 1 âm tiết /ɑːrnt/, nhấn âm 1 của 'noisy'.",
+      "backchain": [
+        "They are noisy.",
+        "No, they aren't. They are noisy."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Kể tôi nghe về công việc mới của bạn đi. Nó có khó không?",
+      "en": "Tell me about your new job. Is it difficult?",
+      "tip": "Áp dụng mẫu 'Tell me about ...' vào chuyện công việc.",
+      "backchain": [
+        "Is it difficult?",
+        "your new job. Is it difficult?",
+        "Tell me about your new job. Is it difficult?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn cũ lâu ngày gặp lại (Catching Up)",
+      "scenario": "Bạn vừa mua một chiếc xe nhỏ hoặc chuyển sang căn hộ mới, và người bạn cũ hỏi thăm.",
+      "question": "Hey! Tell me about your new apartment. Is it large, and are your new neighbors quiet?",
+      "targetChunks": [
+        "No, it's not. It is [adj].",
+        "No, they aren't. They are [adj]."
+      ],
+      "sampleAnswer": "No, it's not. It is small, but very cozy. And my neighbors? No, they aren't quiet at all. They are pretty noisy on weekends!"
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn cùng lớp tiếng Anh (Study Partner)",
+      "scenario": "Bạn học chung hỏi xem các câu hỏi ôn tập trong sách tiếng Anh có khó không.",
+      "question": "Tell me about the questions in your English book. Are they difficult?",
+      "targetChunks": [
+        "No, they aren't. They are [adj]."
+      ],
+      "sampleAnswer": "No, they aren't. They are quite easy if you review the vocabulary first."
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp mới làm quen (Small Talk)",
+      "scenario": "Trong buổi ăn trưa, đồng nghiệp hỏi thăm lịch sự về bạn và muốn nghe thêm về dự án hiện tại của bạn.",
+      "question": "By the way, are you married? And tell me about your current tasks — are they difficult?",
+      "targetChunks": [
+        "No, I'm not. I'm [opposite adj].",
+        "No, they aren't. They are [adj]."
+      ],
+      "sampleAnswer": "No, I'm not. I'm single. As for my tasks, no, they aren't difficult. They are pretty straightforward."
+    }
+  ],
+  "step5Prompts": [
+    "Dùng mẫu 'Tell me about ...' để mở lời hỏi bạn bè về 2 chủ đề (công việc mới, căn hộ mới, hoặc cuốn sách họ đang đọc).",
+    "Luyện phản xạ trả lời phủ định kèm tính từ trái nghĩa cho 3 cặp: large/small, difficult/easy, quiet/noisy.",
+    "Tự đặt 2 câu hỏi Yes/No với 'Is it ...?' và 'Are they ...?' rồi tự trả lời bằng 'No, it's not...' và 'No, they aren't...'."
+  ]
+}

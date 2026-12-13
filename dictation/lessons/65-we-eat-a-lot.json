@@ -1,0 +1,992 @@
+{
+  "id": "dd-65-we-eat-a-lot",
+  "order": 59,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/65-we-eat-a-lot.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/65-we-eat-a-lot.463/listen-and-type",
+  "title": "65. We Eat a Lot — Nhà chúng tôi ăn rất nhiều",
+  "subtitle": "DailyDictation • Hội thoại A2 (14 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Đi siêu thị & Ăn uống lành mạnh",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 40.75,
+  "context": "Đoạn hội thoại đời thường vui vẻ giữa hai người quen (trình độ A2): người A đang tìm chìa khóa xe để lại ra siêu thị mua đồ ăn vì cả nhà ăn rất nhiều, và người B ngỏ ý đi cùng phụ xách đồ nặng. Nhân tiện, người B gợi ý ghé cửa hàng thực phẩm sạch mới mở ngay đầu đường để ăn uống lành mạnh hơn, khiến người A cũng gật gù thừa nhận cả nhà dạo này đều hơi tăng cân.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Did you see my car keys?",
+      "vi": "Bạn có thấy chìa khóa xe của tôi đâu không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "car keys",
+          "detail": "Chìa khóa xe ô tô (thường dùng số nhiều 'keys' khi chỉ cả chùm chìa khóa)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Did you",
+          "detail": "Âm /d/ gặp /j/ đồng hóa thành /dʒ/ nghe rất tự nhiên như /ˈdɪdʒ.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.8,
+      "speaker": "B",
+      "text": "They're on top of the TV.",
+      "vi": "Chúng ở trên nóc TV kìa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "on top of",
+          "detail": "Ở phía trên cùng, trên nóc của một vật gì đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "top of",
+          "detail": "Nối âm /p/ cuối 'top' sang 'of' giảm âm (/əv/) thành /ˈtɑːp‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.35,
+      "end": 7.51,
+      "speaker": "A",
+      "text": "You're right. Thanks!",
+      "vi": "Bạn nói đúng thật. Cảm ơn nhé!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "You're right",
+          "detail": "Bạn nói đúng rồi / Đúng thế thật (câu xác nhận ngắn gọn, thân thiện)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.06,
+      "end": 10.12,
+      "speaker": "B",
+      "text": "Where are you going?",
+      "vi": "Bạn định đi đâu vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where are you",
+          "detail": "Nối âm /r/ giữa 'Where' và 'are', lướt gọn 'are you' thành /ər.jə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.67,
+      "end": 12.54,
+      "speaker": "A",
+      "text": "To the supermarket.",
+      "vi": "Đi siêu thị.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "To the supermarket",
+          "detail": "'To' đọc lướt rất nhẹ thành /tə/; nhấn âm tiết đầu ở 'supermarket' (/ˈsuː.pərˌmɑːr.kɪt/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 13.09,
+      "end": 14.97,
+      "speaker": "B",
+      "text": "Again?",
+      "vi": "Lại đi nữa à?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Again?",
+          "detail": "Đọc lên giọng rõ ở âm tiết thứ hai (/əˈɡen/) để thể hiện sự ngạc nhiên."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 15.52,
+      "end": 17.44,
+      "speaker": "A",
+      "text": "Yes, we eat a lot.",
+      "vi": "Ừ, nhà chúng tôi ăn nhiều lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a lot",
+          "detail": "Cụm trạng từ đứng sau động từ mang nghĩa 'rất nhiều' (eat a lot, work a lot)."
+        },
+        {
+          "type": "speech",
+          "phrase": "eat a lot",
+          "detail": "Flap T nối 'eat a' thành /iːt̬‿ə/, chặn hơi /t/ cuối 'lot'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 17.99,
+      "end": 20.34,
+      "speaker": "B",
+      "text": "Do you want me to go with you?",
+      "vi": "Bạn có muốn tôi đi cùng bạn không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "want me to go",
+          "detail": "Cấu trúc 'want + tân ngữ + to V' (muốn ai đó làm gì), rất hay dùng để đề nghị giúp đỡ."
+        },
+        {
+          "type": "speech",
+          "phrase": "want me to",
+          "detail": "Âm /t/ ở 'want' thường nuốt nhẹ trước /m/; 'to' giảm âm thành /tə/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 20.89,
+      "end": 22.76,
+      "speaker": "A",
+      "text": "Sure, if you can.",
+      "vi": "Được chứ, nếu bạn đi được.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "if you can",
+          "detail": "Vì 'can' đứng ở cuối câu nên giữ nguyên âm đầy đủ /kæn/, không giảm thành /kən/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 23.31,
+      "end": 27.2,
+      "speaker": "B",
+      "text": "Good. The packages will be heavy.",
+      "vi": "Tốt rồi. Mấy túi đồ mua về chắc sẽ nặng lắm đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "packages",
+          "detail": "Các gói đồ, túi hàng mua từ cửa hàng/siêu thị về."
+        },
+        {
+          "type": "speech",
+          "phrase": "packages",
+          "detail": "Danh từ kết thúc bằng âm /dʒ/ nên thêm '-es' đọc thêm 1 âm tiết /ɪz/: /ˈpæk.ɪ.dʒɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 27.75,
+      "end": 30.8,
+      "speaker": "B",
+      "text": "There's a new health store right up the road;",
+      "vi": "Có một cửa hàng thực phẩm tốt cho sức khỏe mới mở ngay trên đường kia kìa;",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "right up the road",
+          "detail": "'right' ở đây là trạng từ nhấn mạnh vị trí ('ngay tại'); 'up the road' nghĩa là ngay phía trước trên con đường này."
+        },
+        {
+          "type": "speech",
+          "phrase": "right up",
+          "detail": "Nối flap T từ 'right' sang 'up' thành /raɪt̬‿ʌp/, nghe mượt như 'rye-dup'."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 31.35,
+      "end": 35.67,
+      "speaker": "B",
+      "text": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "vi": "có lẽ vì mấy người ăn nhiều nên các bạn nên thử ăn uống lành mạnh hơn đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "try and eat",
+          "detail": "Trong văn nói tiếng Anh tự nhiên, 'try and + V' dùng phổ biến tương đương 'try to + V' (thử / cố gắng làm gì)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "since",
+          "detail": "Liên từ mang nghĩa 'bởi vì' (tương đương 'because', thường đặt ở đầu mệnh đề lý do)."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 36.22,
+      "end": 38.09,
+      "speaker": "A",
+      "text": "Maybe you're right;",
+      "vi": "Có lẽ bạn nói đúng đấy;",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Maybe you're right",
+          "detail": "Cách đồng tình nhẹ nhàng khi cảm thấy lời góp ý của đối phương có lý."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 38.64,
+      "end": 40.75,
+      "speaker": "A",
+      "text": "we have all put on a little weight.",
+      "vi": "chúng tôi ai nấy đều tăng cân một chút rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "put on a little weight",
+          "detail": "'put on weight' (hoặc 'gain weight') nghĩa là tăng cân (trái nghĩa: 'lose weight' – giảm cân)."
+        },
+        {
+          "type": "speech",
+          "phrase": "put on a little",
+          "detail": "Nối liên tiếp flap T: 'put on a' (/pʊt̬‿ɑːn‿ə/) và flap T trong 'little' (/ˈlɪt̬.əl/)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Did you see my car keys?",
+      "pronounced": "dɪ-jə see may kɑːr keez",
+      "explain": "Đồng hóa /d/ + /j/ → /dʒ/ cực kỳ phổ biến trong tiếng Anh-Mỹ: 'Did you' nghe gọn thành /ˈdɪdʒ.ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "They're on top of the TV.",
+      "pronounced": "ðer ɑːn Tɑː-pəv ðə tee-VEE",
+      "explain": "Nối /p/ cuối 'top' sang 'of' giảm âm (/əv/) thành /ˈtɑːp‿əv/; từ viết tắt 'TV' nhấn trọng âm vào chữ thứ hai.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.06,
+      "phrase": "Where are you going?",
+      "pronounced": "wer-ər-yə GOH-ɪŋ",
+      "explain": "Nối /r/ giữa 'Where' và 'are', đồng thời đọc lướt 'are you' thành /ər.jə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.67,
+      "phrase": "To the supermarket.",
+      "pronounced": "tə ðə SOO-pər-mɑːr-kɪt",
+      "explain": "Giới từ 'To' không nhấn nên giảm thành /tə/; nhấn rõ âm tiết đầu tiên của 'supermarket'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l7",
+      "time": 15.52,
+      "phrase": "Yes, we eat a lot.",
+      "pronounced": "yes wee EE-t̬ə lɑːt",
+      "explain": "Âm /t/ ở cuối 'eat' kẹp giữa hai nguyên âm nên nối thành flap T với 'a' (/iːt̬‿ə/); chặn hơi /t/ cuối 'lot'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 17.99,
+      "phrase": "Do you want me to go with you?",
+      "pronounced": "də-yə Wɑːn-mee-tə goh WɪTH-yoo",
+      "explain": "'Do you' lướt thành /də.jə/; âm /t/ cuối 'want' thường bị nuốt nhẹ trước /m/; 'to' giảm thành /tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 20.89,
+      "phrase": "Sure, if you can.",
+      "pronounced": "shʊr ɪf-yoo kæn",
+      "explain": "Nối /f/ sang 'you'; vì 'can' nằm cuối câu nên luôn phát âm mạnh /kæn/ thay vì dạng yếu /kən/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 23.31,
+      "phrase": "The packages will be heavy.",
+      "pronounced": "ðə PÆ-kɪ-jɪz wɪl bee HE-vee",
+      "explain": "Đuôi số nhiều '-es' sau âm /dʒ/ của 'package' đọc thành thêm 1 âm tiết /ɪz/: /ˈpæk.ɪ.dʒɪz/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 27.75,
+      "phrase": "right up the road",
+      "pronounced": "RAY-t̬ʌp ðə rohd",
+      "explain": "Âm /t/ cuối 'right' nối sang nguyên âm 'up' tạo thành flap T mượt mà (/raɪt̬‿ʌp/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l12",
+      "time": 31.35,
+      "phrase": "try and eat more healthily.",
+      "pronounced": "tray-ən eet mɔːr HEL-thə-lee",
+      "explain": "'and' giảm âm gọn thành /ən/; chú ý đọc đủ 3 âm tiết của 'healthily' (/ˈhel.θə.li/) với âm /θ/ rõ nét.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l14",
+      "time": 38.64,
+      "phrase": "we have all put on a little weight.",
+      "pronounced": "wee-əv ɑːl pʊ-t̬ɑː-nə LI-t̬əl wayt",
+      "explain": "'have' giảm âm nhẹ (/əv/); nối liên tiếp flap T ở 'put on a' (/pʊt̬‿ɑːn‿ə/) và flap T trong 'little' (/ˈlɪt̬.əl/).",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "nhìn thấy",
+      "example": "Did you see my car keys?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "pos": "n",
+      "meaning": "xe ô tô",
+      "example": "Did you see my car keys?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/kɑː(r)/"
+    },
+    {
+      "lineId": "l1",
+      "word": "keys",
+      "ipa": "/kiːz/",
+      "pos": "n",
+      "meaning": "chìa khóa (số nhiều của key)",
+      "example": "Did you see my car keys?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/kiːz/"
+    },
+    {
+      "lineId": "l2",
+      "word": "top",
+      "ipa": "/tɑːp/",
+      "pos": "n",
+      "meaning": "đỉnh, nóc, mặt trên (trong cụm on top of)",
+      "example": "They're on top of the TV.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/tɒp/"
+    },
+    {
+      "lineId": "l2",
+      "word": "TV",
+      "ipa": "/ˌtiː ˈviː/",
+      "pos": "n",
+      "meaning": "tivi, máy truyền hình",
+      "example": "They're on top of the TV.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˌtiː ˈviː/"
+    },
+    {
+      "lineId": "l3",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "đúng, chính xác",
+      "example": "You're right. Thanks!",
+      "time": 5.35,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "thanks",
+      "ipa": "/θæŋks/",
+      "pos": "interj",
+      "meaning": "cảm ơn",
+      "example": "You're right. Thanks!",
+      "time": 5.35,
+      "level": "A1",
+      "ipaUk": "/θæŋks/"
+    },
+    {
+      "lineId": "l4",
+      "word": "where",
+      "ipa": "/wer/",
+      "pos": "adv",
+      "meaning": "ở đâu, đi đâu",
+      "example": "Where are you going?",
+      "time": 8.06,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi, định đi (V-ing của go)",
+      "example": "Where are you going?",
+      "time": 8.06,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "supermarket",
+      "ipa": "/ˈsuːpərmɑːrkɪt/",
+      "pos": "n",
+      "meaning": "siêu thị",
+      "example": "To the supermarket.",
+      "time": 10.67,
+      "level": "A1",
+      "ipaUk": "/ˈsuːpəmɑːkɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "again",
+      "ipa": "/əˈɡen/",
+      "pos": "adv",
+      "meaning": "lại nữa, thêm lần nữa",
+      "example": "Again?",
+      "time": 13.09,
+      "level": "A1",
+      "ipaUk": "/əˈɡen/"
+    },
+    {
+      "lineId": "l7",
+      "word": "yes",
+      "ipa": "/jes/",
+      "pos": "interj",
+      "meaning": "vâng, ừ, đúng vậy",
+      "example": "Yes, we eat a lot.",
+      "time": 15.52,
+      "level": "A1",
+      "ipaUk": "/jes/"
+    },
+    {
+      "lineId": "l7",
+      "word": "eat",
+      "ipa": "/iːt/",
+      "pos": "v",
+      "meaning": "ăn",
+      "example": "Yes, we eat a lot.",
+      "time": 15.52,
+      "level": "A1",
+      "ipaUk": "/iːt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "n",
+      "meaning": "nhiều (trong cụm a lot)",
+      "example": "Yes, we eat a lot.",
+      "time": 15.52,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "v",
+      "meaning": "muốn",
+      "example": "Do you want me to go with you?",
+      "time": 17.99,
+      "level": "A1",
+      "ipaUk": "/wɒnt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi",
+      "example": "Do you want me to go with you?",
+      "time": 17.99,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "with",
+      "ipa": "/wɪð/",
+      "pos": "prep",
+      "meaning": "với, cùng với",
+      "example": "Do you want me to go with you?",
+      "time": 17.99,
+      "level": "A1",
+      "ipaUk": "/wɪð/"
+    },
+    {
+      "lineId": "l9",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, được thôi",
+      "example": "Sure, if you can.",
+      "time": 20.89,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "if",
+      "ipa": "/ɪf/",
+      "pos": "conj",
+      "meaning": "nếu",
+      "example": "Sure, if you can.",
+      "time": 20.89,
+      "level": "A1",
+      "ipaUk": "/ɪf/"
+    },
+    {
+      "lineId": "l9",
+      "word": "can",
+      "ipa": "/kæn/",
+      "pos": "modal v",
+      "meaning": "có thể",
+      "example": "Sure, if you can.",
+      "time": 20.89,
+      "level": "A1",
+      "ipaUk": "/kæn/"
+    },
+    {
+      "lineId": "l10",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, hay đấy",
+      "example": "Good. The packages will be heavy.",
+      "time": 23.31,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "packages",
+      "ipa": "/ˈpækɪdʒɪz/",
+      "pos": "n",
+      "meaning": "những gói đồ, túi hàng (số nhiều của package)",
+      "example": "Good. The packages will be heavy.",
+      "time": 23.31,
+      "level": "B1",
+      "ipaUk": "/ˈpækɪdʒɪz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "heavy",
+      "ipa": "/ˈhevi/",
+      "pos": "adj",
+      "meaning": "nặng",
+      "example": "Good. The packages will be heavy.",
+      "time": 23.31,
+      "level": "A2",
+      "ipaUk": "/ˈhevi/"
+    },
+    {
+      "lineId": "l11",
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adj",
+      "meaning": "mới",
+      "example": "There's a new health store right up the road;",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l11",
+      "word": "health",
+      "ipa": "/helθ/",
+      "pos": "n",
+      "meaning": "sức khỏe (trong cụm health store – cửa hàng thực phẩm sạch)",
+      "example": "There's a new health store right up the road;",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/helθ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "store",
+      "ipa": "/stɔːr/",
+      "pos": "n",
+      "meaning": "cửa hàng",
+      "example": "There's a new health store right up the road;",
+      "time": 27.75,
+      "level": "A2",
+      "ipaUk": "/stɔː(r)/"
+    },
+    {
+      "lineId": "l11",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adv",
+      "meaning": "ngay, chính xác (nhấn mạnh khoảng cách rất gần)",
+      "example": "There's a new health store right up the road;",
+      "time": 27.75,
+      "level": "B1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "up",
+      "ipa": "/ʌp/",
+      "pos": "prep",
+      "meaning": "ở phía trên, dọc lên (trong cụm up the road)",
+      "example": "There's a new health store right up the road;",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/ʌp/"
+    },
+    {
+      "lineId": "l11",
+      "word": "road",
+      "ipa": "/rəʊd/",
+      "pos": "n",
+      "meaning": "con đường",
+      "example": "There's a new health store right up the road;",
+      "time": 27.75,
+      "level": "A1",
+      "ipaUk": "/rəʊd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, có thể",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l12",
+      "word": "since",
+      "ipa": "/sɪns/",
+      "pos": "conj",
+      "meaning": "bởi vì, vì lẽ đó",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "B1",
+      "ipaUk": "/sɪns/"
+    },
+    {
+      "lineId": "l12",
+      "word": "guys",
+      "ipa": "/ɡaɪz/",
+      "pos": "n",
+      "meaning": "các bạn, mấy người (trong cụm thân mật you guys)",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "A2",
+      "ipaUk": "/ɡaɪz/"
+    },
+    {
+      "lineId": "l12",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "modal v",
+      "meaning": "nên",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "try",
+      "ipa": "/traɪ/",
+      "pos": "v",
+      "meaning": "thử, cố gắng",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "A1",
+      "ipaUk": "/traɪ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "more",
+      "ipa": "/mɔːr/",
+      "pos": "adv",
+      "meaning": "hơn (so sánh hơn với trạng từ dài)",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "A1",
+      "ipaUk": "/mɔː(r)/"
+    },
+    {
+      "lineId": "l12",
+      "word": "healthily",
+      "ipa": "/ˈhelθɪli/",
+      "pos": "adv",
+      "meaning": "một cách lành mạnh, có lợi cho sức khỏe",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "B1",
+      "ipaUk": "/ˈhelθɪli/"
+    },
+    {
+      "lineId": "l14",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "pron",
+      "meaning": "tất cả, cả nhóm",
+      "example": "we have all put on a little weight.",
+      "time": 38.64,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l14",
+      "word": "put",
+      "ipa": "/pʊt/",
+      "pos": "v",
+      "meaning": "tăng thêm (trong cụm put on weight; quá khứ phân từ của put)",
+      "example": "we have all put on a little weight.",
+      "time": 38.64,
+      "level": "A1",
+      "ipaUk": "/pʊt/"
+    },
+    {
+      "lineId": "l14",
+      "word": "little",
+      "ipa": "/ˈlɪtl/",
+      "pos": "det",
+      "meaning": "một chút, một ít (trong cụm a little)",
+      "example": "we have all put on a little weight.",
+      "time": 38.64,
+      "level": "A1",
+      "ipaUk": "/ˈlɪtl/"
+    },
+    {
+      "lineId": "l14",
+      "word": "weight",
+      "ipa": "/weɪt/",
+      "pos": "n",
+      "meaning": "cân nặng, trọng lượng",
+      "example": "we have all put on a little weight.",
+      "time": 38.64,
+      "level": "A2",
+      "ipaUk": "/weɪt/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "car keys",
+      "ipa": "/kɑːr kiːz/",
+      "pos": "cụm danh từ",
+      "meaning": "chìa khóa xe ô tô",
+      "example": "Did you see my car keys?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/kɑː kiːz/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "on top of",
+      "ipa": "/ɑːn tɑːp əv/",
+      "pos": "cụm giới từ",
+      "meaning": "ở trên nóc, ở phía trên cùng của",
+      "example": "They're on top of the TV.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/ɒn tɒp əv/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "a lot",
+      "ipa": "/ə lɑːt/",
+      "pos": "cụm trạng từ",
+      "meaning": "rất nhiều",
+      "example": "Yes, we eat a lot.",
+      "time": 15.52,
+      "level": "A1",
+      "ipaUk": "/ə lɒt/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "health store",
+      "ipa": "/helθ stɔːr/",
+      "pos": "cụm danh từ",
+      "meaning": "cửa hàng thực phẩm sạch / đồ ăn tốt cho sức khỏe",
+      "example": "There's a new health store right up the road;",
+      "time": 27.75,
+      "level": "B1",
+      "ipaUk": "/helθ stɔː(r)/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "right up the road",
+      "ipa": "/raɪt ʌp ðə rəʊd/",
+      "pos": "cụm giới từ",
+      "meaning": "ngay phía trên đường, ngay gần đây thôi",
+      "example": "There's a new health store right up the road;",
+      "time": 27.75,
+      "level": "B1",
+      "ipaUk": "/raɪt ʌp ðə rəʊd/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "you guys",
+      "ipa": "/juː ɡaɪz/",
+      "pos": "cụm đại từ",
+      "meaning": "các bạn, mấy người (dùng thân mật cho cả nam lẫn nữ)",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "A2",
+      "ipaUk": "/juː ɡaɪz/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "try and [verb]",
+      "ipa": "/traɪ ənd/",
+      "pos": "cụm động từ",
+      "meaning": "thử / cố gắng làm gì (cách nói tự nhiên tương đương try to)",
+      "example": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "level": "B1",
+      "ipaUk": "/traɪ ənd/"
+    },
+    {
+      "lineId": "l14",
+      "phrase": "put on weight",
+      "ipa": "/pʊt ɑːn weɪt/",
+      "pos": "cụm động từ",
+      "meaning": "tăng cân",
+      "example": "we have all put on a little weight.",
+      "time": 38.64,
+      "level": "B1",
+      "ipaUk": "/pʊt ɒn weɪt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Did you see my [item]?",
+      "meaning": "Bạn có thấy [đồ vật] của tôi không?",
+      "nuance": "Câu hỏi hàng ngày quen thuộc nhất trong gia đình hoặc văn phòng khi bạn không nhớ để đồ ở đâu.",
+      "quote": "Did you see my car keys?",
+      "time": 0.0,
+      "examples": [
+        "Did you see my laptop charger in the meeting room?",
+        "Did you see my glasses anywhere on the kitchen table?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "[It's / They're] on top of the [object].",
+      "meaning": "[Nó / Chúng] ở trên nóc [vật gì đó] kìa.",
+      "nuance": "Chú ý chia 'It's' cho danh từ số ít và 'They're' cho danh từ số nhiều (như keys, glasses, headphones).",
+      "quote": "They're on top of the TV.",
+      "time": 2.42,
+      "examples": [
+        "Your notebook is on top of the printer.",
+        "They're on top of the microwave in the break room."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l8",
+      "chunk": "Do you want me to [base verb] with you?",
+      "meaning": "Bạn có muốn tôi [làm gì] cùng bạn không?",
+      "nuance": "Lời ngỏ ý đi cùng hoặc hỗ trợ rất lịch sự và tự nhiên, tránh cảm giác áp đặt.",
+      "quote": "Do you want me to go with you?",
+      "time": 17.99,
+      "examples": [
+        "Do you want me to review the slides with you before the call?",
+        "Do you want me to walk to the station with you?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l11",
+      "chunk": "There's a new [place] right up the road.",
+      "meaning": "Có một [địa điểm] mới mở ngay phía trên đường kia kìa.",
+      "nuance": "Dùng 'right up the road' hoặc 'right down the street' để chỉ một địa điểm ở rất gần trên cùng tuyến đường.",
+      "quote": "There's a new health store right up the road;",
+      "time": 27.75,
+      "examples": [
+        "There's a new bakery right up the road with amazing croissants.",
+        "There's a new gym right up the road from our office."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l12",
+      "chunk": "Maybe since [reason], you should try and [base verb].",
+      "meaning": "Có lẽ vì [lý do], bạn nên thử [làm gì đó].",
+      "nuance": "Mở đầu bằng 'Maybe' giúp lời khuyên nhẹ nhàng, tế nhị hơn hẳn khi góp ý chuyện cá nhân hay sức khỏe.",
+      "quote": "maybe since you guys eat a lot you should try and eat more healthily.",
+      "time": 31.35,
+      "examples": [
+        "Maybe since you've been working late all week, you should try and get some rest this weekend.",
+        "Maybe since traffic is heavy at five, you should try and leave a bit earlier."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l13",
+      "chunk": "Maybe you're right.",
+      "meaning": "Có lẽ bạn nói đúng đấy.",
+      "nuance": "Câu phản hồi mềm mỏng, cởi mở khi bạn tiếp thu lời khuyên hoặc góc nhìn của đối phương.",
+      "quote": "Maybe you're right;",
+      "time": 36.22,
+      "examples": [
+        "Maybe you're right—let's double-check the numbers before sending the report.",
+        "Maybe you're right; taking a short break will help me focus better."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l14",
+      "chunk": "[Subject] have/has put on a little weight.",
+      "meaning": "[Ai đó] đã tăng cân một chút.",
+      "nuance": "Dùng 'a little' trước 'weight' (danh từ không đếm được) giúp câu nói tự nhiên và nhẹ nhàng hơn khi nói về cân nặng.",
+      "quote": "we have all put on a little weight.",
+      "time": 38.64,
+      "examples": [
+        "I've put on a little weight over the holidays, so I'm jogging every morning now.",
+        "Our cat has put on a little weight since we switched her food."
+      ],
+      "level": "B1"
+    }
+  ]
+}

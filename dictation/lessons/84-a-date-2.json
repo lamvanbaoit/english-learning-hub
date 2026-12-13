@@ -1,0 +1,812 @@
+{
+  "id": "dd-84-a-date-2",
+  "order": 76,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/84-a-date-2.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/84-a-date-2.482/listen-and-type",
+  "title": "84. A Date (2) — Một buổi hẹn hò (2)",
+  "subtitle": "DailyDictation • Hội thoại B1 (15 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Hẹn hò & Cuộc gọi điện thoại",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 55.58,
+  "context": "Đoạn hội thoại điện thoại đầy căng thẳng giữa Gill Dixon và Sandy sau khi cô cho anh leo cây suốt một tiếng đồng hồ vào tối hôm trước (trình độ B1). Khi Sandy không những quên cả tên Gill mà còn giải thích rằng phải dọn đồ đi xa và không nhớ số điện thoại để báo hủy, Gill bực bội đáp lại rằng từ giờ anh cũng sẽ quên luôn số của cô.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Hello?",
+      "vi": "A lô?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Hello?",
+          "detail": "Khi nghe điện thoại, 'Hello?' đọc nhấn âm 2 và lên giọng cuối từ."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.73,
+      "speaker": "B",
+      "text": "Sandy? Is that you?",
+      "vi": "Sandy à? Có phải em không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "that you",
+          "detail": "Âm /t/ cuối 'that' gặp /j/ đầu 'you' đồng hóa thành âm /tʃ/, đọc tự nhiên thành /ðætʃuː/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.28,
+      "end": 8.9,
+      "speaker": "A",
+      "text": "Yes, uh-huh. Who's this?",
+      "vi": "Vâng, đúng rồi. Ai đấy ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Who's this?",
+          "detail": "Trong hội thoại điện thoại tiếng Anh, dùng 'this' để hỏi người đầu dây bên kia (không nói 'Who are you?')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "uh-huh",
+          "detail": "Thán từ giao tiếp rất phổ biến trong tiếng Mỹ mang nghĩa 'ừ, đúng rồi, vâng'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.45,
+      "end": 11.32,
+      "speaker": "B",
+      "text": "It's Gill.",
+      "vi": "Gill đây.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "It's Gill.",
+          "detail": "Cách xưng tên tự nhiên qua điện thoại (tương đương 'This is Gill.')."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.87,
+      "end": 13.74,
+      "speaker": "A",
+      "text": "Gill? Gill who?",
+      "vi": "Gill? Gill nào cơ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Gill who?",
+          "detail": "Cấu trúc '[Tên riêng] + who?' dùng khi chỉ nhớ/nghe tên nhưng không nhận ra họ hoặc không nhớ là ai."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.29,
+      "end": 19.5,
+      "speaker": "B",
+      "text": "What do you mean, \"Gill who?\" Gill Dixon, of course.",
+      "vi": "Em nói 'Gill nào' là có ý gì? Tất nhiên là Gill Dixon rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What do you mean",
+          "detail": "Cụm giao tiếp bày tỏ sự ngạc nhiên hoặc bực mình trước câu nói của đối phương ('Ý bạn là sao?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "What do you",
+          "detail": "Đọc lướt rất nhanh trong giọng Mỹ thành /ˈwʌt̬.ə.jə/ (flap T + giảm âm)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 20.05,
+      "end": 22.67,
+      "speaker": "A",
+      "text": "Oh, Gill, I'm sorry.",
+      "vi": "Ồ, Gill, em xin lỗi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "I'm sorry",
+          "detail": "Trong giọng Mỹ, 'sorry' phát âm nguyên âm mở /ɑː/ thành /ˈsɑːr.i/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 23.22,
+      "end": 27.27,
+      "speaker": "B",
+      "text": "Yes. We had a date last night.",
+      "vi": "Đúng rồi. Tối qua chúng ta có một buổi hẹn đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "had a date",
+          "detail": "Có một buổi hẹn hò; 'last night' mang nghĩa tối hôm qua (không dùng giới từ 'in/on/at')."
+        },
+        {
+          "type": "speech",
+          "phrase": "had a date last night",
+          "detail": "Nối /d/ ở 'had a' (/hæd‿ə/) và nuốt nhẹ âm /t/ cuối 'last' trước 'night' (/læs naɪt/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 27.82,
+      "end": 31.95,
+      "speaker": "B",
+      "text": "Where were you? I waited for one hour.",
+      "vi": "Em đã ở đâu thế? Anh đã đợi suốt một tiếng đồng hồ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "waited for one hour",
+          "detail": "Flap T trong 'waited' (/ˈweɪ.t̬ɪd/); chữ 'h' trong 'hour' câm nên nối /n/ sang thành /wʌn‿ˈaʊ.ər/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "waited for",
+          "detail": "'wait for + khoảng thời gian' dùng để nhấn mạnh quãng thời gian phải chờ đợi."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 32.5,
+      "end": 36.44,
+      "speaker": "A",
+      "text": "Oh, I'm sorry, Gill. I couldn't come.",
+      "vi": "Ôi, em xin lỗi nhé Gill. Em không thể đến được.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "couldn't come",
+          "detail": "Âm /t/ cuối 'couldn't' bị chặn hơi/nuốt nhẹ trước phụ âm /k/ của 'come' (/ˈkʊd.ən kʌm/)."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 36.99,
+      "end": 40.42,
+      "speaker": "B",
+      "text": "Couldn't come! Why not?",
+      "vi": "Không thể đến á! Tại sao lại không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Why not?",
+          "detail": "Cách hỏi ngắn gọn thể hiện sự ngạc nhiên hoặc chất vấn ('Tại sao lại không?')."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 40.97,
+      "end": 43.95,
+      "speaker": "A",
+      "text": "Well, I had to pack my stuff for my trip.",
+      "vi": "Ừm, em phải thu dọn đồ đạc cho chuyến đi của mình.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "pack my stuff",
+          "detail": "'stuff' là danh từ không đếm được thân mật chỉ đồ đạc, vật dụng cá nhân (không thêm -s)."
+        },
+        {
+          "type": "speech",
+          "phrase": "had to",
+          "detail": "Âm /d/ cuối 'had' đồng hóa vô thanh thành /t/ trước 'to', đọc liền thành /ˈhæt.tə/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 44.5,
+      "end": 46.68,
+      "speaker": "B",
+      "text": "Why didn't you call me?",
+      "vi": "Thế tại sao em không gọi cho anh?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "didn't you",
+          "detail": "Đồng hóa /t/ + /j/ thành /tʃ/, nghe mượt thành /ˈdɪd.ən.tʃuː/."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 47.23,
+      "end": 52.25,
+      "speaker": "A",
+      "text": "I wanted to call you, but... uh... I couldn't remember your phone number.",
+      "vi": "Em định gọi cho anh rồi, nhưng... ờ... em không nhớ nổi số điện thoại của anh.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "couldn't remember",
+          "detail": "Không thể nhớ ra được (cách giải thích rất tự nhiên khi lỡ quên thông tin gì đó)."
+        },
+        {
+          "type": "speech",
+          "phrase": "wanted to",
+          "detail": "Trong tiếng Mỹ tự nhiên, chữ 't' sau 'n' trong 'wanted' thường rụng nhẹ, đọc gọn gần như /ˈwɑːn.ə.tə/."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 52.8,
+      "end": 55.58,
+      "speaker": "B",
+      "text": "And now I'm going to forget yours!",
+      "vi": "Và bây giờ thì anh cũng sắp quên luôn số của em đây!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "yours",
+          "detail": "Đại từ sở hữu thay cho 'your phone number' để tránh lặp từ và tạo câu đáp trả sắc bén."
+        },
+        {
+          "type": "speech",
+          "phrase": "going to forget",
+          "detail": "'going to' rút gọn thành 'gonna' (/ˈɡʌn.ə/); âm /t/ cuối 'forget' chặn hơi nhẹ trước 'yours'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "Is that you?",
+      "pronounced": "ɪz ðæt-choo",
+      "explain": "Khi nói nhanh, âm /t/ cuối 'that' hòa vào âm /j/ đầu 'you' tạo thành âm /tʃ/ (/ɪz ðætʃuː/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.28,
+      "phrase": "Yes, uh-huh. Who's this?",
+      "pronounced": "yes, ə-Hʌ / hooz ðɪs",
+      "explain": "Thán từ 'uh-huh' nhấn vào âm tiết thứ 2 với âm mũi nhẹ; 'Who's this?' nối gọn /z/ sang /ð/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.29,
+      "phrase": "What do you mean",
+      "pronounced": "wʌ-də-yə meen",
+      "explain": "Cụm 'What do you' trong tiếng Mỹ đọc cực kỳ gọn thành /ˈwʌt̬.ə.jə/ (flap T + giảm âm 'do you').",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.29,
+      "phrase": "Gill Dixon, of course.",
+      "pronounced": "gɪl DIK-sən, əv kors",
+      "explain": "'of' không nhấn trọng âm nên giảm thành /əv/ (thậm chí nghe gần như /əf/ trước âm /k/ vô thanh của 'course').",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 23.22,
+      "phrase": "We had a date last night.",
+      "pronounced": "wee hæ-də dayt læs nayt",
+      "explain": "Nối /d/ trong 'had a' (/hæd‿ə/) và lược âm /t/ cuối 'last' trước phụ âm /n/ của 'night' (/læs naɪt/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 27.82,
+      "phrase": "I waited for one hour.",
+      "pronounced": "ay WAY-t̬ɪd fər wʌ-NOW-ər",
+      "explain": "Flap T trong 'waited' (/ˈweɪ.t̬ɪd/); 'for' giảm âm /fər/; chữ 'h' câm trong 'hour' nên nối /n/ thành /wʌn‿ˈaʊ.ər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 32.5,
+      "phrase": "I couldn't come.",
+      "pronounced": "ay KʊD-ən kʌm",
+      "explain": "Âm /t/ ở cuối 'couldn't' bị chặn hơi hoặc nuốt trước phụ âm /k/ của 'come' để nói liền mạch.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l12",
+      "time": 40.97,
+      "phrase": "had to pack my stuff",
+      "pronounced": "HÆT-tə pæk may stʌf",
+      "explain": "Trong cụm 'had to', âm /d/ bị đồng hóa vô thanh trước /t/, đọc liền gọn thành /ˈhæt.tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 44.5,
+      "phrase": "Why didn't you call me?",
+      "pronounced": "way DID-ən-choo kawl mee",
+      "explain": "'didn't you' đồng hóa /t/ + /j/ thành /tʃ/ (/ˈdɪd.ən.tʃuː/), trọng âm câu rơi vào 'Why' và 'call'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l14",
+      "time": 47.23,
+      "phrase": "I wanted to call you",
+      "pronounced": "ay WɑːN-ə-tə kawl yə",
+      "explain": "Người Mỹ hay nuốt chữ 't' sau âm mũi 'n' trong 'wanted to', đọc rất mượt thành /ˈwɑːn.ə.tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l15",
+      "time": 52.8,
+      "phrase": "I'm going to forget yours!",
+      "pronounced": "aym gən-ə fər-GET yʊrz",
+      "explain": "'going to' rút gọn thành 'gonna' (/ˈɡʌn.ə/); âm đầu của 'forget' đọc giảm thành /fər-/ và nhấn mạnh vào 'GET' và 'yours'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "Hello",
+      "ipa": "/həˈləʊ/",
+      "pos": "interj",
+      "meaning": "a lô, xin chào",
+      "example": "Hello?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/həˈləʊ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "uh-huh",
+      "ipa": "/ʌ ˈhʌ/",
+      "pos": "interj",
+      "meaning": "ừ, vâng, đúng rồi (thán từ giao tiếp thân mật)",
+      "example": "Yes, uh-huh. Who's this?",
+      "time": 6.28,
+      "level": "B1",
+      "ipaUk": "/ʌ ˈhʌ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "mean",
+      "ipa": "/miːn/",
+      "pos": "v",
+      "meaning": "có nghĩa là, có ý là",
+      "example": "What do you mean, \"Gill who?\" Gill Dixon, of course.",
+      "time": 14.29,
+      "level": "A1",
+      "ipaUk": "/miːn/"
+    },
+    {
+      "lineId": "l6",
+      "word": "course",
+      "ipa": "/kɔːrs/",
+      "pos": "n",
+      "meaning": "đương nhiên (trong cụm of course – tất nhiên rồi)",
+      "example": "What do you mean, \"Gill who?\" Gill Dixon, of course.",
+      "time": 14.29,
+      "level": "A1",
+      "ipaUk": "/kɔːs/"
+    },
+    {
+      "lineId": "l7",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "xin lỗi, lấy làm tiếc",
+      "example": "Oh, Gill, I'm sorry.",
+      "time": 20.05,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l8",
+      "word": "date",
+      "ipa": "/deɪt/",
+      "pos": "n",
+      "meaning": "buổi hẹn hò",
+      "example": "Yes. We had a date last night.",
+      "time": 23.22,
+      "level": "A2",
+      "ipaUk": "/deɪt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "last",
+      "ipa": "/læst/",
+      "pos": "det",
+      "meaning": "vừa qua, trước (trong last night – tối hôm qua)",
+      "example": "Yes. We had a date last night.",
+      "time": 23.22,
+      "level": "A1",
+      "ipaUk": "/lɑːst/"
+    },
+    {
+      "lineId": "l8",
+      "word": "night",
+      "ipa": "/naɪt/",
+      "pos": "n",
+      "meaning": "buổi tối, ban đêm",
+      "example": "Yes. We had a date last night.",
+      "time": 23.22,
+      "level": "A1",
+      "ipaUk": "/naɪt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "waited",
+      "ipa": "/ˈweɪtɪd/",
+      "pos": "v",
+      "meaning": "đã chờ đợi (quá khứ của wait)",
+      "example": "Where were you? I waited for one hour.",
+      "time": 27.82,
+      "level": "A1",
+      "ipaUk": "/ˈweɪtɪd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "one",
+      "ipa": "/wʌn/",
+      "pos": "num",
+      "meaning": "một",
+      "example": "Where were you? I waited for one hour.",
+      "time": 27.82,
+      "level": "A1",
+      "ipaUk": "/wʌn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "hour",
+      "ipa": "/ˈaʊər/",
+      "pos": "n",
+      "meaning": "giờ, tiếng đồng hồ",
+      "example": "Where were you? I waited for one hour.",
+      "time": 27.82,
+      "level": "A1",
+      "ipaUk": "/ˈaʊə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "couldn't",
+      "ipa": "/ˈkʊdnt/",
+      "pos": "modal",
+      "meaning": "đã không thể (phủ định của could)",
+      "example": "Oh, I'm sorry, Gill. I couldn't come.",
+      "time": 32.5,
+      "level": "A1",
+      "ipaUk": "/ˈkʊdnt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "come",
+      "ipa": "/kʌm/",
+      "pos": "v",
+      "meaning": "đến, tới",
+      "example": "Oh, I'm sorry, Gill. I couldn't come.",
+      "time": 32.5,
+      "level": "A1",
+      "ipaUk": "/kʌm/"
+    },
+    {
+      "lineId": "l12",
+      "word": "Well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "ừm, à (từ mở đầu khi ngập ngừng giải thích)",
+      "example": "Well, I had to pack my stuff for my trip.",
+      "time": 40.97,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l12",
+      "word": "pack",
+      "ipa": "/pæk/",
+      "pos": "v",
+      "meaning": "đóng gói, xếp đồ đạc vào hành lý",
+      "example": "Well, I had to pack my stuff for my trip.",
+      "time": 40.97,
+      "level": "A2",
+      "ipaUk": "/pæk/"
+    },
+    {
+      "lineId": "l12",
+      "word": "stuff",
+      "ipa": "/stʌf/",
+      "pos": "n",
+      "meaning": "đồ đạc, thứ linh tinh (danh từ không đếm được thân mật)",
+      "example": "Well, I had to pack my stuff for my trip.",
+      "time": 40.97,
+      "level": "B1",
+      "ipaUk": "/stʌf/"
+    },
+    {
+      "lineId": "l12",
+      "word": "trip",
+      "ipa": "/trɪp/",
+      "pos": "n",
+      "meaning": "chuyến đi",
+      "example": "Well, I had to pack my stuff for my trip.",
+      "time": 40.97,
+      "level": "A1",
+      "ipaUk": "/trɪp/"
+    },
+    {
+      "lineId": "l13",
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "v",
+      "meaning": "gọi điện thoại",
+      "example": "Why didn't you call me?",
+      "time": 44.5,
+      "level": "A1",
+      "ipaUk": "/kɔːl/"
+    },
+    {
+      "lineId": "l14",
+      "word": "wanted",
+      "ipa": "/ˈwɑːntɪd/",
+      "pos": "v",
+      "meaning": "đã muốn, định làm (quá khứ của want)",
+      "example": "I wanted to call you, but... uh... I couldn't remember your phone number.",
+      "time": 47.23,
+      "level": "A1",
+      "ipaUk": "/ˈwɒntɪd/"
+    },
+    {
+      "lineId": "l14",
+      "word": "remember",
+      "ipa": "/rɪˈmembər/",
+      "pos": "v",
+      "meaning": "nhớ, ghi nhớ",
+      "example": "I wanted to call you, but... uh... I couldn't remember your phone number.",
+      "time": 47.23,
+      "level": "A1",
+      "ipaUk": "/rɪˈmembə(r)/"
+    },
+    {
+      "lineId": "l14",
+      "word": "phone",
+      "ipa": "/fəʊn/",
+      "pos": "n",
+      "meaning": "điện thoại",
+      "example": "I wanted to call you, but... uh... I couldn't remember your phone number.",
+      "time": 47.23,
+      "level": "A1",
+      "ipaUk": "/fəʊn/"
+    },
+    {
+      "lineId": "l14",
+      "word": "number",
+      "ipa": "/ˈnʌmbər/",
+      "pos": "n",
+      "meaning": "con số, số điện thoại",
+      "example": "I wanted to call you, but... uh... I couldn't remember your phone number.",
+      "time": 47.23,
+      "level": "A1",
+      "ipaUk": "/ˈnʌmbə(r)/"
+    },
+    {
+      "lineId": "l15",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "bây giờ",
+      "example": "And now I'm going to forget yours!",
+      "time": 52.8,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l15",
+      "word": "forget",
+      "ipa": "/fərˈɡet/",
+      "pos": "v",
+      "meaning": "quên",
+      "example": "And now I'm going to forget yours!",
+      "time": 52.8,
+      "level": "A1",
+      "ipaUk": "/fəˈɡet/"
+    },
+    {
+      "lineId": "l15",
+      "word": "yours",
+      "ipa": "/jərz/",
+      "pos": "pron",
+      "meaning": "của bạn (đại từ sở hữu, ở đây chỉ 'số điện thoại của em')",
+      "example": "And now I'm going to forget yours!",
+      "time": 52.8,
+      "level": "A2",
+      "ipaUk": "/jɔːz/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "Who's this?",
+      "ipa": "/huːz ðɪs/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Ai đang gọi đấy ạ? (dùng khi nghe điện thoại)",
+      "example": "Yes, uh-huh. Who's this?",
+      "time": 6.28,
+      "level": "A1",
+      "ipaUk": "/huːz ðɪs/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "What do you mean?",
+      "ipa": "/wʌt duː juː miːn/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Ý bạn là sao thế?",
+      "example": "What do you mean, \"Gill who?\" Gill Dixon, of course.",
+      "time": 14.29,
+      "level": "A2",
+      "ipaUk": "/wɒt duː juː miːn/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "of course",
+      "ipa": "/əv kɔːrs/",
+      "pos": "cụm trạng từ",
+      "meaning": "tất nhiên rồi, dĩ nhiên",
+      "example": "What do you mean, \"Gill who?\" Gill Dixon, of course.",
+      "time": 14.29,
+      "level": "A1",
+      "ipaUk": "/əv kɔːs/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "last night",
+      "ipa": "/læst naɪt/",
+      "pos": "cụm trạng từ",
+      "meaning": "tối hôm qua",
+      "example": "Yes. We had a date last night.",
+      "time": 23.22,
+      "level": "A1",
+      "ipaUk": "/lɑːst naɪt/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "wait for",
+      "ipa": "/weɪt fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "chờ đợi (ai đó hoặc trong một khoảng thời gian)",
+      "example": "Where were you? I waited for one hour.",
+      "time": 27.82,
+      "level": "A1",
+      "ipaUk": "/weɪt fɔː(r)/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "Why not?",
+      "ipa": "/waɪ nɑːt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tại sao lại không?",
+      "example": "Couldn't come! Why not?",
+      "time": 36.99,
+      "level": "A1",
+      "ipaUk": "/waɪ nɒt/"
+    },
+    {
+      "lineId": "l14",
+      "phrase": "phone number",
+      "ipa": "/fəʊn ˈnʌmbər/",
+      "pos": "cụm danh từ",
+      "meaning": "số điện thoại",
+      "example": "I wanted to call you, but... uh... I couldn't remember your phone number.",
+      "time": 47.23,
+      "level": "A1",
+      "ipaUk": "/fəʊn ˈnʌmbə(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l6",
+      "chunk": "What do you mean, \"[quoted phrase]\"?",
+      "meaning": "Bạn nói \"[câu trích dẫn]\" là có ý gì thế?",
+      "nuance": "Dùng khi đối phương nói điều gì đó khó tin, vô lý hoặc làm bạn bất ngờ và bạn muốn hỏi lại ngay.",
+      "quote": "What do you mean, \"Gill who?\" Gill Dixon, of course.",
+      "time": 14.29,
+      "examples": [
+        "What do you mean, \"We missed the flight\"? We still have forty minutes!",
+        "What do you mean, \"The file is gone\"? Didn't you back it up?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l8",
+      "chunk": "We had a [event] [past time].",
+      "meaning": "Chúng ta đã có một [cuộc hẹn / sự kiện] vào [thời gian quá khứ].",
+      "nuance": "Cách nhắc lại lịch hẹn đã lên kế hoạch từ trước khi ai đó quên hoặc đến muộn.",
+      "quote": "Yes. We had a date last night.",
+      "time": 23.22,
+      "examples": [
+        "We had a project review meeting yesterday afternoon.",
+        "We had a dinner reservation at seven o'clock."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l9",
+      "chunk": "Where were you? I waited for [duration].",
+      "meaning": "Bạn đã ở đâu thế? Tôi đã chờ suốt [khoảng thời gian].",
+      "nuance": "Mẫu câu giao tiếp rất trực tiếp dùng khi bạn phải đợi ai đó quá lâu mà không nhận được tin báo.",
+      "quote": "Where were you? I waited for one hour.",
+      "time": 27.82,
+      "examples": [
+        "Where were you? I waited for thirty minutes outside the cafe.",
+        "Where were you? I waited for twenty minutes on the Zoom call."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l12",
+      "chunk": "Well, I had to [verb] for [noun].",
+      "meaning": "À, tôi phải [làm gì] để chuẩn bị cho [danh từ].",
+      "nuance": "'had to' diễn tả việc bắt buộc phải làm trong quá khứ; thêm 'Well,' ở đầu câu giúp lời giải thích bớt cứng nhắc.",
+      "quote": "Well, I had to pack my stuff for my trip.",
+      "time": 40.97,
+      "examples": [
+        "Well, I had to finish the slides for my presentation.",
+        "Well, I had to pick up my parents for their flight."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l13",
+      "chunk": "Why didn't you [verb] me?",
+      "meaning": "Tại sao bạn không [làm gì] cho tôi?",
+      "nuance": "Câu hỏi quá khứ phủ định dùng để trách nhẹ hoặc thắc mắc tại sao ai đó không báo tin, gọi điện hay nhắn tin.",
+      "quote": "Why didn't you call me?",
+      "time": 44.5,
+      "examples": [
+        "Why didn't you text me before leaving the office?",
+        "Why didn't you tell me the schedule had changed?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l14",
+      "chunk": "I wanted to [verb], but I couldn't [verb].",
+      "meaning": "Tôi đã định [làm gì], nhưng tôi không thể [làm gì].",
+      "nuance": "Cấu trúc giải thích ý định tốt kèm trở ngại khách quan khiến bạn không thực hiện được.",
+      "quote": "I wanted to call you, but... uh... I couldn't remember your phone number.",
+      "time": 47.23,
+      "examples": [
+        "I wanted to reply earlier, but I couldn't get a stable Wi-Fi signal.",
+        "I wanted to join the party, but I couldn't find a babysitter."
+      ],
+      "level": "B1"
+    }
+  ]
+}

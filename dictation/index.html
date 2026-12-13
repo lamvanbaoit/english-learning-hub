@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nghe Chép — DailyDictation, Oxford &amp; Mẫu Câu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="../shared/theme.css" />
+  <script src="../shared/sync.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a class="btn icon" href="../index.html" title="Về English Learning Hub">🏠</a>
+      <button class="btn icon mobile-only" id="menuBtn" type="button" title="Danh sách clip">☰</button>
+      <span class="brand-title">🎧 Nghe Chép</span>
+      <span class="badge" id="lessonBadge">0 bài</span>
+      <span id="topbar-breadcrumb" class="breadcrumb"></span>
+    </div>
+    <div class="top-actions">
+      <span class="shortcut-hint" title="Phím tắt: Ctrl/Tab Nghe lại câu · Enter Kiểm tra / Câu tiếp">⌨️ Ctrl: Nghe lại · Enter: Check</span>
+      <button class="btn" id="themeBtn" type="button" title="Chuyển sáng / tối">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <input id="searchInput" type="search" placeholder="🔍 Tìm bài, từ vựng, mẫu câu..." autocomplete="off" />
+        <div class="filters" id="filterChips">
+          <button class="chip active" type="button" data-filter="all">Tất cả</button>
+          <button class="chip" type="button" data-filter="todo">⚪ Chưa xong</button>
+          <button class="chip" type="button" data-filter="done">✅ Đã xong</button>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-bar"><div class="progress-fill" id="overallFill"></div></div>
+          <span id="overallText">0/0</span>
+        </div>
+      </div>
+      <nav class="lesson-list" id="lessonList"></nav>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <main class="main" id="mainWorkspace">
+      <div class="file-warning" id="fileWarning" hidden>
+        ⚠️ Bạn đang mở qua <code>file://</code>. Để nhúng YouTube và ghi âm ổn định nhất, hãy mở bằng <strong>start.command</strong> (<code>http://127.0.0.1:8765</code>).
+      </div>
+
+      <div class="lesson-header" id="lessonHeader"></div>
+
+      <!-- DailyDictation-style folder tabs attached to main white card -->
+      <div class="dd-shell">
+        <nav class="dd-tabs" id="ddTabs" role="tablist"></nav>
+
+        <section class="dd-card">
+          <!-- Compact shared YouTube player (shown inside card in Dictation & Full transcript, collapsible to audio-only!) -->
+          <div class="dd-video-bar" id="videoArea">
+            <div class="dd-video-box" id="videoBox">
+              <div id="ytPlayer"></div>
+              <div class="blind-mask" id="blindMask" hidden>
+                <span>🕶️ Đã che phụ đề đáy video</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="tabBody"></div>
+        </section>
+      </div>
+
+      <div class="dd-tip-bar" id="tipBar"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="lessons_data.js"></script>
+  <script src="../shared/recorder.js"></script>
+  <script src="../shared/notebook.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

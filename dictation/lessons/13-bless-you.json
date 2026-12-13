@@ -1,0 +1,796 @@
+{
+  "id": "dd-13-bless-you",
+  "order": 12,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/13-bless-you.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/13-bless-you.411/listen-and-type",
+  "title": "13. Bless You — Chúc sức khỏe (Cảm lạnh)",
+  "subtitle": "DailyDictation • Hội thoại A2 (12 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Sức khỏe & Giao tiếp",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.05,
+  "context": "Đoạn hội thoại đời thường (trình độ A2) rất phổ biến khi gặp người bị cảm lạnh: người A hắt hơi liên tục vì trận cảm mùa đông, người B lịch sự chúc sức khỏe, hỏi thăm xem có đang uống thuốc không và khuyên đừng lái xe khi thuốc gây buồn ngủ.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Ah-choo!",
+      "vi": "Hắt-xì!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Ah-choo!",
+          "detail": "Từ tượng thanh mô phỏng tiếng hắt hơi trong tiếng Anh, tương đương 'Hắt-xì!' trong tiếng Việt."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.44,
+      "speaker": "B",
+      "text": "God bless you!",
+      "vi": "Chúc sức khỏe nhé!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "bless you",
+          "detail": "Âm /s/ cuối 'bless' gặp âm /j/ đầu 'you' thường hòa âm thành /ʃ/, nghe rất mượt như /ˈblɛʃ‿uː/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "God bless you!",
+          "detail": "Câu lịch sự nói ngay khi ai đó hắt hơi; trong giao tiếp hàng ngày cũng rất hay rút gọn thành 'Bless you!'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.99,
+      "end": 6.86,
+      "speaker": "A",
+      "text": "Thank you.",
+      "vi": "Cảm ơn bạn.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Thank you",
+          "detail": "Âm /k/ cuối 'Thank' nối nhẹ sang /j/ thành /ˈθæŋk‿juː/; đáp lại tự nhiên sau khi nghe 'Bless you!'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.41,
+      "end": 9.31,
+      "speaker": "B",
+      "text": "You have a cold?",
+      "vi": "Bạn bị cảm lạnh à?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "have a cold",
+          "detail": "Nối âm /v/ của 'have' sang mạo từ yếu 'a' (/ə/) thành /hæv‿ə/. Lên giọng ở cuối câu để hỏi thân mật (lược bỏ 'Do')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "have a cold",
+          "detail": "Bị cảm lạnh (nhớ luôn có mạo từ 'a' trước 'cold')."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 9.86,
+      "end": 12.83,
+      "speaker": "A",
+      "text": "Yes, that's why I'm sneezing so much.",
+      "vi": "Ừ, đó là lý do mình hắt hơi nhiều như vậy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "that's why",
+          "detail": "Đọc liền mạch /ðæts waɪ/ rồi nhấn mạnh vào 'sneezing' và 'so much'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "sneezing",
+          "detail": "Đang hắt hơi (V-ing của 'sneeze' /sniːz/, chú ý nguyên âm dài /iː/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 13.38,
+      "end": 15.95,
+      "speaker": "B",
+      "text": "I hope you feel better soon.",
+      "vi": "Mình mong bạn sớm khỏe lại nhé.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "hope you / better",
+          "detail": "'you' đọc lướt nhẹ thành /jə/; chữ 'tt' trong 'better' giọng Mỹ bật thành âm /d/ mềm (/ˈbɛd.ɚ/)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "feel better",
+          "detail": "Cảm thấy khỏe hơn, đỡ mệt hơn — câu chúc chuẩn mực khi ai đó ốm."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 16.5,
+      "end": 18.66,
+      "speaker": "A",
+      "text": "I get a bad cold every winter.",
+      "vi": "Mùa đông nào mình cũng bị một trận cảm nặng.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "get a bad cold",
+          "detail": "Flap T: 'get a' đọc nối mềm thành /ɡɛd‿ə/; âm /d/ cuối 'bad' chặn nhẹ không bật hơi trước 'cold'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "get a bad cold",
+          "detail": "Mắc cảm lạnh nặng ('get a cold' nhấn mạnh việc bị nhiễm bệnh, còn 'have a cold' chỉ trạng thái đang bị)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.21,
+      "end": 22.14,
+      "speaker": "B",
+      "text": "Are you taking anything for your cold?",
+      "vi": "Bạn có đang uống thuốc gì để trị cảm không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "for your cold",
+          "detail": "Hai từ chức năng 'for your' đọc lướt rất nhanh và nhẹ thành /fɚ jɚ/, dồn trọng âm vào 'taking', 'anything' và 'cold'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "take ... for",
+          "detail": "Uống (thuốc) để trị một bệnh/triệu chứng cụ thể ('take medicine for a cold / a headache')."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 22.69,
+      "end": 24.56,
+      "speaker": "A",
+      "text": "I'm taking Contac.",
+      "vi": "Mình đang uống thuốc cảm Contac.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Contac",
+          "detail": "Tên một thương hiệu thuốc trị cảm cúm không kê đơn phổ biến tại Mỹ (nhấn âm đầu /ˈkɑːn.tæk/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 25.11,
+      "end": 26.98,
+      "speaker": "B",
+      "text": "Does it help?",
+      "vi": "Uống có đỡ không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Does it",
+          "detail": "Âm /z/ cuối 'Does' nối sang 'it' thành /dʌz‿ɪt/; âm /t/ cuối 'it' chặn nhẹ trước 'help'."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 27.53,
+      "end": 30.05,
+      "speaker": "A",
+      "text": "Yes, but it makes me sleepy.",
+      "vi": "Có, nhưng nó làm mình buồn ngủ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "but it",
+          "detail": "Flap T: chữ 't' cuối 'but' đứng giữa hai nguyên âm nên mềm thành /d/ khi nối sang 'it' (/bʌd‿ɪt/)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "makes me sleepy",
+          "detail": "Làm tôi buồn ngủ (cấu trúc 'make + tân ngữ + tính từ')."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 30.6,
+      "end": 33.05,
+      "speaker": "B",
+      "text": "You'd better not drive then!",
+      "vi": "Vậy thì tốt nhất bạn đừng lái xe đấy!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "You'd better not",
+          "detail": "Âm /d/ trong 'You'd' gần như nuốt nhẹ trước 'better' → nghe như /juː ˈbɛd.ɚ/; âm /t/ cuối 'not' chặn nhẹ trước 'drive'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "had better not + V",
+          "detail": "Tốt hơn hết là đừng làm gì — lời khuyên mạnh mang sắc thái cảnh báo hậu quả xấu."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "God bless you",
+      "pronounced": "god blesh-oo /ɡɑːd ˈblɛʃ‿uː/",
+      "explain": "Hiện tượng hòa âm (palatalization): âm /s/ cuối 'bless' gặp âm /j/ đầu 'you' biến thành âm /ʃ/ mượt mà.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.99,
+      "phrase": "Thank you",
+      "pronounced": "thank-yoo /ˈθæŋk‿juː/",
+      "explain": "Nối âm /k/ của 'Thank' sang 'you'; chú ý âm thổi lưỡi /θ/ đầu 'Thank'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.41,
+      "phrase": "You have a cold?",
+      "pronounced": "yoo hav-uh cold? /juː hæv‿ə koʊld/",
+      "explain": "Nối âm /v/ sang 'a' đọc yếu /ə/, đồng thời lên giọng ở cuối để biến câu trần thuật thành câu hỏi xác nhận thân mật.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 9.86,
+      "phrase": "that's why I'm sneezing so much",
+      "pronounced": "thats why I'm snee-zing so much",
+      "explain": "Nối liền 'that's why'; trọng âm chính rơi vào 'sneezing' và 'much'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 13.38,
+      "phrase": "I hope you feel better soon",
+      "pronounced": "I hope-yoo feel bed-der soon",
+      "explain": "Nối 'hope_you'; chữ 'tt' trong 'better' giọng Mỹ biến thành flap T (/ˈbed.ər/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 16.5,
+      "phrase": "get a bad cold",
+      "pronounced": "ged-uh ba(d) cold /ɡɛd‿ə bæd̚ koʊld/",
+      "explain": "Chữ 't' trong 'get a' mềm thành Flap T (/d/), còn âm /d/ cuối 'bad' chặn lại không bật mạnh khi đứng ngay trước /k/ của 'cold'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 19.21,
+      "phrase": "for your cold",
+      "pronounced": "fer-yer cold /fɚ jɚ koʊld/",
+      "explain": "Trong tốc độ nói tự nhiên, 'for' và 'your' đều đọc ở dạng yếu (/fɚ/, /jɚ/) để làm nổi bật danh từ chính 'cold'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 25.11,
+      "phrase": "Does it help",
+      "pronounced": "duz-it help /dʌz‿ɪt hɛlp/",
+      "explain": "Nối đuôi /z/ của 'Does' sang nguyên âm /ɪ/ của 'it', nghe liền một nhịp như một từ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 27.53,
+      "phrase": "Yes, but it makes me sleepy",
+      "pronounced": "yes, bud-it makes me sleepy /bʌd‿ɪt/",
+      "explain": "Âm /t/ của 'but' nằm giữa 2 nguyên âm nên mềm thành /d/ nối thẳng sang 'it' (/bʌd‿ɪt/)!",
+      "level": "B1"
+    },
+    {
+      "lineId": "l12",
+      "time": 30.6,
+      "phrase": "You'd better not drive",
+      "pronounced": "yoo bed-der na(t) drive /juː ˈbɛd.ɚ nɑːt̚ draɪv/",
+      "explain": "Âm /d/ của 'You'd' thường lướt rất nhẹ trước /b/ của 'better'; 'better' đọc Flap T và 'not' chặn âm /t/ trước 'drive'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l2",
+      "word": "bless",
+      "ipa": "/bles/",
+      "pos": "v",
+      "meaning": "ban phước, phù hộ (dùng khi chúc sức khỏe lúc ai đó hắt hơi)",
+      "example": "God bless you!",
+      "time": 2.42,
+      "level": "B2",
+      "ipaUk": "/bles/"
+    },
+    {
+      "lineId": "l4",
+      "word": "cold",
+      "ipa": "/kəʊld/",
+      "pos": "n",
+      "meaning": "cơn cảm lạnh",
+      "example": "You have a cold?",
+      "time": 7.41,
+      "level": "A1",
+      "ipaUk": "/kəʊld/"
+    },
+    {
+      "lineId": "l5",
+      "word": "sneezing",
+      "ipa": "/ˈsniːzɪŋ/",
+      "pos": "v",
+      "meaning": "đang hắt hơi (V-ing của sneeze)",
+      "example": "Yes, that's why I'm sneezing so much.",
+      "time": 9.86,
+      "level": "B1",
+      "ipaUk": "/ˈsniːzɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adv",
+      "meaning": "tại sao",
+      "example": "Yes, that's why I'm sneezing so much.",
+      "time": 9.86,
+      "level": "A1",
+      "ipaUk": "/waɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "adv",
+      "meaning": "nhiều (dùng với 'very much', 'so much')",
+      "example": "Yes, that's why I'm sneezing so much.",
+      "time": 9.86,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "hope",
+      "ipa": "/həʊp/",
+      "pos": "v",
+      "meaning": "hy vọng, mong rằng",
+      "example": "I hope you feel better soon.",
+      "time": 13.38,
+      "level": "A1",
+      "ipaUk": "/həʊp/"
+    },
+    {
+      "lineId": "l6",
+      "word": "better",
+      "ipa": "/ˈbetər/",
+      "pos": "adj",
+      "meaning": "khỏe hơn, tốt hơn",
+      "example": "I hope you feel better soon.",
+      "time": 13.38,
+      "level": "A1",
+      "ipaUk": "/ˈbetə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "soon",
+      "ipa": "/suːn/",
+      "pos": "adv",
+      "meaning": "sớm, chẳng mấy chốc",
+      "example": "I hope you feel better soon.",
+      "time": 13.38,
+      "level": "A2",
+      "ipaUk": "/suːn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "winter",
+      "ipa": "/ˈwɪntər/",
+      "pos": "n",
+      "meaning": "mùa đông",
+      "example": "I get a bad cold every winter.",
+      "time": 16.5,
+      "level": "A1",
+      "ipaUk": "/ˈwɪntə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "bị mắc (bệnh, cảm lạnh)",
+      "example": "I get a bad cold every winter.",
+      "time": 16.5,
+      "level": "A2",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l8",
+      "word": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pos": "pron",
+      "meaning": "bất cứ thứ gì (dùng trong câu hỏi/phủ định)",
+      "example": "Are you taking anything for your cold?",
+      "time": 19.21,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "taking",
+      "ipa": "/ˈteɪkɪŋ/",
+      "pos": "v",
+      "meaning": "đang uống (thuốc) — V-ing của take",
+      "example": "Are you taking anything for your cold?",
+      "time": 19.21,
+      "level": "A2",
+      "ipaUk": "/ˈteɪkɪŋ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "v",
+      "meaning": "giúp đỡ, có ích / có tác dụng",
+      "example": "Does it help?",
+      "time": 25.11,
+      "level": "A1",
+      "ipaUk": "/help/"
+    },
+    {
+      "lineId": "l11",
+      "word": "sleepy",
+      "ipa": "/ˈsliːpi/",
+      "pos": "adj",
+      "meaning": "buồn ngủ",
+      "example": "Yes, but it makes me sleepy.",
+      "time": 27.53,
+      "level": "A2",
+      "ipaUk": "/ˈsliːpi/"
+    },
+    {
+      "lineId": "l12",
+      "word": "drive",
+      "ipa": "/draɪv/",
+      "pos": "v",
+      "meaning": "lái xe",
+      "example": "You'd better not drive then!",
+      "time": 30.6,
+      "level": "A1",
+      "ipaUk": "/draɪv/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "God bless you",
+      "ipa": "/ɡɑːd bles juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "chúc sức khỏe nhé (nói ngay khi ai đó hắt hơi)",
+      "example": "God bless you!",
+      "time": 2.42,
+      "level": "B1",
+      "ipaUk": "/ɡɒd bles juː/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "have a cold",
+      "ipa": "/hæv ə kəʊld/",
+      "pos": "cụm động từ",
+      "meaning": "bị cảm lạnh",
+      "example": "You have a cold?",
+      "time": 7.41,
+      "level": "A2",
+      "ipaUk": "/hæv ə kəʊld/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "feel better",
+      "ipa": "/fiːl ˈbetər/",
+      "pos": "cụm động từ",
+      "meaning": "cảm thấy khỏe hơn, đỡ mệt hơn",
+      "example": "I hope you feel better soon.",
+      "time": 13.38,
+      "level": "A2",
+      "ipaUk": "/fiːl ˈbetə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "a bad cold",
+      "ipa": "/ə bæd kəʊld/",
+      "pos": "cụm danh từ",
+      "meaning": "một trận cảm lạnh nặng",
+      "example": "I get a bad cold every winter.",
+      "time": 16.5,
+      "level": "A2",
+      "ipaUk": "/ə bæd kəʊld/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "every winter",
+      "ipa": "/ˈevri ˈwɪntər/",
+      "pos": "cụm trạng từ",
+      "meaning": "mỗi mùa đông, mùa đông nào cũng vậy",
+      "example": "I get a bad cold every winter.",
+      "time": 16.5,
+      "level": "A1",
+      "ipaUk": "/ˈevri ˈwɪntə(r)/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "makes me sleepy",
+      "ipa": "/meɪks miː ˈsliːpi/",
+      "pos": "cụm động từ",
+      "meaning": "làm tôi buồn ngủ (make sb + adj)",
+      "example": "Yes, but it makes me sleepy.",
+      "time": 27.53,
+      "level": "A2",
+      "ipaUk": "/meɪks miː ˈsliːpi/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "had better not",
+      "ipa": "/hæd ˈbetər nɑːt/",
+      "pos": "cụm động từ",
+      "meaning": "tốt hơn hết là đừng (khuyên ngăn mạnh)",
+      "example": "You'd better not drive then!",
+      "time": 30.6,
+      "level": "B1",
+      "ipaUk": "/hæd ˈbetə nɒt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l5",
+      "chunk": "That's why [clause].",
+      "meaning": "Đó là lý do tại sao [mệnh đề].",
+      "nuance": "Cực kỳ thông dụng khi giải thích nguyên nhân cho một sự việc hoặc trạng thái vừa nhắc tới.",
+      "quote": "Yes, that's why I'm sneezing so much.",
+      "time": 9.86,
+      "examples": [
+        "I slept only four hours; that's why I'm so tired today.",
+        "The traffic was terrible; that's why I arrived late."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l6",
+      "chunk": "I hope you [V] soon.",
+      "meaning": "Mình mong bạn sớm [khỏe lại / làm gì đó].",
+      "nuance": "Cách chúc hỏi thăm ấm áp, tự nhiên trong cả giao tiếp thân mật lẫn môi trường công sở.",
+      "quote": "I hope you feel better soon.",
+      "time": 13.38,
+      "examples": [
+        "I hope you feel better soon and get plenty of rest.",
+        "I hope you hear back from them soon."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l7",
+      "chunk": "I get [a bad cold / symptom] every [time].",
+      "meaning": "Tôi cứ bị [cảm nặng / triệu chứng] vào mỗi [mùa / dịp].",
+      "nuance": "Mẫu nói thói quen hoặc tình trạng sức khỏe lặp lại theo chu kỳ.",
+      "quote": "I get a bad cold every winter.",
+      "time": 16.5,
+      "examples": [
+        "I get allergies every spring.",
+        "I get a headache every time I skip lunch."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l8",
+      "chunk": "Are you taking anything for [symptom / illness]?",
+      "meaning": "Bạn có đang uống thuốc gì để trị [bệnh / triệu chứng] không?",
+      "nuance": "Trong tiếng Anh dùng động từ 'take' (không dùng 'drink') khi nói uống thuốc viên hay siro trị bệnh.",
+      "quote": "Are you taking anything for your cold?",
+      "time": 19.21,
+      "examples": [
+        "Are you taking anything for your headache?",
+        "Are you taking anything for your allergies this spring?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "Does it help?",
+      "meaning": "Nó có đỡ / có tác dụng không?",
+      "nuance": "Câu hỏi siêu ngắn (3 từ) nhưng cực tự nhiên khi hỏi về thuốc, mẹo hoặc giải pháp kỹ thuật.",
+      "quote": "Does it help?",
+      "time": 25.11,
+      "examples": [
+        "I restarted the server — does it help?",
+        "Try drinking warm tea. Does it help?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l11",
+      "chunk": "[Something] makes me [adj].",
+      "meaning": "[Thứ gì đó] khiến tôi cảm thấy [tính từ].",
+      "nuance": "Cấu trúc 'make + O + adj' siêu linh hoạt để mô tả tác dụng phụ của thuốc, cảm xúc hay ảnh hưởng của môi trường.",
+      "quote": "Yes, but it makes me sleepy.",
+      "time": 27.53,
+      "examples": [
+        "This cold medicine makes me really sleepy.",
+        "Too much coffee makes me nervous."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l12",
+      "chunk": "You'd better not [V] ...",
+      "meaning": "Tốt hơn hết là bạn đừng [làm gì]...",
+      "nuance": "Mạnh hơn 'You shouldn't', hàm ý nếu làm thì có thể gặp rủi ro hoặc hậu quả không tốt. Sau 'had better not' luôn dùng động từ nguyên mẫu không 'to'.",
+      "quote": "You'd better not drive then!",
+      "time": 30.6,
+      "examples": [
+        "You'd better not go out without a jacket tonight.",
+        "You'd better not skip lunch before the long meeting."
+      ],
+      "level": "B1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Chúc sức khỏe nhé!",
+      "en": "God bless you!",
+      "tip": "Hòa âm bless_you → /ˈblɛʃ‿uː/.",
+      "backchain": [
+        "bless you!",
+        "God bless you!"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Bạn bị cảm lạnh à?",
+      "en": "You have a cold?",
+      "tip": "Nối have_a → /hæv‿ə/ và lên giọng ở cuối câu.",
+      "backchain": [
+        "a cold?",
+        "have a cold?",
+        "You have a cold?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Mình mong bạn sớm khỏe lại nhé.",
+      "en": "I hope you feel better soon.",
+      "tip": "Đọc 'better' với Flap T → /ˈbɛd.ɚ/.",
+      "backchain": [
+        "better soon.",
+        "feel better soon.",
+        "I hope you feel better soon."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Mùa đông nào mình cũng bị cảm nặng.",
+      "en": "I get a bad cold every winter.",
+      "tip": "Nối get_a → /ɡɛd‿ə/, chặn nhẹ âm /d/ ở 'bad'.",
+      "backchain": [
+        "every winter.",
+        "a bad cold every winter.",
+        "I get a bad cold every winter."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Bạn có đang uống thuốc gì trị cảm không?",
+      "en": "Are you taking anything for your cold?",
+      "tip": "Đọc lướt for_your → /fɚ jɚ/.",
+      "backchain": [
+        "for your cold?",
+        "taking anything for your cold?",
+        "Are you taking anything for your cold?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Uống có đỡ không?",
+      "en": "Does it help?",
+      "tip": "Nối Does_it → /dʌz‿ɪt/.",
+      "backchain": [
+        "help?",
+        "Does it help?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Vậy thì tốt nhất bạn đừng lái xe đấy!",
+      "en": "You'd better not drive then!",
+      "tip": "Nhớ sau 'You'd better not' là động từ nguyên mẫu 'drive'.",
+      "backchain": [
+        "not drive then!",
+        "better not drive then!",
+        "You'd better not drive then!"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Thuốc cảm này làm mình buồn ngủ quá, đó là lý do mình không lái xe.",
+      "en": "This cold medicine makes me sleepy, so that's why I'm not driving.",
+      "tip": "Kết hợp 2 mẫu câu 'makes me [adj]' và 'that's why [clause]'.",
+      "backchain": [
+        "that's why I'm not driving.",
+        "makes me sleepy, so that's why I'm not driving.",
+        "This cold medicine makes me sleepy, so that's why I'm not driving."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Đồng nghiệp ở văn phòng (Office)",
+      "scenario": "Bạn vừa hắt hơi liên tục ở bàn làm việc. Đồng nghiệp quay sang chúc sức khỏe và hỏi thăm.",
+      "question": "God bless you! Do you have a cold? Are you taking anything for it?",
+      "targetChunks": [
+        "That's why [clause]",
+        "[Something] makes me [adj]"
+      ],
+      "sampleAnswer": "Thank you! Yes, I got a bad cold yesterday—that's why I'm sneezing so much. I'm taking some cold medicine, and it helps, though it makes me a little sleepy."
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn thân (Friend)",
+      "scenario": "Bạn thân của bạn bị cảm cúm nặng, vừa uống thuốc gây buồn ngủ nhưng định tự lái xe về nhà.",
+      "question": "I took two cold pills an hour ago and I feel super sleepy now, but I think I can still drive home.",
+      "targetChunks": [
+        "You'd better not [V]",
+        "I hope you [V] soon"
+      ],
+      "sampleAnswer": "You'd better not drive then! Let me call a cab for you instead. Go home, get some rest, and I hope you feel better soon."
+    },
+    {
+      "id": "rp3",
+      "role": "Người nhà gọi điện (Family)",
+      "scenario": "Mẹ bạn gọi hỏi xem dạo này thời tiết lạnh bạn có bị cảm không và có uống thuốc gì chưa.",
+      "question": "It's getting really cold this winter. How are you feeling? Are you taking anything for your cold?",
+      "targetChunks": [
+        "Are you taking anything for [illness]",
+        "[Something] makes me [adj]"
+      ],
+      "sampleAnswer": "I have a mild cold, so I'm taking vitamin C and warm ginger tea. I avoid strong pills during the day because they make me sleepy at work."
+    }
+  ],
+  "step5Prompts": [
+    "Kể lại lần gần nhất bạn bị cảm lạnh bằng mẫu 'That's why ...' và 'I get a ... every ...'.",
+    "Đặt 2 câu với '[Something] makes me [adj]' để nói về tác dụng của một loại thuốc, đồ uống hoặc thời tiết.",
+    "Đưa ra 2 lời khuyên ngăn an toàn cho bạn bè bằng mẫu 'You'd better not ...'."
+  ]
+}

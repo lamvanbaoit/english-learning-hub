@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>500 Mẫu Câu Tiếng Anh 20/80</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="../shared/theme.css" />
+  <script src="../shared/sync.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><a class="btn" href="../index.html" title="Về trang chủ" style="text-decoration:none">🏠</a>⚡ Mẫu Câu 20/80 <span class="badge" id="countBadge">0 mẫu</span></div>
+    <div class="top-actions">
+      <button class="btn" id="themeBtn" title="Sáng / Tối">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <input id="search" type="search" placeholder="🔍 Tìm mẫu câu / từ khóa (VD: wait, nhờ, deadline)..." />
+        <select id="groupFilter" class="group-select" title="Lọc theo chặng &amp; nhóm chủ đề">
+          <option value="all">📂 Tất cả 500 mẫu (16 nhóm)</option>
+          <optgroup label="Chặng 1: Nền tảng 20/80 (1–120)">
+            <option value="s1">⭐ Toàn bộ Chặng 1 (120 mẫu)</option>
+            <option value="1">1. Xã giao &amp; Hỏi lại (8)</option>
+            <option value="2">2. Hỏi thông tin &amp; Chỉ dẫn (12)</option>
+            <option value="3">3. Nhờ vả, Xin phép &amp; Đề nghị (13)</option>
+            <option value="4">4. Mua sắm, Gọi món &amp; Gợi ý (6)</option>
+            <option value="5">5. Cảm xúc, Sở thích &amp; Đánh giá (22)</option>
+            <option value="6">6. Thời gian, Thói quen &amp; Kế hoạch (16)</option>
+            <option value="7">7. Vấn đề, Thiếu hụt &amp; Nhắc nhở (21)</option>
+            <option value="8">8. Nối ý, Lý do, Ví dụ &amp; Phản biện (22)</option>
+          </optgroup>
+          <optgroup label="Chặng 2: Chủ đề Thực tế (121–300)">
+            <option value="s2">⭐ Toàn bộ Chặng 2 (180 mẫu)</option>
+            <option value="9">9. Công việc, Họp hành &amp; IT (40)</option>
+            <option value="10">10. Du lịch, Sân bay &amp; Khách sạn (35)</option>
+            <option value="11">11. Sức khỏe, Ăn uống &amp; Sinh hoạt (35)</option>
+            <option value="12">12. Mua bán, Thương lượng &amp; Tài chính (35)</option>
+            <option value="13">13. Kể chuyện, Cảm xúc &amp; Tin tức (35)</option>
+          </optgroup>
+          <optgroup label="Chặng 3: Nâng cao Bản xứ (301–500)">
+            <option value="s3">⭐ Toàn bộ Chặng 3 (200 mẫu)</option>
+            <option value="14">14. Phrasal Verbs thông dụng (70)</option>
+            <option value="15">15. Thành ngữ &amp; Nói tự nhiên (65)</option>
+            <option value="16">16. Câu nhấn mạnh, Giả định &amp; Sắc thái (65)</option>
+          </optgroup>
+        </select>
+        <div class="filters">
+          <button class="chip active" data-filter="all">Tất cả</button>
+          <button class="chip" data-filter="todo">⚪ Chưa thuộc</button>
+          <button class="chip" data-filter="done">✅ Đã thuộc</button>
+        </div>
+        <div class="progress">
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <span id="progressText">0/0</span>
+        </div>
+      </div>
+      <nav class="list" id="list"></nav>
+    </aside>
+
+    <main class="main">
+      <div class="toolbar">
+        <button class="btn" id="menuBtn" title="Danh sách">☰</button>
+        <div class="nav-btns">
+          <button class="btn" id="prevBtn">← Trước</button>
+          <button class="btn" id="doneBtn">⚪ Đánh dấu đã thuộc</button>
+          <button class="btn" id="nextBtn">Tiếp →</button>
+        </div>
+      </div>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,983 @@
+{
+  "id": "dd-88-a-coincidence",
+  "order": 80,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/88-a-coincidence.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/88-a-coincidence.487/listen-and-type",
+  "title": "88. A Coincidence — Một sự trùng hợp",
+  "subtitle": "DailyDictation • Hội thoại B1 (15 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Gặp gỡ tình cờ & Nhà ga tàu hỏa",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 61.0,
+  "context": "Đoạn hội thoại thú vị giữa hai người bạn cũ là Timothy và Teresa khi tình cờ chạm mặt nhau tại nhà ga (trình độ B1). Cả hai bất ngờ phát hiện đám cưới của con gái Teresa lại trùng đúng ngày Chủ Nhật kỷ niệm 45 năm ngày cưới của bố mẹ Timothy, trước khi loa nhà ga thông báo chuyến tàu đi Vancouver sắp rời bến.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.89,
+      "speaker": "A",
+      "text": "Teresa! What a surprise! What are you doing here?",
+      "vi": "Teresa! Thật bất ngờ quá! Cậu đang làm gì ở đây thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What a surprise!",
+          "detail": "Câu cảm thán rất phổ biến khi bất ngờ gặp người quen hoặc đón nhận tin vui ngoài dự đoán."
+        },
+        {
+          "type": "speech",
+          "phrase": "What are you",
+          "detail": "Đọc nối rất nhanh bằng flap T + giảm âm thành /ˈwʌt̬.ər.jə/, trọng âm rơi vào 'doing' và 'here'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 4.44,
+      "end": 8.01,
+      "speaker": "B",
+      "text": "Timothy! I don't believe it!",
+      "vi": "Timothy! Không thể tin được!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I don't believe it!",
+          "detail": "Cách biểu lộ sự kinh ngạc mạnh mẽ, thân mật (tương đương 'Thật không thể tin nổi!')."
+        },
+        {
+          "type": "speech",
+          "phrase": "believe it",
+          "detail": "Nối phụ âm cuối /v/ của 'believe' sang 'it' nghe liền thành /bɪˈliːv‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 8.56,
+      "end": 15.26,
+      "speaker": "B",
+      "text": "I'm going to see my daughter. She will marry this weekend. How about you?",
+      "vi": "Mình đang đi thăm con gái. Cuối tuần này con bé sẽ kết hôn. Còn cậu thì sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How about you?",
+          "detail": "Cách hỏi ngược lại cực kỳ gọn gàng và tự nhiên sau khi vừa chia sẻ thông tin của mình."
+        },
+        {
+          "type": "speech",
+          "phrase": "How about you",
+          "detail": "Nối âm /w/ nhẹ giữa 'How' và 'about', sau đó /t/ gặp /j/ đồng hóa thành /tʃ/ nghe như /haʊ‿wəˈbaʊtʃuː/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 15.81,
+      "end": 17.97,
+      "speaker": "A",
+      "text": "I'm going to visit my parents.",
+      "vi": "Mình đang đi thăm bố mẹ mình.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "going to visit",
+          "detail": "Trong văn nói tự nhiên, 'going to' thường đọc rút gọn thành 'gonna' (/ˈɡʌn.ə ˈvɪz.ɪt/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 18.52,
+      "end": 20.39,
+      "speaker": "A",
+      "text": "When is your daughter's wedding?",
+      "vi": "Đám cưới con gái cậu tổ chức khi nào vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "daughter's wedding",
+          "detail": "Sở hữu cách ('s) kết hợp danh từ 'wedding' (lễ cưới, đám cưới)."
+        },
+        {
+          "type": "speech",
+          "phrase": "When is your",
+          "detail": "Nối /n/ sang 'is' (/wen‿ɪz/) và đọc giảm 'your' thành /jər/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 20.94,
+      "end": 22.81,
+      "speaker": "B",
+      "text": "Sunday.",
+      "vi": "Chủ Nhật này.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Sunday",
+          "detail": "Nhấn trọng âm rõ vào âm tiết đầu /ˈsʌn.deɪ/ (hoặc /ˈsʌn.di/ khi nói nhanh)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 23.36,
+      "end": 28.36,
+      "speaker": "A",
+      "text": "Wow! This Sunday is the 45th wedding anniversary of their wedding, too.",
+      "vi": "Ồ! Chủ Nhật này cũng đúng là lễ kỷ niệm 45 năm ngày cưới của bố mẹ mình đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "wedding anniversary",
+          "detail": "Cụm danh từ nghĩa là ngày kỷ niệm lễ cưới (45th đọc là 'forty-fifth' /ˌfɔːr.t̬iˈfɪfθ/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "anniversary of",
+          "detail": "Từ 'anniversary' nhấn âm tiết thứ ba /ˌæn.əˈvɜːr.sər.i/; giới từ 'of' giảm thành /əv/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 28.91,
+      "end": 31.26,
+      "speaker": "B",
+      "text": "This is a surprise!",
+      "vi": "Đúng là bất ngờ thật đấy!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "This is a",
+          "detail": "Nối liên hoàn /s/ -> /ɪ/ -> /z/ -> /ə/ nghe rất mượt như một cụm /ðɪs‿ɪz‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 31.81,
+      "end": 35.02,
+      "speaker": "B",
+      "text": "Anyway, where is your train leaving from?",
+      "vi": "À mà này, chuyến tàu của cậu khởi hành từ sân ga nào thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Anyway",
+          "detail": "Từ nối đầu câu dùng rất tự nhiên khi muốn chuyển chủ đề hoặc quay lại chuyện thực tế."
+        },
+        {
+          "type": "vocab",
+          "phrase": "leaving from",
+          "detail": "Hỏi chuyến tàu/xe/máy bay xuất phát từ sân ga hay cửa nào (where is ... leaving from?)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 35.57,
+      "end": 38.86,
+      "speaker": "A",
+      "text": "My train leaves from Platform 3, over there.",
+      "vi": "Tàu của mình khởi hành từ sân ga số 3, ở đằng kia kìa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Platform 3",
+          "detail": "'platform' là sân ga / ke tàu; khi gọi số sân ga hay số cổng không dùng 'the' (Platform 3, Gate 5)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "over there",
+          "detail": "Cụm trạng từ chỉ vị trí ở phía đằng kia (xa cả người nói lẫn người nghe)."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 39.41,
+      "end": 41.48,
+      "speaker": "B",
+      "text": "How long will you...",
+      "vi": "Cậu sẽ ở đó bao lâu...",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How long will you...",
+          "detail": "Teresa định hỏi Timothy sẽ ở thăm bố mẹ bao lâu nhưng bị tiếng loa thông báo tại nhà ga cắt ngang."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 42.03,
+      "end": 45.67,
+      "speaker": "A",
+      "text": "Now leaving from Platform 3, train for Vancouver.",
+      "vi": "[Loa nhà ga] Hiện đang khởi hành từ sân ga số 3, chuyến tàu đi Vancouver.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "train for Vancouver",
+          "detail": "Tiếng loa phát thanh tại nhà ga; giới từ 'for' đi sau 'train/flight' chỉ điểm đến (chuyến tàu hướng đi Vancouver)."
+        },
+        {
+          "type": "speech",
+          "phrase": "for Vancouver",
+          "detail": "'for' giảm âm thành /fər/; 'Vancouver' nhấn trọng âm âm tiết thứ hai /vænˈkuː.vər/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 46.22,
+      "end": 51.19,
+      "speaker": "A",
+      "text": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "vi": "Tàu của mình đấy. Mình phải chạy ngay đây. Tiếc quá chúng ta không có thêm thời gian để trò chuyện.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I have to run",
+          "detail": "Cụm giao tiếp cực hay nghĩa là 'Tôi phải đi gấp ngay bây giờ' (không nhất thiết là chạy bộ thật)."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to run",
+          "detail": "'have to' luôn đồng hóa thành /ˈhæf.tə/ khi mang nghĩa 'phải làm gì'."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 51.74,
+      "end": 56.09,
+      "speaker": "B",
+      "text": "That's OK. I'll see you when you get back.",
+      "vi": "Không sao đâu. Hẹn gặp lại cậu khi cậu quay về nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get back",
+          "detail": "Cụm động từ thân mật mang nghĩa 'trở về, quay lại' sau một chuyến đi."
+        },
+        {
+          "type": "speech",
+          "phrase": "when you get back",
+          "detail": "'when you' đọc lướt thành /wen.jə/; âm /t/ cuối 'get' chặn hơi trước /b/ của 'back'."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 56.64,
+      "end": 61.0,
+      "speaker": "B",
+      "text": "Have a good time, and say congratulations to your parents!",
+      "vi": "Đi chơi vui vẻ nhé, và gửi lời chúc mừng của mình tới bố mẹ cậu nữa!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "say congratulations to",
+          "detail": "Cách gửi lời chúc mừng thông qua ai đó tới người thân/bạn bè của họ (tương đương 'give my congratulations to')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Have a good time",
+          "detail": "Nối /v/ sang 'a' (/hæv‿ə/) và chặn hơi nhẹ /d/ cuối 'good' trước /t/ của 'time'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "What a surprise!",
+      "pronounced": "Wʌ-də sər-PRAYZ",
+      "explain": "Flap T nối 'What a' nghe rất mượt thành /ˈwʌt̬.ə/; 'surprise' đọc nhẹ âm /r/ đầu thành /sərˈpraɪz/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "What are you doing here?",
+      "pronounced": "wʌ-dər-yə DOO-ɪŋ hir",
+      "explain": "'What are you' đọc gọn thành 3 âm tiết lướt /ˈwʌt̬.ər.jə/, nhấn rõ vào 'doing' và 'here'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 4.44,
+      "phrase": "I don't believe it!",
+      "pronounced": "ay dohn bə-LEE-vɪt",
+      "explain": "Âm /t/ trong 'don't' chặn hơi trước /b/; nối phụ âm /v/ của 'believe' sang 'it' thành /bɪˈliːv‿ɪt/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 8.56,
+      "phrase": "I'm going to see my daughter.",
+      "pronounced": "aym gən-ə see may DAW-dər",
+      "explain": "'going to' giảm thành 'gonna' (/ˈɡʌn.ə/); 'daughter' dùng flap T kiểu Mỹ thành /ˈdɔːt̬.ər/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 8.56,
+      "phrase": "How about you?",
+      "pronounced": "how-wə-BOW-choo",
+      "explain": "Chèn âm nối /w/ giữa 'How' và 'about'; đồng hóa /t/ + /j/ tạo thành âm /tʃ/ rõ nét (/haʊ‿wəˈbaʊtʃuː/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 18.52,
+      "phrase": "When is your daughter's wedding?",
+      "pronounced": "wen-ɪz-yər DAW-dərz WED-ɪŋ",
+      "explain": "Nối /n/ sang 'is' (/wen‿ɪz/), giảm 'your' thành /jər/, và phát âm flap T ở 'daughter's'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 23.36,
+      "phrase": "the 45th wedding anniversary of",
+      "pronounced": "ðə for-dee-FɪFθ WED-ɪŋ æn-ə-VƏR-sər-ee əv",
+      "explain": "'45th' đọc flap T ở 'forty' (/ˈfɔːrt̬.i/) và rõ âm /θ/ cuối 'fifth'; 'anniversary' nhấn âm 3 và 'of' giảm thành /əv/.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l8",
+      "time": 28.91,
+      "phrase": "This is a surprise!",
+      "pronounced": "ðɪ-sɪ-zə sər-PRAYZ",
+      "explain": "Chuỗi nối âm 'This is a' đọc liền không ngắt thành /ðɪs‿ɪz‿ə/ trước trọng âm 'surprise'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 35.57,
+      "phrase": "leaves from Platform 3, over there",
+      "pronounced": "leevz frəm PLAT-form θree, OH-vər ðer",
+      "explain": "'from' giảm thành /frəm/; chú ý âm /t/ chặn hơi trong 'Platform' và âm /θ/ của 'three'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 46.22,
+      "phrase": "I have to run. Sorry we didn't get",
+      "pronounced": "ay HÆF-tə rʌn. SOR-ee wee DI-dən get",
+      "explain": "'have to' đồng hóa vô thanh thành /ˈhæf.tə/; 'didn't' đọc gọn với âm /t/ chặn hơi trước /ɡ/ của 'get'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l14",
+      "time": 51.74,
+      "phrase": "I'll see you when you get back.",
+      "pronounced": "ayl SEE-yə wen-yə get bæk",
+      "explain": "'I'll' đọc rút gọn nhẹ; 'you' cả hai chỗ đều giảm âm thành /jə/; chặn hơi /t/ cuối 'get' trước /b/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l15",
+      "time": 56.64,
+      "phrase": "Have a good time, and say congratulations",
+      "pronounced": "hæv-ə gʊd taym, ən say kən-græ-jə-LAY-shənz",
+      "explain": "Nối 'Have a' (/hæv‿ə/), giảm 'and' thành /ən/; 'congratulations' có âm /dʒ/ hoặc /tʃ/ và nhấn mạnh âm 4.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "surprise",
+      "ipa": "/sərˈpraɪz/",
+      "pos": "n",
+      "meaning": "sự bất ngờ, điều ngạc nhiên",
+      "example": "Teresa! What a surprise! What are you doing here?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/səˈpraɪz/"
+    },
+    {
+      "lineId": "l1",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "đang làm (V-ing của do)",
+      "example": "Teresa! What a surprise! What are you doing here?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây",
+      "example": "Teresa! What a surprise! What are you doing here?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "believe",
+      "ipa": "/bɪˈliːv/",
+      "pos": "v",
+      "meaning": "tin tưởng, tin vào",
+      "example": "Timothy! I don't believe it!",
+      "time": 4.44,
+      "level": "A1",
+      "ipaUk": "/bɪˈliːv/"
+    },
+    {
+      "lineId": "l3",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "gặp, thăm",
+      "example": "I'm going to see my daughter. She will marry this weekend. How about you?",
+      "time": 8.56,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l3",
+      "word": "daughter",
+      "ipa": "/ˈdɔːtər/",
+      "pos": "n",
+      "meaning": "con gái",
+      "example": "I'm going to see my daughter. She will marry this weekend. How about you?",
+      "time": 8.56,
+      "level": "A1",
+      "ipaUk": "/ˈdɔːtə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "marry",
+      "ipa": "/ˈmæri/",
+      "pos": "v",
+      "meaning": "kết hôn, lập gia đình",
+      "example": "I'm going to see my daughter. She will marry this weekend. How about you?",
+      "time": 8.56,
+      "level": "A2",
+      "ipaUk": "/ˈmæri/"
+    },
+    {
+      "lineId": "l3",
+      "word": "weekend",
+      "ipa": "/ˈwiːkend/",
+      "pos": "n",
+      "meaning": "cuối tuần",
+      "example": "I'm going to see my daughter. She will marry this weekend. How about you?",
+      "time": 8.56,
+      "level": "A1",
+      "ipaUk": "/ˌwiːkˈend/"
+    },
+    {
+      "lineId": "l3",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về, còn ... thì sao (trong cụm How about you?)",
+      "example": "I'm going to see my daughter. She will marry this weekend. How about you?",
+      "time": 8.56,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "v",
+      "meaning": "đến thăm, ghé thăm",
+      "example": "I'm going to visit my parents.",
+      "time": 15.81,
+      "level": "A1",
+      "ipaUk": "/ˈvɪzɪt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "parents",
+      "ipa": "/ˈperənts/",
+      "pos": "n",
+      "meaning": "bố mẹ, cha mẹ (số nhiều của parent)",
+      "example": "I'm going to visit my parents.",
+      "time": 15.81,
+      "level": "A1",
+      "ipaUk": "/ˈpeərənts/"
+    },
+    {
+      "lineId": "l5",
+      "word": "wedding",
+      "ipa": "/ˈwedɪŋ/",
+      "pos": "n",
+      "meaning": "đám cưới, lễ cưới",
+      "example": "When is your daughter's wedding?",
+      "time": 18.52,
+      "level": "A2",
+      "ipaUk": "/ˈwedɪŋ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "Sunday",
+      "ipa": "/ˈsʌndeɪ/",
+      "pos": "n",
+      "meaning": "Chủ Nhật",
+      "example": "Sunday.",
+      "time": 20.94,
+      "level": "A1",
+      "ipaUk": "/ˈsʌndeɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "wow",
+      "ipa": "/waʊ/",
+      "pos": "interj",
+      "meaning": "ồ, chà (thán từ bày tỏ sự ngạc nhiên, thích thú)",
+      "example": "Wow! This Sunday is the 45th wedding anniversary of their wedding, too.",
+      "time": 23.36,
+      "level": "A2",
+      "ipaUk": "/waʊ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "45th",
+      "ipa": "/ˌfɔːrti ˈfɪfθ/",
+      "pos": "adj",
+      "meaning": "thứ 45 (số thứ tự của 45)",
+      "example": "Wow! This Sunday is the 45th wedding anniversary of their wedding, too.",
+      "time": 23.36,
+      "level": "A2",
+      "ipaUk": "/ˌfɔːti ˈfɪfθ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "anniversary",
+      "ipa": "/ˌænɪˈvɜːrsəri/",
+      "pos": "n",
+      "meaning": "ngày kỷ niệm (hằng năm)",
+      "example": "Wow! This Sunday is the 45th wedding anniversary of their wedding, too.",
+      "time": 23.36,
+      "level": "B2",
+      "ipaUk": "/ˌænɪˈvɜːsəri/"
+    },
+    {
+      "lineId": "l7",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy, nữa",
+      "example": "Wow! This Sunday is the 45th wedding anniversary of their wedding, too.",
+      "time": 23.36,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l9",
+      "word": "anyway",
+      "ipa": "/ˈeniweɪ/",
+      "pos": "adv",
+      "meaning": "dù sao đi nữa, à mà này (dùng để chuyển chủ đề)",
+      "example": "Anyway, where is your train leaving from?",
+      "time": 31.81,
+      "level": "A2",
+      "ipaUk": "/ˈeniweɪ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "train",
+      "ipa": "/treɪn/",
+      "pos": "n",
+      "meaning": "tàu hỏa, xe lửa",
+      "example": "Anyway, where is your train leaving from?",
+      "time": 31.81,
+      "level": "A1",
+      "ipaUk": "/treɪn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "leaving",
+      "ipa": "/ˈliːvɪŋ/",
+      "pos": "v",
+      "meaning": "rời đi, khởi hành (V-ing của leave)",
+      "example": "Anyway, where is your train leaving from?",
+      "time": 31.81,
+      "level": "A1",
+      "ipaUk": "/ˈliːvɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "from",
+      "ipa": "/frʌm/",
+      "pos": "prep",
+      "meaning": "từ (điểm xuất phát)",
+      "example": "Anyway, where is your train leaving from?",
+      "time": 31.81,
+      "level": "A1",
+      "ipaUk": "/frɒm/"
+    },
+    {
+      "lineId": "l10",
+      "word": "platform",
+      "ipa": "/ˈplætfɔːrm/",
+      "pos": "n",
+      "meaning": "sân ga, ke tàu",
+      "example": "My train leaves from Platform 3, over there.",
+      "time": 35.57,
+      "level": "A2",
+      "ipaUk": "/ˈplætfɔːm/"
+    },
+    {
+      "lineId": "l10",
+      "word": "over",
+      "ipa": "/ˈəʊvər/",
+      "pos": "adv",
+      "meaning": "ở phía bên kia (trong cụm over there)",
+      "example": "My train leaves from Platform 3, over there.",
+      "time": 35.57,
+      "level": "A1",
+      "ipaUk": "/ˈəʊvə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở kia, đằng đó",
+      "example": "My train leaves from Platform 3, over there.",
+      "time": 35.57,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l11",
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "pos": "adv",
+      "meaning": "lâu (trong cụm How long – bao lâu)",
+      "example": "How long will you...",
+      "time": 39.41,
+      "level": "A1",
+      "ipaUk": "/lɒŋ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "bây giờ, hiện tại",
+      "example": "Now leaving from Platform 3, train for Vancouver.",
+      "time": 42.03,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l13",
+      "word": "run",
+      "ipa": "/rʌn/",
+      "pos": "v",
+      "meaning": "chạy, phải đi gấp (trong cụm have to run)",
+      "example": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "time": 46.22,
+      "level": "A1",
+      "ipaUk": "/rʌn/"
+    },
+    {
+      "lineId": "l13",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "lấy làm tiếc, xin lỗi",
+      "example": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "time": 46.22,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l13",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "có được, nhận được",
+      "example": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "time": 46.22,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l13",
+      "word": "more",
+      "ipa": "/mɔːr/",
+      "pos": "det",
+      "meaning": "thêm, nhiều hơn",
+      "example": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "time": 46.22,
+      "level": "A1",
+      "ipaUk": "/mɔː(r)/"
+    },
+    {
+      "lineId": "l13",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian",
+      "example": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "time": 46.22,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l13",
+      "word": "talk",
+      "ipa": "/tɔːk/",
+      "pos": "v",
+      "meaning": "nói chuyện, trò chuyện",
+      "example": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "time": 46.22,
+      "level": "A1",
+      "ipaUk": "/tɔːk/"
+    },
+    {
+      "lineId": "l14",
+      "word": "OK",
+      "ipa": "/əʊˈkeɪ/",
+      "pos": "adj",
+      "meaning": "ổn, không sao đâu",
+      "example": "That's OK. I'll see you when you get back.",
+      "time": 51.74,
+      "level": "A1",
+      "ipaUk": "/əʊˈkeɪ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "back",
+      "ipa": "/bæk/",
+      "pos": "adv",
+      "meaning": "trở lại, quay về",
+      "example": "That's OK. I'll see you when you get back.",
+      "time": 51.74,
+      "level": "A1",
+      "ipaUk": "/bæk/"
+    },
+    {
+      "lineId": "l15",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt đẹp, vui vẻ",
+      "example": "Have a good time, and say congratulations to your parents!",
+      "time": 56.64,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l15",
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "v",
+      "meaning": "nói, gửi lời (chúc mừng)",
+      "example": "Have a good time, and say congratulations to your parents!",
+      "time": 56.64,
+      "level": "A1",
+      "ipaUk": "/seɪ/"
+    },
+    {
+      "lineId": "l15",
+      "word": "congratulations",
+      "ipa": "/kənˌɡrætʃəˈleɪʃnz/",
+      "pos": "n",
+      "meaning": "lời chúc mừng (luôn dùng ở dạng số nhiều)",
+      "example": "Have a good time, and say congratulations to your parents!",
+      "time": 56.64,
+      "level": "B1",
+      "ipaUk": "/kənˌɡrætʃəˈleɪʃnz/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "What a surprise!",
+      "ipa": "/wʌt ə sərˈpraɪz/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Thật là bất ngờ quá!",
+      "example": "Teresa! What a surprise! What are you doing here?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/wɒt ə səˈpraɪz/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "I don't believe it!",
+      "ipa": "/aɪ dəʊnt bɪˈliːv ɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Không thể tin nổi!",
+      "example": "Timothy! I don't believe it!",
+      "time": 4.44,
+      "level": "A2",
+      "ipaUk": "/aɪ dəʊnt bɪˈliːv ɪt/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "How about you?",
+      "ipa": "/haʊ əˈbaʊt juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Còn bạn thì sao?",
+      "example": "I'm going to see my daughter. She will marry this weekend. How about you?",
+      "time": 8.56,
+      "level": "A1",
+      "ipaUk": "/haʊ əˈbaʊt juː/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "wedding anniversary",
+      "ipa": "/ˈwedɪŋ ˌænɪˈvɜːrsəri/",
+      "pos": "cụm danh từ",
+      "meaning": "ngày kỷ niệm lễ cưới",
+      "example": "Wow! This Sunday is the 45th wedding anniversary of their wedding, too.",
+      "time": 23.36,
+      "level": "B2",
+      "ipaUk": "/ˈwedɪŋ ˌænɪˈvɜːsəri/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "over there",
+      "ipa": "/ˈəʊvər ðer/",
+      "pos": "cụm trạng ngữ",
+      "meaning": "ở đằng kia kìa",
+      "example": "My train leaves from Platform 3, over there.",
+      "time": 35.57,
+      "level": "A1",
+      "ipaUk": "/ˈəʊvə ðeə(r)/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "have to run",
+      "ipa": "/hæv tə rʌn/",
+      "pos": "thành ngữ",
+      "meaning": "phải đi gấp ngay bây giờ",
+      "example": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "time": 46.22,
+      "level": "B1",
+      "ipaUk": "/hæv tə rʌn/"
+    },
+    {
+      "lineId": "l14",
+      "phrase": "get back",
+      "ipa": "/ɡet bæk/",
+      "pos": "cụm động từ",
+      "meaning": "quay lại, trở về",
+      "example": "That's OK. I'll see you when you get back.",
+      "time": 51.74,
+      "level": "A2",
+      "ipaUk": "/ɡet bæk/"
+    },
+    {
+      "lineId": "l15",
+      "phrase": "have a good time",
+      "ipa": "/hæv ə ɡʊd taɪm/",
+      "pos": "cụm động từ",
+      "meaning": "có khoảng thời gian vui vẻ, đi chơi vui vẻ",
+      "example": "Have a good time, and say congratulations to your parents!",
+      "time": 56.64,
+      "level": "A1",
+      "ipaUk": "/hæv ə ɡʊd taɪm/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "What a surprise! What are you doing [here / in + place]?",
+      "meaning": "Thật bất ngờ quá! Bạn đang làm gì ở [đây / địa điểm] thế?",
+      "nuance": "Câu mở lời cực kỳ tự nhiên, hồ hởi khi tình cờ chạm mặt người quen ở nơi công cộng.",
+      "quote": "Teresa! What a surprise! What are you doing here?",
+      "time": 0.0,
+      "examples": [
+        "What a surprise! What are you doing in Seattle this week?",
+        "What a surprise! What are you doing here at this hour?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l7",
+      "chunk": "[Time] is the [ordinal] anniversary of [event].",
+      "meaning": "[Thời điểm] là lễ kỷ niệm lần thứ [số thứ tự] của [sự kiện].",
+      "nuance": "Cấu trúc chuẩn dùng cho kỷ niệm ngày cưới, ngày thành lập công ty hoặc các cột mốc quan trọng.",
+      "quote": "Wow! This Sunday is the 45th wedding anniversary of their wedding, too.",
+      "time": 23.36,
+      "examples": [
+        "Next Friday is the 10th anniversary of our company.",
+        "This month is the 20th anniversary of the day we first met."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l9",
+      "chunk": "Anyway, where is [your train / flight / bus] leaving from?",
+      "meaning": "À mà này, [chuyến tàu / chuyến bay / xe buýt] của bạn khởi hành từ đâu thế?",
+      "nuance": "Dùng 'Anyway,' để chuyển mạch sang câu hỏi thực tế về lịch trình di chuyển.",
+      "quote": "Anyway, where is your train leaving from?",
+      "time": 31.81,
+      "examples": [
+        "Anyway, where is your flight leaving from—Terminal 1 or Terminal 2?",
+        "Anyway, where is the shuttle bus leaving from?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l13",
+      "chunk": "I have to run. Sorry we didn't get more time to [verb].",
+      "meaning": "Tôi phải đi gấp rồi. Tiếc quá chúng ta không có thêm thời gian để [làm gì].",
+      "nuance": "Cách chào tạm biệt lịch sự, ấm áp khi bạn phải rời đi đột ngột vì có việc gấp hoặc sát giờ tàu xe.",
+      "quote": "That's my train. I have to run. Sorry we didn't get more time to talk.",
+      "time": 46.22,
+      "examples": [
+        "I have to run. Sorry we didn't get more time to catch up.",
+        "I have to run. Sorry we didn't get more time to review the slides together."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l14",
+      "chunk": "That's OK. I'll see you when you get back.",
+      "meaning": "Không sao đâu. Hẹn gặp lại bạn khi bạn quay về nhé.",
+      "nuance": "Lưu ý sau 'when' dùng thì hiện tại đơn ('get back'), không dùng 'will get back'.",
+      "quote": "That's OK. I'll see you when you get back.",
+      "time": 51.74,
+      "examples": [
+        "That's OK. I'll call you when you get back from London.",
+        "That's OK. Let's grab coffee when you get back next week."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l15",
+      "chunk": "Have a good time, and say [hello / congratulations] to [someone]!",
+      "meaning": "Đi chơi vui vẻ nhé, và gửi lời [chào / chúc mừng] tới [ai đó] giúp mình nhé!",
+      "nuance": "Câu tiễn rất lịch thiệp và giàu tình cảm khi bạn bè sắp đi thăm gia đình hoặc dự dịp đặc biệt.",
+      "quote": "Have a good time, and say congratulations to your parents!",
+      "time": 56.64,
+      "examples": [
+        "Have a good time, and say hello to your family for me!",
+        "Have a good time, and say congratulations to your sister on her graduation!"
+      ],
+      "level": "B1"
+    }
+  ]
+}

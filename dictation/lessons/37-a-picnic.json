@@ -1,0 +1,851 @@
+{
+  "id": "dd-37-a-picnic",
+  "order": 34,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/37-a-picnic.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/37-a-picnic.491/listen-and-type",
+  "title": "37. A picnic — Một buổi dã ngoại",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Giải trí & Ngoài trời",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 31.04,
+  "context": "Đoạn hội thoại ấm cúng (trình độ A2) giữa hai vợ chồng lên kế hoạch đưa các con đi dã ngoại cuối tuần: họ rủ nhau ra công viên gần nhà, hỏi khoảng cách và cảnh quan (có bàn dã ngoại và hồ đẹp), rồi phân chia nhau chuẩn bị bánh mì kẹp, nước ngọt và bánh quy.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Let's go for a picnic.",
+      "vi": "Chúng mình đi dã ngoại đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "go for a picnic",
+          "detail": "Cụm động từ tự nhiên nghĩa là 'đi dã ngoại' (tương tự: go for a walk / go for a drive)."
+        },
+        {
+          "type": "speech",
+          "phrase": "for a",
+          "detail": "Giới từ 'for' giảm âm thành /fər/ và nối liền sang 'a' thành /fər‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 6.57,
+      "speaker": "B",
+      "text": "That's a great idea! Where shall we go?",
+      "vi": "Ý hay đấy! Chúng mình nên đi đâu nhỉ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Where shall we go?",
+          "detail": "Dùng 'shall we' để cùng bàn bạc, hỏi ý kiến cho kế hoạch chung ('chúng ta nên... nhé?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "great idea",
+          "detail": "Chữ 't' cuối 'great' biến thành flap T (/t̬/ nghe như /d/) khi nối sang nguyên âm đầu của 'idea'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.12,
+      "end": 9.0,
+      "speaker": "A",
+      "text": "Let's go to the park.",
+      "vi": "Ra công viên đi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "go to the",
+          "detail": "'to' đứng giữa hai nguyên âm thường đọc lướt nhanh với flap T thành /t̬ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.55,
+      "end": 11.59,
+      "speaker": "B",
+      "text": "How far is it?",
+      "vi": "Nó xa bao nhiêu vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How far is it?",
+          "detail": "Câu hỏi ngắn gọn và phổ biến nhất để hỏi khoảng cách đến một địa điểm."
+        },
+        {
+          "type": "speech",
+          "phrase": "far is it",
+          "detail": "Nối liên hoàn /r/ của 'far' sang 'is', rồi /z/ của 'is' sang 'it': /ˈfɑːr‿ɪz‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.14,
+      "end": 14.01,
+      "speaker": "A",
+      "text": "About a mile.",
+      "vi": "Khoảng một dặm thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "mile",
+          "detail": "Đơn vị đo khoảng cách dùng ở Mỹ và Anh (1 mile ≈ 1,6 km)."
+        },
+        {
+          "type": "speech",
+          "phrase": "About a",
+          "detail": "Chữ 't' cuối 'About' biến thành flap T (/t̬/) nối vào 'a', nghe mượt như 'ə-BAU-də'."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.56,
+      "end": 16.84,
+      "speaker": "B",
+      "text": "Is it a nice place?",
+      "vi": "Chỗ đó có đẹp không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Is it a",
+          "detail": "Chuỗi nối 3 từ điển hình: /ɪz‿ɪt̬‿ə/, nghe dính liền như 'iz-id-uh'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.39,
+      "end": 21.23,
+      "speaker": "A",
+      "text": "Sure. It has picnic tables and a beautiful lake.",
+      "vi": "Chắc chắn rồi. Ở đó có mấy chiếc bàn dã ngoại và một cái hồ rất đẹp.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "picnic tables",
+          "detail": "Bàn ghế gỗ cố định đặt ngoài trời trong công viên để mọi người ngồi ăn uống dã ngoại."
+        },
+        {
+          "type": "speech",
+          "phrase": "beautiful",
+          "detail": "Giọng Mỹ đọc chữ 't' ở giữa như âm /d/ nhẹ (flap T): /ˈbjuː.t̬ə.fəl/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.78,
+      "end": 25.69,
+      "speaker": "B",
+      "text": "Good. I'll make some sandwiches.",
+      "vi": "Tuyệt. Để mình làm vài chiếc bánh mì kẹp nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'll make",
+          "detail": "Dùng 'I'll' (will) để diễn tả quyết định tự nguyện ngay lúc đang nói chuyện."
+        },
+        {
+          "type": "speech",
+          "phrase": "sandwiches",
+          "detail": "Chữ 'd' trong 'sandwiches' thường lược bỏ khi nói tự nhiên: /ˈsæn.wɪ.tʃɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.24,
+      "end": 28.28,
+      "speaker": "A",
+      "text": "I'll bring soda and cookies.",
+      "vi": "Mình sẽ mang nước ngọt có ga và bánh quy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "soda",
+          "detail": "Tiếng Anh Mỹ dùng 'soda' để chỉ các loại nước ngọt có ga (Anh-Anh hay gọi là 'fizzy drinks')."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 28.83,
+      "end": 31.04,
+      "speaker": "B",
+      "text": "The kids will love it.",
+      "vi": "Mấy đứa nhỏ sẽ thích mê cho mà xem.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "love it",
+          "detail": "Nối âm /v/ cuối 'love' sang 'it' thành /ˈlʌv‿ɪt/, nhấn trọng âm vào 'love'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Let's go for a picnic",
+      "pronounced": "lets goh fə-rə PIK-nɪk /lets ɡoʊ fər‿ə ˈpɪk.nɪk/",
+      "explain": "Giới từ 'for' giảm âm không nhấn thành /fər/ và nối liền vào 'a' (/ə/), tạo nhịp lướt nhanh trước 'picnic'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "That's a great idea!",
+      "pronounced": "ðæt-sə greɪ-t̬aɪ-DEE-ə /ðæts‿ə ɡreɪt̬‿aɪˈdiː.ə/",
+      "explain": "Nối /s/ của 'That's' sang 'a'; chữ 't' cuối 'great' gặp nguyên âm đầu của 'idea' biến thành flap T nghe như /d/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "Where shall we go?",
+      "pronounced": "wer shəl wee goh /wer ʃəl wiː ɡoʊ/",
+      "explain": "Trợ động từ 'shall' không mang trọng âm nên giảm thành /ʃəl/, đọc lướt nhẹ giữa 'Where' và 'we'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.12,
+      "phrase": "go to the park",
+      "pronounced": "goh t̬ə ðə pɑːrk /ɡoʊ t̬ə ðə pɑːrk/",
+      "explain": "'to' nằm sau nguyên âm của 'go' nên thường đọc thành flap T nhẹ /t̬ə/ ('go-də the park').",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.55,
+      "phrase": "How far is it?",
+      "pronounced": "haʊ Fɑː-rɪ-zɪt /haʊ ˈfɑːr‿ɪz‿ɪt/",
+      "explain": "Chuỗi nối âm đôi mượt mà: /r/ cuối 'far' nối sang 'is', rồi /z/ của 'is' nối tiếp sang 'it'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.14,
+      "phrase": "About a mile",
+      "pronounced": "ə-BAU-t̬ə maɪl /əˈbaʊt̬‿ə maɪl/",
+      "explain": "Flap T giọng Mỹ cực chuẩn: âm /t/ cuối 'About' kẹp giữa hai nguyên âm đọc mềm thành /d/ nối sang 'a'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.56,
+      "phrase": "Is it a nice place?",
+      "pronounced": "ɪ-zɪ-t̬ə naɪs pleɪs /ɪz‿ɪt̬‿ə naɪs pleɪs/",
+      "explain": "Ba từ đầu dính liền thành một cụm duy nhất nhờ nối /z/ và flap T /t̬/: nghe như 'iz-id-uh'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.39,
+      "phrase": "and a beautiful lake",
+      "pronounced": "ən-ə BYOO-t̬ə-fəl leɪk /ən‿ə ˈbjuː.t̬ə.fəl leɪk/",
+      "explain": "'and' giảm âm chỉ còn /ən/ nối sang 'a'; 'beautiful' trong giọng Mỹ dùng flap T ở chữ 't' nghe mềm như /d/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.78,
+      "phrase": "I'll make some sandwiches",
+      "pronounced": "aɪl meɪk səm SÆN-wɪ-tʃɪz /aɪl meɪk səm ˈsæn.wɪ.tʃɪz/",
+      "explain": "'some' giảm âm còn /səm/; chữ 'd' trong 'sandwiches' gần như câm khi nói tự nhiên.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 26.24,
+      "phrase": "soda and cookies",
+      "pronounced": "SOH-də‿ən KʊK-eez /ˈsoʊ.də‿ən ˈkʊk.iz/",
+      "explain": "Liên từ 'and' kẹp giữa hai danh từ luôn đọc rất nhẹ thành /ən/, nối mượt giữa 'soda' và 'cookies'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 28.83,
+      "phrase": "The kids will love it",
+      "pronounced": "ðə kɪdz-əl Lʌ-vɪt /ðə kɪdz‿əl ˈlʌv‿ɪt/",
+      "explain": "'will' sau danh từ thường đọc rút gọn thành /əl/ nối sau 'kids'; nối /v/ của 'love' sang 'it' thành 'Lʌ-vɪt'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi",
+      "example": "Let's go for a picnic.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "picnic",
+      "ipa": "/ˈpɪknɪk/",
+      "pos": "n",
+      "meaning": "chuyến dã ngoại, buổi ăn ngoài trời",
+      "example": "Let's go for a picnic.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈpɪknɪk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, rất hay",
+      "example": "That's a great idea! Where shall we go?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "idea",
+      "ipa": "/aɪˈdiːə/",
+      "pos": "n",
+      "meaning": "ý tưởng, ý kiến",
+      "example": "That's a great idea! Where shall we go?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/aɪˈdɪə/"
+    },
+    {
+      "lineId": "l2",
+      "word": "shall",
+      "ipa": "/ʃæl/",
+      "pos": "v",
+      "meaning": "nên, nhé (động từ khuyết thiếu dùng với 'we' để đề xuất/hỏi ý kiến)",
+      "example": "That's a great idea! Where shall we go?",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/ʃæl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "park",
+      "ipa": "/pɑːrk/",
+      "pos": "n",
+      "meaning": "công viên",
+      "example": "Let's go to the park.",
+      "time": 7.12,
+      "level": "A1",
+      "ipaUk": "/pɑːk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "far",
+      "ipa": "/fɑːr/",
+      "pos": "adj",
+      "meaning": "xa",
+      "example": "How far is it?",
+      "time": 9.55,
+      "level": "A1",
+      "ipaUk": "/fɑː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "adv",
+      "meaning": "khoảng, tầm, xấp xỉ",
+      "example": "About a mile.",
+      "time": 12.14,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "mile",
+      "ipa": "/maɪl/",
+      "pos": "n",
+      "meaning": "dặm (đơn vị đo chiều dài ≈ 1,6 km)",
+      "example": "About a mile.",
+      "time": 12.14,
+      "level": "A1",
+      "ipaUk": "/maɪl/"
+    },
+    {
+      "lineId": "l6",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "đẹp, dễ chịu, thú vị",
+      "example": "Is it a nice place?",
+      "time": 14.56,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l6",
+      "word": "place",
+      "ipa": "/pleɪs/",
+      "pos": "n",
+      "meaning": "nơi chốn, địa điểm",
+      "example": "Is it a nice place?",
+      "time": 14.56,
+      "level": "A1",
+      "ipaUk": "/pleɪs/"
+    },
+    {
+      "lineId": "l7",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, tất nhiên rồi",
+      "example": "Sure. It has picnic tables and a beautiful lake.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "tables",
+      "ipa": "/ˈteɪblz/",
+      "pos": "n",
+      "meaning": "những chiếc bàn (số nhiều của table)",
+      "example": "Sure. It has picnic tables and a beautiful lake.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/ˈteɪblz/"
+    },
+    {
+      "lineId": "l7",
+      "word": "beautiful",
+      "ipa": "/ˈbjuːtɪfl/",
+      "pos": "adj",
+      "meaning": "đẹp, xinh đẹp",
+      "example": "Sure. It has picnic tables and a beautiful lake.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/ˈbjuːtɪfl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "lake",
+      "ipa": "/leɪk/",
+      "pos": "n",
+      "meaning": "cái hồ",
+      "example": "Sure. It has picnic tables and a beautiful lake.",
+      "time": 17.39,
+      "level": "A1",
+      "ipaUk": "/leɪk/"
+    },
+    {
+      "lineId": "l8",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, hay, ổn",
+      "example": "Good. I'll make some sandwiches.",
+      "time": 21.78,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l8",
+      "word": "make",
+      "ipa": "/meɪk/",
+      "pos": "v",
+      "meaning": "làm, chế biến (đồ ăn)",
+      "example": "Good. I'll make some sandwiches.",
+      "time": 21.78,
+      "level": "A1",
+      "ipaUk": "/meɪk/"
+    },
+    {
+      "lineId": "l8",
+      "word": "sandwiches",
+      "ipa": "/ˈsænwɪtʃɪz/",
+      "pos": "n",
+      "meaning": "bánh mì kẹp (số nhiều của sandwich)",
+      "example": "Good. I'll make some sandwiches.",
+      "time": 21.78,
+      "level": "A1",
+      "ipaUk": "/ˈsænwɪtʃɪz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "bring",
+      "ipa": "/brɪŋ/",
+      "pos": "v",
+      "meaning": "mang theo, đem theo",
+      "example": "I'll bring soda and cookies.",
+      "time": 26.24,
+      "level": "A1",
+      "ipaUk": "/brɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "soda",
+      "ipa": "/ˈsəʊdə/",
+      "pos": "n",
+      "meaning": "nước ngọt có ga",
+      "example": "I'll bring soda and cookies.",
+      "time": 26.24,
+      "level": "A2",
+      "ipaUk": "/ˈsəʊdə/"
+    },
+    {
+      "lineId": "l9",
+      "word": "cookies",
+      "ipa": "/ˈkʊkiz/",
+      "pos": "n",
+      "meaning": "bánh quy (số nhiều của cookie)",
+      "example": "I'll bring soda and cookies.",
+      "time": 26.24,
+      "level": "A1",
+      "ipaUk": "/ˈkʊkiz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "kids",
+      "ipa": "/kɪdz/",
+      "pos": "n",
+      "meaning": "trẻ con, bọn trẻ (số nhiều của kid)",
+      "example": "The kids will love it.",
+      "time": 28.83,
+      "level": "A2",
+      "ipaUk": "/kɪdz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "love",
+      "ipa": "/lʌv/",
+      "pos": "v",
+      "meaning": "rất thích, yêu thích",
+      "example": "The kids will love it.",
+      "time": 28.83,
+      "level": "A1",
+      "ipaUk": "/lʌv/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "go for a picnic",
+      "ipa": "/ɡəʊ fər ə ˈpɪknɪk/",
+      "pos": "cụm động từ",
+      "meaning": "đi dã ngoại",
+      "example": "Let's go for a picnic.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ fər ə ˈpɪknɪk/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "That's a great idea",
+      "ipa": "/ðæts ə ɡreɪt aɪˈdiːə/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Ý hay đấy / Tuyệt vời đấy",
+      "example": "That's a great idea! Where shall we go?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ðæts ə ɡreɪt aɪˈdɪə/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "Where shall we go?",
+      "ipa": "/wer ʃəl wi ɡəʊ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Chúng mình nên đi đâu nhỉ?",
+      "example": "That's a great idea! Where shall we go?",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/weə ʃəl wi ɡəʊ/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "How far",
+      "ipa": "/haʊ fɑːr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "xa bao nhiêu, cách bao xa",
+      "example": "How far is it?",
+      "time": 9.55,
+      "level": "A1",
+      "ipaUk": "/haʊ fɑː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "about a mile",
+      "ipa": "/əˈbaʊt ə maɪl/",
+      "pos": "cụm danh từ",
+      "meaning": "khoảng một dặm (~1,6 km)",
+      "example": "About a mile.",
+      "time": 12.14,
+      "level": "A2",
+      "ipaUk": "/əˈbaʊt ə maɪl/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "picnic tables",
+      "ipa": "/ˈpɪknɪk ˈteɪblz/",
+      "pos": "cụm danh từ",
+      "meaning": "bàn dã ngoại ngoài trời",
+      "example": "Sure. It has picnic tables and a beautiful lake.",
+      "time": 17.39,
+      "level": "A2",
+      "ipaUk": "/ˈpɪknɪk ˈteɪblz/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "make some sandwiches",
+      "ipa": "/meɪk sʌm ˈsænwɪtʃɪz/",
+      "pos": "cụm động từ",
+      "meaning": "làm vài chiếc bánh mì kẹp",
+      "example": "Good. I'll make some sandwiches.",
+      "time": 21.78,
+      "level": "A1",
+      "ipaUk": "/meɪk sʌm ˈsænwɪtʃɪz/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Let's go for [a picnic / a walk / coffee].",
+      "meaning": "Chúng mình đi [dã ngoại / dạo / uống cà phê] đi.",
+      "nuance": "Cách rủ rê cực tự nhiên và thân mật cho các hoạt động thư giãn ngắn; nhớ giới từ 'for' trước danh từ hoạt động.",
+      "quote": "Let's go for a picnic.",
+      "time": 0.0,
+      "examples": [
+        "Let's go for a walk after dinner.",
+        "Let's go for coffee before the afternoon meeting."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "That's a great idea! Where shall we [base verb]?",
+      "meaning": "Ý hay đấy! Chúng mình nên [làm gì] ở đâu nhỉ?",
+      "nuance": "Phản hồi hào hứng rồi lập tức chuyển sang bước bàn kế hoạch cụ thể bằng 'Where shall we...?' (hoặc 'Where should we...?').",
+      "quote": "That's a great idea! Where shall we go?",
+      "time": 2.42,
+      "examples": [
+        "That's a great idea! Where shall we eat tonight?",
+        "That's a great idea! Where shall we meet tomorrow morning?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "How far is [it / place]?",
+      "meaning": "[Nó / Địa điểm đó] cách bao xa?",
+      "nuance": "Câu hỏi chuẩn khi muốn biết quãng đường (có thể trả lời bằng khoảng cách 'About a mile' hoặc thời gian 'About ten minutes').",
+      "quote": "How far is it?",
+      "time": 9.55,
+      "examples": [
+        "How far is the nearest subway station?",
+        "How far is the hotel from the airport?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "Is it a [nice / quiet / good] place?",
+      "meaning": "Đó có phải là một chỗ [đẹp / yên tĩnh / ổn] không?",
+      "nuance": "Dùng để hỏi nhanh cảm nhận chung về quán ăn, công viên, quán cà phê hay điểm du lịch.",
+      "quote": "Is it a nice place?",
+      "time": 14.56,
+      "examples": [
+        "Is it a quiet place to get some work done?",
+        "Is it a good place for a team lunch?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "It has [feature 1] and [feature 2].",
+      "meaning": "Ở đó có [điểm nổi bật 1] và [điểm nổi bật 2].",
+      "nuance": "Mẫu câu ngắn gọn để giới thiệu tiện ích hoặc cảnh quan của một địa điểm.",
+      "quote": "Sure. It has picnic tables and a beautiful lake.",
+      "time": 17.39,
+      "examples": [
+        "The coworking space has fast Wi-Fi and free coffee.",
+        "The resort has a swimming pool and a private beach."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "I'll [make / bring] [food or item].",
+      "meaning": "Mình sẽ [làm / mang theo] [món gì đó].",
+      "nuance": "Dùng 'I'll' để xung phong đảm nhận một phần việc khi chia nhóm chuẩn bị đi chơi hay tổ chức tiệc.",
+      "quote": "Good. I'll make some sandwiches. / I'll bring soda and cookies.",
+      "time": 21.78,
+      "examples": [
+        "I'll bring some fresh fruit and bottled water.",
+        "I'll make a quick salad for everyone."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "[Someone] will love it.",
+      "meaning": "[Ai đó] sẽ thích mê cho mà xem.",
+      "nuance": "Câu chốt đầy tích cực khi bạn tin chắc kế hoạch hay món quà đó sẽ khiến người khác hài lòng.",
+      "quote": "The kids will love it.",
+      "time": 28.83,
+      "examples": [
+        "Our clients will love this new dashboard.",
+        "My mom will love this bakery."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Chúng mình đi dã ngoại đi.",
+      "en": "Let's go for a picnic.",
+      "tip": "Đọc lướt 'for_a' thành /fər‿ə/, nhấn rõ vào 'picnic'.",
+      "backchain": [
+        "for a picnic.",
+        "go for a picnic.",
+        "Let's go for a picnic."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Ý hay đấy! Chúng mình nên đi đâu nhỉ?",
+      "en": "That's a great idea! Where shall we go?",
+      "tip": "Nối 'great_idea' bằng flap T (/ɡreɪt̬‿aɪˈdiː.ə/), giảm âm 'shall' còn /ʃəl/.",
+      "backchain": [
+        "Where shall we go?",
+        "a great idea! Where shall we go?",
+        "That's a great idea! Where shall we go?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Nó xa bao nhiêu vậy? — Khoảng một dặm thôi.",
+      "en": "How far is it? — About a mile.",
+      "tip": "Nối mượt 'far_is_it' (/fɑːr‿ɪz‿ɪt/) và flap T ở 'About_a' (/əˈbaʊt̬‿ə/).",
+      "backchain": [
+        "About a mile.",
+        "How far is it? — About a mile."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Chỗ đó có đẹp không?",
+      "en": "Is it a nice place?",
+      "tip": "Nối liền 3 từ 'Is_it_a' thành /ɪz‿ɪt̬‿ə/, lên giọng cuối câu hỏi.",
+      "backchain": [
+        "a nice place?",
+        "Is it a nice place?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Ở đó có mấy chiếc bàn dã ngoại và một cái hồ rất đẹp.",
+      "en": "It has picnic tables and a beautiful lake.",
+      "tip": "Giảm âm 'and_a' thành /ən‿ə/, đọc flap T trong 'beautiful' (/ˈbjuː.t̬ə.fəl/).",
+      "backchain": [
+        "a beautiful lake.",
+        "picnic tables and a beautiful lake.",
+        "It has picnic tables and a beautiful lake."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Tuyệt. Để mình làm vài chiếc bánh mì kẹp nhé.",
+      "en": "Good. I'll make some sandwiches.",
+      "tip": "Nuốt nhẹ âm 'd' trong 'sandwiches' (/ˈsæn.wɪ.tʃɪz/).",
+      "backchain": [
+        "some sandwiches.",
+        "I'll make some sandwiches.",
+        "Good. I'll make some sandwiches."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Mình sẽ mang nước ngọt có ga và bánh quy. Mấy đứa nhỏ sẽ thích mê.",
+      "en": "I'll bring soda and cookies. The kids will love it.",
+      "tip": "Nối 'love_it' (/lʌv‿ɪt/), đọc 'and' lướt nhẹ thành /ən/.",
+      "backchain": [
+        "The kids will love it.",
+        "soda and cookies. The kids will love it.",
+        "I'll bring soda and cookies. The kids will love it."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Ga tàu điện ngầm gần nhất cách bao xa?",
+      "en": "How far is the nearest subway station?",
+      "tip": "Áp dụng mẫu 'How far is [place]?' vào tình huống đi lại thực tế.",
+      "backchain": [
+        "the nearest subway station?",
+        "How far is the nearest subway station?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn bè rủ đi chơi cuối tuần (Weekend Plans)",
+      "scenario": "Thời tiết cuối tuần rất đẹp và bạn của bạn rủ cả nhóm đi dã ngoại; bạn hào hứng đồng ý và hỏi xem nên đi đâu, cách bao xa.",
+      "question": "The weather is so sunny this Sunday! Let's go for a picnic!",
+      "targetChunks": [
+        "That's a great idea! Where shall we [base verb]?",
+        "How far is [it / place]?"
+      ],
+      "sampleAnswer": "That's a great idea! Where shall we go? Is there a nice park nearby, and how far is it from here?"
+    },
+    {
+      "id": "rp2",
+      "role": "Người tổ chức buổi picnic (Dividing Tasks)",
+      "scenario": "Nhóm bạn đã chọn được một công viên ven hồ có bàn dã ngoại và đang phân chia nhau mang đồ ăn thức uống.",
+      "question": "Great, we'll go to Riverside Park at ten. What should we bring to eat and drink?",
+      "targetChunks": [
+        "I'll [make / bring] [food or item].",
+        "[Someone] will love it."
+      ],
+      "sampleAnswer": "I'll make some chicken sandwiches, and I'll bring some fruit and cold soda too. Everyone will love it!"
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp giới thiệu quán ăn / điểm team-building (Team Outing)",
+      "scenario": "Bạn biết một quán cà phê hoặc khu sinh thái rất đẹp gần văn phòng và muốn mô tả lại để đồng nghiệp cân nhắc.",
+      "question": "I've never been to that garden café you mentioned. Is it a nice place?",
+      "targetChunks": [
+        "It has [feature 1] and [feature 2].",
+        "[Someone] will love it."
+      ],
+      "sampleAnswer": "Sure, it's only about a mile from our office. It has outdoor tables and a quiet koi pond—the whole team will love it."
+    }
+  ],
+  "step5Prompts": [
+    "Lên một kế hoạch dã ngoại cuối tuần trong 4–5 câu tiếng Anh có dùng 'Let's go for...', 'It has...', và 'I'll bring...'.",
+    "Thực hành hỏi đáp khoảng cách và nhận xét địa điểm bằng 'How far is...?' và 'Is it a nice place?' cho 2 nơi bạn hay ghé.",
+    "Đọc to và giữ nối âm tự nhiên cho 3 cụm flap T của bài: 'great idea', 'About a mile', và 'Is it a nice place?'."
+  ]
+}

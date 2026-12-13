@@ -1,0 +1,1414 @@
+{
+  "id": "dd-89-how-have-you-been",
+  "order": 81,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/89-how-have-you-been.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/89-how-have-you-been.488/listen-and-type",
+  "title": "89. How have you been? — Dạo này bạn thế nào?",
+  "subtitle": "DailyDictation • Hội thoại B1 (21 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Hỏi thăm bạn cũ & Gia đình",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 80.79,
+  "context": "Đoạn hội thoại ấm áp khi Grace tình cờ gặp lại người bạn Raymond vừa trở về từ chuyến đi Toronto (trình độ B1). Hai người trò chuyện về chuyến tham quan thành phố, trận bóng chày tại sân Skydome, hỏi thăm anh trai Stanley cùng các cháu gái và hẹn cùng tổ chức tiệc Giáng sinh.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "B",
+      "text": "Raymond!",
+      "vi": "Raymond!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Raymond",
+          "detail": "Tên riêng nhấn trọng âm âm tiết đầu /ˈreɪ.mənd/, lên giọng vui mừng khi gọi người quen từ xa."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.47,
+      "speaker": "A",
+      "text": "Oh, hi, Grace! How have you been?",
+      "vi": "Ồ, chào Grace! Dạo này cậu thế nào rồi?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How have you been?",
+          "detail": "Câu hỏi thăm kinh điển dành cho người quen lâu ngày không gặp (khác 'How are you?' dùng khi gặp thường xuyên)."
+        },
+        {
+          "type": "speech",
+          "phrase": "How have you been",
+          "detail": "Đọc nối nhanh kiểu Mỹ thành /haʊ‿v.jə bɪn/, 'have' giảm chỉ còn /v/ và 'been' đọc ngắn /bɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.02,
+      "end": 10.82,
+      "speaker": "B",
+      "text": "Good! I hear you've been to Toronto for a few days.",
+      "vi": "Tốt lắm! Mình nghe nói cậu vừa đi Toronto mấy ngày à.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I hear ...",
+          "detail": "Dùng thì hiện tại đơn 'I hear + mệnh đề' rất tự nhiên để mở lời bằng một tin tức mình mới nghe được."
+        },
+        {
+          "type": "speech",
+          "phrase": "for a few days",
+          "detail": "'for a' giảm âm nối liền thành /fər‿ə/ trước trọng âm ở 'few days'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.37,
+      "end": 14.2,
+      "speaker": "A",
+      "text": "Yes. I just got back yesterday.",
+      "vi": "Ừ. Mình mới vừa về hôm qua thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "got back",
+          "detail": "Quá khứ của 'get back' (quay về, trở lại nhà sau chuyến đi)."
+        },
+        {
+          "type": "speech",
+          "phrase": "just got back",
+          "detail": "Chặn hơi hoặc nuốt nhẹ âm /t/ ở cuối 'just' (trước /ɡ/) và cuối 'got' (trước /b/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 14.75,
+      "end": 17.15,
+      "speaker": "B",
+      "text": "Did you have a nice visit?",
+      "vi": "Chuyến đi chơi của cậu có vui không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have a nice visit",
+          "detail": "Cách hỏi thăm lịch sự xem chuyến đi thăm hay du lịch của ai đó có thoải mái, vui vẻ không."
+        },
+        {
+          "type": "speech",
+          "phrase": "Did you have a",
+          "detail": "'Did you' đồng hóa thành /ˈdɪdʒ.ə/ rồi nối /v/ trong 'have a' thành /hæv‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.7,
+      "end": 22.14,
+      "speaker": "A",
+      "text": "Really nice. It was very good going around downtown and shopping.",
+      "vi": "Rất tuyệt. Đi dạo quanh khu trung tâm thành phố và mua sắm thật sự rất thích.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "going around downtown",
+          "detail": "'go around' nghĩa là đi dạo quanh, tham quan khắp nơi; 'downtown' là khu trung tâm thành phố."
+        },
+        {
+          "type": "speech",
+          "phrase": "going around",
+          "detail": "Chuyển mượt từ /ŋ/ của 'going' sang nguyên âm /ə/ của 'around'; 'and' giảm thành /ən/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.69,
+      "end": 25.81,
+      "speaker": "A",
+      "text": "And I saw the Toronto Blue Jays game at Skydome.",
+      "vi": "Và mình còn đi xem trận đấu của đội Toronto Blue Jays ở sân vận động Skydome nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Toronto Blue Jays / Skydome",
+          "detail": "Đội bóng chày nổi tiếng của thành phố Toronto (Canada) và sân vận động mái vòm Skydome (nay gọi là Rogers Centre)."
+        },
+        {
+          "type": "speech",
+          "phrase": "game at",
+          "detail": "Nối phụ âm cuối /m/ của 'game' sang giới từ giảm âm 'at' (/ɡeɪm‿ət/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 26.36,
+      "end": 30.25,
+      "speaker": "B",
+      "text": "It seems that Toronto is a very exciting city.",
+      "vi": "Có vẻ như Toronto là một thành phố rất sôi động nhỉ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "It seems that ...",
+          "detail": "Cấu trúc 'Có vẻ như là...' dùng để đưa ra nhận xét dựa trên những gì vừa nghe thấy."
+        },
+        {
+          "type": "speech",
+          "phrase": "is a very exciting city",
+          "detail": "Nối 'is a' (/ɪz‿ə/); 'exciting' và 'city' đều có flap T giọng Mỹ (/ɪkˈsaɪt̬.ɪŋ ˈsɪt̬.i/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 30.8,
+      "end": 32.98,
+      "speaker": "A",
+      "text": "My brother Stanley was there, too.",
+      "vi": "Anh trai Stanley của mình cũng ở đó nữa.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "was there, too",
+          "detail": "'was' không nhấn trọng âm nên đọc giảm thành /wəz/, trọng âm chính rơi vào 'brother', 'Stanley' và 'there'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 33.53,
+      "end": 35.81,
+      "speaker": "A",
+      "text": "You've met Stanley, haven't you?",
+      "vi": "Cậu gặp Stanley rồi, phải không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "haven't you?",
+          "detail": "Câu hỏi đuôi đi với thì hiện tại hoàn thành 'You've met...' để xác nhận trí nhớ."
+        },
+        {
+          "type": "speech",
+          "phrase": "haven't you",
+          "detail": "Âm /t/ gặp /j/ đồng hóa thành /tʃ/ nghe tự nhiên là /ˈhæv.ən.tʃuː/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 36.36,
+      "end": 41.4,
+      "speaker": "B",
+      "text": "Sure. I met him when he was here in Hamilton last year.",
+      "vi": "Có chứ. Mình gặp anh ấy hồi anh ấy ở Hamilton năm ngoái.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "met him when he",
+          "detail": "Khi nói nhanh, âm /h/ của 'him' và 'he' đọc rất nhẹ: 'met him' thành /ˈmet̬.ɪm/ và 'when he' thành /ˈwen.i/."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 41.95,
+      "end": 46.66,
+      "speaker": "B",
+      "text": "What's he doing these days? Still teaching baseball?",
+      "vi": "Dạo này anh ấy làm gì rồi? Vẫn dạy bóng chày chứ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "these days",
+          "detail": "Cụm trạng ngữ chỉ thời gian nghĩa là 'dạo này, thời gian gần đây'."
+        },
+        {
+          "type": "speech",
+          "phrase": "What's he",
+          "detail": "Âm /h/ trong 'he' lược nhẹ và nối sau /s/ của 'What's' nghe thành /wʌts‿i/."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 47.21,
+      "end": 51.6,
+      "speaker": "A",
+      "text": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "vi": "Ừ, thật ra thì anh ấy cũng vừa mới bắt đầu dạy ở trường tiểu học nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "as a matter of fact",
+          "detail": "Cụm nối cực kỳ tự nhiên nghĩa là 'thật ra thì, thực tế là' (dùng khi bổ sung chi tiết thú vị)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "elementary school",
+          "detail": "Trường tiểu học (từ vựng chuẩn Bắc Mỹ, tương đương 'primary school' ở Anh)."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 52.15,
+      "end": 56.33,
+      "speaker": "B",
+      "text": "Great. How's everything with his kids?",
+      "vi": "Tuyệt quá. Mấy đứa nhỏ nhà anh ấy dạo này sao rồi?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How's everything with ...?",
+          "detail": "Cách hỏi thăm thân mật, bao quát ('Mọi thứ với ... dạo này thế nào rồi?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "How's everything",
+          "detail": "Nối /z/ của 'How's' sang 'everything' (/haʊz‿ˈev.ri.θɪŋ/); 'everything' đọc gọn 3 âm tiết."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 56.88,
+      "end": 58.75,
+      "speaker": "A",
+      "text": "Have you met my nieces?",
+      "vi": "Cậu gặp mấy cô cháu gái của mình rồi à?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "nieces",
+          "detail": "Số nhiều của 'niece' (cháu gái – con của anh/chị/em), phát âm /ˈniː.sɪz/ (chú ý khác 'nephew' là cháu trai)."
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "start": 59.3,
+      "end": 63.4,
+      "speaker": "B",
+      "text": "Yes, they visited you once in the summer, didn't they?",
+      "vi": "Rồi, các bé từng đến thăm cậu một lần vào mùa hè, đúng không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "visited you",
+          "detail": "Âm /d/ cuối 'visited' gặp /j/ của 'you' đồng hóa tự nhiên thành /dʒ/ (/ˈvɪz.ɪt̬.ɪdʒuː/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "once in the",
+          "detail": "Nối phụ âm cuối /s/ của 'once' sang 'in' nghe mượt thành /wʌns‿ɪn ðə/."
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "start": 63.95,
+      "end": 66.16,
+      "speaker": "A",
+      "text": "Right. They're both fine.",
+      "vi": "Đúng rồi. Cả hai đứa đều khỏe cả.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "both fine",
+          "detail": "'both' đặt trước tính từ để nói cả hai người đều trong trạng thái giống nhau."
+        },
+        {
+          "type": "speech",
+          "phrase": "They're both",
+          "detail": "'They're' đọc rút gọn nhẹ thành /ðer/, nối mượt sang 'both' với âm cuối /θ/."
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "start": 66.71,
+      "end": 71.89,
+      "speaker": "B",
+      "text": "I haven't seen them in a long time. They must be really big.",
+      "vi": "Lâu lắm rồi mình chưa gặp tụi nhỏ. Chắc giờ chúng lớn lắm rồi nhỉ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in a long time",
+          "detail": "Trong tiếng Anh-Mỹ, 'in a long time' dùng cực phổ biến trong câu phủ định (bằng nghĩa với 'for a long time')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "must be",
+          "detail": "'must be + adj' diễn tả sự suy đoán rất có cơ sở ở hiện tại ('chắc hẳn là...')."
+        }
+      ]
+    },
+    {
+      "id": "l19",
+      "start": 72.44,
+      "end": 74.94,
+      "speaker": "A",
+      "text": "Well, they will come over this Christmas.",
+      "vi": "À, Giáng sinh này các bé sẽ ghé qua chơi đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "come over",
+          "detail": "Cụm động từ rất hay dùng trong giao tiếp nghĩa là 'ghé qua nhà chơi, sang thăm'."
+        },
+        {
+          "type": "speech",
+          "phrase": "come over",
+          "detail": "Nối /m/ của 'come' sang nguyên âm /oʊ/ của 'over' thành /kʌm‿ˈoʊ.vər/; chữ 't' trong 'Christmas' là âm câm (/ˈkrɪs.məs/)."
+        }
+      ]
+    },
+    {
+      "id": "l20",
+      "start": 75.49,
+      "end": 78.11,
+      "speaker": "A",
+      "text": "Let's have a great Christmas party together.",
+      "vi": "Chúng ta hãy cùng tổ chức một bữa tiệc Giáng sinh thật hoành tráng nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have a ... party",
+          "detail": "Cụm động từ tự nhiên nhất để nói 'tổ chức tiệc' (hoặc 'throw a party')."
+        },
+        {
+          "type": "speech",
+          "phrase": "have a great",
+          "detail": "Nối /v/ sang 'a' (/hæv‿ə/), chặn hơi nhẹ âm /t/ cuối 'great' trước /k/ của 'Christmas'."
+        }
+      ]
+    },
+    {
+      "id": "l21",
+      "start": 78.66,
+      "end": 80.79,
+      "speaker": "B",
+      "text": "That's a good idea.",
+      "vi": "Ý kiến hay đấy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "good idea",
+          "detail": "Nối phụ âm cuối /d/ của 'good' sang nguyên âm /aɪ/ của 'idea' thành /ɡʊd‿aɪˈdiː.ə/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "How have you been?",
+      "pronounced": "how-v-yə bɪn",
+      "explain": "'have' giảm mạnh thành /əv/ hoặc chỉ còn /v/, nối liền với 'you' (/jə/) và 'been' đọc ngắn /bɪn/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.02,
+      "phrase": "you've been to Toronto for a few days",
+      "pronounced": "yoov bɪn tə tə-RON-oh fər-ə fyoo dayz",
+      "explain": "Người Bắc Mỹ thường đọc lướt âm /t/ thứ hai trong 'Toronto' (/təˈrɑːn.oʊ/); 'for a' giảm thành /fər‿ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.37,
+      "phrase": "I just got back yesterday.",
+      "pronounced": "ay jʌs got bæk YES-tər-day",
+      "explain": "Âm /t/ cuối 'just' thường nuốt trước /ɡ/ của 'got'; /t/ cuối 'got' chặn hơi trước /b/ của 'back'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 14.75,
+      "phrase": "Did you have a nice visit?",
+      "pronounced": "DI-jə hæv-ə nays VIZ-ɪt",
+      "explain": "'Did you' đồng hóa thành /ˈdɪdʒ.ə/; nối /v/ sang 'a' trong 'have a' (/hæv‿ə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.7,
+      "phrase": "going around downtown and shopping",
+      "pronounced": "GOH-ɪŋ-ə-rownd down-town ən SHOP-ɪŋ",
+      "explain": "Chặn hơi /d/ cuối 'around' trước /d/ của 'downtown' (nhập hai âm /d/ làm một) và giảm 'and' thành /ən/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 26.36,
+      "phrase": "Toronto is a very exciting city",
+      "pronounced": "tə-RON-oh-ɪ-zə VER-ee ɪk-SAY-dɪŋ SI-dee",
+      "explain": "Nối 'is a' (/ɪz‿ə/); cả 'exciting' và 'city' đều có flap T chuẩn giọng Mỹ (/ɪkˈsaɪt̬.ɪŋ ˈsɪt̬.i/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 33.53,
+      "phrase": "You've met Stanley, haven't you?",
+      "pronounced": "yoov met STAN-lee, HÆV-ən-choo",
+      "explain": "Đồng hóa /t/ + /j/ ở 'haven't you' tạo thành âm /tʃ/ rất tự nhiên (/ˈhæv.ən.tʃuː/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 36.36,
+      "phrase": "I met him when he was here",
+      "pronounced": "ay ME-dɪm wen-ee wəz hir",
+      "explain": "Lược âm /h/ ở cả 'him' và 'he' khi không nhấn mạnh, tạo thành flap T 'met him' (/ˈmet̬.ɪm/) và 'when he' (/ˈwen.i/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l12",
+      "time": 41.95,
+      "phrase": "What's he doing these days?",
+      "pronounced": "wʌt-see DOO-ɪŋ ðeez dayz",
+      "explain": "Lược /h/ ở 'he' nối liền sau /s/ của 'What's' nghe thành /wʌts‿i/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 47.21,
+      "phrase": "as a matter of fact",
+      "pronounced": "æ-zə MÆ-dər-əv fækt",
+      "explain": "Cả cụm đọc liền một nhịp: nối 'as a' (/æz‿ə/), flap T ở 'matter' (/ˈmæt̬.ər/) và nối sang 'of' giảm âm (/əv/).",
+      "level": "B2"
+    },
+    {
+      "lineId": "l16",
+      "time": 59.3,
+      "phrase": "they visited you once in the summer",
+      "pronounced": "ðay VIZ-ɪ-də-joo wʌn-sɪn ðə SʌM-ər",
+      "explain": "Đồng hóa /d/ + /j/ ở 'visited you' thành /dʒ/; nối âm /s/ của 'once' sang 'in' thành /wʌns‿ɪn/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l18",
+      "time": 66.71,
+      "phrase": "haven't seen them in a long time",
+      "pronounced": "HÆV-ən seen-əm ɪn-ə lawŋ taym",
+      "explain": "'them' đọc lướt thành /əm/ nối sau 'seen'; 'in a' nối gọn thành /ɪn‿ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l19",
+      "time": 72.44,
+      "phrase": "come over this Christmas",
+      "pronounced": "kʌ-MOH-vər ðɪs KRIS-məs",
+      "explain": "Nối /m/ sang 'over' (/kʌm‿ˈoʊ.vər/); nhớ không phát âm chữ 't' câm trong 'Christmas' (/ˈkrɪs.məs/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l21",
+      "time": 78.66,
+      "phrase": "That's a good idea.",
+      "pronounced": "ðæt-sə gʊ-day-DEE-ə",
+      "explain": "Nối liên tiếp 'That's a' (/ðæts‿ə/) và 'good idea' (/ɡʊd‿aɪˈdiː.ə/).",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l2",
+      "word": "hi",
+      "ipa": "/haɪ/",
+      "pos": "interj",
+      "meaning": "chào (cách chào thân mật)",
+      "example": "Oh, hi, Grace! How have you been?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/haɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "been",
+      "ipa": "/bɪn/",
+      "pos": "v",
+      "meaning": "đã ở trạng thái / đã đi (phân từ 2 của be, trong How have you been?)",
+      "example": "Oh, hi, Grace! How have you been?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/biːn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, khỏe",
+      "example": "Good! I hear you've been to Toronto for a few days.",
+      "time": 6.02,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "hear",
+      "ipa": "/hɪr/",
+      "pos": "v",
+      "meaning": "nghe nói, nghe tin",
+      "example": "Good! I hear you've been to Toronto for a few days.",
+      "time": 6.02,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "few",
+      "ipa": "/fjuː/",
+      "pos": "det",
+      "meaning": "vài, một vài (a few)",
+      "example": "Good! I hear you've been to Toronto for a few days.",
+      "time": 6.02,
+      "level": "A1",
+      "ipaUk": "/fjuː/"
+    },
+    {
+      "lineId": "l3",
+      "word": "days",
+      "ipa": "/deɪz/",
+      "pos": "n",
+      "meaning": "những ngày (số nhiều của day)",
+      "example": "Good! I hear you've been to Toronto for a few days.",
+      "time": 6.02,
+      "level": "A1",
+      "ipaUk": "/deɪz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "just",
+      "ipa": "/dʒʌst/",
+      "pos": "adv",
+      "meaning": "vừa mới",
+      "example": "Yes. I just got back yesterday.",
+      "time": 11.37,
+      "level": "A1",
+      "ipaUk": "/dʒʌst/"
+    },
+    {
+      "lineId": "l4",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "đã quay về (quá khứ của get, trong get back)",
+      "example": "Yes. I just got back yesterday.",
+      "time": 11.37,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "back",
+      "ipa": "/bæk/",
+      "pos": "adv",
+      "meaning": "trở lại, về",
+      "example": "Yes. I just got back yesterday.",
+      "time": 11.37,
+      "level": "A1",
+      "ipaUk": "/bæk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "yesterday",
+      "ipa": "/ˈjestərdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm qua",
+      "example": "Yes. I just got back yesterday.",
+      "time": 11.37,
+      "level": "A1",
+      "ipaUk": "/ˈjestədeɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "vui vẻ, dễ chịu, tuyệt vời",
+      "example": "Did you have a nice visit?",
+      "time": 14.75,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l5",
+      "word": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "n",
+      "meaning": "chuyến đi thăm, chuyến tham quan",
+      "example": "Did you have a nice visit?",
+      "time": 14.75,
+      "level": "A1",
+      "ipaUk": "/ˈvɪzɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "Really nice. It was very good going around downtown and shopping.",
+      "time": 17.7,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l6",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất",
+      "example": "Really nice. It was very good going around downtown and shopping.",
+      "time": 17.7,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l6",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "việc đi (V-ing của go, trong go around)",
+      "example": "Really nice. It was very good going around downtown and shopping.",
+      "time": 17.7,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "around",
+      "ipa": "/əˈraʊnd/",
+      "pos": "adv",
+      "meaning": "vòng quanh, khắp nơi",
+      "example": "Really nice. It was very good going around downtown and shopping.",
+      "time": 17.7,
+      "level": "A1",
+      "ipaUk": "/əˈraʊnd/"
+    },
+    {
+      "lineId": "l6",
+      "word": "downtown",
+      "ipa": "/ˌdaʊnˈtaʊn/",
+      "pos": "n",
+      "meaning": "khu trung tâm thành phố",
+      "example": "Really nice. It was very good going around downtown and shopping.",
+      "time": 17.7,
+      "level": "A2",
+      "ipaUk": "/ˌdaʊnˈtaʊn/"
+    },
+    {
+      "lineId": "l6",
+      "word": "shopping",
+      "ipa": "/ˈʃɑːpɪŋ/",
+      "pos": "n",
+      "meaning": "việc mua sắm",
+      "example": "Really nice. It was very good going around downtown and shopping.",
+      "time": 17.7,
+      "level": "A1",
+      "ipaUk": "/ˈʃɒpɪŋ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "saw",
+      "ipa": "/sɔː/",
+      "pos": "v",
+      "meaning": "đã xem, đã thấy (quá khứ của see)",
+      "example": "And I saw the Toronto Blue Jays game at Skydome.",
+      "time": 22.69,
+      "level": "A1",
+      "ipaUk": "/sɔː/"
+    },
+    {
+      "lineId": "l7",
+      "word": "game",
+      "ipa": "/ɡeɪm/",
+      "pos": "n",
+      "meaning": "trận đấu (thể thao)",
+      "example": "And I saw the Toronto Blue Jays game at Skydome.",
+      "time": 22.69,
+      "level": "A1",
+      "ipaUk": "/ɡeɪm/"
+    },
+    {
+      "lineId": "l8",
+      "word": "seems",
+      "ipa": "/siːmz/",
+      "pos": "v",
+      "meaning": "có vẻ như, dường như (ngôi 3 số ít của seem)",
+      "example": "It seems that Toronto is a very exciting city.",
+      "time": 26.36,
+      "level": "A2",
+      "ipaUk": "/siːmz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "exciting",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "pos": "adj",
+      "meaning": "sôi động, thú vị, đầy hào hứng",
+      "example": "It seems that Toronto is a very exciting city.",
+      "time": 26.36,
+      "level": "A1",
+      "ipaUk": "/ɪkˈsaɪtɪŋ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "city",
+      "ipa": "/ˈsɪti/",
+      "pos": "n",
+      "meaning": "thành phố",
+      "example": "It seems that Toronto is a very exciting city.",
+      "time": 26.36,
+      "level": "A1",
+      "ipaUk": "/ˈsɪti/"
+    },
+    {
+      "lineId": "l9",
+      "word": "brother",
+      "ipa": "/ˈbrʌðər/",
+      "pos": "n",
+      "meaning": "anh trai, em trai",
+      "example": "My brother Stanley was there, too.",
+      "time": 30.8,
+      "level": "A1",
+      "ipaUk": "/ˈbrʌðə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó",
+      "example": "My brother Stanley was there, too.",
+      "time": 30.8,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy",
+      "example": "My brother Stanley was there, too.",
+      "time": 30.8,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l10",
+      "word": "met",
+      "ipa": "/met/",
+      "pos": "v",
+      "meaning": "đã gặp (quá khứ / phân từ 2 của meet)",
+      "example": "You've met Stanley, haven't you?",
+      "time": 33.53,
+      "level": "A1",
+      "ipaUk": "/met/"
+    },
+    {
+      "lineId": "l11",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, có chứ",
+      "example": "Sure. I met him when he was here in Hamilton last year.",
+      "time": 36.36,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l11",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây",
+      "example": "Sure. I met him when he was here in Hamilton last year.",
+      "time": 36.36,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l11",
+      "word": "last",
+      "ipa": "/læst/",
+      "pos": "adj",
+      "meaning": "vừa qua, trước (last year – năm ngoái)",
+      "example": "Sure. I met him when he was here in Hamilton last year.",
+      "time": 36.36,
+      "level": "A1",
+      "ipaUk": "/lɑːst/"
+    },
+    {
+      "lineId": "l11",
+      "word": "year",
+      "ipa": "/jɪr/",
+      "pos": "n",
+      "meaning": "năm",
+      "example": "Sure. I met him when he was here in Hamilton last year.",
+      "time": 36.36,
+      "level": "A1",
+      "ipaUk": "/jɪə(r)/"
+    },
+    {
+      "lineId": "l12",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "đang làm (V-ing của do)",
+      "example": "What's he doing these days? Still teaching baseball?",
+      "time": 41.95,
+      "level": "A1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "still",
+      "ipa": "/stɪl/",
+      "pos": "adv",
+      "meaning": "vẫn, vẫn còn",
+      "example": "What's he doing these days? Still teaching baseball?",
+      "time": 41.95,
+      "level": "A1",
+      "ipaUk": "/stɪl/"
+    },
+    {
+      "lineId": "l12",
+      "word": "teaching",
+      "ipa": "/ˈtiːtʃɪŋ/",
+      "pos": "v",
+      "meaning": "đang dạy học / huấn luyện (V-ing của teach)",
+      "example": "What's he doing these days? Still teaching baseball?",
+      "time": 41.95,
+      "level": "A1",
+      "ipaUk": "/ˈtiːtʃɪŋ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "baseball",
+      "ipa": "/ˈbeɪsbɔːl/",
+      "pos": "n",
+      "meaning": "môn bóng chày",
+      "example": "What's he doing these days? Still teaching baseball?",
+      "time": 41.95,
+      "level": "A2",
+      "ipaUk": "/ˈbeɪsbɔːl/"
+    },
+    {
+      "lineId": "l13",
+      "word": "matter",
+      "ipa": "/ˈmætər/",
+      "pos": "n",
+      "meaning": "vấn đề, sự thật (trong cụm as a matter of fact)",
+      "example": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "time": 47.21,
+      "level": "A2",
+      "ipaUk": "/ˈmætə(r)/"
+    },
+    {
+      "lineId": "l13",
+      "word": "fact",
+      "ipa": "/fækt/",
+      "pos": "n",
+      "meaning": "sự thật, thực tế",
+      "example": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "time": 47.21,
+      "level": "A1",
+      "ipaUk": "/fækt/"
+    },
+    {
+      "lineId": "l13",
+      "word": "began",
+      "ipa": "/bɪˈɡæn/",
+      "pos": "v",
+      "meaning": "đã bắt đầu (quá khứ của begin)",
+      "example": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "time": 47.21,
+      "level": "A1",
+      "ipaUk": "/bɪˈɡæn/"
+    },
+    {
+      "lineId": "l13",
+      "word": "elementary",
+      "ipa": "/ˌelɪˈmentri/",
+      "pos": "adj",
+      "meaning": "tiểu học, sơ cấp",
+      "example": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "time": 47.21,
+      "level": "B1",
+      "ipaUk": "/ˌelɪˈmentri/"
+    },
+    {
+      "lineId": "l13",
+      "word": "school",
+      "ipa": "/skuːl/",
+      "pos": "n",
+      "meaning": "trường học",
+      "example": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "time": 47.21,
+      "level": "A1",
+      "ipaUk": "/skuːl/"
+    },
+    {
+      "lineId": "l14",
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời",
+      "example": "Great. How's everything with his kids?",
+      "time": 52.15,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l14",
+      "word": "everything",
+      "ipa": "/ˈevriθɪŋ/",
+      "pos": "pron",
+      "meaning": "mọi thứ, mọi chuyện",
+      "example": "Great. How's everything with his kids?",
+      "time": 52.15,
+      "level": "A1",
+      "ipaUk": "/ˈevriθɪŋ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "kids",
+      "ipa": "/kɪdz/",
+      "pos": "n",
+      "meaning": "con cái, lũ trẻ (số nhiều của kid)",
+      "example": "Great. How's everything with his kids?",
+      "time": 52.15,
+      "level": "A1",
+      "ipaUk": "/kɪdz/"
+    },
+    {
+      "lineId": "l15",
+      "word": "nieces",
+      "ipa": "/ˈniːsɪz/",
+      "pos": "n",
+      "meaning": "các cháu gái (con của anh/chị/em; số nhiều của niece)",
+      "example": "Have you met my nieces?",
+      "time": 56.88,
+      "level": "B1",
+      "ipaUk": "/ˈniːsɪz/"
+    },
+    {
+      "lineId": "l16",
+      "word": "visited",
+      "ipa": "/ˈvɪzɪtɪd/",
+      "pos": "v",
+      "meaning": "đã đến thăm (quá khứ của visit)",
+      "example": "Yes, they visited you once in the summer, didn't they?",
+      "time": 59.3,
+      "level": "A1",
+      "ipaUk": "/ˈvɪzɪtɪd/"
+    },
+    {
+      "lineId": "l16",
+      "word": "once",
+      "ipa": "/wʌns/",
+      "pos": "adv",
+      "meaning": "một lần",
+      "example": "Yes, they visited you once in the summer, didn't they?",
+      "time": 59.3,
+      "level": "A1",
+      "ipaUk": "/wʌns/"
+    },
+    {
+      "lineId": "l16",
+      "word": "summer",
+      "ipa": "/ˈsʌmər/",
+      "pos": "n",
+      "meaning": "mùa hè",
+      "example": "Yes, they visited you once in the summer, didn't they?",
+      "time": 59.3,
+      "level": "A1",
+      "ipaUk": "/ˈsʌmə(r)/"
+    },
+    {
+      "lineId": "l17",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adv",
+      "meaning": "đúng vậy, chính xác",
+      "example": "Right. They're both fine.",
+      "time": 63.95,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l17",
+      "word": "both",
+      "ipa": "/bəʊθ/",
+      "pos": "pron",
+      "meaning": "cả hai",
+      "example": "Right. They're both fine.",
+      "time": 63.95,
+      "level": "A1",
+      "ipaUk": "/bəʊθ/"
+    },
+    {
+      "lineId": "l17",
+      "word": "fine",
+      "ipa": "/faɪn/",
+      "pos": "adj",
+      "meaning": "khỏe mạnh, ổn",
+      "example": "Right. They're both fine.",
+      "time": 63.95,
+      "level": "A1",
+      "ipaUk": "/faɪn/"
+    },
+    {
+      "lineId": "l18",
+      "word": "seen",
+      "ipa": "/siːn/",
+      "pos": "v",
+      "meaning": "đã gặp, đã thấy (phân từ 2 của see)",
+      "example": "I haven't seen them in a long time. They must be really big.",
+      "time": 66.71,
+      "level": "A1",
+      "ipaUk": "/siːn/"
+    },
+    {
+      "lineId": "l18",
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "pos": "adj",
+      "meaning": "dài, lâu",
+      "example": "I haven't seen them in a long time. They must be really big.",
+      "time": 66.71,
+      "level": "A1",
+      "ipaUk": "/lɒŋ/"
+    },
+    {
+      "lineId": "l18",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian",
+      "example": "I haven't seen them in a long time. They must be really big.",
+      "time": 66.71,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l18",
+      "word": "must",
+      "ipa": "/mʌst/",
+      "pos": "v",
+      "meaning": "chắc hẳn là (suy đoán có căn cứ)",
+      "example": "I haven't seen them in a long time. They must be really big.",
+      "time": 66.71,
+      "level": "A1",
+      "ipaUk": "/mʌst/"
+    },
+    {
+      "lineId": "l18",
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "pos": "adj",
+      "meaning": "lớn, trưởng thành (nói về trẻ con)",
+      "example": "I haven't seen them in a long time. They must be really big.",
+      "time": 66.71,
+      "level": "A1",
+      "ipaUk": "/bɪɡ/"
+    },
+    {
+      "lineId": "l19",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "à, ừm (từ đệm mở đầu câu nói)",
+      "example": "Well, they will come over this Christmas.",
+      "time": 72.44,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l19",
+      "word": "come",
+      "ipa": "/kʌm/",
+      "pos": "v",
+      "meaning": "đến, sang chơi (trong cụm come over)",
+      "example": "Well, they will come over this Christmas.",
+      "time": 72.44,
+      "level": "A1",
+      "ipaUk": "/kʌm/"
+    },
+    {
+      "lineId": "l19",
+      "word": "over",
+      "ipa": "/ˈəʊvər/",
+      "pos": "adv",
+      "meaning": "sang, ghé qua (trong cụm come over)",
+      "example": "Well, they will come over this Christmas.",
+      "time": 72.44,
+      "level": "A1",
+      "ipaUk": "/ˈəʊvə(r)/"
+    },
+    {
+      "lineId": "l19",
+      "word": "Christmas",
+      "ipa": "/ˈkrɪsməs/",
+      "pos": "n",
+      "meaning": "lễ Giáng sinh",
+      "example": "Well, they will come over this Christmas.",
+      "time": 72.44,
+      "level": "A1",
+      "ipaUk": "/ˈkrɪsməs/"
+    },
+    {
+      "lineId": "l20",
+      "word": "party",
+      "ipa": "/ˈpɑːrti/",
+      "pos": "n",
+      "meaning": "bữa tiệc",
+      "example": "Let's have a great Christmas party together.",
+      "time": 75.49,
+      "level": "A1",
+      "ipaUk": "/ˈpɑːti/"
+    },
+    {
+      "lineId": "l20",
+      "word": "together",
+      "ipa": "/təˈɡeðər/",
+      "pos": "adv",
+      "meaning": "cùng nhau",
+      "example": "Let's have a great Christmas party together.",
+      "time": 75.49,
+      "level": "A1",
+      "ipaUk": "/təˈɡeðə(r)/"
+    },
+    {
+      "lineId": "l21",
+      "word": "idea",
+      "ipa": "/aɪˈdiːə/",
+      "pos": "n",
+      "meaning": "ý tưởng, ý kiến",
+      "example": "That's a good idea.",
+      "time": 78.66,
+      "level": "A1",
+      "ipaUk": "/aɪˈdɪə/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "How have you been?",
+      "ipa": "/haʊ hæv juː bɪn/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Dạo này bạn thế nào rồi?",
+      "example": "Oh, hi, Grace! How have you been?",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/haʊ hæv juː biːn/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "get back",
+      "ipa": "/ɡet bæk/",
+      "pos": "cụm động từ",
+      "meaning": "trở về, quay lại sau chuyến đi",
+      "example": "Yes. I just got back yesterday.",
+      "time": 11.37,
+      "level": "A2",
+      "ipaUk": "/ɡet bæk/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "go around",
+      "ipa": "/ɡəʊ əˈraʊnd/",
+      "pos": "cụm động từ",
+      "meaning": "đi dạo quanh, tham quan khắp nơi",
+      "example": "Really nice. It was very good going around downtown and shopping.",
+      "time": 17.7,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ əˈraʊnd/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "these days",
+      "ipa": "/ðiːz deɪz/",
+      "pos": "cụm trạng ngữ",
+      "meaning": "dạo này, thời gian gần đây",
+      "example": "What's he doing these days? Still teaching baseball?",
+      "time": 41.95,
+      "level": "A2",
+      "ipaUk": "/ðiːz deɪz/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "as a matter of fact",
+      "ipa": "/əz ə ˈmætər əv fækt/",
+      "pos": "thành ngữ",
+      "meaning": "thật ra thì, trên thực tế là",
+      "example": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "time": 47.21,
+      "level": "B2",
+      "ipaUk": "/əz ə ˈmætər əv fækt/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "elementary school",
+      "ipa": "/ˌelɪˈmentri skuːl/",
+      "pos": "cụm danh từ",
+      "meaning": "trường tiểu học",
+      "example": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "time": 47.21,
+      "level": "B1",
+      "ipaUk": "/ˌelɪˈmentri skuːl/"
+    },
+    {
+      "lineId": "l18",
+      "phrase": "in a long time",
+      "ipa": "/ɪn ə lɔːŋ taɪm/",
+      "pos": "cụm trạng ngữ",
+      "meaning": "trong một thời gian dài, lâu lắm rồi",
+      "example": "I haven't seen them in a long time. They must be really big.",
+      "time": 66.71,
+      "level": "A2",
+      "ipaUk": "/ɪn ə lɒŋ taɪm/"
+    },
+    {
+      "lineId": "l19",
+      "phrase": "come over",
+      "ipa": "/kʌm ˈəʊvər/",
+      "pos": "cụm động từ",
+      "meaning": "ghé qua nhà chơi, sang thăm",
+      "example": "Well, they will come over this Christmas.",
+      "time": 72.44,
+      "level": "B1",
+      "ipaUk": "/kʌm ˈəʊvə(r)/"
+    },
+    {
+      "lineId": "l21",
+      "phrase": "a good idea",
+      "ipa": "/ə ɡʊd aɪˈdiːə/",
+      "pos": "cụm danh từ",
+      "meaning": "một ý kiến hay",
+      "example": "That's a good idea.",
+      "time": 78.66,
+      "level": "A1",
+      "ipaUk": "/ə ɡʊd aɪˈdɪə/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l3",
+      "chunk": "I hear you've been to [place] for [duration].",
+      "meaning": "Tôi nghe nói bạn vừa đi [địa điểm] trong [khoảng thời gian].",
+      "nuance": "Cách bắt chuyện rất khéo và thân mật khi biết đối phương mới đi du lịch hay công tác về.",
+      "quote": "Good! I hear you've been to Toronto for a few days.",
+      "time": 6.02,
+      "examples": [
+        "I hear you've been to Tokyo for two weeks—how was it?",
+        "I hear you've been to the branch office in Singapore for a few days."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l8",
+      "chunk": "It seems that [subject] is a very [adj] [noun].",
+      "meaning": "Có vẻ như [chủ thể] là một [danh từ] rất [tính từ].",
+      "nuance": "Dùng để đưa ra nhận định khách quan, lịch sự dựa trên thông tin bạn vừa nghe chia sẻ.",
+      "quote": "It seems that Toronto is a very exciting city.",
+      "time": 26.36,
+      "examples": [
+        "It seems that your new manager is a very supportive leader.",
+        "It seems that Da Nang is a very livable city."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l12",
+      "chunk": "What's [he / she] doing these days?",
+      "meaning": "Dạo này [anh ấy / cô ấy] đang làm gì rồi?",
+      "nuance": "Câu hỏi thăm công việc và cuộc sống hiện tại của một người quen chung rất tự nhiên.",
+      "quote": "What's he doing these days? Still teaching baseball?",
+      "time": 41.95,
+      "examples": [
+        "What's your sister doing these days? Still working at the hospital?",
+        "What's Alex doing these days? I haven't heard from him in months."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l13",
+      "chunk": "As a matter of fact, [clause].",
+      "meaning": "Thật ra thì, [mệnh đề bổ sung thông tin].",
+      "nuance": "Rất hữu ích khi muốn thêm một chi tiết mới thú vị hoặc đính chính nhẹ thông tin trước đó.",
+      "quote": "Yes, as a matter of fact, he just began to teach elementary school.",
+      "time": 47.21,
+      "examples": [
+        "As a matter of fact, we just launched the updated version yesterday.",
+        "As a matter of fact, I'm heading to that exact neighborhood right now."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l14",
+      "chunk": "How's everything with [someone / something]?",
+      "meaning": "Mọi chuyện với [ai đó / việc gì đó] dạo này thế nào rồi?",
+      "nuance": "Hỏi thăm ấm áp, mở rộng đề tài sang gia đình, công việc hoặc dự án của người đối diện.",
+      "quote": "Great. How's everything with his kids?",
+      "time": 52.15,
+      "examples": [
+        "How's everything with your new apartment?",
+        "How's everything with the product launch?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l18",
+      "chunk": "I haven't seen [someone] in a long time. [Subject] must be [adj].",
+      "meaning": "Lâu lắm rồi tôi chưa gặp [ai đó]. Chắc giờ [họ] [tính từ] lắm rồi.",
+      "nuance": "Kết hợp hiện tại hoàn thành phủ định + 'must be' suy đoán tự nhiên khi nhắc đến người quen cũ.",
+      "quote": "I haven't seen them in a long time. They must be really big.",
+      "time": 66.71,
+      "examples": [
+        "I haven't seen Mark in a long time. He must be super busy with his startup.",
+        "I haven't seen your parents in a long time. They must be enjoying retirement."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l20",
+      "chunk": "Let's have a [adj] [event] together.",
+      "meaning": "Chúng ta hãy cùng tổ chức một [sự kiện] thật [tính từ] nhé.",
+      "nuance": "Lời rủ rê hào hứng, thân tình để chốt kế hoạch tụ họp vào dịp lễ hoặc cuối tuần.",
+      "quote": "Let's have a great Christmas party together.",
+      "time": 75.49,
+      "examples": [
+        "Let's have a nice farewell dinner together this Friday.",
+        "Let's have a relaxing weekend picnic together."
+      ],
+      "level": "A2"
+    }
+  ]
+}

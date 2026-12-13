@@ -1,0 +1,1063 @@
+{
+  "id": "dd-34-a-lazy-boy",
+  "order": 31,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/34-a-lazy-boy.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/34-a-lazy-boy.432/listen-and-type",
+  "title": "34. A Lazy Boy — Cậu con trai lười học",
+  "subtitle": "DailyDictation • Hội thoại B1 (14 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Gia đình & Học tập",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 44.64,
+  "context": "Đoạn hội thoại trình độ B1 xoay quanh nỗi lo của một bậc phụ huynh khi cậu con trai Harry tuy thông minh nhưng lại lười học và kết quả ở trường không tốt. Sau khi trao đổi với giáo viên, cả hai bàn đến giải pháp tìm gia sư riêng để giúp cậu bé tiến bộ và đạt thành tích xuất sắc.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.66,
+      "speaker": "A",
+      "text": "I'm very angry with my son, Harry.",
+      "vi": "Mình đang rất giận cậu con trai Harry của mình.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "angry with",
+          "detail": "Tức giận với ai đó — nhớ dùng giới từ 'with' (hoặc 'at') trước người, không dùng 'angry to'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.21,
+      "end": 6.57,
+      "speaker": "B",
+      "text": "Why? What's the problem?",
+      "vi": "Sao thế? Có chuyện gì vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What's the problem?",
+          "detail": "Câu hỏi thăm cực phổ biến khi thấy ai đó đang bực bội hoặc gặp rắc rối."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.12,
+      "end": 9.02,
+      "speaker": "A",
+      "text": "He's not doing well in school.",
+      "vi": "Thằng bé học hành ở trường không tốt lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "doing well in school",
+          "detail": "Học tốt ở trường — dùng trạng từ 'well' sau 'do' (không nói 'doing good in school' trong văn chuẩn)."
+        },
+        {
+          "type": "speech",
+          "phrase": "well in",
+          "detail": "Nối âm /l/ cuối 'well' sang 'in' thành /wel‿ɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.57,
+      "end": 13.94,
+      "speaker": "B",
+      "text": "That's a surprise. Harry's a smart boy.",
+      "vi": "Thật bất ngờ đấy. Harry là một cậu bé thông minh mà.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "That's a / Harry's a",
+          "detail": "Nối phụ âm cuối /s/, /z/ sang mạo từ 'a' đọc yếu: /ðæts‿ə/ và /ˈher.iz‿ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "smart",
+          "detail": "Trong tiếng Anh Mỹ, 'smart' mang nghĩa thông minh, lanh lợi (tương đương 'clever' trong tiếng Anh Anh)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 14.49,
+      "end": 16.82,
+      "speaker": "A",
+      "text": "Yes, but he never studies.",
+      "vi": "Đúng vậy, nhưng thằng bé chẳng bao giờ chịu học bài cả.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "studies",
+          "detail": "Đuôi '-ies' sau nguyên âm phát âm là /z/: /ˈstʌd.iz/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.37,
+      "end": 19.93,
+      "speaker": "B",
+      "text": "Did you talk to his teachers?",
+      "vi": "Cậu đã nói chuyện với các giáo viên của thằng bé chưa?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Did you",
+          "detail": "Biến âm /d/ + /j/ → /dʒ/ cực tự nhiên, đọc thành /ˈdɪdʒ.ə/."
+        },
+        {
+          "type": "speech",
+          "phrase": "to his",
+          "detail": "Khi nói nhanh, âm /h/ trong 'his' thường rất nhẹ hoặc lược bỏ, nối với 'to' thành /tə‿ɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 20.48,
+      "end": 22.36,
+      "speaker": "A",
+      "text": "Yes, I did.",
+      "vi": "Rồi, mình có nói chuyện rồi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Yes, I did",
+          "detail": "Trả lời ngắn khẳng định ở quá khứ đơn; nhấn nhẹ vào 'did' để xác nhận rõ."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 22.91,
+      "end": 24.97,
+      "speaker": "B",
+      "text": "What did they say?",
+      "vi": "Họ nói sao?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What did",
+          "detail": "Âm /t/ cuối 'What' chặn hơi trước /d/ của 'did', đọc liền nhịp thành /wʌ(t) dɪd/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 25.52,
+      "end": 28.35,
+      "speaker": "A",
+      "text": "He's a nice boy, but he's very lazy.",
+      "vi": "Thằng bé là một cậu bé ngoan, nhưng rất lười biếng.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "nice ... but ... lazy",
+          "detail": "Cách nhận xét khéo léo rất đặc trưng của giáo viên: khen tính cách trước rồi mới nêu khuyết điểm."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 28.9,
+      "end": 30.99,
+      "speaker": "B",
+      "text": "Maybe they're right.",
+      "vi": "Có lẽ họ nói đúng đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Maybe they're right",
+          "detail": "Cách đồng tình nhẹ nhàng, tránh làm người nghe cảm thấy bị chỉ trích."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 31.54,
+      "end": 33.41,
+      "speaker": "A",
+      "text": "I'm afraid so.",
+      "vi": "Mình cũng e là vậy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm afraid so",
+          "detail": "Cụm giao tiếp B1 cực hay: thừa nhận một sự thật đáng tiếc ('Tôi e rằng đúng thế', không mang nghĩa 'sợ hãi')."
+        },
+        {
+          "type": "speech",
+          "phrase": "I'm afraid",
+          "detail": "Nối /m/ của 'I'm' sang nguyên âm /ə/ của 'afraid': /aɪm‿əˈfreɪd/."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 33.96,
+      "end": 36.84,
+      "speaker": "B",
+      "text": "Have you thought about getting him a tutor?",
+      "vi": "Cậu đã nghĩ đến việc thuê gia sư cho thằng bé chưa?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Have you thought about + V-ing?",
+          "detail": "Mẫu câu gợi ý giải pháp rất lịch sự và tôn trọng người nghe ('Bạn đã cân nhắc việc... chưa?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "getting him a",
+          "detail": "Flap T ở 'getting' (/ˈɡet̬.ɪŋ/) + nuốt /h/ của 'him' + nối sang 'a' nghe gọn như 'GE-diŋ-im-ə'."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 37.39,
+      "end": 41.09,
+      "speaker": "A",
+      "text": "Maybe that's a good idea; I really want him to excel.",
+      "vi": "Có lẽ đó là một ý hay đấy; mình thực sự muốn thằng bé học thật xuất sắc.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "excel",
+          "detail": "Xuất sắc, vượt trội, đạt thành tích nổi bật — động từ hay ở mức B2, nhấn âm 2 (/ɪkˈsel/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "want him",
+          "detail": "Giọng Mỹ hay lược /t/ sau /n/ và nuốt /h/ của 'him', đọc mượt thành /ˈwɑːn.ɪm/."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 41.64,
+      "end": 44.64,
+      "speaker": "B",
+      "text": "Let's go look in the phone book now then.",
+      "vi": "Thế thì mình đi tra danh bạ điện thoại ngay bây giờ đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "go look",
+          "detail": "Trong tiếng Anh Mỹ nói, 'go + động từ nguyên mẫu' (go look / go get / go see) rất phổ biến, không cần 'and' ở giữa."
+        },
+        {
+          "type": "vocab",
+          "phrase": "now then",
+          "detail": "'then' đặt cuối câu chốt hành động dựa trên những gì vừa bàn ('vậy thì... ngay nhé')."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "angry with my son",
+      "pronounced": "ÆŊ-gree wiθ my sʌn /ˈæŋ.ɡri wɪθ maɪ sʌn/",
+      "explain": "Chú ý bật đủ cụm phụ âm /ŋɡ/ trong 'angry' và đặt đầu lưỡi nhẹ giữa răng ở âm /θ/ cuối 'with'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.12,
+      "phrase": "not doing well in school",
+      "pronounced": "na(t) DOO-iŋ we-lin skool /nɑːt ˈduː.ɪŋ wel‿ɪn skuːl/",
+      "explain": "Chặn hơi /t/ ở 'not' trước /d/ của 'doing', đồng thời nối mượt /l/ của 'well' sang 'in'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.57,
+      "phrase": "That's a surprise",
+      "pronounced": "thæt-sə sər-PRYZ /ðæts‿ə sərˈpraɪz/",
+      "explain": "Nối /s/ của 'That's' sang 'a'; âm tiết đầu của 'surprise' đọc lướt nhẹ /sər/, nhấn mạnh vào 'PRYZ'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.57,
+      "phrase": "Harry's a smart boy",
+      "pronounced": "HEH-ree-zə smar(t) boy /ˈher.iz‿ə smɑːrt bɔɪ/",
+      "explain": "Nối /z/ của 'Harry's' sang 'a' (/ˈher.iz‿ə/); âm /t/ cuối 'smart' chặn hơi nhẹ trước /b/ của 'boy'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.37,
+      "phrase": "Did you talk to his teachers?",
+      "pronounced": "di-jə tawk tə-wiz TEE-chərz /ˈdɪdʒ.ə tɔːk tə‿ɪz ˈtiː.tʃərz/",
+      "explain": "'Did you' biến âm thành /ˈdɪdʒ.ə/; âm /h/ của 'his' bị nuốt nhẹ khi không nhấn và nối sau 'to'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.91,
+      "phrase": "What did they say?",
+      "pronounced": "wʌ(t) did they say /wʌt dɪd ðeɪ seɪ/",
+      "explain": "Âm /t/ cuối 'What' giữ hơi rồi chuyển ngay sang /d/ của 'did', dồn trọng âm vào 'What' và 'say'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 31.54,
+      "phrase": "I'm afraid so",
+      "pronounced": "ai-mə-FRAYD soh /aɪm‿əˈfreɪd soʊ/",
+      "explain": "Âm /m/ của 'I'm' nối sang nguyên âm nhẹ /ə/ của 'afraid', nhấn trọng âm vào 'FRAYD' và 'so'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l12",
+      "time": 33.96,
+      "phrase": "Have you thought about",
+      "pronounced": "hæv yə thaw-də-BOWT /hæv jə θɔːt̬‿əˈbaʊt/",
+      "explain": "Chữ 't' cuối 'thought' đứng giữa nguyên âm nên bật mềm thành flap T nối sang 'about': /θɔːt̬‿əˈbaʊt/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l12",
+      "time": 33.96,
+      "phrase": "getting him a tutor",
+      "pronounced": "GE-diŋ-im-ə TOO-dər /ˈɡet̬.ɪŋ‿ɪm‿ə ˈtuː.t̬ər/",
+      "explain": "Gộp 3 hiện tượng giọng Mỹ: flap T ở 'getting' và 'tutor', nuốt /h/ ở 'him', và nối liên hoàn 'getting_him_a'!",
+      "level": "B2"
+    },
+    {
+      "lineId": "l13",
+      "time": 37.39,
+      "phrase": "want him to excel",
+      "pronounced": "WAH-nim tə-wik-SEL /ˈwɑːn.ɪm tə‿ɪkˈsel/",
+      "explain": "Lược /t/ sau /n/ và nuốt /h/ của 'him' tạo thành 'WAH-nim'; 'excel' nhấn mạnh vào âm tiết thứ 2 (/ɪkˈsel/).",
+      "level": "B2"
+    },
+    {
+      "lineId": "l14",
+      "time": 41.64,
+      "phrase": "look in the phone book",
+      "pronounced": "lʊ-kin ðə fohn bʊk /lʊk‿ɪn ðə foʊn bʊk/",
+      "explain": "Nối âm /k/ của 'look' sang 'in' (/lʊk‿ɪn/); chú ý nguyên âm ngắn /ʊ/ ở cả 'look' lẫn 'book'.",
+      "level": "A1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất, hết sức",
+      "example": "I'm very angry with my son, Harry.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l1",
+      "word": "angry",
+      "ipa": "/ˈæŋɡri/",
+      "pos": "adj",
+      "meaning": "tức giận, bực mình",
+      "example": "I'm very angry with my son, Harry.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈæŋɡri/"
+    },
+    {
+      "lineId": "l1",
+      "word": "son",
+      "ipa": "/sʌn/",
+      "pos": "n",
+      "meaning": "con trai",
+      "example": "I'm very angry with my son, Harry.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/sʌn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "problem",
+      "ipa": "/ˈprɑːbləm/",
+      "pos": "n",
+      "meaning": "vấn đề, rắc rối",
+      "example": "Why? What's the problem?",
+      "time": 3.21,
+      "level": "A1",
+      "ipaUk": "/ˈprɒbləm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "doing",
+      "ipa": "/ˈduːɪŋ/",
+      "pos": "v",
+      "meaning": "đang làm, đang thể hiện (V-ing của do)",
+      "example": "He's not doing well in school.",
+      "time": 7.12,
+      "level": "A1",
+      "ipaUk": "/ˈduːɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "adv",
+      "meaning": "tốt, giỏi",
+      "example": "He's not doing well in school.",
+      "time": 7.12,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l3",
+      "word": "school",
+      "ipa": "/skuːl/",
+      "pos": "n",
+      "meaning": "trường học, việc học ở trường",
+      "example": "He's not doing well in school.",
+      "time": 7.12,
+      "level": "A1",
+      "ipaUk": "/skuːl/"
+    },
+    {
+      "lineId": "l4",
+      "word": "surprise",
+      "ipa": "/sərˈpraɪz/",
+      "pos": "n",
+      "meaning": "điều bất ngờ, sự ngạc nhiên",
+      "example": "That's a surprise. Harry's a smart boy.",
+      "time": 9.57,
+      "level": "A2",
+      "ipaUk": "/səˈpraɪz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "smart",
+      "ipa": "/smɑːrt/",
+      "pos": "adj",
+      "meaning": "thông minh, lanh lợi",
+      "example": "That's a surprise. Harry's a smart boy.",
+      "time": 9.57,
+      "level": "B1",
+      "ipaUk": "/smɑːt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "boy",
+      "ipa": "/bɔɪ/",
+      "pos": "n",
+      "meaning": "cậu bé, cậu con trai",
+      "example": "That's a surprise. Harry's a smart boy.",
+      "time": 9.57,
+      "level": "A1",
+      "ipaUk": "/bɔɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "never",
+      "ipa": "/ˈnevər/",
+      "pos": "adv",
+      "meaning": "không bao giờ",
+      "example": "Yes, but he never studies.",
+      "time": 14.49,
+      "level": "A1",
+      "ipaUk": "/ˈnevə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "studies",
+      "ipa": "/ˈstʌdiz/",
+      "pos": "v",
+      "meaning": "học bài, ôn tập (ngôi thứ 3 số ít của study)",
+      "example": "Yes, but he never studies.",
+      "time": 14.49,
+      "level": "A1",
+      "ipaUk": "/ˈstʌdiz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "talk",
+      "ipa": "/tɔːk/",
+      "pos": "v",
+      "meaning": "nói chuyện, trao đổi",
+      "example": "Did you talk to his teachers?",
+      "time": 17.37,
+      "level": "A1",
+      "ipaUk": "/tɔːk/"
+    },
+    {
+      "lineId": "l6",
+      "word": "teachers",
+      "ipa": "/ˈtiːtʃərz/",
+      "pos": "n",
+      "meaning": "các giáo viên (số nhiều của teacher)",
+      "example": "Did you talk to his teachers?",
+      "time": 17.37,
+      "level": "A1",
+      "ipaUk": "/ˈtiːtʃəz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "v",
+      "meaning": "nói, nhận xét",
+      "example": "What did they say?",
+      "time": 22.91,
+      "level": "A1",
+      "ipaUk": "/seɪ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "ngoan, dễ mến, tốt bụng",
+      "example": "He's a nice boy, but he's very lazy.",
+      "time": 25.52,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l9",
+      "word": "lazy",
+      "ipa": "/ˈleɪzi/",
+      "pos": "adj",
+      "meaning": "lười biếng",
+      "example": "He's a nice boy, but he's very lazy.",
+      "time": 25.52,
+      "level": "A2",
+      "ipaUk": "/ˈleɪzi/"
+    },
+    {
+      "lineId": "l10",
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, biết đâu",
+      "example": "Maybe they're right.",
+      "time": 28.9,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l10",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "đúng, chính xác",
+      "example": "Maybe they're right.",
+      "time": 28.9,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "meaning": "e rằng, sợ rằng (dùng khi thừa nhận điều đáng tiếc)",
+      "example": "I'm afraid so.",
+      "time": 31.54,
+      "level": "A2",
+      "ipaUk": "/əˈfreɪd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "thought",
+      "ipa": "/θɔːt/",
+      "pos": "v",
+      "meaning": "đã nghĩ, đã cân nhắc (quá khứ phân từ của think)",
+      "example": "Have you thought about getting him a tutor?",
+      "time": 33.96,
+      "level": "A1",
+      "ipaUk": "/θɔːt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "getting",
+      "ipa": "/ˈɡetɪŋ/",
+      "pos": "v",
+      "meaning": "thuê, tìm kiếm cho ai (V-ing của get)",
+      "example": "Have you thought about getting him a tutor?",
+      "time": 33.96,
+      "level": "A1",
+      "ipaUk": "/ˈɡetɪŋ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "tutor",
+      "ipa": "/ˈtuːtər/",
+      "pos": "n",
+      "meaning": "gia sư, giáo viên dạy kèm riêng",
+      "example": "Have you thought about getting him a tutor?",
+      "time": 33.96,
+      "level": "B2",
+      "ipaUk": "/ˈtjuːtə(r)/"
+    },
+    {
+      "lineId": "l13",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, hay",
+      "example": "Maybe that's a good idea; I really want him to excel.",
+      "time": 37.39,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l13",
+      "word": "idea",
+      "ipa": "/aɪˈdiːə/",
+      "pos": "n",
+      "meaning": "ý tưởng, sáng kiến",
+      "example": "Maybe that's a good idea; I really want him to excel.",
+      "time": 37.39,
+      "level": "A1",
+      "ipaUk": "/aɪˈdɪə/"
+    },
+    {
+      "lineId": "l13",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "Maybe that's a good idea; I really want him to excel.",
+      "time": 37.39,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l13",
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "v",
+      "meaning": "muốn, mong muốn",
+      "example": "Maybe that's a good idea; I really want him to excel.",
+      "time": 37.39,
+      "level": "A1",
+      "ipaUk": "/wɒnt/"
+    },
+    {
+      "lineId": "l13",
+      "word": "excel",
+      "ipa": "/ɪkˈsel/",
+      "pos": "v",
+      "meaning": "đạt thành tích xuất sắc, vượt trội",
+      "example": "Maybe that's a good idea; I really want him to excel.",
+      "time": 37.39,
+      "level": "B2",
+      "ipaUk": "/ɪkˈsel/"
+    },
+    {
+      "lineId": "l14",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi (làm gì)",
+      "example": "Let's go look in the phone book now then.",
+      "time": 41.64,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "look",
+      "ipa": "/lʊk/",
+      "pos": "v",
+      "meaning": "tìm, tra cứu, xem",
+      "example": "Let's go look in the phone book now then.",
+      "time": 41.64,
+      "level": "A1",
+      "ipaUk": "/lʊk/"
+    },
+    {
+      "lineId": "l14",
+      "word": "phone",
+      "ipa": "/fəʊn/",
+      "pos": "n",
+      "meaning": "điện thoại",
+      "example": "Let's go look in the phone book now then.",
+      "time": 41.64,
+      "level": "A1",
+      "ipaUk": "/fəʊn/"
+    },
+    {
+      "lineId": "l14",
+      "word": "book",
+      "ipa": "/bʊk/",
+      "pos": "n",
+      "meaning": "cuốn sách, cuốn sổ (trong 'phone book' = danh bạ)",
+      "example": "Let's go look in the phone book now then.",
+      "time": 41.64,
+      "level": "A1",
+      "ipaUk": "/bʊk/"
+    },
+    {
+      "lineId": "l14",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "ngay bây giờ",
+      "example": "Let's go look in the phone book now then.",
+      "time": 41.64,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "then",
+      "ipa": "/ðen/",
+      "pos": "adv",
+      "meaning": "vậy thì, thế thì",
+      "example": "Let's go look in the phone book now then.",
+      "time": 41.64,
+      "level": "A1",
+      "ipaUk": "/ðen/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "angry with",
+      "ipa": "/ˈæŋɡri wɪð/",
+      "pos": "cụm giới từ",
+      "meaning": "tức giận với (ai đó)",
+      "example": "I'm very angry with my son, Harry.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈæŋɡri wɪð/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "What's the problem?",
+      "ipa": "/wɑːts ðə ˈprɑːbləm/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Có chuyện gì vậy? / Vấn đề là gì thế?",
+      "example": "Why? What's the problem?",
+      "time": 3.21,
+      "level": "A1",
+      "ipaUk": "/wɒts ðə ˈprɒbləm/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "do well in school",
+      "ipa": "/duː wel ɪn skuːl/",
+      "pos": "cụm động từ",
+      "meaning": "học tốt ở trường",
+      "example": "He's not doing well in school.",
+      "time": 7.12,
+      "level": "A2",
+      "ipaUk": "/duː wel ɪn skuːl/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "That's a surprise",
+      "ipa": "/ðæts ə sərˈpraɪz/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Thật bất ngờ đấy",
+      "example": "That's a surprise. Harry's a smart boy.",
+      "time": 9.57,
+      "level": "A2",
+      "ipaUk": "/ðæts ə səˈpraɪz/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "talk to",
+      "ipa": "/tɔːk tuː/",
+      "pos": "cụm động từ",
+      "meaning": "nói chuyện, trao đổi với ai",
+      "example": "Did you talk to his teachers?",
+      "time": 17.37,
+      "level": "A1",
+      "ipaUk": "/tɔːk tuː/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "I'm afraid so",
+      "ipa": "/aɪm əˈfreɪd səʊ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi e là vậy / Đáng tiếc là đúng thế",
+      "example": "I'm afraid so.",
+      "time": 31.54,
+      "level": "B1",
+      "ipaUk": "/aɪm əˈfreɪd səʊ/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "think about",
+      "ipa": "/θɪŋk əˈbaʊt/",
+      "pos": "cụm động từ",
+      "meaning": "suy nghĩ, cân nhắc về điều gì",
+      "example": "Have you thought about getting him a tutor?",
+      "time": 33.96,
+      "level": "A2",
+      "ipaUk": "/θɪŋk əˈbaʊt/"
+    },
+    {
+      "lineId": "l14",
+      "phrase": "phone book",
+      "ipa": "/fəʊn bʊk/",
+      "pos": "cụm danh từ",
+      "meaning": "cuốn danh bạ điện thoại",
+      "example": "Let's go look in the phone book now then.",
+      "time": 41.64,
+      "level": "A2",
+      "ipaUk": "/fəʊn bʊk/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "I'm very angry with [someone].",
+      "meaning": "Mình đang rất giận [ai đó].",
+      "nuance": "Cách bày tỏ cảm xúc trực tiếp; luôn đi kèm giới từ 'with' (hoặc 'at') trước đối tượng làm bạn bực mình.",
+      "quote": "I'm very angry with my son, Harry.",
+      "time": 0.0,
+      "examples": [
+        "I'm really angry with my roommate for leaving the kitchen messy.",
+        "She's angry with herself for missing the deadline."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "Why? What's the problem?",
+      "meaning": "Sao thế? Có chuyện gì vậy?",
+      "nuance": "Phản xạ quan tâm tự nhiên ngay khi nghe ai đó than phiền hoặc tỏ ra buồn bực.",
+      "quote": "Why? What's the problem?",
+      "time": 3.21,
+      "examples": [
+        "You look stressed today. What's the problem?",
+        "Why can't we deploy yet? What's the problem?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "[Someone] is not doing well in [school / area].",
+      "meaning": "[Ai đó] đang làm / học không tốt ở [trường / lĩnh vực nào đó].",
+      "nuance": "Cách nói lịch sự, mềm mại hơn thay vì chê thẳng 'bad at' hay 'failing'.",
+      "quote": "He's not doing well in school.",
+      "time": 7.12,
+      "examples": [
+        "My nephew isn't doing well in math this semester.",
+        "That new product isn't doing well in Europe."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "Did you talk to [someone]?",
+      "meaning": "Bạn đã nói chuyện với [ai đó] chưa?",
+      "nuance": "Câu hỏi thực tế để kiểm tra xem đối phương đã trao đổi với người liên quan trước khi tìm giải pháp hay chưa.",
+      "quote": "Did you talk to his teachers?",
+      "time": 17.37,
+      "examples": [
+        "Did you talk to your manager about the workload?",
+        "Did you talk to the client about changing the schedule?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l11",
+      "chunk": "I'm afraid so.",
+      "meaning": "Mình e là vậy / Đáng tiếc là đúng thế.",
+      "nuance": "Cực kỳ hữu ích khi phải xác nhận tin không vui hoặc điều mình không mong muốn (phủ định sẽ là 'I'm afraid not').",
+      "quote": "I'm afraid so.",
+      "time": 31.54,
+      "examples": [
+        "Is the flight delayed again? — I'm afraid so.",
+        "Do we have to work this Saturday? — I'm afraid so."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l12",
+      "chunk": "Have you thought about [V-ing] ...?",
+      "meaning": "Bạn đã từng nghĩ đến việc [làm gì đó] chưa?",
+      "nuance": "Một trong những mẫu đề xuất giải pháp tinh tế nhất tiếng Anh — nhẹ nhàng hơn hẳn 'You should...'.",
+      "quote": "Have you thought about getting him a tutor?",
+      "time": 33.96,
+      "examples": [
+        "Have you thought about taking an online speaking course?",
+        "Have you thought about automating that weekly report?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l13",
+      "chunk": "I really want [someone] to [verb].",
+      "meaning": "Mình thực sự muốn [ai đó] [làm gì / đạt được gì].",
+      "nuance": "Cấu trúc chuẩn 'want + O + to V' (không dùng 'want that someone...').",
+      "quote": "Maybe that's a good idea; I really want him to excel.",
+      "time": 37.39,
+      "examples": [
+        "I really want my team to succeed on this launch.",
+        "I really want her to feel comfortable in the new role."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c8",
+      "lineId": "l14",
+      "chunk": "Let's go [base verb] ... now then.",
+      "meaning": "Vậy thì mình đi [làm gì] ngay bây giờ đi.",
+      "nuance": "Dùng 'go + V nguyên mẫu' kiểu Mỹ rất gọn gàng, kèm 'now then' ở cuối để thúc đẩy bắt tay làm ngay.",
+      "quote": "Let's go look in the phone book now then.",
+      "time": 41.64,
+      "examples": [
+        "Let's go grab some coffee now then.",
+        "Let's go check the schedule now then."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Mình đang rất giận cậu con trai Harry của mình.",
+      "en": "I'm very angry with my son, Harry.",
+      "tip": "Nhớ giới từ 'with' sau 'angry'; nhấn âm 1 ở 'AN-gry'.",
+      "backchain": [
+        "with my son, Harry.",
+        "very angry with my son, Harry.",
+        "I'm very angry with my son, Harry."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Thằng bé học hành ở trường không tốt lắm.",
+      "en": "He's not doing well in school.",
+      "tip": "Dùng trạng từ 'well' sau 'doing' và nối 'well_in' (/wel‿ɪn/).",
+      "backchain": [
+        "well in school.",
+        "not doing well in school.",
+        "He's not doing well in school."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Thật bất ngờ đấy. Harry là một cậu bé thông minh mà.",
+      "en": "That's a surprise. Harry's a smart boy.",
+      "tip": "Nối 'That's_a' (/ðæts‿ə/) và 'Harry's_a' (/ˈher.iz‿ə/).",
+      "backchain": [
+        "Harry's a smart boy.",
+        "That's a surprise. Harry's a smart boy."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Cậu đã nói chuyện với các giáo viên của thằng bé chưa?",
+      "en": "Did you talk to his teachers?",
+      "tip": "Biến âm 'Did you' → /ˈdɪdʒ.ə/, đọc lướt 'to his' thành /tə‿ɪz/.",
+      "backchain": [
+        "to his teachers?",
+        "talk to his teachers?",
+        "Did you talk to his teachers?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Thằng bé ngoan lắm, nhưng lại rất lười.",
+      "en": "He's a nice boy, but he's very lazy.",
+      "tip": "Tạo tương phản nhẹ ở 'nice' và 'lazy', nhấn rõ 'LA-zy'.",
+      "backchain": [
+        "but he's very lazy.",
+        "He's a nice boy, but he's very lazy."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Cậu đã nghĩ đến việc thuê gia sư cho thằng bé chưa?",
+      "en": "Have you thought about getting him a tutor?",
+      "tip": "Nối flap T ở 'thought_about' (/θɔːt̬‿əˈbaʊt/) và 'getting_him_a' (/ˈɡet̬.ɪŋ‿ɪm‿ə/).",
+      "backchain": [
+        "getting him a tutor?",
+        "thought about getting him a tutor?",
+        "Have you thought about getting him a tutor?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Có lẽ đó là ý hay đấy; mình thực sự muốn thằng bé xuất sắc.",
+      "en": "Maybe that's a good idea; I really want him to excel.",
+      "tip": "Đọc mượt 'want_him' thành /ˈwɑːn.ɪm/ và nhấn âm 2 của 'ex-CEL'.",
+      "backchain": [
+        "want him to excel.",
+        "I really want him to excel.",
+        "Maybe that's a good idea; I really want him to excel."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Thế thì mình đi tra danh bạ điện thoại ngay bây giờ đi.",
+      "en": "Let's go look in the phone book now then.",
+      "tip": "Nối 'look_in' (/lʊk‿ɪn/), phát âm ngắn /ʊ/ trong 'look' và 'book'.",
+      "backchain": [
+        "in the phone book now then.",
+        "go look in the phone book now then.",
+        "Let's go look in the phone book now then."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn bè tâm sự chuyện học của con / em (Parenting Chat)",
+      "scenario": "Bạn chia sẻ đang bực mình vì cậu em trai thông minh nhưng lười ôn thi nên điểm giảm sút.",
+      "question": "You seem frustrated today. What's the problem?",
+      "targetChunks": [
+        "I'm very angry with [someone].",
+        "[Someone] is not doing well in [school / area]."
+      ],
+      "sampleAnswer": "I'm very angry with my younger brother. He's not doing well in school because he plays games all day and never studies."
+    },
+    {
+      "id": "rp2",
+      "role": "Đồng nghiệp gợi ý giải pháp (Suggesting Solutions)",
+      "scenario": "Đồng nghiệp than rằng nhân viên mới có tiềm năng nhưng làm việc còn chậm và chưa nắm chắc quy trình.",
+      "question": "He's a smart guy, but he's still struggling with the new workflow. I don't know what else to do.",
+      "targetChunks": [
+        "Did you talk to [someone]?",
+        "Have you thought about [V-ing] ...?"
+      ],
+      "sampleAnswer": "Did you talk to his team lead? Have you thought about pairing him with a mentor for two weeks so he can excel?"
+    },
+    {
+      "id": "rp3",
+      "role": "Xác nhận tình huống khó xử (Polite Confirmation)",
+      "scenario": "Sếp hoặc bạn bè hỏi lại xem một tin không vui có đúng như vậy không, rồi cùng hành động ngay.",
+      "question": "Wait, do we really have to redo the entire presentation before tomorrow?",
+      "targetChunks": [
+        "I'm afraid so.",
+        "Let's go [base verb] ... now then."
+      ],
+      "sampleAnswer": "I'm afraid so. The client changed the requirements. Let's go review the slides together now then."
+    }
+  ],
+  "step5Prompts": [
+    "Dùng mẫu 'Have you thought about + V-ing?' để đưa ra 3 gợi ý lịch sự cho một người bạn đang gặp khó khăn trong học tiếng Anh hoặc công việc.",
+    "Đóng vai phụ huynh giải thích với bạn thân vì sao bạn đang giận con/em mình và kế hoạch giúp đỡ, sử dụng 'angry with', 'not doing well in school', 'I'm afraid so' và 'want him/her to excel'.",
+    "Thực hành phản xạ nhanh với 'I'm afraid so' (đồng ý tin buồn) và 'Let's go ... now then' (chốt hành động ngay) trong 2 tình huống công sở."
+  ]
+}

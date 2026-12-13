@@ -1,0 +1,955 @@
+{
+  "id": "dd-68-doctors-appointment",
+  "order": 62,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/68-doctors-appointment.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/68-doctors-appointment.466/listen-and-type",
+  "title": "68. Doctor's Appointment — Đặt lịch hẹn khám bác sĩ",
+  "subtitle": "DailyDictation • Hội thoại B1 (12 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Y tế & Đặt lịch hẹn",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 36.72,
+  "context": "Đoạn hội thoại thực tế giữa bệnh nhân và nhân viên lễ tân phòng khám khi gọi đặt lịch gặp bác sĩ Know (trình độ B1): bệnh nhân muốn khám sớm vào chín giờ sáng hôm sau nhưng bác sĩ đã kín lịch đến tận mười giờ và không thể chen lịch. Sau khi bàn bạc thêm, cả hai thống nhất chốt lịch hẹn sau bữa trưa vào lúc một giờ chiều.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "When can I see Dr. Know?",
+      "vi": "Khi nào tôi có thể gặp bác sĩ Know ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "see Dr. Know",
+          "detail": "'see a doctor' là cụm chuẩn nghĩa là đi khám bác sĩ (tên 'Dr. Know' là cách chơi chữ hài hước quen thuộc trong giáo trình)."
+        },
+        {
+          "type": "speech",
+          "phrase": "When can I",
+          "detail": "'can' không nhấn trọng âm nên đọc giảm thành /kən/ và nối /n/ sang 'I': /wen kən‿aɪ/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.28,
+      "speaker": "B",
+      "text": "He won't be free until tomorrow.",
+      "vi": "Bác sĩ sẽ không rảnh cho đến tận ngày mai ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "be free",
+          "detail": "Rảnh rỗi, có thời gian trống để tiếp bệnh nhân hoặc họp."
+        },
+        {
+          "type": "speech",
+          "phrase": "won't be",
+          "detail": "Âm /t/ ở cuối 'won't' đọc chặn hơi trước âm môi /b/ của 'be' (/woʊn biː/)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.83,
+      "end": 7.7,
+      "speaker": "A",
+      "text": "Can I make an appointment?",
+      "vi": "Tôi có thể đặt một lịch hẹn được không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "make an appointment",
+          "detail": "Cụm động từ cố định nghĩa là 'đặt lịch hẹn' (dùng với bác sĩ, nha sĩ, ngân hàng; không dùng 'do an appointment')."
+        },
+        {
+          "type": "speech",
+          "phrase": "make an appointment",
+          "detail": "Nối liên tiếp /k/ sang /ə/ và /n/ sang /ə/: /meɪk‿ən‿əˈpɔɪnt.mənt/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.25,
+      "end": 12.71,
+      "speaker": "B",
+      "text": "Sure. How about tomorrow at ten o'clock?",
+      "vi": "Được chứ ạ. Ngày mai lúc mười giờ thì sao ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How about ...?",
+          "detail": "Cách gợi ý khung giờ lịch sự, tự nhiên ('... thì thế nào?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "tomorrow at ten o'clock",
+          "detail": "Nối bán nguyên âm /w/ từ 'tomorrow' sang 'at' (/təˈmɑːr.oʊ‿wət/); 'ten o'clock' nối /n/ sang /ə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 13.26,
+      "end": 15.14,
+      "speaker": "A",
+      "text": "Can you make it at nine?",
+      "vi": "Cô có thể xếp lịch vào chín giờ được không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "make it at nine",
+          "detail": "Ở đây 'make it at + giờ' nghĩa là 'đặt / chỉnh lịch sang lúc mấy giờ'."
+        },
+        {
+          "type": "speech",
+          "phrase": "make it at",
+          "detail": "Nối /k/ sang 'it' và chuyển /t/ cuối 'it' sang flap T nối với 'at': /meɪk‿ɪt̬‿ət/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.69,
+      "end": 18.47,
+      "speaker": "B",
+      "text": "I'll check to see if he's available.",
+      "vi": "Để tôi kiểm tra xem bác sĩ có trống lịch không nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "available",
+          "detail": "Có mặt, rảnh lịch, có thể tiếp được (trang trọng hơn 'free')."
+        },
+        {
+          "type": "speech",
+          "phrase": "if he's available",
+          "detail": "Âm /h/ của 'he's' đọc rất nhẹ khi nói nhanh, nối liền /f/ sang /iːz/ và /z/ sang /əˈveɪ.lə.bəl/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.02,
+      "end": 22.55,
+      "speaker": "B",
+      "text": "I'm sorry but he's tied up until ten o'clock.",
+      "vi": "Tôi rất tiếc nhưng bác sĩ bận kín lịch đến tận mười giờ rồi ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "tied up",
+          "detail": "Thành ngữ cực phổ biến trong công việc nghĩa là 'đang bận tối mắt, kẹt lịch không dứt ra được'."
+        },
+        {
+          "type": "speech",
+          "phrase": "tied up until",
+          "detail": "Nối /d/ của 'tied' sang 'up' và nối /p/ của 'up' sang 'until' (/taɪd‿ʌp‿ənˈtɪl/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 23.1,
+      "end": 25.79,
+      "speaker": "A",
+      "text": "Well, can't you squeeze me in, somehow?",
+      "vi": "Chà, cô không thể thu xếp chen giúp tôi vào một chút sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "squeeze me in",
+          "detail": "Cụm động từ rất tự nhiên nghĩa là 'chen lịch giúp ai đó vào một lịch trình vốn đã rất kín'."
+        },
+        {
+          "type": "speech",
+          "phrase": "can't you",
+          "detail": "Âm /t/ gặp /j/ biến âm thành /tʃ/, nghe mượt thành 'can-cha' (/ˈkæn.tʃə/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.34,
+      "end": 28.35,
+      "speaker": "B",
+      "text": "I'm afraid not.",
+      "vi": "Tôi e là không được rồi ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm afraid not",
+          "detail": "Cách từ chối cực kỳ lịch sự và mềm mỏng trong tiếng Anh (không mang nghĩa 'sợ hãi')."
+        },
+        {
+          "type": "speech",
+          "phrase": "I'm afraid not",
+          "detail": "Nối /m/ sang 'afraid' (/aɪm‿əˈfreɪd/) và chặn nhẹ /d/ trước /n/ của 'not'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 28.9,
+      "end": 30.77,
+      "speaker": "A",
+      "text": "How about after lunch?",
+      "vi": "Thế còn sau bữa trưa thì sao ạ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "How about after",
+          "detail": "Nối /w/ giữa 'How' và 'about' rồi nối flap T giữa 'about' và 'after' (/haʊ‿wəˈbaʊt̬‿ˈæf.tər/)."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 31.32,
+      "end": 33.92,
+      "speaker": "B",
+      "text": "Will one o'clock be all right?",
+      "vi": "Một giờ chiều có ổn với anh không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "all right",
+          "detail": "Ổn, được, phù hợp (dùng hỏi xác nhận xem lịch hẹn có tiện cho đối phương không)."
+        },
+        {
+          "type": "speech",
+          "phrase": "one o'clock",
+          "detail": "Nối /n/ cuối 'one' sang /ə/ của 'o'clock' nghe liền một khối: /wʌn‿əˈklɑːk/."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 34.47,
+      "end": 36.72,
+      "speaker": "A",
+      "text": "That's perfect. Thank you.",
+      "vi": "Tuyệt quá. Cảm ơn cô nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That's perfect",
+          "detail": "Cách đồng ý rất nhiệt tình và tự nhiên khi chốt xong giờ hẹn hoặc phương án vừa ý."
+        },
+        {
+          "type": "speech",
+          "phrase": "That's perfect",
+          "detail": "Nhấn rõ âm tiết đầu của 'perfect' (/ˈpɜːr.fɪkt/) với âm cuối /t/ thả hơi nhẹ."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "When can I see",
+      "pronounced": "wen kə-nay see",
+      "explain": "'can' giảm âm thành /kən/ và nối /n/ liền sang 'I' (/kən‿aɪ/), trọng âm rơi vào 'When' và 'see'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "won't be free until tomorrow",
+      "pronounced": "wohn bee free-yən-TɪL tə-MAR-oh",
+      "explain": "Chặn /t/ cuối 'won't' trước 'be'; chèn bán nguyên âm /j/ nối mượt 'free' sang 'until'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.83,
+      "phrase": "Can I make an appointment?",
+      "pronounced": "kə-nay MAY-kən-ə-POYNT-mənt",
+      "explain": "Chuỗi nối âm mượt 'make an appointment' (/meɪk‿ən‿əˈpɔɪnt.mənt/); âm /t/ giữa 'appointment' đọc nhẹ.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.25,
+      "phrase": "How about tomorrow at ten o'clock?",
+      "pronounced": "how-wə-bowt tə-MAR-oh-wət ten-ə-KLɑK",
+      "explain": "Nối /w/ ở 'How about' và 'tomorrow at'; giảm 'at' thành /ət/ và nối /n/ sang 'o'clock'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 13.26,
+      "phrase": "Can you make it at nine?",
+      "pronounced": "kən-yə MAY-kɪ-dət nayn",
+      "explain": "'Can you' giảm âm thành /kən.jə/; 'make it at' nối /k/ và flap T cực nhanh (/meɪk‿ɪt̬‿ət/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 15.69,
+      "phrase": "check to see if he's available",
+      "pronounced": "chek tə see-yɪf eez-ə-VAY-lə-bəl",
+      "explain": "'to' giảm thành /tə/; lược nhẹ /h/ trong 'he's' rồi nối /z/ sang nguyên âm đầu của 'available'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.02,
+      "phrase": "he's tied up until ten o'clock",
+      "pronounced": "heez tay-DʌP-ən-tɪl ten-ə-KLɑK",
+      "explain": "Nối liền 'tied up until' (/taɪd‿ʌp‿ənˈtɪl/), trọng âm rơi mạnh vào 'tied up' để nhấn mạnh bác sĩ đang kín lịch.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l8",
+      "time": 23.1,
+      "phrase": "can't you squeeze me in",
+      "pronounced": "KÆN-chə skweez mee-yɪn",
+      "explain": "Biến âm /t/ + /j/ ở 'can't you' thành /tʃ/; nối bán nguyên âm /j/ giữa 'me' và 'in' (/miː‿jɪn/).",
+      "level": "B2"
+    },
+    {
+      "lineId": "l9",
+      "time": 26.34,
+      "phrase": "I'm afraid not.",
+      "pronounced": "ay-mə-FRAYD nɑt",
+      "explain": "Nối /m/ sang 'afraid', nhấn âm 2 /ˈfreɪd/, giữ ngữ điệu xuống trầm thể hiện sự tiếc nuối lịch sự.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 28.9,
+      "phrase": "How about after lunch?",
+      "pronounced": "how-wə-BOW-dæf-tər lʌnch",
+      "explain": "Nối /w/ giữa 'How about' và flap T nối 'about after' (/əˈbaʊt̬‿ˈæf.tər/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 31.32,
+      "phrase": "Will one o'clock be all right?",
+      "pronounced": "wɪl wʌn-ə-KLɑK bee-yawl rayt",
+      "explain": "Nối /n/ ở 'one o'clock' và bán nguyên âm /j/ ở 'be all right' (/biː‿jɔːl raɪt/).",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "when",
+      "ipa": "/wen/",
+      "pos": "adv",
+      "meaning": "khi nào, lúc nào",
+      "example": "When can I see Dr. Know?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wen/"
+    },
+    {
+      "lineId": "l1",
+      "word": "can",
+      "ipa": "/kæn/",
+      "pos": "modal",
+      "meaning": "có thể",
+      "example": "When can I see Dr. Know?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/kæn/"
+    },
+    {
+      "lineId": "l1",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "gặp, đi khám (bác sĩ)",
+      "example": "When can I see Dr. Know?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "Dr.",
+      "ipa": "/ˈdɑːktər/",
+      "pos": "n",
+      "meaning": "bác sĩ (viết tắt của Doctor, dùng trước họ)",
+      "example": "When can I see Dr. Know?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈdɒktə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "won't",
+      "ipa": "/wəʊnt/",
+      "pos": "modal",
+      "meaning": "sẽ không (viết tắt của will not)",
+      "example": "He won't be free until tomorrow.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/wəʊnt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "free",
+      "ipa": "/friː/",
+      "pos": "adj",
+      "meaning": "rảnh rỗi, trống lịch",
+      "example": "He won't be free until tomorrow.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/friː/"
+    },
+    {
+      "lineId": "l2",
+      "word": "until",
+      "ipa": "/ənˈtɪl/",
+      "pos": "prep",
+      "meaning": "cho đến tận khi",
+      "example": "He won't be free until tomorrow.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ənˈtɪl/"
+    },
+    {
+      "lineId": "l2",
+      "word": "tomorrow",
+      "ipa": "/təˈmɑːrəʊ/",
+      "pos": "adv",
+      "meaning": "ngày mai",
+      "example": "He won't be free until tomorrow.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/təˈmɒrəʊ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "make",
+      "ipa": "/meɪk/",
+      "pos": "v",
+      "meaning": "đặt, sắp xếp (lịch hẹn)",
+      "example": "Can I make an appointment?",
+      "time": 5.83,
+      "level": "A1",
+      "ipaUk": "/meɪk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pos": "n",
+      "meaning": "cuộc hẹn, lịch hẹn (khám bệnh, công việc)",
+      "example": "Can I make an appointment?",
+      "time": 5.83,
+      "level": "B1",
+      "ipaUk": "/əˈpɔɪntmənt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, được chứ",
+      "example": "Sure. How about tomorrow at ten o'clock?",
+      "time": 8.25,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "how",
+      "ipa": "/haʊ/",
+      "pos": "adv",
+      "meaning": "như thế nào (trong cụm How about...?)",
+      "example": "Sure. How about tomorrow at ten o'clock?",
+      "time": 8.25,
+      "level": "A1",
+      "ipaUk": "/haʊ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về, thế còn (trong cụm gợi ý How about)",
+      "example": "Sure. How about tomorrow at ten o'clock?",
+      "time": 8.25,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "ten",
+      "ipa": "/ten/",
+      "pos": "num",
+      "meaning": "mười (10)",
+      "example": "Sure. How about tomorrow at ten o'clock?",
+      "time": 8.25,
+      "level": "A1",
+      "ipaUk": "/ten/"
+    },
+    {
+      "lineId": "l4",
+      "word": "o'clock",
+      "ipa": "/əˈklɑːk/",
+      "pos": "adv",
+      "meaning": "giờ đúng",
+      "example": "Sure. How about tomorrow at ten o'clock?",
+      "time": 8.25,
+      "level": "A1",
+      "ipaUk": "/əˈklɒk/"
+    },
+    {
+      "lineId": "l5",
+      "word": "nine",
+      "ipa": "/naɪn/",
+      "pos": "num",
+      "meaning": "chín (9)",
+      "example": "Can you make it at nine?",
+      "time": 13.26,
+      "level": "A1",
+      "ipaUk": "/naɪn/"
+    },
+    {
+      "lineId": "l6",
+      "word": "check",
+      "ipa": "/tʃek/",
+      "pos": "v",
+      "meaning": "kiểm tra, tra cứu",
+      "example": "I'll check to see if he's available.",
+      "time": 15.69,
+      "level": "A1",
+      "ipaUk": "/tʃek/"
+    },
+    {
+      "lineId": "l6",
+      "word": "if",
+      "ipa": "/ɪf/",
+      "pos": "conj",
+      "meaning": "liệu xem có ... không",
+      "example": "I'll check to see if he's available.",
+      "time": 15.69,
+      "level": "A1",
+      "ipaUk": "/ɪf/"
+    },
+    {
+      "lineId": "l6",
+      "word": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adj",
+      "meaning": "rảnh lịch, sẵn sàng tiếp được",
+      "example": "I'll check to see if he's available.",
+      "time": 15.69,
+      "level": "A2",
+      "ipaUk": "/əˈveɪləbl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "pos": "adj",
+      "meaning": "rất tiếc, xin lỗi",
+      "example": "I'm sorry but he's tied up until ten o'clock.",
+      "time": 19.02,
+      "level": "A1",
+      "ipaUk": "/ˈsɒri/"
+    },
+    {
+      "lineId": "l7",
+      "word": "but",
+      "ipa": "/bʌt/",
+      "pos": "conj",
+      "meaning": "nhưng",
+      "example": "I'm sorry but he's tied up until ten o'clock.",
+      "time": 19.02,
+      "level": "A1",
+      "ipaUk": "/bʌt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "tied",
+      "ipa": "/taɪd/",
+      "pos": "adj",
+      "meaning": "bị cột chặt, bận kẹt (trong cụm tied up)",
+      "example": "I'm sorry but he's tied up until ten o'clock.",
+      "time": 19.02,
+      "level": "B2",
+      "ipaUk": "/taɪd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "up",
+      "ipa": "/ʌp/",
+      "pos": "adv",
+      "meaning": "kín, chặt (trong cụm tied up)",
+      "example": "I'm sorry but he's tied up until ten o'clock.",
+      "time": 19.02,
+      "level": "A1",
+      "ipaUk": "/ʌp/"
+    },
+    {
+      "lineId": "l8",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "chà, à thì",
+      "example": "Well, can't you squeeze me in, somehow?",
+      "time": 23.1,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l8",
+      "word": "can't",
+      "ipa": "/kænt/",
+      "pos": "modal",
+      "meaning": "không thể (dùng trong câu hỏi nài nỉ)",
+      "example": "Well, can't you squeeze me in, somehow?",
+      "time": 23.1,
+      "level": "A1",
+      "ipaUk": "/kɑːnt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "squeeze",
+      "ipa": "/skwiːz/",
+      "pos": "v",
+      "meaning": "ép vào, chen vào (trong cụm squeeze someone in)",
+      "example": "Well, can't you squeeze me in, somehow?",
+      "time": 23.1,
+      "level": "B2",
+      "ipaUk": "/skwiːz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "in",
+      "ipa": "/ɪn/",
+      "pos": "adv",
+      "meaning": "vào trong (lịch trình)",
+      "example": "Well, can't you squeeze me in, somehow?",
+      "time": 23.1,
+      "level": "A1",
+      "ipaUk": "/ɪn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "somehow",
+      "ipa": "/ˈsʌmhaʊ/",
+      "pos": "adv",
+      "meaning": "bằng cách nào đó, xoay xở cách nào đó",
+      "example": "Well, can't you squeeze me in, somehow?",
+      "time": 23.1,
+      "level": "B2",
+      "ipaUk": "/ˈsʌmhaʊ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "meaning": "e rằng, lấy làm tiếc (trong I'm afraid not)",
+      "example": "I'm afraid not.",
+      "time": 26.34,
+      "level": "A2",
+      "ipaUk": "/əˈfreɪd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "not",
+      "ipa": "/nɑːt/",
+      "pos": "adv",
+      "meaning": "không",
+      "example": "I'm afraid not.",
+      "time": 26.34,
+      "level": "A1",
+      "ipaUk": "/nɒt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "after",
+      "ipa": "/ˈæftər/",
+      "pos": "prep",
+      "meaning": "sau khi, sau",
+      "example": "How about after lunch?",
+      "time": 28.9,
+      "level": "A1",
+      "ipaUk": "/ˈɑːftə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "lunch",
+      "ipa": "/lʌntʃ/",
+      "pos": "n",
+      "meaning": "bữa trưa",
+      "example": "How about after lunch?",
+      "time": 28.9,
+      "level": "A1",
+      "ipaUk": "/lʌntʃ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "will",
+      "ipa": "/wɪl/",
+      "pos": "modal",
+      "meaning": "sẽ, có ... không",
+      "example": "Will one o'clock be all right?",
+      "time": 31.32,
+      "level": "A1",
+      "ipaUk": "/wɪl/"
+    },
+    {
+      "lineId": "l11",
+      "word": "one",
+      "ipa": "/wʌn/",
+      "pos": "num",
+      "meaning": "một (1)",
+      "example": "Will one o'clock be all right?",
+      "time": 31.32,
+      "level": "A1",
+      "ipaUk": "/wʌn/"
+    },
+    {
+      "lineId": "l11",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "adv",
+      "meaning": "hoàn toàn (trong cụm all right – ổn thỏa)",
+      "example": "Will one o'clock be all right?",
+      "time": 31.32,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l11",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "ổn, được (trong cụm all right)",
+      "example": "Will one o'clock be all right?",
+      "time": 31.32,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "perfect",
+      "ipa": "/ˈpɜːrfɪkt/",
+      "pos": "adj",
+      "meaning": "hoàn hảo, quá tuyệt",
+      "example": "That's perfect. Thank you.",
+      "time": 34.47,
+      "level": "A1",
+      "ipaUk": "/ˈpɜːfɪkt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "That's perfect. Thank you.",
+      "time": 34.47,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "make an appointment",
+      "ipa": "/meɪk ən əˈpɔɪntmənt/",
+      "pos": "cụm động từ",
+      "meaning": "đặt lịch hẹn",
+      "example": "Can I make an appointment?",
+      "time": 5.83,
+      "level": "A2",
+      "ipaUk": "/meɪk ən əˈpɔɪntmənt/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "How about ...?",
+      "ipa": "/haʊ əˈbaʊt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Thế còn ... thì sao?",
+      "example": "Sure. How about tomorrow at ten o'clock?",
+      "time": 8.25,
+      "level": "A2",
+      "ipaUk": "/haʊ əˈbaʊt/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "make it at [time]",
+      "ipa": "/meɪk ɪt ət/",
+      "pos": "cụm động từ",
+      "meaning": "xếp lịch / đổi giờ sang lúc ...",
+      "example": "Can you make it at nine?",
+      "time": 13.26,
+      "level": "B1",
+      "ipaUk": "/meɪk ɪt ət/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "check to see if ...",
+      "ipa": "/tʃek tə siː ɪf/",
+      "pos": "cụm động từ",
+      "meaning": "kiểm tra xem liệu ... hay không",
+      "example": "I'll check to see if he's available.",
+      "time": 15.69,
+      "level": "B1",
+      "ipaUk": "/tʃek tə siː ɪf/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "be tied up",
+      "ipa": "/biː taɪd ʌp/",
+      "pos": "thành ngữ",
+      "meaning": "bận kín lịch, kẹt việc không dứt ra được",
+      "example": "I'm sorry but he's tied up until ten o'clock.",
+      "time": 19.02,
+      "level": "B2",
+      "ipaUk": "/biː taɪd ʌp/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "squeeze someone in",
+      "ipa": "/skwiːz ˈsʌmwʌn ɪn/",
+      "pos": "cụm động từ",
+      "meaning": "chen lịch giúp ai đó vào thời gian biểu chật kín",
+      "example": "Well, can't you squeeze me in, somehow?",
+      "time": 23.1,
+      "level": "B2",
+      "ipaUk": "/skwiːz ˈsʌmwʌn ɪn/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "I'm afraid not",
+      "ipa": "/aɪm əˈfreɪd nɑːt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi e là không được rồi",
+      "example": "I'm afraid not.",
+      "time": 26.34,
+      "level": "B1",
+      "ipaUk": "/aɪm əˈfreɪd nɒt/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "be all right",
+      "ipa": "/biː ɔːl raɪt/",
+      "pos": "cụm tính từ",
+      "meaning": "ổn, phù hợp, chấp nhận được",
+      "example": "Will one o'clock be all right?",
+      "time": 31.32,
+      "level": "A2",
+      "ipaUk": "/biː ɔːl raɪt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "When can I see [person]?",
+      "meaning": "Khi nào tôi có thể gặp [ai đó]?",
+      "nuance": "Câu mở đầu thẳng thắn và lịch sự khi gọi đặt lịch gặp bác sĩ, luật sư hoặc quản lý.",
+      "quote": "When can I see Dr. Know?",
+      "time": 0.0,
+      "examples": [
+        "When can I see the dentist for a quick checkup?",
+        "When can I see the HR manager about my contract?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "[Person] won't be free until [time].",
+      "meaning": "[Ai đó] sẽ không rảnh cho đến tận [thời điểm].",
+      "nuance": "Cách thông báo lịch trình rõ ràng, tự nhiên khi người được hỏi đang kín lịch trước mốc thời gian đó.",
+      "quote": "He won't be free until tomorrow.",
+      "time": 2.42,
+      "examples": [
+        "She won't be free until 3:30 p.m. because of a client call.",
+        "Our lead engineer won't be free until Thursday morning."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "Can you make it at [time]?",
+      "meaning": "Bạn có thể xếp lịch vào lúc [giờ] được không?",
+      "nuance": "Cực kỳ linh hoạt: vừa dùng để hỏi đổi giờ hẹn với lễ tân, vừa dùng hỏi đồng nghiệp xem họ có dự được lúc đó không.",
+      "quote": "Can you make it at nine?",
+      "time": 13.26,
+      "examples": [
+        "Ten is a bit tight for me—can you make it at nine-thirty?",
+        "We had to move the sync; can you make it at two o'clock?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "I'll check to see if [clause].",
+      "meaning": "Để tôi kiểm tra xem liệu [mệnh đề] không.",
+      "nuance": "Mẫu câu chuẩn mực trong dịch vụ khách hàng và công sở khi cần tra cứu rồi phản hồi lại.",
+      "quote": "I'll check to see if he's available.",
+      "time": 15.69,
+      "examples": [
+        "I'll check to see if a meeting room is open on the fourth floor.",
+        "I'll check to see if we have that size in stock."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "I'm sorry, but [person] is tied up until [time].",
+      "meaning": "Tôi rất tiếc nhưng [ai đó] bận kín lịch đến tận [thời điểm].",
+      "nuance": "Âm điệu chuyên nghiệp hơn nói 'very busy'; rất hay gặp khi lễ tân hoặc trợ lý báo lịch sếp.",
+      "quote": "I'm sorry but he's tied up until ten o'clock.",
+      "time": 19.02,
+      "examples": [
+        "I'm sorry, but I'm tied up in meetings until noon.",
+        "I'm sorry, but the director is tied up until Friday afternoon."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "Can't you squeeze me in [somehow / time]?",
+      "meaning": "Bạn không thể chen giúp tôi vào [bằng cách nào đó / lúc nào] sao?",
+      "nuance": "Cách nhờ vả mềm mỏng nhưng có chút khẩn khoản khi cần đặt lịch gấp ở phòng khám, tiệm cắt tóc hay cuộc họp ngắn.",
+      "quote": "Well, can't you squeeze me in, somehow?",
+      "time": 23.1,
+      "examples": [
+        "I only need ten minutes—can you squeeze me in before lunch?",
+        "Could you squeeze me in for a haircut sometime this afternoon?"
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l11",
+      "chunk": "Will [time] be all right?",
+      "meaning": "[Khung giờ] có ổn không?",
+      "nuance": "Cách hỏi xác nhận giờ hẹn lịch sự, chuẩn mực trước khi ghi vào sổ lịch.",
+      "quote": "Will one o'clock be all right?",
+      "time": 31.32,
+      "examples": [
+        "Will Tuesday at 10:30 be all right for the follow-up visit?",
+        "Will 4 p.m. be all right to review the final slides?"
+      ],
+      "level": "A2"
+    }
+  ]
+}

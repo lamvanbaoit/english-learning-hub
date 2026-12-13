@@ -1,0 +1,804 @@
+{
+  "id": "dd-14-i-dont-feel-well",
+  "order": 13,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/14-i-dont-feel-well.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/14-i-dont-feel-well.412/listen-and-type",
+  "title": "14. I Don't Feel Well — Tôi thấy không khỏe",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Sức khỏe & Khám bệnh",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.29,
+  "context": "Đoạn hội thoại ngắn (trình độ A2) rất thực tế khi một người chuẩn bị đi khám bệnh: người B tìm áo khoác để ra ngoài vì thấy không khỏe và đau tức ngực, người A hỏi thăm triệu chứng, giờ hẹn bác sĩ và gửi lời chúc không có gì nghiêm trọng.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "What are you looking for?",
+      "vi": "Bạn đang tìm gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What are you",
+          "detail": "Giọng Mỹ nói tự nhiên đọc nối nhanh thành /ˈwʌd.ɚ jə/ (Flap T ở 'What' + nối 'are' + lướt 'you')."
+        },
+        {
+          "type": "vocab",
+          "phrase": "looking for",
+          "detail": "Đang tìm kiếm (cụm động từ 'look for', khác với 'look at' = nhìn vào)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 6.55,
+      "speaker": "B",
+      "text": "My jacket. I'm going to the doctor.",
+      "vi": "Áo khoác của mình. Mình sắp đi khám bác sĩ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "going to the",
+          "detail": "Đọc lướt nhẹ 'to the' thành /tə ðə/, nhấn trọng âm vào 'going' và 'doctor'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "going to the doctor",
+          "detail": "Đi khám bác sĩ (luôn dùng mạo từ 'the' trước 'doctor' khi nói đi khám bệnh nói chung)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.1,
+      "end": 9.12,
+      "speaker": "A",
+      "text": "Why? What's the problem?",
+      "vi": "Sao vậy? Có chuyện gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What's the",
+          "detail": "Từ 'the' đọc lướt nhẹ /ðə/, trọng âm rơi vào 'What's' và 'problem'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "What's the problem?",
+          "detail": "Có vấn đề gì vậy? / Có chuyện gì thế? (dùng hỏi thăm ngay khi thấy có điều bất thường)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.67,
+      "end": 12.83,
+      "speaker": "B",
+      "text": "I'm not sure, but I don't feel well.",
+      "vi": "Mình cũng không chắc nữa, nhưng mình thấy trong người không khỏe.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "but I don't",
+          "detail": "Flap T ở 'but I' (/bʌd‿aɪ/) và âm /t/ cuối 'don't' chặn nhẹ (/doʊnt̚/) trước 'feel'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "feel well",
+          "detail": "Cảm thấy khỏe mạnh (trong ngữ cảnh sức khỏe, 'well' là tính từ chuẩn xác nhất)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 13.38,
+      "end": 15.26,
+      "speaker": "A",
+      "text": "Do you have a fever?",
+      "vi": "Bạn có bị sốt không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Do you have a",
+          "detail": "'Do you' lướt gọn thành /də jə/ (hoặc /dʒə/), nối 'have a' thành /hæv‿ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "have a fever",
+          "detail": "Bị sốt (nhớ luôn có mạo từ 'a' trước 'fever')."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.81,
+      "end": 19.14,
+      "speaker": "B",
+      "text": "No, but I have a pain in my chest.",
+      "vi": "Không, nhưng mình bị đau ở ngực.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "have a pain in",
+          "detail": "Nối âm liên tiếp: 'have a' (/hæv‿ə/) và 'pain in' (/peɪn‿ɪn/)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "a pain in my chest",
+          "detail": "Cơn đau ở ngực (dùng mẫu 'have a pain in my + bộ phận cơ thể' khi đi khám)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.69,
+      "end": 21.56,
+      "speaker": "A",
+      "text": "What time is your appointment?",
+      "vi": "Lịch hẹn khám của bạn là mấy giờ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "time is your",
+          "detail": "Nối âm /m/ của 'time' sang 'is' (/taɪm‿ɪz/), 'your' đọc yếu /jɚ/; nhấn âm 2 ở 'appointment' (/əˈpɔɪnt.mənt/)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "appointment",
+          "detail": "Lịch hẹn, cuộc hẹn đã đặt trước (khám bác sĩ, gặp đối tác, cắt tóc...)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 22.11,
+      "end": 26.1,
+      "speaker": "B",
+      "text": "11:30 I'm going now. Bye.",
+      "vi": "11 rưỡi. Mình đi ngay bây giờ đây. Tạm biệt nhé.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "11:30",
+          "detail": "Đọc là 'eleven thirty' /ɪˈlɛv.ən ˈθɝː.di/; chữ 't' trong 'thirty' giọng Mỹ bật thành âm /d/ nhẹ."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.65,
+      "end": 29.5,
+      "speaker": "A",
+      "text": "Goodbye. I hope it's nothing serious.",
+      "vi": "Tạm biệt. Mình mong không có gì nghiêm trọng đâu.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "hope it's",
+          "detail": "Âm /p/ cuối 'hope' nối sang 'it's' thành /hoʊp‿ɪts/, nghe rất liền mạch."
+        },
+        {
+          "type": "vocab",
+          "phrase": "nothing serious",
+          "detail": "Không có gì nghiêm trọng — tính từ 'serious' luôn đứng SAU đại từ bất định 'nothing'."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 30.05,
+      "end": 33.29,
+      "speaker": "B",
+      "text": "Thanks. See you.",
+      "vi": "Cảm ơn nhé. Hẹn gặp lại.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "See you",
+          "detail": "Khi chào thân mật thường đọc nhẹ thành /ˈsiː jə/ ('see ya')."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "What are you looking for",
+      "pronounced": "whad-er-ya looking for /ˈwʌd.ɚ jə ˈlʊkɪŋ fɔːr/",
+      "explain": "Âm /t/ trong 'What' đứng giữa 2 nguyên âm chuyển thành Flap T (/d/), nối thẳng sang 'are' và lướt 'you' thành /jə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "I'm going to the doctor",
+      "pronounced": "I'm gonna da doctor",
+      "explain": "'going to' trong văn nói thường giảm âm thành 'gonna' /ˈɡʌn.ə/ hoặc /ˈɡoʊ.ɪŋ tə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.1,
+      "phrase": "What's the problem?",
+      "pronounced": "wuts-da problem",
+      "explain": "'What's the' đọc rất nhanh thành /wʌts ðə/, dồn trọng âm vào 'problem'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.67,
+      "phrase": "but I don't feel well",
+      "pronounced": "bud-I don(t) feel well /bʌd‿aɪ doʊnt̚ fiːl wɛl/",
+      "explain": "Nối Flap T giữa 'but' và 'I'; âm /t/ cuối 'don't' không bật gió khi theo sau là phụ âm /f/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 13.38,
+      "phrase": "Do you have a fever",
+      "pronounced": "d'ya hav-uh fever /də jə hæv‿ə ˈfiːvɚ/",
+      "explain": "Cụm trợ động từ 'Do you' đọc rất nhẹ và nhanh; 'have a' nối liền thành /hæv‿ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 15.81,
+      "phrase": "have a pain in my chest",
+      "pronounced": "hav-uh pay-nin my chest /hæv‿ə peɪn‿ɪn maɪ tʃɛst/",
+      "explain": "Nối âm liên tiếp ở 'have a' (/v/→/ə/) và 'pain in' (/n/→/ɪ/), giữ trọng âm rõ ở 'pain' và 'chest'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.69,
+      "phrase": "time is your appointment",
+      "pronounced": "ty-miz-yer uh-POINT-munt /taɪm‿ɪz jɚ əˈpɔɪntmənt/",
+      "explain": "Nối 'time is' thành /taɪm‿ɪz/; trong 'appointment', chữ 't' trước âm mũi /m/ thường dừng hơi nhẹ (glottal/unreleased T).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.11,
+      "phrase": "I'm going now",
+      "pronounced": "I'm go-wing now",
+      "explain": "Nối lướt âm /w/ tự nhiên giữa /oʊ/ và /ɪŋ/ trong 'going'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l9",
+      "time": 26.65,
+      "phrase": "hope it's nothing serious",
+      "pronounced": "hoh-pits nothing SEER-ee-us /hoʊp‿ɪts ˈnʌθɪŋ ˈsɪriəs/",
+      "explain": "Nối /p/ của 'hope' sang 'it's'; nhấn rõ âm tiết đầu của 'nothing' và 'serious'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 30.05,
+      "phrase": "See you",
+      "pronounced": "see-ya /ˈsiː.jə/",
+      "explain": "Trong chào tạm biệt thân mật, 'you' đọc yếu thành /jə/ nối liền với 'See'.",
+      "level": "A1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "what",
+      "ipa": "/wʌt/",
+      "pos": "pron",
+      "meaning": "cái gì, gì (từ để hỏi)",
+      "example": "What are you looking for?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wɒt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "looking",
+      "ipa": "/ˈlʊkɪŋ/",
+      "pos": "v",
+      "meaning": "đang tìm kiếm (trong 'looking for')",
+      "example": "What are you looking for?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈlʊkɪŋ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "jacket",
+      "ipa": "/ˈdʒækɪt/",
+      "pos": "n",
+      "meaning": "áo khoác ngắn",
+      "example": "My jacket. I'm going to the doctor.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈdʒækɪt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "doctor",
+      "ipa": "/ˈdɑːktər/",
+      "pos": "n",
+      "meaning": "bác sĩ",
+      "example": "My jacket. I'm going to the doctor.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈdɒktə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi, sắp (đi đâu / làm gì)",
+      "example": "My jacket. I'm going to the doctor.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "problem",
+      "ipa": "/ˈprɑːbləm/",
+      "pos": "n",
+      "meaning": "vấn đề, trục trặc",
+      "example": "Why? What's the problem?",
+      "time": 7.1,
+      "level": "A1",
+      "ipaUk": "/ˈprɒbləm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adv",
+      "meaning": "tại sao",
+      "example": "Why? What's the problem?",
+      "time": 7.1,
+      "level": "A1",
+      "ipaUk": "/waɪ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adj",
+      "meaning": "chắc chắn",
+      "example": "I'm not sure, but I don't feel well.",
+      "time": 9.67,
+      "level": "A2",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "adj",
+      "meaning": "khỏe mạnh, ổn (về sức khỏe)",
+      "example": "I'm not sure, but I don't feel well.",
+      "time": 9.67,
+      "level": "A2",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l5",
+      "word": "fever",
+      "ipa": "/ˈfiːvər/",
+      "pos": "n",
+      "meaning": "cơn sốt",
+      "example": "Do you have a fever?",
+      "time": 13.38,
+      "level": "A2",
+      "ipaUk": "/ˈfiːvə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "pain",
+      "ipa": "/peɪn/",
+      "pos": "n",
+      "meaning": "cơn đau, chỗ đau",
+      "example": "No, but I have a pain in my chest.",
+      "time": 15.81,
+      "level": "A2",
+      "ipaUk": "/peɪn/"
+    },
+    {
+      "lineId": "l6",
+      "word": "chest",
+      "ipa": "/tʃest/",
+      "pos": "n",
+      "meaning": "ngực, lồng ngực",
+      "example": "No, but I have a pain in my chest.",
+      "time": 15.81,
+      "level": "B1",
+      "ipaUk": "/tʃest/"
+    },
+    {
+      "lineId": "l7",
+      "word": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pos": "n",
+      "meaning": "lịch hẹn, cuộc hẹn đã đặt trước",
+      "example": "What time is your appointment?",
+      "time": 19.69,
+      "level": "B1",
+      "ipaUk": "/əˈpɔɪntmənt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian, giờ giấc",
+      "example": "What time is your appointment?",
+      "time": 19.69,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l9",
+      "word": "serious",
+      "ipa": "/ˈsɪriəs/",
+      "pos": "adj",
+      "meaning": "nghiêm trọng, nặng",
+      "example": "Goodbye. I hope it's nothing serious.",
+      "time": 26.65,
+      "level": "A2",
+      "ipaUk": "/ˈsɪəriəs/"
+    },
+    {
+      "lineId": "l9",
+      "word": "hope",
+      "ipa": "/həʊp/",
+      "pos": "v",
+      "meaning": "hy vọng, mong rằng",
+      "example": "Goodbye. I hope it's nothing serious.",
+      "time": 26.65,
+      "level": "A1",
+      "ipaUk": "/həʊp/"
+    },
+    {
+      "lineId": "l10",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "gặp lại (trong 'See you' = Hẹn gặp lại)",
+      "example": "Thanks. See you.",
+      "time": 30.05,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "look for",
+      "ipa": "/lʊk fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "tìm kiếm (ai / cái gì)",
+      "example": "What are you looking for?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/lʊk fɔː(r)/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "go to the doctor",
+      "ipa": "/ɡəʊ tə ðə ˈdɑːktər/",
+      "pos": "cụm động từ",
+      "meaning": "đi khám bác sĩ",
+      "example": "My jacket. I'm going to the doctor.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ tə ðə ˈdɒktə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "What's the problem?",
+      "ipa": "/wɑːts ðə ˈprɑːbləm/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Có chuyện gì vậy? Có vấn đề gì thế?",
+      "example": "Why? What's the problem?",
+      "time": 7.1,
+      "level": "A1",
+      "ipaUk": "/wɒts ðə ˈprɒbləm/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "feel well",
+      "ipa": "/fiːl wel/",
+      "pos": "cụm động từ",
+      "meaning": "cảm thấy khỏe mạnh",
+      "example": "I'm not sure, but I don't feel well.",
+      "time": 9.67,
+      "level": "A2",
+      "ipaUk": "/fiːl wel/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "have a fever",
+      "ipa": "/hæv ə ˈfiːvər/",
+      "pos": "cụm động từ",
+      "meaning": "bị sốt",
+      "example": "Do you have a fever?",
+      "time": 13.38,
+      "level": "A2",
+      "ipaUk": "/hæv ə ˈfiːvə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "a pain in my chest",
+      "ipa": "/ə peɪn ɪn maɪ tʃest/",
+      "pos": "cụm danh từ",
+      "meaning": "cơn đau ở ngực",
+      "example": "No, but I have a pain in my chest.",
+      "time": 15.81,
+      "level": "B1",
+      "ipaUk": "/ə peɪn ɪn maɪ tʃest/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "nothing serious",
+      "ipa": "/ˈnʌθɪŋ ˈsɪriəs/",
+      "pos": "cụm danh từ",
+      "meaning": "không có gì nghiêm trọng",
+      "example": "Goodbye. I hope it's nothing serious.",
+      "time": 26.65,
+      "level": "A2",
+      "ipaUk": "/ˈnʌθɪŋ ˈsɪəriəs/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "What [are you / is he] looking for?",
+      "meaning": "[Bạn / Anh ấy] đang tìm cái gì vậy?",
+      "nuance": "Câu hỏi cực hữu ích trong đời sống hàng ngày. Khi trả lời dùng 'I'm looking for [something]'.",
+      "quote": "What are you looking for?",
+      "time": 0.0,
+      "examples": [
+        "What are you looking for in the kitchen?",
+        "I'm looking for my car keys—have you seen them?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l2",
+      "chunk": "I'm going to [the doctor / place].",
+      "meaning": "Tôi đang chuẩn bị đi [khám bác sĩ / đến nơi nào đó].",
+      "nuance": "Báo nhanh nơi bạn sắp đi ngay bây giờ.",
+      "quote": "I'm going to the doctor.",
+      "time": 2.42,
+      "examples": [
+        "I'm going to the pharmacy.",
+        "I'm going to the airport now."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l3",
+      "chunk": "Why? What's the problem?",
+      "meaning": "Sao thế? Có chuyện gì vậy?",
+      "nuance": "Phản xạ hỏi thăm ngay khi thấy người khác có vẻ không ổn hoặc gặp sự cố.",
+      "quote": "Why? What's the problem?",
+      "time": 7.1,
+      "examples": [
+        "You look worried. What's the problem?",
+        "The build failed again. What's the problem?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "I'm not sure, but [clause].",
+      "meaning": "Tôi không chắc lắm, nhưng [mệnh đề].",
+      "nuance": "Cách nói mềm mại, tự nhiên khi bạn chưa biết rõ nguyên nhân hoặc chưa dám khẳng định 100%.",
+      "quote": "I'm not sure, but I don't feel well.",
+      "time": 9.67,
+      "examples": [
+        "I'm not sure, but I think the meeting starts at two.",
+        "I'm not sure, but my laptop might have a battery issue."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l5",
+      "chunk": "Do you have [a fever / a symptom]?",
+      "meaning": "Bạn có bị [sốt / triệu chứng] không?",
+      "nuance": "Mẫu hỏi triệu chứng cơ bản khi chăm sóc người bệnh hoặc đi khám.",
+      "quote": "Do you have a fever?",
+      "time": 13.38,
+      "examples": [
+        "Do you have a sore throat?",
+        "Do you have a cough?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "I have a pain in my [body part].",
+      "meaning": "Tôi bị đau ở [bộ phận cơ thể].",
+      "nuance": "Mẫu câu chuẩn khi mô tả triệu chứng với bác sĩ hoặc người thân (chest, back, knee, shoulder...).",
+      "quote": "No, but I have a pain in my chest.",
+      "time": 15.81,
+      "examples": [
+        "I have a pain in my lower back after sitting all day.",
+        "I have a pain in my left shoulder."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "What time is [your / the] [appointment / event]?",
+      "meaning": "[Lịch hẹn / Sự kiện] lúc mấy giờ vậy?",
+      "nuance": "Dùng hỏi giờ cố định của lịch khám, cuộc họp, chuyến bay hoặc phỏng vấn.",
+      "quote": "What time is your appointment?",
+      "time": 19.69,
+      "examples": [
+        "What time is your dentist appointment tomorrow?",
+        "What time is the client call this afternoon?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l9",
+      "chunk": "I hope it's nothing [adj].",
+      "meaning": "Mình mong đó không phải chuyện gì [nghiêm trọng / tệ].",
+      "nuance": "Nhớ trật tự từ: 'nothing + tính từ' (nothing serious, nothing bad, nothing urgent).",
+      "quote": "Goodbye. I hope it's nothing serious.",
+      "time": 26.65,
+      "examples": [
+        "You look pale—I hope it's nothing serious.",
+        "The server gave a warning, and I hope it's nothing major."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Bạn đang tìm gì thế?",
+      "en": "What are you looking for?",
+      "tip": "Nối nhanh What_are_you → /ˈwʌd.ɚ jə/.",
+      "backchain": [
+        "looking for?",
+        "are you looking for?",
+        "What are you looking for?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Mình sắp đi khám bác sĩ.",
+      "en": "I'm going to the doctor.",
+      "tip": "Nhớ luôn có 'the' trước 'doctor'.",
+      "backchain": [
+        "the doctor.",
+        "going to the doctor.",
+        "I'm going to the doctor."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Mình không chắc, nhưng mình thấy không khỏe.",
+      "en": "I'm not sure, but I don't feel well.",
+      "tip": "Nối Flap T but_I → /bʌd‿aɪ/, dùng 'well' cho sức khỏe.",
+      "backchain": [
+        "don't feel well.",
+        "but I don't feel well.",
+        "I'm not sure, but I don't feel well."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Bạn có bị sốt không?",
+      "en": "Do you have a fever?",
+      "tip": "Nối have_a → /hæv‿ə/.",
+      "backchain": [
+        "a fever?",
+        "have a fever?",
+        "Do you have a fever?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Mình bị đau ở ngực.",
+      "en": "I have a pain in my chest.",
+      "tip": "Nối have_a và pain_in → /hæv‿ə peɪn‿ɪn/.",
+      "backchain": [
+        "in my chest.",
+        "a pain in my chest.",
+        "I have a pain in my chest."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Lịch hẹn của bạn lúc mấy giờ?",
+      "en": "What time is your appointment?",
+      "tip": "Nhấn âm 2 ở appointment /əˈpɔɪnt.mənt/.",
+      "backchain": [
+        "your appointment?",
+        "time is your appointment?",
+        "What time is your appointment?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Mình mong là không có gì nghiêm trọng.",
+      "en": "I hope it's nothing serious.",
+      "tip": "Nối hope_it's → /hoʊp‿ɪts/, đặt 'serious' sau 'nothing'.",
+      "backchain": [
+        "nothing serious.",
+        "it's nothing serious.",
+        "I hope it's nothing serious."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Mình bị đau lưng nên chiều nay có lịch khám lúc hai giờ.",
+      "en": "I have a pain in my back, so I have an appointment at two.",
+      "tip": "Áp dụng mẫu 'have a pain in my [body part]' + 'appointment'.",
+      "backchain": [
+        "an appointment at two.",
+        "in my back, so I have an appointment at two.",
+        "I have a pain in my back, so I have an appointment at two."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Quản lý ở công ty (Manager)",
+      "scenario": "Bạn xin nghỉ sớm để đi khám bác sĩ vì cảm thấy không khỏe trong giờ làm việc.",
+      "question": "Hey, are you leaving early? What's the problem? Do you have a fever?",
+      "targetChunks": [
+        "I'm not sure, but [clause]",
+        "I have a pain in my [body part]"
+      ],
+      "sampleAnswer": "I'm not sure, but I don't feel well today. I don't have a fever, but I have a pain in my chest, so I'm going to the doctor at 11:30."
+    },
+    {
+      "id": "rp2",
+      "role": "Người thân ở nhà (Family)",
+      "scenario": "Người thân thấy bạn vội vã tìm đồ chuẩn bị ra ngoài và hỏi thăm lịch hẹn.",
+      "question": "What are you looking for? Where are you going, and what time is your appointment?",
+      "targetChunks": [
+        "What time is [your] [appointment]",
+        "I hope it's nothing [adj]"
+      ],
+      "sampleAnswer": "I'm looking for my jacket and insurance card. My appointment is at 11:30, so I need to leave now. Thanks—I hope it's nothing serious too!"
+    },
+    {
+      "id": "rp3",
+      "role": "Bạn cùng phòng (Roommate)",
+      "scenario": "Bạn cùng phòng nói anh ấy đang tìm ví để đi khám nha sĩ vì đau răng.",
+      "question": "I'm looking for my wallet. I'm going to the dentist because I don't feel well at all.",
+      "targetChunks": [
+        "What time is [your] [appointment]",
+        "I hope it's nothing [adj]"
+      ],
+      "sampleAnswer": "Oh no, what's the problem? What time is your appointment? Take care, and I hope it's nothing serious."
+    }
+  ],
+  "step5Prompts": [
+    "Mô tả 2 triệu chứng sức khỏe giả định bằng mẫu 'I don't feel well' và 'I have a pain in my ...'.",
+    "Đặt 2 câu hỏi lịch trình cho đồng nghiệp hoặc bạn bè bằng 'What time is your ...?'.",
+    "Nói một câu hỏi thăm và trấn an khi bạn bè đi khám bác sĩ, sử dụng 'What's the problem?' và 'I hope it's nothing serious.'."
+  ]
+}

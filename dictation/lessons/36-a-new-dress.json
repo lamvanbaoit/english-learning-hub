@@ -1,0 +1,757 @@
+{
+  "id": "dd-36-a-new-dress",
+  "order": 33,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/36-a-new-dress.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/36-a-new-dress.434/listen-and-type",
+  "title": "36. A New Dress — Một chiếc váy mới",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Mua sắm & Gia đình",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 28.04,
+  "context": "Đoạn hội thoại đời thường vui vẻ (trình độ A2) giữa hai vợ chồng: người vợ quên chìa khóa nhờ mở cửa và mang về một chiếc hộp đựng váy mới. Người chồng thắc mắc vì tủ quần áo đã chật kín váy rồi, nhưng người vợ đáp lại một câu hài hước khiến anh không thể cãi lại.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Who is it?",
+      "vi": "Ai đấy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Who is it?",
+          "detail": "Câu hỏi chuẩn khi có tiếng gõ cửa hoặc chuông cửa (không nói 'Who are you?' vì nghe thô lỗ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Who is it",
+          "detail": "Nối âm đệm /w/ giữa 'Who' và 'is', rồi nối /z/ sang 'it' thành /huː‿wɪz‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.68,
+      "speaker": "B",
+      "text": "It's me, dear.",
+      "vi": "Là em đây, anh yêu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "dear",
+          "detail": "Cách gọi thân mật giữa vợ chồng hoặc người thân ('anh yêu / em yêu / cưng ơi')."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.23,
+      "end": 7.1,
+      "speaker": "A",
+      "text": "Don't you have your key?",
+      "vi": "Em không mang chìa khóa à?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Don't you",
+          "detail": "Âm /t/ gặp /j/ biến âm thành /tʃ/, đọc rất nhanh và tự nhiên là /ˈdoʊn.tʃə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.65,
+      "end": 10.05,
+      "speaker": "B",
+      "text": "No, let me in!",
+      "vi": "Không, mở cửa cho em vào đi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "let me in",
+          "detail": "Cụm động từ 'let someone in' nghĩa là cho ai đó vào trong nhà hoặc phòng."
+        },
+        {
+          "type": "speech",
+          "phrase": "let me",
+          "detail": "Trong giọng Mỹ nói nhanh, 'let me' thường nuốt âm /t/ thành /ˈlem.i/ ('lemme')."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.6,
+      "end": 13.19,
+      "speaker": "A",
+      "text": "What's in that box? What did you get?",
+      "vi": "Có gì trong hộp thế? Em mua gì vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get",
+          "detail": "Trong văn nói mua sắm, 'get' rất hay được dùng thay cho 'buy' với nghĩa 'mua được thứ gì'."
+        },
+        {
+          "type": "speech",
+          "phrase": "What did you",
+          "detail": "Nối biến âm cực mạnh thành /ˈwʌd.ɪ.dʒə/ hoặc /ˈwʌdʒ.ə/ khi nói tự nhiên."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 13.74,
+      "end": 16.21,
+      "speaker": "B",
+      "text": "A new dress, honey.",
+      "vi": "Một chiếc váy mới, anh yêu à.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "honey",
+          "detail": "Cách xưng hô ngọt ngào rất phổ biến ở Mỹ giữa vợ chồng hoặc người yêu ('anh yêu / em yêu')."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 16.76,
+      "end": 19.12,
+      "speaker": "A",
+      "text": "But you have a closet full of dresses.",
+      "vi": "Nhưng em có cả một tủ đầy váy rồi mà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "closet",
+          "detail": "Tiếng Anh Mỹ dùng 'closet' để chỉ tủ quần áo (thường là tủ âm tường); Anh-Anh hay dùng 'wardrobe'."
+        },
+        {
+          "type": "speech",
+          "phrase": "full of",
+          "detail": "Nối âm /l/ cuối 'full' sang 'of' đọc yếu /əv/, nghe liền thành /fʊl‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.67,
+      "end": 22.55,
+      "speaker": "B",
+      "text": "I know, but I need a new one.",
+      "vi": "Em biết chứ, nhưng em cần một chiếc mới.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a new one",
+          "detail": "Dùng đại từ 'one' thay cho 'dress' để tránh lặp lại danh từ đếm được số ít."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 23.1,
+      "end": 25.38,
+      "speaker": "A",
+      "text": "What's wrong with all the other dresses?",
+      "vi": "Thế tất cả những chiếc váy khác có vấn đề gì sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What's wrong with",
+          "detail": "Mẫu câu hỏi phổ biến khi thấy ai đó không hài lòng với một vật hoặc một tình huống."
+        },
+        {
+          "type": "speech",
+          "phrase": "the other",
+          "detail": "'the' đứng trước nguyên âm đầu của 'other' đọc là /ðiː/ và nối âm đệm /j/: /ðiː‿ˈjʌð.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 25.93,
+      "end": 28.04,
+      "speaker": "B",
+      "text": "They're not this one!",
+      "vi": "Chúng đâu phải là chiếc này!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "this one",
+          "detail": "Nhấn trọng âm tương phản mạnh vào 'this' để tạo nét hài hước, nhấn mạnh chiếc váy mới này là duy nhất."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Who is it?",
+      "pronounced": "hoo-wɪ-zɪt /huː‿wɪz‿ɪt/",
+      "explain": "Khi 'Who' kết thúc bằng âm tròn môi /uː/ gặp 'is', người bản xứ tự nhiên chèn âm đệm /w/ rồi nối /z/ sang 'it'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "It's me, dear.",
+      "pronounced": "ɪts mee, dɪr /ɪts miː dɪr/",
+      "explain": "Đọc gọn 'It's' với âm /ts/ rõ; 'dear' giọng Mỹ có âm /r/ cong lưỡi nhẹ ở cuối (/dɪr/).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.23,
+      "phrase": "Don't you have your key?",
+      "pronounced": "DOHN-chə hæv yər kee /ˈdoʊn.tʃə hæv jər kiː/",
+      "explain": "Hiện tượng biến âm kinh điển: /t/ cuối 'Don't' + /j/ đầu 'you' gộp thành /tʃ/ ('dohn-chə'); 'your' giảm âm còn /jər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.65,
+      "phrase": "No, let me in!",
+      "pronounced": "noh, LEM-ee-yɪn /noʊ ˈlem.i‿jɪn/",
+      "explain": "'let me' trong văn nói Mỹ hay rút gọn thành /ˈlem.i/ ('lemme'), sau đó nối âm đệm /j/ sang 'in'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.6,
+      "phrase": "What's in that box?",
+      "pronounced": "wʌt-sɪn ðæt bɑːks /wʌts‿ɪn ðæt bɑːks/",
+      "explain": "Nối âm /s/ của 'What's' sang 'in' thành 'wʌt-sɪn'; âm /t/ cuối 'that' chặn hơi nhẹ trước phụ âm /b/ của 'box'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.6,
+      "phrase": "What did you get?",
+      "pronounced": "Wʌ-dɪ-dʒə get /ˈwʌd.ɪ.dʒə ɡet/",
+      "explain": "Chuỗi rút gọn siêu phổ biến: 'did you' biến âm /d/ + /j/ thành /dʒ/ ('didja'), nối sau 'What' nghe rất gọn thành 'wʌ-dɪ-dʒə'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 13.74,
+      "phrase": "A new dress, honey.",
+      "pronounced": "ə noo dres, Hʌn-ee /ə nuː dres ˈhʌn.i/",
+      "explain": "Giọng Mỹ đọc 'new' là /nuː/ (không đọc /njuː/ như giọng Anh); chú ý cụm phụ âm /dr/ ở đầu 'dress'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 16.76,
+      "phrase": "a closet full of dresses",
+      "pronounced": "ə KLɑː-zɪt fʊ-ləv DRES-ɪz /ə ˈklɑː.zɪt fʊl‿əv ˈdres.ɪz/",
+      "explain": "Nối âm /l/ cuối 'full' sang 'of' giảm âm /əv/ thành 'fʊ-ləv'; đuôi '-es' của 'dresses' đọc thành âm tiết /ɪz/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 19.67,
+      "phrase": "I need a new one.",
+      "pronounced": "aɪ NEE-də noo wʌn /aɪ ˈniːd‿ə nuː wʌn/",
+      "explain": "Âm /d/ cuối 'need' nối mượt sang mạo từ 'a' (/ə/) tạo thành cụm nhịp 'NEE-də'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l9",
+      "time": 23.1,
+      "phrase": "What's wrong with all the other dresses?",
+      "pronounced": "wʌts rɔːŋ wɪ-ðɔːl ðiː-yʌ-ðər DRES-ɪz",
+      "explain": "'wrong' câm chữ 'w'; nối /ð/ của 'with' sang 'all'; 'the' trước nguyên âm 'other' đọc là /ðiː/ nối /j/ sang 'other'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 25.93,
+      "phrase": "They're not this one!",
+      "pronounced": "ðer nɑːt THIS wʌn /ðer nɑːt ðɪs wʌn/",
+      "explain": "'They're' đọc gọn 1 âm tiết như /ðer/; trọng âm câu đặt mạnh vào 'this' để tạo hiệu ứng đối lập hài hước.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l2",
+      "word": "dear",
+      "ipa": "/dɪr/",
+      "pos": "n",
+      "meaning": "anh yêu, em yêu, cưng ơi (cách gọi thân mật)",
+      "example": "It's me, dear.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/dɪə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "key",
+      "ipa": "/kiː/",
+      "pos": "n",
+      "meaning": "chìa khóa",
+      "example": "Don't you have your key?",
+      "time": 5.23,
+      "level": "A1",
+      "ipaUk": "/kiː/"
+    },
+    {
+      "lineId": "l4",
+      "word": "let",
+      "ipa": "/let/",
+      "pos": "v",
+      "meaning": "cho phép, để cho",
+      "example": "No, let me in!",
+      "time": 7.65,
+      "level": "A2",
+      "ipaUk": "/let/"
+    },
+    {
+      "lineId": "l5",
+      "word": "box",
+      "ipa": "/bɑːks/",
+      "pos": "n",
+      "meaning": "cái hộp, thùng",
+      "example": "What's in that box? What did you get?",
+      "time": 10.6,
+      "level": "A1",
+      "ipaUk": "/bɒks/"
+    },
+    {
+      "lineId": "l5",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "mua, lấy, nhận được",
+      "example": "What's in that box? What did you get?",
+      "time": 10.6,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l6",
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adj",
+      "meaning": "mới",
+      "example": "A new dress, honey.",
+      "time": 13.74,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l6",
+      "word": "dress",
+      "ipa": "/dres/",
+      "pos": "n",
+      "meaning": "chiếc váy liền thân (số nhiều: dresses)",
+      "example": "A new dress, honey.",
+      "time": 13.74,
+      "level": "A1",
+      "ipaUk": "/dres/"
+    },
+    {
+      "lineId": "l6",
+      "word": "honey",
+      "ipa": "/ˈhʌni/",
+      "pos": "n",
+      "meaning": "anh yêu, em yêu, cưng ơi (cách gọi trìu mến)",
+      "example": "A new dress, honey.",
+      "time": 13.74,
+      "level": "A2",
+      "ipaUk": "/ˈhʌni/"
+    },
+    {
+      "lineId": "l7",
+      "word": "closet",
+      "ipa": "/ˈklɑːzɪt/",
+      "pos": "n",
+      "meaning": "tủ quần áo (thường là tủ âm tường kiểu Mỹ)",
+      "example": "But you have a closet full of dresses.",
+      "time": 16.76,
+      "level": "B1",
+      "ipaUk": "/ˈklɒzɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "full",
+      "ipa": "/fʊl/",
+      "pos": "adj",
+      "meaning": "đầy, chật kín",
+      "example": "But you have a closet full of dresses.",
+      "time": 16.76,
+      "level": "A1",
+      "ipaUk": "/fʊl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I know, but I need a new one.",
+      "time": 19.67,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần",
+      "example": "I know, but I need a new one.",
+      "time": 19.67,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "wrong",
+      "ipa": "/rɔːŋ/",
+      "pos": "adj",
+      "meaning": "có vấn đề, sai, không ổn",
+      "example": "What's wrong with all the other dresses?",
+      "time": 23.1,
+      "level": "A1",
+      "ipaUk": "/rɒŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "det",
+      "meaning": "tất cả, toàn bộ",
+      "example": "What's wrong with all the other dresses?",
+      "time": 23.1,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l9",
+      "word": "other",
+      "ipa": "/ˈʌðər/",
+      "pos": "adj",
+      "meaning": "khác, những cái còn lại",
+      "example": "What's wrong with all the other dresses?",
+      "time": 23.1,
+      "level": "A1",
+      "ipaUk": "/ˈʌðə(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "Who is it?",
+      "ipa": "/huː ɪz ɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Ai đấy? (hỏi khi có tiếng gõ cửa)",
+      "example": "Who is it?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/huː ɪz ɪt/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "It's me",
+      "ipa": "/ɪts miː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Là tôi / anh / em đây",
+      "example": "It's me, dear.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɪts miː/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "let someone in",
+      "ipa": "/let ˈsʌmwʌn ɪn/",
+      "pos": "cụm động từ",
+      "meaning": "mở cửa cho ai vào, để ai bước vào",
+      "example": "No, let me in!",
+      "time": 7.65,
+      "level": "A2",
+      "ipaUk": "/let ˈsʌmwʌn ɪn/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "a closet full of",
+      "ipa": "/ə ˈklɑːzɪt fʊl əv/",
+      "pos": "cụm danh từ",
+      "meaning": "cả một tủ quần áo đầy (thứ gì đó)",
+      "example": "But you have a closet full of dresses.",
+      "time": 16.76,
+      "level": "B1",
+      "ipaUk": "/ə ˈklɒzɪt fʊl əv/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "a new one",
+      "ipa": "/ə nuː wʌn/",
+      "pos": "cụm danh từ",
+      "meaning": "một cái mới (thay cho danh từ đếm được số ít)",
+      "example": "I know, but I need a new one.",
+      "time": 19.67,
+      "level": "A1",
+      "ipaUk": "/ə njuː wʌn/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "What's wrong with",
+      "ipa": "/wɑːts rɔːŋ wɪð/",
+      "pos": "cụm giao tiếp",
+      "meaning": "...có vấn đề gì sao? / Có chuyện gì với...?",
+      "example": "What's wrong with all the other dresses?",
+      "time": 23.1,
+      "level": "A2",
+      "ipaUk": "/wɒts rɒŋ wɪð/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "all the other",
+      "ipa": "/ɔːl ði ˈʌðər/",
+      "pos": "cụm danh từ",
+      "meaning": "tất cả những cái/người khác còn lại",
+      "example": "What's wrong with all the other dresses?",
+      "time": 23.1,
+      "level": "A2",
+      "ipaUk": "/ɔːl ði ˈʌðə(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l3",
+      "chunk": "Don't you have [your / a + noun]?",
+      "meaning": "Bạn không có / không mang [thứ gì đó] à?",
+      "nuance": "Câu hỏi phủ định bày tỏ sự ngạc nhiên vì nghĩ đáng lẽ người nghe phải có sẵn thứ đó rồi; nhớ đọc nối 'Don't you' thành /ˈdoʊn.tʃə/.",
+      "quote": "Don't you have your key?",
+      "time": 5.23,
+      "examples": [
+        "Don't you have your access card with you?",
+        "Don't you have an umbrella? It's pouring outside."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "Let me [in / out / know / see]!",
+      "meaning": "Cho tôi [vào / ra / biết / xem] đi!",
+      "nuance": "Cực kỳ thông dụng trong giao tiếp hằng ngày và công việc; âm Mỹ đọc lướt 'let me' thành 'lemme'.",
+      "quote": "No, let me in!",
+      "time": 7.65,
+      "examples": [
+        "Hold on, I'll come downstairs and let you in.",
+        "Let me know when the report is ready."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "What did you [get / buy / order]?",
+      "meaning": "Bạn đã [mua / lấy / đặt] gì vậy?",
+      "nuance": "Dùng 'get' nghe tự nhiên và thân mật hơn 'buy' khi hỏi bạn bè hoặc người thân vừa đi mua sắm về.",
+      "quote": "What's in that box? What did you get?",
+      "time": 10.6,
+      "examples": [
+        "You went to the bookstore? What did you get?",
+        "What did you order for lunch today?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "You have a [container/place] full of [plural noun].",
+      "meaning": "Bạn có cả một [tủ / phòng / hộp] đầy [thứ gì đó].",
+      "nuance": "Cấu trúc mô tả số lượng rất nhiều, thường dùng để nhắc khéo hoặc nhấn mạnh một cách dí dỏm.",
+      "quote": "But you have a closet full of dresses.",
+      "time": 16.76,
+      "examples": [
+        "You have a shelf full of unread books already.",
+        "My desk has a drawer full of old cables."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "I know, but I need [a new one / something].",
+      "meaning": "Tôi biết chứ, nhưng tôi cần [một cái mới / thứ gì đó].",
+      "nuance": "Cách thừa nhận ý của người đối diện trước ('I know') rồi nhẹ nhàng bảo vệ lý do của mình bằng 'but'.",
+      "quote": "I know, but I need a new one.",
+      "time": 19.67,
+      "examples": [
+        "I know, but I need a faster laptop for work.",
+        "I know, but I need a new pair of running shoes."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "What's wrong with [noun / V-ing]?",
+      "meaning": "[Thứ đó / Việc đó] có vấn đề gì sao?",
+      "nuance": "Dùng để hỏi lý do hỏng hóc ('What's wrong with the printer?') hoặc chất vấn nhẹ khi ai đó không muốn dùng đồ cũ.",
+      "quote": "What's wrong with all the other dresses?",
+      "time": 23.1,
+      "examples": [
+        "What's wrong with the Wi-Fi today? It keeps dropping.",
+        "What's wrong with using the current template?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "[It's / They're] not [this one / the same]!",
+      "meaning": "[Nó / Chúng] đâu phải là [cái này / giống nhau]!",
+      "nuance": "Nhấn trọng âm rõ vào 'this' hoặc 'same' để tạo điểm nhấn tương phản thuyết phục hoặc hài hước.",
+      "quote": "They're not this one!",
+      "time": 25.93,
+      "examples": [
+        "Sure, I have other jackets, but they're not this one!",
+        "These two plans look similar, but they're not the same."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Ai đấy? — Là em đây, anh yêu.",
+      "en": "Who is it? — It's me, dear.",
+      "tip": "Nối mượt 'Who_is_it' (/huː‿wɪz‿ɪt/) và đọc nhẹ âm /r/ cuối từ 'dear'.",
+      "backchain": [
+        "It's me, dear.",
+        "Who is it? — It's me, dear."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Em không mang chìa khóa à?",
+      "en": "Don't you have your key?",
+      "tip": "Đọc nối biến âm 'Don't you' thành /ˈdoʊn.tʃə/, lên giọng ở cuối câu hỏi Yes/No.",
+      "backchain": [
+        "have your key?",
+        "Don't you have your key?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Không, mở cửa cho em vào đi!",
+      "en": "No, let me in!",
+      "tip": "Đọc gọn 'let me' thành 'lemme' (/ˈlem.i/) rồi nối sang 'in'.",
+      "backchain": [
+        "let me in!",
+        "No, let me in!"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Có gì trong cái hộp đó thế? Em mua gì vậy?",
+      "en": "What's in that box? What did you get?",
+      "tip": "Nối 'What's_in' (/wʌts‿ɪn/) và rút gọn 'What did you' thành /ˈwʌd.ɪ.dʒə/.",
+      "backchain": [
+        "What did you get?",
+        "in that box? What did you get?",
+        "What's in that box? What did you get?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Nhưng em có cả một tủ đầy váy rồi mà.",
+      "en": "But you have a closet full of dresses.",
+      "tip": "Nối 'full_of' (/fʊl‿əv/), nhớ đuôi /ɪz/ ở 'dresses'.",
+      "backchain": [
+        "full of dresses.",
+        "a closet full of dresses.",
+        "But you have a closet full of dresses."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Em biết chứ, nhưng em cần một chiếc mới.",
+      "en": "I know, but I need a new one.",
+      "tip": "Nối 'need_a' (/niːd‿ə/) và dùng 'one' thay cho 'dress'.",
+      "backchain": [
+        "a new one.",
+        "but I need a new one.",
+        "I know, but I need a new one."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Tất cả những chiếc váy khác có vấn đề gì sao?",
+      "en": "What's wrong with all the other dresses?",
+      "tip": "Câm chữ 'w' trong 'wrong', đọc 'the other' là /ðiː‿ˈjʌð.ər/.",
+      "backchain": [
+        "all the other dresses?",
+        "wrong with all the other dresses?",
+        "What's wrong with all the other dresses?"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Máy in hôm nay có vấn đề gì sao?",
+      "en": "What's wrong with the printer today?",
+      "tip": "Vận dụng mẫu 'What's wrong with [noun]?' vào tình huống văn phòng.",
+      "backchain": [
+        "the printer today?",
+        "What's wrong with the printer today?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn cùng phòng / Người thân ở nhà (At the Door)",
+      "scenario": "Bạn đi mua sắm về, hai tay xách đồ nên không lấy được chìa khóa; bạn gõ cửa và người ở trong nhà hỏi vọng ra.",
+      "question": "Who is it? Wait—don't you have your key?",
+      "targetChunks": [
+        "Let me [in / out / know / see]!",
+        "I know, but I need [a new one / something]."
+      ],
+      "sampleAnswer": "It's me! My hands are full, so let me in! I know I have plenty of shoes, but I really needed a new pair for work."
+    },
+    {
+      "id": "rp2",
+      "role": "Vợ/chồng hoặc bạn thân tò mò gói hàng mới (Online Shopping)",
+      "scenario": "Một chiếc hộp lớn vừa được giao đến nhà; người thân của bạn hỏi bạn mới đặt mua gì và nhắc bạn đã có nhiều đồ tương tự rồi.",
+      "question": "What's in that box? What did you get? Don't you already have a closet full of jackets?",
+      "targetChunks": [
+        "I know, but I need [a new one / something].",
+        "[It's / They're] not [this one / the same]!"
+      ],
+      "sampleAnswer": "It's a new winter jacket! I know I have a few already, but I need a waterproof one—the others are not this one!"
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp ở văn phòng (Office Troubleshooting)",
+      "scenario": "Đồng nghiệp đề xuất đổi sang một phần mềm quản lý mới và bạn muốn hỏi phần mềm hiện tại đang có vấn đề gì.",
+      "question": "I think our team should switch to a brand-new project tool next month.",
+      "targetChunks": [
+        "What's wrong with [noun / V-ing]?",
+        "Don't you have [your / a + noun]?"
+      ],
+      "sampleAnswer": "Wait, what's wrong with the tool we're using now? Don't we already have all our project files saved there?"
+    }
+  ],
+  "step5Prompts": [
+    "Đặt 2 câu hỏi tự nhiên dùng 'What's wrong with ...?' (một câu về đồ vật bị trục trặc và một câu hỏi ý kiến bạn bè/đồng nghiệp).",
+    "Tự đóng vai hai người trong tình huống vừa nhận gói hàng mua online về: dùng 'What did you get?', 'a closet/shelf full of...', và 'I know, but I need a new one.'",
+    "Luyện đọc nối âm nhanh 3 cụm đặc trưng của bài: 'Don't you have your key?', 'let me in', và 'What did you get?' cho thật tự nhiên."
+  ]
+}

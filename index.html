@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>English Learning Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f8fafc; --surface: #ffffff; --surface-2: #f1f5f9; --border: #e2e8f0;
+  --text: #0f172a; --muted: #475569; --accent: #4f46e5; --accent-soft: #eef2ff;
+  --shadow: 0 10px 30px -12px rgba(15,23,42,.18);
+  --c-listen: #0d9488; --c-speak: #9333ea; --c-pattern: #ea580c; --c-vocab: #2563eb; --c-doc: #ca8a04;
+  --ok: #16a34a; --warn: #d97706;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1120; --surface: #131c2f; --surface-2: #0f172a; --border: #26324a;
+    --text: #f1f5f9; --muted: #94a3b8; --accent: #818cf8; --accent-soft: rgba(129,140,248,.14);
+    --shadow: 0 16px 36px -14px rgba(0,0,0,.6);
+    --c-listen: #2dd4bf; --c-speak: #c084fc; --c-pattern: #fb923c; --c-vocab: #60a5fa; --c-doc: #facc15;
+    --ok: #4ade80; --warn: #fbbf24;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1120; --surface: #131c2f; --surface-2: #0f172a; --border: #26324a;
+  --text: #f1f5f9; --muted: #94a3b8; --accent: #818cf8; --accent-soft: rgba(129,140,248,.14);
+  --shadow: 0 16px 36px -14px rgba(0,0,0,.6);
+  --c-listen: #2dd4bf; --c-speak: #c084fc; --c-pattern: #fb923c; --c-vocab: #60a5fa; --c-doc: #facc15;
+  --ok: #4ade80; --warn: #fbbf24;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 28px 16px 60px; }
+
+/* top bar */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+.brand h1 { font-size: 26px; font-weight: 800; letter-spacing: -.02em; }
+.brand p { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.icon-btn { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 600; }
+.icon-btn:hover { border-color: var(--accent); }
+
+/* toolbar */
+.toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 18px; }
+.search { flex: 1 1 260px; display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0 12px; }
+.search input { flex: 1; border: 0; background: transparent; color: var(--text); font: inherit; font-size: 15px; padding: 11px 0; outline: none; min-width: 0; }
+.search:focus-within { border-color: var(--accent); }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { background: var(--surface); border: 1px solid var(--border); border-radius: 99px; padding: 7px 13px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* sections */
+.section { margin-bottom: 30px; }
+.section h2 { font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.section h2 .n { background: var(--surface-2); border: 1px solid var(--border); border-radius: 99px; padding: 1px 8px; font-size: 12px; letter-spacing: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+
+.card { --c: var(--accent); position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 12px; transition: transform .15s, box-shadow .15s, border-color .15s; }
+.card::before { content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 3px; border-radius: 0 3px 3px 0; background: var(--c); }
+.card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--c) 45%, var(--border)); }
+.card .head { display: flex; align-items: flex-start; gap: 12px; }
+.card .ico { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-size: 21px; background: color-mix(in srgb, var(--c) 14%, transparent); }
+.card .ttl { font-weight: 800; font-size: 16.5px; line-height: 1.3; }
+.card .sub { color: var(--c); font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; margin-top: 3px; }
+.card .star { margin-left: auto; background: none; border: 0; font-size: 18px; opacity: .35; padding: 2px; line-height: 1; }
+.card .star.on { opacity: 1; }
+.card .desc { color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { background: var(--surface-2); border: 1px solid var(--border); border-radius: 7px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.foot { display: flex; gap: 8px; align-items: center; margin-top: auto; }
+.open { flex: 1; text-align: center; text-decoration: none; background: var(--accent); color: #fff; font-weight: 700; font-size: 14px; padding: 10px 12px; border-radius: 10px; border: 0; }
+.top-go { text-decoration: none; background: var(--accent); color: #fff; border: 1px solid var(--accent); border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 700; }
+:root[data-theme="dark"] .open, :root[data-theme="dark"] .top-go { color: #0b1120; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .open, :root:not([data-theme="light"]) .top-go { color: #0b1120; } }
+.open:hover { filter: brightness(1.08); }
+.status { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 9px 8px; font-size: 12.5px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+.status[data-s="1"] { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 40%, var(--border)); }
+.status[data-s="2"] { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 40%, var(--border)); }
+.path { font-size: 11.5px; color: var(--muted); font-family: ui-monospace, Menlo, monospace; opacity: .8; }
+.empty { color: var(--muted); padding: 30px; text-align: center; border: 1px dashed var(--border); border-radius: 14px; }
+
+/* reader */
+.reader { position: fixed; inset: 0; background: rgba(2,6,23,.55); display: none; z-index: 50; padding: 24px 16px; overflow-y: auto; }
+.reader.show { display: block; }
+.paper { max-width: 860px; margin: 0 auto; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+.paper-bar { position: sticky; top: 0; display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: var(--surface); border-bottom: 1px solid var(--border); border-radius: 16px 16px 0 0; z-index: 1; }
+.paper-bar .t { font-weight: 700; font-size: 14px; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.md { padding: 20px 24px 36px; line-height: 1.7; font-size: 15px; overflow-wrap: anywhere; }
+.md h1 { font-size: 24px; margin: 4px 0 14px; line-height: 1.3; }
+.md h2 { font-size: 19px; margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+.md h3 { font-size: 16px; margin: 20px 0 8px; }
+.md h4 { font-size: 15px; margin: 16px 0 6px; }
+.md p { margin: 8px 0; }
+.md ul, .md ol { margin: 8px 0 8px 22px; }
+.md li { margin: 3px 0; }
+.md blockquote { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 8px 14px; border-radius: 0 8px 8px 0; margin: 10px 0; }
+.md code { background: var(--surface-2); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px; font-size: .9em; font-family: ui-monospace, Menlo, monospace; }
+.md hr { border: 0; border-top: 1px solid var(--border); margin: 20px 0; }
+.md .tbl { overflow-x: auto; margin: 12px 0; }
+.md table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.md th, .md td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }
+.md th { background: var(--surface-2); font-weight: 700; }
+.md del { opacity: .6; }
+@media (max-width: 560px) { .md { padding: 16px; } .brand h1 { font-size: 22px; } }
+
+/* search hits */
+.hits { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px 18px; margin-bottom: 22px; display: grid; gap: 14px; }
+.hits h3 { font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 6px; }
+.hit-row { display: flex; gap: 10px; align-items: baseline; padding: 6px 0; border-bottom: 1px dashed var(--border); font-size: 14px; text-decoration: none; }
+.hit-row:last-child { border-bottom: 0; }
+.hit-row .m { flex: 1; min-width: 0; }
+.hit-row .en { font-weight: 700; }
+.hit-row .vi, .hit-row .src { color: var(--muted); font-size: 12.5px; }
+.hit-row button, .hit-row a.go { flex: none; border: 1px solid var(--border); background: var(--surface-2); border-radius: 8px; padding: 3px 9px; font-size: 12.5px; font-weight: 700; text-decoration: none; }
+mark { background: color-mix(in srgb, var(--warn) 30%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; }
+
+/* notebook in reader */
+.nb-group h3 { font-size: 15px; margin: 16px 0 6px; }
+.nb-row { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-bottom: 1px dashed var(--border); }
+.nb-row .m { flex: 1; min-width: 0; }
+.nb-row small { color: var(--muted); }
+.nb-row button { border: 1px solid var(--border); background: var(--surface-2); border-radius: 8px; padding: 2px 8px; }
+</style>
+<script src="shared/sync.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">
+      <h1>📚 English Learning Hub</h1>
+      <p>Toàn bộ khóa học, mẫu câu, flashcard và tài liệu 20/80 ở một nơi.</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <a class="top-go" href="dictation/index.html" data-open="dictation">🎧 Dictation (90 bài)</a>
+      <span id="syncSlot"></span>
+      <button class="icon-btn" id="themeBtn" title="Đổi giao diện sáng/tối">🌓 Giao diện</button>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <label class="search">🔎<input id="q" type="search" placeholder="Tìm khóa học, tài liệu… (phím /)" autocomplete="off"></label>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div id="hits"></div>
+  <div id="sections"></div>
+</div>
+
+<div class="reader" id="reader" role="dialog" aria-modal="true">
+  <div class="paper">
+    <div class="paper-bar">
+      <span class="t" id="readerTitle"></span>
+      <button class="icon-btn" id="readerStatus"></button>
+      <button class="icon-btn" id="readerClose">✕ Đóng</button>
+    </div>
+    <div class="md" id="readerBody"></div>
+  </div>
+</div>
+
+<script src="dashboard_data.js"></script>
+<script src="patterns/data.js"></script>
+<script>
+const DOCS = window.DASH_DOCS || [];
+const S = window.DASH_STATS || {};
+const st = (f, k) => (S[f] && S[f][k]) || 0;
+
+const GROUPS = [
+  { key: "listen",  label: "Nghe chép & Video",      color: "--c-listen" },
+  { key: "pattern", label: "Mẫu câu & Từ vựng",      color: "--c-pattern" },
+  { key: "doc",     label: "Tài liệu 20/80",         color: "--c-doc" },
+];
+
+const APPS = [
+  { id: "dictation", group: "listen", icon: "🎧", title: "Dictation — DailyDictation (90 bài)", sub: "Nghe Chép · Từ Vựng Oxford · Nối Âm · Mẫu Câu",
+    desc: "90 bài hội thoại DailyDictation offline (MP3 + gợi ý từng từ), kèm Full transcript, Từ vựng Oxford UK/US, Nối âm và Mẫu câu gắn nhãn CEFR.",
+    tags: ["90 bài hội thoại", st("dictation","audio") + " audio", "Oxford UK/US", "CEFR A1–B2"] },
+  { id: "patterns", group: "pattern", icon: "💬", title: "500 Mẫu Câu 20/80", sub: "3 chặng • 16 nhóm chủ đề",
+    desc: "Xem và luyện " + (S._patterns || 100) + " mẫu câu thông dụng từ 20_80_notes.",
+    tags: [(S._patterns || 100) + " mẫu câu", "3 chặng · 16 nhóm"] },
+];
+
+const DOC_ICONS = { phuong_phap_hoc_20_80: "🧭", english_vocabulary: "🗂️", "50_chunks_phan_xa_20_80": "⚡" };
+const ITEMS = [
+  ...APPS.map(a => ({ ...a, kind: "app", href: a.id + "/index.html", path: a.id + "/" })),
+  ...DOCS.map(d => ({ id: "doc:" + d.id, kind: "doc", group: "doc", icon: DOC_ICONS[d.id] || "📄",
+    title: d.title.replace(/\s*\(.*?\)\s*$/, "").replace(/^~/, ""), sub: (d.title.match(/\((.*?)\)/) || [,"Tài liệu"])[1],
+    desc: summary(d.md), tags: [countItems(d.md)].filter(Boolean), path: "20_80_notes/" + d.file, doc: d })),
+];
+
+function summary(md) {
+  const line = md.split("\n").map(l => l.replace(/^>\s*/, "").trim())
+    .find(l => l && !l.startsWith("#") && !l.startsWith("|") && l !== "---" && !/^[-*]\s/.test(l));
+  const t = (line || "").replace(/[*_`~]/g, "");
+  return t.length > 140 ? t.slice(0, 137) + "…" : t;
+}
+function countItems(md) {
+  const rows = md.split("\n").filter(l => /^\|/.test(l) && !/^\|\s*:?-/.test(l)).length;
+  const li = md.split("\n").filter(l => /^\s*(\d+\.|[-*])\s/.test(l)).length;
+  const n = Math.max(rows, li);
+  return n ? n + " mục" : "";
+}
+
+/* ---------- persisted state (per browser) ---------- */
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem("hub:" + k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch {} },
+};
+let favs = LS.get("favs", []), status = LS.get("status", {});
+let filter = LS.get("filter", "all"), query = "";
+const STATUS = ["Chưa học", "Đang học", "Đã xong"];
+
+function cycleStatus(id) { status[id] = ((status[id] || 0) + 1) % 3; LS.set("status", status); render(); }
+function toggleFav(id) { favs = favs.includes(id) ? favs.filter(x => x !== id) : [...favs, id]; LS.set("favs", favs); render(); }
+
+/* ---------- theme ---------- */
+const root = document.documentElement;
+const savedTheme = LS.get("theme", null); if (savedTheme) root.dataset.theme = savedTheme;
+document.getElementById("themeBtn").onclick = () => {
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark"; LS.set("theme", root.dataset.theme);
+};
+
+/* ---------- render ---------- */
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").toLowerCase();
+
+function renderChips() {
+  const opts = [["all", "Tất cả"], ...GROUPS.map(g => [g.key, g.label]), ["fav", "⭐ Yêu thích"], ["doing", "Đang học"]];
+  document.getElementById("chips").innerHTML = opts.map(([k, l]) => `<button class="chip ${filter === k ? "on" : ""}" data-f="${k}">${l}</button>`).join("");
+}
+
+function card(i) {
+  const c = i.color || GROUPS.find(g => g.key === i.group).color;
+  const s = status[i.id] || 0;
+  const action = i.kind === "app"
+    ? `<a class="open" href="${i.href}" data-open="${i.id}">Mở →</a>`
+    : `<button class="open" data-doc="${i.id}">Đọc tài liệu →</button>`;
+  return `<div class="card" style="--c:var(${c})">
+    <div class="head">
+      <div class="ico">${i.icon}</div>
+      <div><div class="ttl">${esc(i.title)}</div><div class="sub">${esc(i.sub)}</div></div>
+      <button class="star ${favs.includes(i.id) ? "on" : ""}" data-fav="${i.id}" title="Yêu thích">⭐</button>
+    </div>
+    ${i.desc ? `<div class="desc">${esc(i.desc)}</div>` : ""}
+    ${i.tags.length ? `<div class="tags">${i.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+    <div class="path">${esc(i.path)}</div>
+    <div class="foot">${action}<button class="status" data-s="${s}" data-st="${i.id}" title="Bấm để đổi trạng thái">${STATUS[s]}</button></div>
+  </div>`;
+}
+
+function render() {
+  renderChips();
+  const q = norm(query.trim());
+  const match = i => (!q || norm([i.title, i.sub, i.desc, i.path, ...i.tags].join(" ")).includes(q) || (i.doc && norm(i.doc.md).includes(q)))
+    && (filter === "all" || filter === i.group || (filter === "fav" && favs.includes(i.id)) || (filter === "doing" && status[i.id] === 1));
+  const html = GROUPS.map(g => {
+    const list = ITEMS.filter(i => i.group === g.key && match(i));
+    return list.length ? `<div class="section"><h2>${g.label}<span class="n">${list.length}</span></h2><div class="grid">${list.map(card).join("")}</div></div>` : "";
+  }).join("");
+  document.getElementById("sections").innerHTML = html || `<div class="empty">Không tìm thấy khóa học / tài liệu nào phù hợp.</div>`;
+  renderHits();
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-f],[data-fav],[data-st],[data-doc],[data-notebook],[data-say],[data-delmissed]");
+  if (!t) return;
+  if (t.dataset.notebook) openNotebook();
+  else if (t.dataset.say) say(t.dataset.say);
+  else if (t.dataset.delmissed) {
+    LS.set("missed", LS.get("missed", []).filter(x => String(x.id) !== t.dataset.delmissed));
+    openNotebook();
+  }
+  else if (t.dataset.f) { filter = t.dataset.f; LS.set("filter", filter); render(); }
+  else if (t.dataset.fav) toggleFav(t.dataset.fav);
+  else if (t.dataset.st) cycleStatus(t.dataset.st);
+  else if (t.dataset.doc) openDoc(t.dataset.doc);
+});
+const qEl = document.getElementById("q");
+qEl.addEventListener("input", () => { query = qEl.value; render(); });
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement !== qEl && !reader.classList.contains("show")) { e.preventDefault(); qEl.focus(); }
+  if (e.key === "Escape") closeDoc();
+});
+
+/* ---------- doc reader ---------- */
+const reader = document.getElementById("reader");
+let currentDoc = null;
+function openDoc(id) {
+  const i = ITEMS.find(x => x.id === id); if (!i) return;
+  currentDoc = i;
+  document.getElementById("readerStatus").style.display = "";
+  document.getElementById("readerTitle").textContent = i.doc.file;
+  document.getElementById("readerBody").innerHTML = mdToHtml(i.doc.md);
+  updateReaderStatus();
+  reader.classList.add("show"); reader.scrollTop = 0; document.body.style.overflow = "hidden";
+  history.replaceState(null, "", "#" + encodeURIComponent(id));
+}
+function closeDoc() {
+  if (!reader.classList.contains("show")) return;
+  reader.classList.remove("show"); document.body.style.overflow = ""; currentDoc = null;
+  history.replaceState(null, "", location.pathname); render();
+}
+function updateReaderStatus() {
+  const b = document.getElementById("readerStatus"), s = status[currentDoc.id] || 0;
+  b.textContent = STATUS[s]; b.className = "icon-btn status"; b.dataset.s = s;
+}
+document.getElementById("readerStatus").onclick = () => { status[currentDoc.id] = ((status[currentDoc.id] || 0) + 1) % 3; LS.set("status", status); updateReaderStatus(); };
+document.getElementById("readerClose").onclick = closeDoc;
+reader.addEventListener("click", e => { if (e.target === reader) closeDoc(); });
+
+/* minimal markdown → HTML (headings, lists, tables, quotes, hr, inline) */
+function inline(s) {
+  return esc(s)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/~~(.+?)~~/g, "<del>$1</del>")
+    .replace(/(^|[^*])\*([^*\s][^*]*?)\*/g, "$1<em>$2</em>")
+    .replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+}
+function mdToHtml(md) {
+  const L = md.replace(/\r/g, "").split("\n"); let out = [], i = 0;
+  const cells = r => r.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+  while (i < L.length) {
+    const l = L[i];
+    if (!l.trim()) { i++; continue; }
+    let m;
+    if ((m = l.match(/^(#{1,6})\s+(.*)/))) { out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); i++; continue; }
+    if (/^\s*(-{3,}|\*{3,})\s*$/.test(l)) { out.push("<hr>"); i++; continue; }
+    if (/^\s*\|/.test(l) && L[i + 1] && /^\s*\|?\s*:?-{2,}/.test(L[i + 1])) {
+      const h = cells(l); i += 2; const rows = [];
+      while (i < L.length && /^\s*\|/.test(L[i])) rows.push(cells(L[i++]));
+      out.push(`<div class="tbl"><table><thead><tr>${h.map(c => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
+      continue;
+    }
+    if (/^>\s?/.test(l)) {
+      const q = []; while (i < L.length && /^>\s?/.test(L[i])) q.push(L[i++].replace(/^>\s?/, ""));
+      out.push(`<blockquote>${mdToHtml(q.join("\n"))}</blockquote>`); continue;
+    }
+    if (/^\s*([-*+]|\d+\.)\s+/.test(l)) {
+      const ordered = /^\s*\d+\./.test(l), items = [];
+      while (i < L.length && /^\s*([-*+]|\d+\.)\s+/.test(L[i])) items.push(L[i++].replace(/^\s*([-*+]|\d+\.)\s+/, ""));
+      const tag = ordered ? "ol" : "ul";
+      out.push(`<${tag}>${items.map(x => `<li>${inline(x)}</li>`).join("")}</${tag}>`); continue;
+    }
+    const p = []; while (i < L.length && L[i].trim() && !/^(#{1,6}\s|>|\s*\||\s*([-*+]|\d+\.)\s|\s*-{3,}\s*$)/.test(L[i])) p.push(L[i++]);
+    if (!p.length) p.push(L[i++]);
+    out.push(`<p>${p.map(inline).join("<br>")}</p>`);
+  }
+  return out.join("\n");
+}
+
+const dayKey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
+/* ---------- Tìm kiếm chung: mẫu câu, tài liệu 20/80, sổ nghe sót ---------- */
+const stripMd = s => String(s).replace(/\*\*|`|~~/g, "").replace(/(^|\s)\*(?=\S)|(?<=\S)\*(\s|$)/g, "$1$2");
+const PAT_INDEX = (window.PATTERNS || []).flatMap(p => p.drills.map(d => {
+  const en = stripMd(d.en), vi = stripMd(d.vi);
+  return { pid: p.id, title: p.title, en, vi, s: norm(en + " " + vi) };
+}));
+const DOC_LINES = DOCS.flatMap(d => d.md.split("\n")
+  .filter(l => l.trim() && !/^#|^\s*\|?\s*:?-{2,}|^\s*---/.test(l))
+  .map(l => { const text = stripMd(l).replace(/^\s*(>|[-*]|\d+\.)\s*/, "").replace(/\s*\|\s*/g, " · ").replace(/^·\s*|\s*·$/g, "").trim();
+    return { id: "doc:" + d.id, title: d.title, text, s: norm(text) }; })
+  .filter(x => x.text.length > 3));
+
+function hl(text, q) {
+  const t = esc(text), i = norm(text).indexOf(q);
+  if (!q || i < 0) return t;
+  // norm() giữ nguyên độ dài chuỗi với chữ tiếng Việt dựng sẵn (NFC), nên cắt theo vị trí được
+  const raw = String(text);
+  return esc(raw.slice(0, i)) + "<mark>" + esc(raw.slice(i, i + q.length)) + "</mark>" + esc(raw.slice(i + q.length));
+}
+
+function renderHits() {
+  const el = document.getElementById("hits"), q = norm(query.trim());
+  if (q.length < 2) { el.innerHTML = ""; return; }
+  const pats = PAT_INDEX.filter(x => x.s.includes(q));
+  const docs = DOC_LINES.filter(x => x.s.includes(q));
+  const missed = LS.get("missed", []).filter(x => norm(x.text + " " + (x.note || "")).includes(q));
+  if (!pats.length && !docs.length && !missed.length) { el.innerHTML = ""; return; }
+  const more = (n, shown) => n > shown ? `<div class="hit-row"><span class="src">… và ${n - shown} kết quả khác, gõ cụ thể hơn để thu hẹp.</span></div>` : "";
+  el.innerHTML = `<div class="hits">
+    ${pats.length ? `<div><h3>💬 Câu trong 100 mẫu (${pats.length})</h3>${pats.slice(0, 8).map(x => `
+      <div class="hit-row"><div class="m"><div class="en">${hl(x.en, q)}</div><div class="vi">${hl(x.vi, q)} · Mẫu #${x.pid}</div></div>
+      <button data-say="${esc(x.en)}" title="Nghe">🔊</button><a class="go" href="patterns/index.html#${x.pid}" data-open="patterns">Mở mẫu →</a></div>`).join("")}${more(pats.length, 8)}</div>` : ""}
+    ${docs.length ? `<div><h3>📄 Trong tài liệu 20/80 (${docs.length})</h3>${docs.slice(0, 6).map(x => `
+      <div class="hit-row"><div class="m"><div>${hl(x.text, q)}</div><div class="src">${esc(x.title)}</div></div>
+      <button data-doc="${esc(x.id)}">Đọc →</button></div>`).join("")}${more(docs.length, 6)}</div>` : ""}
+    ${missed.length ? `<div><h3>📒 Sổ nghe sót (${missed.length})</h3>${missed.slice(-6).reverse().map(x => `
+      <div class="hit-row"><div class="m"><div class="en">${hl(x.text, q)}</div><div class="src">${esc(x.course)} · ${esc(x.unit || "")}</div></div>
+      <button data-say="${esc(x.text)}" title="Nghe">🔊</button></div>`).join("")}</div>` : ""}
+  </div>`;
+}
+
+/* ---------- Đọc to (giọng máy) ---------- */
+function say(text) {
+  if (!("speechSynthesis" in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text.replace(/\s*\/\s*/g, ", "));
+  u.lang = "en-US"; u.rate = 0.9;
+  speechSynthesis.speak(u);
+}
+
+/* ---------- Sổ nghe sót: xem lại trong khung đọc ---------- */
+function openNotebook() {
+  const all = LS.get("missed", []);
+  const weekAgo = dayKey(new Date(Date.now() - 7 * 864e5));
+  const byCourse = {};
+  all.slice().reverse().forEach(x => (byCourse[x.course] = byCourse[x.course] || []).push(x));
+  document.getElementById("readerTitle").textContent = `📒 Sổ nghe sót — ${all.length} cụm`;
+  document.getElementById("readerStatus").style.display = "none";
+  document.getElementById("readerBody").innerHTML = all.length
+    ? `<p>Đọc to từng cụm và bấm 🔊 để nghe lại. Cụm có nhãn <b>mới</b> là cụm bạn lưu trong 7 ngày qua.</p>` +
+      Object.entries(byCourse).map(([c, list]) => `<div class="nb-group"><h3>${esc(c)} (${list.length})</h3>${list.map(x => `
+        <div class="nb-row"><div class="m"><b>${esc(x.text)}</b>${x.date >= weekAgo ? ` <span class="tag">mới</span>` : ""}${x.note ? `<br>${esc(x.note)}` : ""}<br><small>${esc(x.unit || "")} · ${esc(x.date)}</small></div>
+        <button data-say="${esc(x.text)}" title="Nghe">🔊</button><button data-delmissed="${x.id}" title="Xóa">✕</button></div>`).join("")}</div>`).join("")
+    : `<p>Sổ đang trống.</p><p>Khi luyện <b>Tactics Listening</b>, bôi đen cụm bạn nghe sót rồi bấm nút <b>📒 Sổ nghe sót</b> ở góc phải dưới để lưu.</p>`;
+  reader.classList.add("show"); reader.scrollTop = 0; document.body.style.overflow = "hidden";
+}
+
+render();
+if (location.hash) { const id = decodeURIComponent(location.hash.slice(1)); if (ITEMS.some(x => x.id === id)) openDoc(id); }
+</script>
+</body>
+</html>

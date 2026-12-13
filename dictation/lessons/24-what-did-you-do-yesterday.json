@@ -1,0 +1,963 @@
+{
+  "id": "dd-24-what-did-you-do-yesterday",
+  "order": 22,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/24-what-did-you-do-yesterday.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/24-what-did-you-do-yesterday.422/listen-and-type",
+  "title": "24. What did you do yesterday? — Hôm qua bạn đã làm gì?",
+  "subtitle": "DailyDictation • Hội thoại A2 (13 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Cuộc sống hàng ngày & Hỏi thăm",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 43.03,
+  "context": "Đoạn hội thoại ngắn và sinh động (trình độ A2) dùng thì quá khứ đơn: người A thấy người B trông mệt mỏi nên hỏi tối qua ngủ có ngon không. B kể đã đi hộp đêm nhảy thâu đêm tới tận 3 giờ sáng nên hôm nay kiệt sức ('beat'), rồi giới thiệu tên và địa chỉ quán.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Hi, how are you?",
+      "vi": "Chào cậu, cậu khỏe không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "how are you",
+          "detail": "Nối âm /w/ giữa 'how' và 'are' rồi đọc lướt: /haʊ‿ər jə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.29,
+      "speaker": "A",
+      "text": "You look tired.",
+      "vi": "Trông cậu có vẻ mệt mỏi đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "look + adj",
+          "detail": "Động từ nối 'look + tính từ' nghĩa là 'trông có vẻ...' (You look tired / great / happy)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.84,
+      "end": 6.96,
+      "speaker": "A",
+      "text": "Did you sleep okay last night?",
+      "vi": "Tối qua cậu ngủ có ngon không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Did you",
+          "detail": "Âm /d/ + /j/ gộp tự nhiên thành /dʒ/, nghe thành 'Didja' (/ˈdɪdʒ.ə/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "last night",
+          "detail": "Âm /t/ cuối 'last' thường lược nhẹ trước âm /n/ của 'night': /læs naɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.51,
+      "end": 9.83,
+      "speaker": "B",
+      "text": "No, I didn't.",
+      "vi": "Không, tớ ngủ không ngon.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "didn't",
+          "detail": "Trong giọng Mỹ, âm /t/ cuối thường chặn hơi (glottal T), nghe gọn thành /ˈdɪd.ənʔ/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.38,
+      "end": 12.74,
+      "speaker": "A",
+      "text": "Why? What did you do yesterday?",
+      "vi": "Sao thế? Hôm qua cậu đã làm gì vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What did you",
+          "detail": "Nói nhanh gộp thành /ˈwʌd.ɪ.dʒə/ — cụm rất quen thuộc cần luyện nghe phản xạ."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 13.29,
+      "end": 17.15,
+      "speaker": "B",
+      "text": "I went to a nightclub last night and danced all night.",
+      "vi": "Tối qua tớ đi hộp đêm và nhảy suốt cả đêm luôn.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "danced all",
+          "detail": "Đuôi '-ed' của 'danced' đọc là /t/ rồi nối thẳng sang 'all': /dænst‿ɔːl/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "all night",
+          "detail": "Suốt cả đêm, thâu đêm (không cần giới từ 'for' trước 'all night')."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.7,
+      "end": 20.82,
+      "speaker": "A",
+      "text": "Oh, yeah? Did you have a good time?",
+      "vi": "Ồ, vậy à? Cậu đi chơi có vui không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "have a good time",
+          "detail": "Cụm cực phổ biến mang nghĩa 'chơi vui, có khoảng thời gian vui vẻ'."
+        },
+        {
+          "type": "speech",
+          "phrase": "have a",
+          "detail": "Nối âm /v/ cuối 'have' sang mạo từ 'a' thành /hæv‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.37,
+      "end": 24.87,
+      "speaker": "B",
+      "text": "I had a wonderful time, but I'm beat today.",
+      "vi": "Tớ đã có khoảng thời gian tuyệt vời, nhưng hôm nay thì mệt lử rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm beat",
+          "detail": "Cách nói thông dụng rất tự nhiên của người Mỹ nghĩa là 'tôi kiệt sức / mệt rã rời rồi' (= exhausted)."
+        },
+        {
+          "type": "speech",
+          "phrase": "had a",
+          "detail": "Nối âm /d/ mềm sang 'a' thành /ˈhæd‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 25.42,
+      "end": 27.39,
+      "speaker": "A",
+      "text": "What time did you leave the nightclub?",
+      "vi": "Mấy giờ cậu mới rời hộp đêm?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What time",
+          "detail": "Hai âm /t/ đứng cạnh nhau gộp lại thành một nhịp chặn hơi duy nhất: /wʌtːaɪm/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 27.94,
+      "end": 30.77,
+      "speaker": "B",
+      "text": "I left at about 3:00 a.m.",
+      "vi": "Tớ rời đi vào khoảng 3 giờ sáng.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "left at about",
+          "detail": "Nối âm /t/ của 'left' sang 'at' và đọc flap T nối 'at' sang 'about': /left‿ət̬‿əˈbaʊt/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "at about",
+          "detail": "Vào khoảng (mấy giờ), dùng khi ước lượng thời điểm."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 31.32,
+      "end": 33.46,
+      "speaker": "A",
+      "text": "I'm not surprised that you're tired.",
+      "vi": "Tớ chẳng ngạc nhiên chút nào khi thấy cậu mệt đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm not surprised that ...",
+          "detail": "Mẫu câu phản hồi đồng cảm: 'Tôi không lạ gì khi thấy...'."
+        },
+        {
+          "type": "speech",
+          "phrase": "that you're",
+          "detail": "Âm /t/ của 'that' gặp /j/ của 'you're' có thể đồng hóa nhẹ thành /tʃ/ (/ðætʃər/)."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 34.01,
+      "end": 36.0,
+      "speaker": "A",
+      "text": "Which nightclub did you go to?",
+      "vi": "Cậu đã đi hộp đêm nào vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Which ... did you go to?",
+          "detail": "Lưu ý giới từ 'to' vẫn giữ nguyên ở cuối câu hỏi (go to a nightclub)."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 36.55,
+      "end": 43.03,
+      "speaker": "B",
+      "text": "Fantastic. It's on Ontario Street. It's really nice.",
+      "vi": "Quán Fantastic. Nó nằm trên đường Ontario. Quán đó thực sự rất đẹp.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Fantastic / on Ontario Street",
+          "detail": "'Fantastic' ở đây là tên riêng của hộp đêm; dùng giới từ 'on' trước tên đường phố (on Ontario Street)."
+        },
+        {
+          "type": "speech",
+          "phrase": "It's on",
+          "detail": "Nối âm /s/ của 'It's' sang 'on' thành /ɪts‿ɑːn/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "how are you?",
+      "pronounced": "how-wər-yə /haʊ‿ər jə/",
+      "explain": "Nối âm /w/ từ 'how' sang 'are' giảm âm (/ər/), 'you' đọc lướt thành /jə/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.84,
+      "phrase": "Did you sleep okay",
+      "pronounced": "DI-jə sleep-oh-KAY",
+      "explain": "'Did you' gộp âm /d/ + /j/ thành /dʒ/ ('Didja'); nối âm /p/ cuối 'sleep' sang 'okay'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.84,
+      "phrase": "last night",
+      "pronounced": "læs nayt /læs naɪt/",
+      "explain": "Âm /t/ ở cuối 'last' thường bị nuốt trước phụ âm /n/ của 'night'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.51,
+      "phrase": "No, I didn't.",
+      "pronounced": "noh-way DID-ənʔ",
+      "explain": "Nối /w/ nhẹ giữa 'No' và 'I'; 'didn't' kết thúc bằng glottal T chặn hơi.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.38,
+      "phrase": "What did you do",
+      "pronounced": "wʌ-dɪ-jə doo /ˈwʌd.ɪ.dʒə duː/",
+      "explain": "Cụm 'What did you' rút gọn và đồng hóa thành /ˈwʌd.ɪ.dʒə/ khi nói ở tốc độ tự nhiên.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 13.29,
+      "phrase": "went to a nightclub",
+      "pronounced": "wen-tə-wə NAYT-klʌb",
+      "explain": "Hai âm /t/ ở 'went to' gộp lại, 'to' giảm thành /tə/ rồi nối /w/ sang 'a'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 13.29,
+      "phrase": "danced all night",
+      "pronounced": "dænst-ɔːl nayt /dænst‿ɔːl naɪt/",
+      "explain": "Đuôi '-ed' sau âm vô thanh /s/ phát âm là /t/ rồi nối liền sang nguyên âm 'all'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.7,
+      "phrase": "Did you have a good time?",
+      "pronounced": "DI-jə hæ-və gʊd taym",
+      "explain": "'Did you' đọc là /ˈdɪdʒ.ə/, nối /v/ ở 'have a', còn âm /d/ của 'good' giữ hơi nhẹ trước /t/ của 'time'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.37,
+      "phrase": "I had a wonderful time",
+      "pronounced": "ay HÆ-də WʌN-dər-fəl taym",
+      "explain": "Nối /d/ từ 'had' sang 'a' thành /ˈhæd‿ə/; 'wonderful' nhấn mạnh âm 1.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.37,
+      "phrase": "but I'm beat today",
+      "pronounced": "bə-daym beet-tə-DAY",
+      "explain": "Flap T nối 'but I'm' thành /bət̬‿aɪm/; hai âm /t/ ở 'beat today' gộp làm một nhịp.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 25.42,
+      "phrase": "What time did you leave",
+      "pronounced": "wʌt taym dɪ-jə leev",
+      "explain": "Giữ một nhịp /t/ chung giữa 'What' và 'time'; 'did you' đọc lướt thành /dɪdʒ.ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 27.94,
+      "phrase": "I left at about",
+      "pronounced": "ay LEF-tə-də-bowt /aɪ left‿ət̬‿əˈbaʊt/",
+      "explain": "Nối /t/ trong 'left at' và chuyển /t/ của 'at' thành flap T mềm trước 'about'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 31.32,
+      "phrase": "not surprised that you're tired",
+      "pronounced": "nɑːt sər-PRAYZD ðət-chər TAY-ərd",
+      "explain": "Liên từ 'that' kết hợp với 'you're' tạo âm đồng hóa nhẹ /tʃ/ (/ðətʃər/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 36.55,
+      "phrase": "It's on Ontario Street",
+      "pronounced": "ɪt-sɑːn ɑːn-TER-ee-oh street",
+      "explain": "Nối âm /s/ của 'It's' sang 'on'; 'Ontario' nhấn âm 2 (/ɑːnˈter.i.oʊ/).",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l2",
+      "word": "look",
+      "ipa": "/lʊk/",
+      "pos": "v",
+      "meaning": "trông có vẻ (look + tính từ)",
+      "example": "You look tired.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/lʊk/"
+    },
+    {
+      "lineId": "l2",
+      "word": "tired",
+      "ipa": "/ˈtaɪərd/",
+      "pos": "adj",
+      "meaning": "mệt mỏi",
+      "example": "You look tired.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈtaɪəd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "sleep",
+      "ipa": "/sliːp/",
+      "pos": "v",
+      "meaning": "ngủ",
+      "example": "Did you sleep okay last night?",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/sliːp/"
+    },
+    {
+      "lineId": "l3",
+      "word": "okay",
+      "ipa": "/əʊˈkeɪ/",
+      "pos": "adv",
+      "meaning": "ổn, ngon giấc (trong sleep okay)",
+      "example": "Did you sleep okay last night?",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/əʊˈkeɪ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "last",
+      "ipa": "/læst/",
+      "pos": "adj",
+      "meaning": "vừa qua, trước (last night – tối qua)",
+      "example": "Did you sleep okay last night?",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/lɑːst/"
+    },
+    {
+      "lineId": "l3",
+      "word": "night",
+      "ipa": "/naɪt/",
+      "pos": "n",
+      "meaning": "đêm, buổi tối",
+      "example": "Did you sleep okay last night?",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/naɪt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "yesterday",
+      "ipa": "/ˈjestərdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm qua",
+      "example": "Why? What did you do yesterday?",
+      "time": 10.38,
+      "level": "A1",
+      "ipaUk": "/ˈjestədeɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "went",
+      "ipa": "/went/",
+      "pos": "v",
+      "meaning": "đã đi (quá khứ của go)",
+      "example": "I went to a nightclub last night and danced all night.",
+      "time": 13.29,
+      "level": "A1",
+      "ipaUk": "/went/"
+    },
+    {
+      "lineId": "l6",
+      "word": "nightclub",
+      "ipa": "/ˈnaɪtklʌb/",
+      "pos": "n",
+      "meaning": "hộp đêm, câu lạc bộ đêm",
+      "example": "I went to a nightclub last night and danced all night.",
+      "time": 13.29,
+      "level": "A2",
+      "ipaUk": "/ˈnaɪtklʌb/"
+    },
+    {
+      "lineId": "l6",
+      "word": "danced",
+      "ipa": "/dænst/",
+      "pos": "v",
+      "meaning": "đã nhảy múa, khiêu vũ (quá khứ của dance)",
+      "example": "I went to a nightclub last night and danced all night.",
+      "time": 13.29,
+      "level": "A1",
+      "ipaUk": "/dɑːnst/"
+    },
+    {
+      "lineId": "l6",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "det",
+      "meaning": "suốt, toàn bộ (all night – suốt cả đêm)",
+      "example": "I went to a nightclub last night and danced all night.",
+      "time": 13.29,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, vui vẻ",
+      "example": "Oh, yeah? Did you have a good time?",
+      "time": 17.7,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian, khoảng thời gian",
+      "example": "Oh, yeah? Did you have a good time?",
+      "time": 17.7,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l8",
+      "word": "wonderful",
+      "ipa": "/ˈwʌndərfl/",
+      "pos": "adj",
+      "meaning": "tuyệt vời",
+      "example": "I had a wonderful time, but I'm beat today.",
+      "time": 21.37,
+      "level": "A1",
+      "ipaUk": "/ˈwʌndəfl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "beat",
+      "ipa": "/biːt/",
+      "pos": "adj",
+      "meaning": "kiệt sức, mệt lử (văn nói thân mật)",
+      "example": "I had a wonderful time, but I'm beat today.",
+      "time": 21.37,
+      "level": "B2",
+      "ipaUk": "/biːt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm nay",
+      "example": "I had a wonderful time, but I'm beat today.",
+      "time": 21.37,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "leave",
+      "ipa": "/liːv/",
+      "pos": "v",
+      "meaning": "rời khỏi, ra về",
+      "example": "What time did you leave the nightclub?",
+      "time": 25.42,
+      "level": "A1",
+      "ipaUk": "/liːv/"
+    },
+    {
+      "lineId": "l10",
+      "word": "left",
+      "ipa": "/left/",
+      "pos": "v",
+      "meaning": "đã rời khỏi (quá khứ của leave)",
+      "example": "I left at about 3:00 a.m.",
+      "time": 27.94,
+      "level": "A1",
+      "ipaUk": "/left/"
+    },
+    {
+      "lineId": "l10",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "adv",
+      "meaning": "khoảng chừng, độ",
+      "example": "I left at about 3:00 a.m.",
+      "time": 27.94,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "a.m.",
+      "ipa": "/ˌeɪ ˈem/",
+      "pos": "adv",
+      "meaning": "giờ sáng (từ 0 giờ đến trước 12 giờ trưa)",
+      "example": "I left at about 3:00 a.m.",
+      "time": 27.94,
+      "level": "A1",
+      "ipaUk": "/ˌeɪ ˈem/"
+    },
+    {
+      "lineId": "l11",
+      "word": "surprised",
+      "ipa": "/sərˈpraɪzd/",
+      "pos": "adj",
+      "meaning": "ngạc nhiên, bất ngờ",
+      "example": "I'm not surprised that you're tired.",
+      "time": 31.32,
+      "level": "A2",
+      "ipaUk": "/səˈpraɪzd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi đến",
+      "example": "Which nightclub did you go to?",
+      "time": 34.01,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l13",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "Fantastic. It's on Ontario Street. It's really nice.",
+      "time": 36.55,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l13",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "đẹp, dễ chịu, tuyệt",
+      "example": "Fantastic. It's on Ontario Street. It's really nice.",
+      "time": 36.55,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "look tired",
+      "ipa": "/lʊk ˈtaɪərd/",
+      "pos": "cụm động từ",
+      "meaning": "trông có vẻ mệt mỏi",
+      "example": "You look tired.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/lʊk ˈtaɪəd/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "last night",
+      "ipa": "/læst naɪt/",
+      "pos": "cụm danh từ",
+      "meaning": "tối hôm qua, đêm qua",
+      "example": "Did you sleep okay last night?",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/lɑːst naɪt/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "all night",
+      "ipa": "/ɔːl naɪt/",
+      "pos": "cụm danh từ",
+      "meaning": "suốt cả đêm, thâu đêm",
+      "example": "I went to a nightclub last night and danced all night.",
+      "time": 13.29,
+      "level": "A2",
+      "ipaUk": "/ɔːl naɪt/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "Oh, yeah?",
+      "ipa": "/əʊ jeə/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Ồ, vậy à? / Thật sao?",
+      "example": "Oh, yeah? Did you have a good time?",
+      "time": 17.7,
+      "level": "A2",
+      "ipaUk": "/əʊ jeə/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "have a good time",
+      "ipa": "/hæv ə ɡʊd taɪm/",
+      "pos": "cụm động từ",
+      "meaning": "có khoảng thời gian vui vẻ, đi chơi vui",
+      "example": "Oh, yeah? Did you have a good time?",
+      "time": 17.7,
+      "level": "A1",
+      "ipaUk": "/hæv ə ɡʊd taɪm/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "be beat",
+      "ipa": "/biː biːt/",
+      "pos": "thành ngữ",
+      "meaning": "mệt lử, kiệt sức (văn nói Mỹ)",
+      "example": "I had a wonderful time, but I'm beat today.",
+      "time": 21.37,
+      "level": "B2",
+      "ipaUk": "/biː biːt/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "at about",
+      "ipa": "/ət əˈbaʊt/",
+      "pos": "cụm giới từ",
+      "meaning": "vào khoảng (mấy giờ)",
+      "example": "I left at about 3:00 a.m.",
+      "time": 27.94,
+      "level": "A2",
+      "ipaUk": "/ət əˈbaʊt/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "I'm not surprised",
+      "ipa": "/aɪm nɑːt sərˈpraɪzd/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi không hề ngạc nhiên",
+      "example": "I'm not surprised that you're tired.",
+      "time": 31.32,
+      "level": "A2",
+      "ipaUk": "/aɪm nɒt səˈpraɪzd/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "You look [adj].",
+      "meaning": "Trông bạn có vẻ [tính từ] đấy.",
+      "nuance": "Câu mở đầu cực tự nhiên để hỏi thăm hoặc khen ngợi diện mạo/trạng thái của người đối diện.",
+      "quote": "You look tired.",
+      "time": 2.42,
+      "examples": [
+        "You look stressed—do you need a hand with that report?",
+        "You look really refreshed after your vacation!"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "Did you [base verb] okay [last night / yesterday]?",
+      "meaning": "[Tối qua / Hôm qua] bạn [làm gì] có ổn không?",
+      "nuance": "Cách hỏi thăm thân mật, nhẹ nhàng bằng quá khứ đơn + trạng từ 'okay'.",
+      "quote": "Did you sleep okay last night?",
+      "time": 4.84,
+      "examples": [
+        "Did you get home okay last night in that heavy rain?",
+        "Did you settle in okay at the new office?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "What did you do [yesterday / last weekend]?",
+      "meaning": "[Hôm qua / Cuối tuần rồi] bạn đã làm gì?",
+      "nuance": "Câu hỏi thăm kinh điển nhất trong small talk; luyện đọc gọn 'What did you' thành /ˈwʌd.ɪ.dʒə/.",
+      "quote": "Why? What did you do yesterday?",
+      "time": 10.38,
+      "examples": [
+        "What did you do last weekend? Did you go anywhere fun?",
+        "What did you do after work yesterday?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "Did you have a [good / great] time?",
+      "meaning": "Bạn đi chơi / tham gia có vui không?",
+      "nuance": "Dùng sau khi ai đó kể vừa đi tiệc, đi du lịch, đi xem phim hay hẹn hò về.",
+      "quote": "Oh, yeah? Did you have a good time?",
+      "time": 17.7,
+      "examples": [
+        "Did you have a good time at the concert?",
+        "Did you have a great time visiting your family?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "I had a wonderful time, but I'm [adj] today.",
+      "meaning": "Tôi đã có khoảng thời gian tuyệt vời, nhưng hôm nay tôi [tính từ] lắm.",
+      "nuance": "Cấu trúc trả lời cân bằng: khen trải nghiệm trước rồi than nhẹ tình trạng hiện tại bằng 'but'.",
+      "quote": "I had a wonderful time, but I'm beat today.",
+      "time": 21.37,
+      "examples": [
+        "I had a wonderful time on the hike, but I'm sore today.",
+        "I had a wonderful time at the wedding, but I'm exhausted today."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "What time did you [leave / get home / arrive]?",
+      "meaning": "Mấy giờ bạn đã [rời đi / về nhà / đến nơi]?",
+      "nuance": "Mẫu câu hỏi mốc thời gian trong quá khứ cực kỳ hữu dụng trong giao tiếp hàng ngày.",
+      "quote": "What time did you leave the nightclub?",
+      "time": 25.42,
+      "examples": [
+        "What time did you leave the office last night?",
+        "What time did you get home from the airport?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l11",
+      "chunk": "I'm not surprised that [clause].",
+      "meaning": "Tôi không ngạc nhiên chút nào khi [mệnh đề].",
+      "nuance": "Cách phản hồi cho thấy bạn hiểu rõ nguyên nhân – kết quả trong câu chuyện đối phương vừa kể.",
+      "quote": "I'm not surprised that you're tired.",
+      "time": 31.32,
+      "examples": [
+        "I'm not surprised that the tickets sold out so fast.",
+        "I'm not surprised that you got promoted—you worked so hard."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c8",
+      "lineId": "l12",
+      "chunk": "Which [place / noun] did you go to?",
+      "meaning": "Bạn đã đi đến [địa điểm] nào vậy?",
+      "nuance": "Nhớ đặt giới từ 'to' ở cuối câu hỏi khi dùng với động từ 'go'.",
+      "quote": "Which nightclub did you go to?",
+      "time": 34.01,
+      "examples": [
+        "Which café did you go to for breakfast?",
+        "Which hotel did you stay at in Da Nang?"
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Trông cậu có vẻ mệt đấy. Tối qua cậu ngủ có ngon không?",
+      "en": "You look tired. Did you sleep okay last night?",
+      "tip": "Đọc 'Did you' thành /ˈdɪdʒ.ə/ và lược nhẹ /t/ ở 'last night'.",
+      "backchain": [
+        "last night?",
+        "Did you sleep okay last night?",
+        "You look tired. Did you sleep okay last night?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Sao thế? Hôm qua cậu đã làm gì?",
+      "en": "Why? What did you do yesterday?",
+      "tip": "Đọc gọn 'What did you' thành /ˈwʌd.ɪ.dʒə/.",
+      "backchain": [
+        "do yesterday?",
+        "What did you do yesterday?",
+        "Why? What did you do yesterday?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Tối qua tớ đi hộp đêm và nhảy suốt cả đêm.",
+      "en": "I went to a nightclub last night and danced all night.",
+      "tip": "Đọc đuôi '-ed' của 'danced' là /t/ rồi nối vào 'all': /dænst‿ɔːl/.",
+      "backchain": [
+        "and danced all night.",
+        "nightclub last night and danced all night.",
+        "I went to a nightclub last night and danced all night."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Ồ, vậy à? Cậu đi chơi có vui không?",
+      "en": "Oh, yeah? Did you have a good time?",
+      "tip": "Nối 'have_a' (/hæv‿ə/) và lên giọng cuối câu hỏi Yes/No.",
+      "backchain": [
+        "a good time?",
+        "Did you have a good time?",
+        "Oh, yeah? Did you have a good time?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Tớ đã có khoảng thời gian tuyệt vời, nhưng hôm nay tớ mệt lử rồi.",
+      "en": "I had a wonderful time, but I'm beat today.",
+      "tip": "Nối 'had_a' (/ˈhæd‿ə/) và 'but_I'm' (/bət̬‿aɪm/).",
+      "backchain": [
+        "but I'm beat today.",
+        "a wonderful time, but I'm beat today.",
+        "I had a wonderful time, but I'm beat today."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Mấy giờ cậu rời hộp đêm vậy?",
+      "en": "What time did you leave the nightclub?",
+      "tip": "Gộp /t/ ở 'What time', đọc lướt 'did you' thành /dɪdʒ.ə/.",
+      "backchain": [
+        "leave the nightclub?",
+        "did you leave the nightclub?",
+        "What time did you leave the nightclub?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Tớ rời đi vào khoảng 3 giờ sáng.",
+      "en": "I left at about 3:00 a.m.",
+      "tip": "Nối 'left_at_about' (/left‿ət̬‿əˈbaʊt/).",
+      "backchain": [
+        "at about 3:00 a.m.",
+        "I left at about 3:00 a.m."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Tớ không ngạc nhiên khi cậu mệt đâu. Cậu đã đi hộp đêm nào thế?",
+      "en": "I'm not surprised that you're tired. Which nightclub did you go to?",
+      "tip": "Nhớ giữ giới từ 'to' ở cuối câu hỏi 'Which nightclub did you go to?'.",
+      "backchain": [
+        "did you go to?",
+        "Which nightclub did you go to?",
+        "I'm not surprised that you're tired. Which nightclub did you go to?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Đồng nghiệp hỏi thăm buổi sáng (Morning Check-in)",
+      "scenario": "Bạn đến công ty sáng nay với vẻ mặt buồn ngủ vì tối qua đi dự tiệc sinh nhật bạn thân về muộn.",
+      "question": "Hey, you look really tired today! Did you sleep okay last night? What did you do?",
+      "targetChunks": [
+        "I had a wonderful time, but I'm [adj] today.",
+        "Did you [base verb] okay [last night / yesterday]?"
+      ],
+      "sampleAnswer": "No, I didn't! I went to my friend's birthday party and stayed out until late. I had a wonderful time, but I'm beat today because I left at about 2:00 a.m."
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn bè kể chuyện đi chơi tối qua (Catching Up)",
+      "scenario": "Bạn của bạn kể rằng tối qua đi xem liveshow ca nhạc ngoài trời rồi về nhà lúc 1 giờ sáng nên hôm nay khá đuối.",
+      "question": "I went to a live music show last night and didn't get home until 1:00 a.m., so I can barely keep my eyes open!",
+      "targetChunks": [
+        "Did you have a [good / great] time?",
+        "I'm not surprised that [clause]."
+      ],
+      "sampleAnswer": "Oh, yeah? I'm not surprised that you're tired! Did you have a good time? Which venue did you go to?"
+    },
+    {
+      "id": "rp3",
+      "role": "Hỏi xin địa chỉ quán hay (Asking for Recommendations)",
+      "scenario": "Đồng nghiệp khoe cuối tuần rồi vừa đi một quán cà phê hoặc nhà hàng mới rất ổn và bạn muốn hỏi địa chỉ.",
+      "question": "I tried a new restaurant last night with my friends—the food was amazing!",
+      "targetChunks": [
+        "Which [place / noun] did you go to?",
+        "What time did you [leave / get home / arrive]?"
+      ],
+      "sampleAnswer": "That sounds awesome! Which restaurant did you go to, and what street is it on? What time did you get there to avoid the crowd?"
+    }
+  ],
+  "step5Prompts": [
+    "Kể lại bằng tiếng Anh 3 việc bạn đã làm hôm qua hoặc tối qua (dùng thì quá khứ đơn và mốc giờ với 'at about ...').",
+    "Dùng mẫu 'I had a wonderful time, but I'm ... today.' để nói về một buổi đi chơi hoặc chuyến đi khiến bạn vừa vui vừa thấm mệt.",
+    "Đóng vai người hỏi thăm một đồng nghiệp trông mệt mỏi, kết hợp liên tiếp 3 câu: 'You look ...', 'Did you sleep okay last night?' và 'I'm not surprised that ...'."
+  ]
+}

@@ -1,0 +1,746 @@
+{
+  "id": "dd-54-not-so-young",
+  "order": 49,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/54-not-so-young.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/54-not-so-young.452/listen-and-type",
+  "title": "54. Not So Young — Không còn trẻ nữa",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Gia đình, Tuổi tác & Kỷ niệm",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.68,
+  "context": "Đoạn hội thoại dí dỏm giữa hai người bạn lâu năm (trình độ A2): họ trò chuyện về chuyện con cái đã sắp tốt nghiệp trung học và bồi hồi nhận ra cả hai đang dần có tuổi. Khi người A cố phủ nhận bằng lý lẽ hồi kết hôn còn rất trẻ, người B hài hước nhắc khéo chuyện đó đã cách đây tận 25 năm rồi.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.76,
+      "speaker": "A",
+      "text": "My son is graduating from high school today!",
+      "vi": "Con trai mình hôm nay tốt nghiệp trung học rồi đấy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "graduating from",
+          "detail": "'graduate from + tên/cấp trường' nghĩa là tốt nghiệp từ trường nào đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "son is graduating",
+          "detail": "Nối /n/ cuối 'son' sang 'is' (/sʌn‿ɪz/); chữ 'du' trong 'graduating' đọc là âm /dʒ/ (/ˈɡrædʒ.u.eɪ.t̬ɪŋ/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.31,
+      "end": 6.6,
+      "speaker": "B",
+      "text": "And my daughter is graduating next year.",
+      "vi": "Còn con gái mình thì năm sau cũng tốt nghiệp.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "next year",
+          "detail": "Năm tới; không thêm giới từ 'in' trước cụm 'next year'."
+        },
+        {
+          "type": "speech",
+          "phrase": "next year",
+          "detail": "Âm /t/ cuối 'next' gặp /j/ đầu 'year' thường đồng hóa nhẹ thành âm /tʃ/, nghe như 'neks-chɪr'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.15,
+      "end": 9.02,
+      "speaker": "A",
+      "text": "How old is she?",
+      "vi": "Con bé bao nhiêu tuổi rồi?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "How old is she?",
+          "detail": "Nối mượt cả câu: /haʊ‿woʊl.dɪʃ.i/ — 'How old' nối /w/, 'old is' nối /d/, còn 'is she' gộp âm xát."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.57,
+      "end": 11.63,
+      "speaker": "B",
+      "text": "She's sixteen.",
+      "vi": "Con bé mười sáu tuổi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "sixteen",
+          "detail": "Nhấn trọng âm vào âm tiết thứ 2 (/ˌsɪkˈstiːn/) để phân biệt rõ với 'sixty' (60 - nhấn âm đầu /ˈsɪk.sti/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.18,
+      "end": 14.37,
+      "speaker": "A",
+      "text": "I remember when she was a baby.",
+      "vi": "Mình vẫn nhớ hồi con bé còn là em bé sơ sinh.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "remember when",
+          "detail": "Cấu trúc 'remember when + mệnh đề quá khứ' dùng để hồi tưởng lại một kỷ niệm xưa."
+        },
+        {
+          "type": "speech",
+          "phrase": "was a",
+          "detail": "Cụm 'was a' đọc lướt nhẹ và nối âm /z/ sang /ə/ thành /wəz‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.92,
+      "end": 18.47,
+      "speaker": "B",
+      "text": "I know. We're getting old.",
+      "vi": "Mình biết. Bọn mình đang già đi rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "getting old",
+          "detail": "'get + tính từ' diễn tả sự thay đổi trạng thái dần dần (già đi, mệt đi, tối dần)."
+        },
+        {
+          "type": "speech",
+          "phrase": "getting old",
+          "detail": "Chữ 'tt' trong 'getting' đọc thành flap T giọng Mỹ (/ˈɡet̬.ɪŋ/) rồi nối mượt sang 'old'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.02,
+      "end": 20.89,
+      "speaker": "A",
+      "text": "Don't say that!",
+      "vi": "Đừng nói thế chứ!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Don't say",
+          "detail": "Âm /t/ cuối 'Don't' chặn hơi trước phụ âm /s/ của 'say', đọc tự nhiên nghe như 'dohn say'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.44,
+      "end": 24.85,
+      "speaker": "B",
+      "text": "Why not? It's true.",
+      "vi": "Sao lại không? Đúng thế mà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Why not?",
+          "detail": "Câu hỏi ngắn rất linh hoạt: ở đây mang nghĩa vặn lại 'Sao lại không (được nói thế)?'."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 25.4,
+      "end": 29.1,
+      "speaker": "A",
+      "text": "No, it isn't. We were young when we got married.",
+      "vi": "Không phải đâu. Hồi kết hôn bọn mình còn trẻ lắm mà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "got married",
+          "detail": "Quá khứ của 'get married' (kết hôn, lập gia đình)."
+        },
+        {
+          "type": "speech",
+          "phrase": "it isn't",
+          "detail": "Âm /t/ của 'it' nằm giữa hai nguyên âm nên đọc thành flap T nối sang 'isn't' (/ɪt̬‿ˈɪz.ənt/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 29.65,
+      "end": 33.68,
+      "speaker": "B",
+      "text": "That's right, but we got married 25 years ago!",
+      "vi": "Đúng thật, nhưng chuyện bọn mình kết hôn đã từ 25 năm trước rồi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "25 years ago",
+          "detail": "'khoảng thời gian + ago' luôn đi với thì quá khứ đơn để chỉ thời điểm cách đây bao lâu."
+        },
+        {
+          "type": "speech",
+          "phrase": "years ago",
+          "detail": "Nối âm /z/ cuối 'years' sang nguyên âm của 'ago' nghe liền thành /jɪrz‿əˈɡoʊ/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "My son is graduating from",
+      "pronounced": "may sʌn-ɪz GRAJ-oo-ay-dɪŋ frəm",
+      "explain": "Nối /n/ của 'son' sang 'is'; chữ 'du' trong 'graduating' đọc là /dʒ/, 't' đọc flap T /t̬/, và 'from' giảm âm thành /frəm/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "high school today",
+      "pronounced": "hay skool tə-DAY",
+      "explain": "Đọc âm /l/ tối cuối 'school' rồi chuyển mượt sang 'today'; 'today' giảm âm tiết đầu về /tə/ và nhấn âm 2.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.31,
+      "phrase": "graduating next year",
+      "pronounced": "GRAJ-oo-ay-dɪŋ neks-chɪr",
+      "explain": "Âm /t/ cuối 'next' gặp bán nguyên âm /j/ đầu 'year' thường đồng hóa thành âm /tʃ/ rất tự nhiên trong giọng Mỹ.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.15,
+      "phrase": "How old is she?",
+      "pronounced": "how-wohl-dɪʃ-ee",
+      "explain": "Ba chỗ nối liên tiếp: nối /w/ ở 'How old', nối /d/ ở 'old is', và gộp âm xát /z/ + /ʃ/ ở 'is she'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.57,
+      "phrase": "She's sixteen.",
+      "pronounced": "sheez sɪk-STEEN",
+      "explain": "Kéo dài nguyên âm /iː/ và nhấn mạnh âm tiết thứ hai 'TEEN' để tránh nghe nhầm sang số 60 ('SIX-ty').",
+      "level": "A1"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.18,
+      "phrase": "when she was a baby",
+      "pronounced": "wen shee wəz-ə BAY-bee",
+      "explain": "'was a' giảm âm và nối /z/ sang /ə/ thành /wəz‿ə/, đọc rất nhẹ so với 'baby'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.92,
+      "phrase": "We're getting old.",
+      "pronounced": "wɪr GE-dɪŋ ohld",
+      "explain": "'We're' rút gọn thành /wɪr/; 'tt' trong 'getting' đọc thành flap T (/ˈɡet̬.ɪŋ/) rồi nối sang 'old'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.02,
+      "phrase": "Don't say that!",
+      "pronounced": "dohn say ðæt",
+      "explain": "Âm /t/ cuối 'Don't' bị chặn hơi (glottal/stop T) trước phụ âm /s/ của 'say' giúp câu nói trôi chảy hơn.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 25.4,
+      "phrase": "No, it isn't.",
+      "pronounced": "noh ɪ-dɪz-ən",
+      "explain": "Âm /t/ cuối 'it' đứng giữa hai nguyên âm biến thành flap T nối liền với 'isn't' (/ɪt̬‿ˈɪz.ənt/); âm /t/ cuối chặn hơi.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 25.4,
+      "phrase": "when we got married",
+      "pronounced": "wen wee gɑːt̚ MER-eed",
+      "explain": "Âm /t/ cuối 'got' chặn hơi trước /m/ của 'married'; chú ý 'married' nhấn âm 1 và có đuôi '-ed' đọc /d/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 29.65,
+      "phrase": "25 years ago!",
+      "pronounced": "twen-ee-fayv yɪrz-ə-GOH",
+      "explain": "Giọng Mỹ hay lược /t/ thứ hai trong 'twenty' (/ˈtwen.i/); nối âm /z/ cuối 'years' sang 'ago' thành /jɪrz‿əˈɡoʊ/.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "son",
+      "ipa": "/sʌn/",
+      "pos": "n",
+      "meaning": "con trai",
+      "example": "My son is graduating from high school today!",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/sʌn/"
+    },
+    {
+      "lineId": "l1",
+      "word": "graduating",
+      "ipa": "/ˈɡrædʒueɪtɪŋ/",
+      "pos": "v",
+      "meaning": "đang tốt nghiệp, sắp tốt nghiệp (V-ing của graduate)",
+      "example": "My son is graduating from high school today!",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/ˈɡrædʒueɪtɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "from",
+      "ipa": "/frʌm/",
+      "pos": "prep",
+      "meaning": "từ (đi với graduate from – tốt nghiệp từ)",
+      "example": "My son is graduating from high school today!",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/frɒm/"
+    },
+    {
+      "lineId": "l1",
+      "word": "high",
+      "ipa": "/haɪ/",
+      "pos": "adj",
+      "meaning": "cao (trong high school – trường trung học phổ thông)",
+      "example": "My son is graduating from high school today!",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/haɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "school",
+      "ipa": "/skuːl/",
+      "pos": "n",
+      "meaning": "trường học",
+      "example": "My son is graduating from high school today!",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/skuːl/"
+    },
+    {
+      "lineId": "l1",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm nay",
+      "example": "My son is graduating from high school today!",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "daughter",
+      "ipa": "/ˈdɔːtər/",
+      "pos": "n",
+      "meaning": "con gái",
+      "example": "And my daughter is graduating next year.",
+      "time": 3.31,
+      "level": "A1",
+      "ipaUk": "/ˈdɔːtə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "next",
+      "ipa": "/nekst/",
+      "pos": "adj",
+      "meaning": "kế tiếp, sau (năm sau)",
+      "example": "And my daughter is graduating next year.",
+      "time": 3.31,
+      "level": "A1",
+      "ipaUk": "/nekst/"
+    },
+    {
+      "lineId": "l2",
+      "word": "year",
+      "ipa": "/jɪr/",
+      "pos": "n",
+      "meaning": "năm",
+      "example": "And my daughter is graduating next year.",
+      "time": 3.31,
+      "level": "A1",
+      "ipaUk": "/jɪə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "old",
+      "ipa": "/əʊld/",
+      "pos": "adj",
+      "meaning": "già, lớn tuổi (hoặc dùng hỏi tuổi: how old)",
+      "example": "How old is she?",
+      "time": 7.15,
+      "level": "A1",
+      "ipaUk": "/əʊld/"
+    },
+    {
+      "lineId": "l4",
+      "word": "sixteen",
+      "ipa": "/ˌsɪksˈtiːn/",
+      "pos": "num",
+      "meaning": "mười sáu (16)",
+      "example": "She's sixteen.",
+      "time": 9.57,
+      "level": "A1",
+      "ipaUk": "/ˌsɪksˈtiːn/"
+    },
+    {
+      "lineId": "l5",
+      "word": "remember",
+      "ipa": "/rɪˈmembər/",
+      "pos": "v",
+      "meaning": "nhớ, ghi nhớ",
+      "example": "I remember when she was a baby.",
+      "time": 12.18,
+      "level": "A1",
+      "ipaUk": "/rɪˈmembə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "when",
+      "ipa": "/wen/",
+      "pos": "conj",
+      "meaning": "khi, hồi mà",
+      "example": "I remember when she was a baby.",
+      "time": 12.18,
+      "level": "A1",
+      "ipaUk": "/wen/"
+    },
+    {
+      "lineId": "l5",
+      "word": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "pos": "n",
+      "meaning": "em bé, trẻ sơ sinh",
+      "example": "I remember when she was a baby.",
+      "time": 12.18,
+      "level": "A1",
+      "ipaUk": "/ˈbeɪbi/"
+    },
+    {
+      "lineId": "l6",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I know. We're getting old.",
+      "time": 14.92,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "getting",
+      "ipa": "/ˈɡetɪŋ/",
+      "pos": "v",
+      "meaning": "đang trở nên, dần trở thành (V-ing của get)",
+      "example": "I know. We're getting old.",
+      "time": 14.92,
+      "level": "A1",
+      "ipaUk": "/ˈɡetɪŋ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "v",
+      "meaning": "nói",
+      "example": "Don't say that!",
+      "time": 19.02,
+      "level": "A1",
+      "ipaUk": "/seɪ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "true",
+      "ipa": "/truː/",
+      "pos": "adj",
+      "meaning": "đúng, có thật",
+      "example": "Why not? It's true.",
+      "time": 21.44,
+      "level": "A1",
+      "ipaUk": "/truː/"
+    },
+    {
+      "lineId": "l9",
+      "word": "young",
+      "ipa": "/jʌŋ/",
+      "pos": "adj",
+      "meaning": "trẻ, trẻ tuổi",
+      "example": "No, it isn't. We were young when we got married.",
+      "time": 25.4,
+      "level": "A1",
+      "ipaUk": "/jʌŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "đã (trở nên / kết hôn – quá khứ của get)",
+      "example": "No, it isn't. We were young when we got married.",
+      "time": 25.4,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "married",
+      "ipa": "/ˈmærid/",
+      "pos": "adj",
+      "meaning": "đã kết hôn, có gia đình",
+      "example": "No, it isn't. We were young when we got married.",
+      "time": 25.4,
+      "level": "A1",
+      "ipaUk": "/ˈmærid/"
+    },
+    {
+      "lineId": "l10",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "đúng, chính xác",
+      "example": "That's right, but we got married 25 years ago!",
+      "time": 29.65,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "but",
+      "ipa": "/bʌt/",
+      "pos": "conj",
+      "meaning": "nhưng",
+      "example": "That's right, but we got married 25 years ago!",
+      "time": 29.65,
+      "level": "A1",
+      "ipaUk": "/bʌt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "ago",
+      "ipa": "/əˈɡəʊ/",
+      "pos": "adv",
+      "meaning": "cách đây, về trước",
+      "example": "That's right, but we got married 25 years ago!",
+      "time": 29.65,
+      "level": "A1",
+      "ipaUk": "/əˈɡəʊ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "graduate from",
+      "ipa": "/ˈɡrædʒueɪt frʌm/",
+      "pos": "cụm động từ",
+      "meaning": "tốt nghiệp từ (một trường / cấp học)",
+      "example": "My son is graduating from high school today!",
+      "time": 0.0,
+      "level": "B1",
+      "ipaUk": "/ˈɡrædʒueɪt frɒm/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "high school",
+      "ipa": "/haɪ skuːl/",
+      "pos": "cụm danh từ",
+      "meaning": "trường trung học phổ thông (cấp 3)",
+      "example": "My son is graduating from high school today!",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/haɪ skuːl/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "next year",
+      "ipa": "/nekst jɪr/",
+      "pos": "cụm danh từ",
+      "meaning": "năm sau, năm tới",
+      "example": "And my daughter is graduating next year.",
+      "time": 3.31,
+      "level": "A1",
+      "ipaUk": "/nekst jɪə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "get old",
+      "ipa": "/ɡet əʊld/",
+      "pos": "cụm động từ",
+      "meaning": "già đi, có tuổi",
+      "example": "I know. We're getting old.",
+      "time": 14.92,
+      "level": "A2",
+      "ipaUk": "/ɡet əʊld/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "Why not?",
+      "ipa": "/waɪ nɑːt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Sao lại không?",
+      "example": "Why not? It's true.",
+      "time": 21.44,
+      "level": "A1",
+      "ipaUk": "/waɪ nɒt/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "get married",
+      "ipa": "/ɡet ˈmærid/",
+      "pos": "cụm động từ",
+      "meaning": "kết hôn, cưới nhau",
+      "example": "No, it isn't. We were young when we got married.",
+      "time": 25.4,
+      "level": "A2",
+      "ipaUk": "/ɡet ˈmærid/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "That's right",
+      "ipa": "/ðæts raɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Đúng vậy, chính xác",
+      "example": "That's right, but we got married 25 years ago!",
+      "time": 29.65,
+      "level": "A1",
+      "ipaUk": "/ðæts raɪt/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "years ago",
+      "ipa": "/jɪrz əˈɡəʊ/",
+      "pos": "cụm trạng từ",
+      "meaning": "cách đây ... năm",
+      "example": "That's right, but we got married 25 years ago!",
+      "time": 29.65,
+      "level": "A1",
+      "ipaUk": "/jɪəz əˈɡəʊ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "[Someone] is graduating from [school] [time].",
+      "meaning": "[Ai đó] sắp tốt nghiệp [trường / cấp học] vào [thời điểm].",
+      "nuance": "Dùng thì hiện tại tiếp diễn cho sự kiện đã ấn định lịch trong tương lai gần; nhớ đi kèm giới từ 'from'.",
+      "quote": "My son is graduating from high school today!",
+      "time": 0.0,
+      "examples": [
+        "My younger sister is graduating from college this June.",
+        "He is graduating from medical school next spring."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "How old is [he / she / someone]?",
+      "meaning": "[Anh ấy / Cô ấy / Ai đó] bao nhiêu tuổi rồi?",
+      "nuance": "Câu hỏi tuổi cơ bản, dùng rất tự nhiên khi hỏi thăm con cái, em nhỏ hoặc thú cưng của người khác.",
+      "quote": "How old is she?",
+      "time": 7.15,
+      "examples": [
+        "How old is your youngest son now?",
+        "How old is this building?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "I remember when [past clause].",
+      "meaning": "Tôi vẫn nhớ hồi mà [sự việc trong quá khứ].",
+      "nuance": "Cực kỳ giàu cảm xúc khi ôn lại kỷ niệm cũ với bạn bè, người thân hoặc đồng nghiệp lâu năm.",
+      "quote": "I remember when she was a baby.",
+      "time": 12.18,
+      "examples": [
+        "I remember when we first moved into this office.",
+        "I remember when this neighborhood was so quiet."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "I know. We're getting [adj].",
+      "meaning": "Tôi biết mà. Chúng ta đang dần trở nên [tính từ] rồi.",
+      "nuance": "'I know.' ở đầu câu thể hiện sự đồng cảm mạnh; kết hợp 'get + adj' diễn tả quá trình biến đổi dần dần.",
+      "quote": "I know. We're getting old.",
+      "time": 14.92,
+      "examples": [
+        "I know. We're getting busier every month.",
+        "I know. It's getting late, so we should head home."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "Don't say that!",
+      "meaning": "Đừng nói như thế chứ!",
+      "nuance": "Cách phản ứng nhanh đầy thiện chí khi ai đó nói điều bi quan, tự ti hoặc trêu chọc về tuổi tác.",
+      "quote": "Don't say that!",
+      "time": 19.02,
+      "examples": [
+        "Don't say that! You did a great job on the presentation.",
+        "Don't say that! We still have plenty of time to fix it."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "[Subject] was/were [adj] when [past clause].",
+      "meaning": "[Ai đó] đã rất [tính từ] hồi [một mốc trong quá khứ].",
+      "nuance": "Mẫu câu chuẩn để kể lại trạng thái hoặc cảm xúc của mình tại một dấu mốc đáng nhớ trước đây.",
+      "quote": "No, it isn't. We were young when we got married.",
+      "time": 25.4,
+      "examples": [
+        "I was really nervous when I started my first job.",
+        "They were so excited when they bought their first house."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "That's right, but [past clause] [number] years ago!",
+      "meaning": "Đúng vậy, nhưng chuyện đó đã xảy ra cách đây [số] năm rồi!",
+      "nuance": "Khéo léo công nhận ý đối phương bằng 'That's right' trước khi dùng 'but' để phản biện nhẹ nhàng hoặc tạo tình huống hài.",
+      "quote": "That's right, but we got married 25 years ago!",
+      "time": 29.65,
+      "examples": [
+        "That's right, but we visited that city ten years ago!",
+        "That's right, but I learned French fifteen years ago!"
+      ],
+      "level": "A2"
+    }
+  ]
+}

@@ -1,0 +1,975 @@
+{
+  "id": "dd-99-bad-room-service",
+  "order": 90,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/99-bad-room-service.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/99-bad-room-service.1404/listen-and-type",
+  "title": "99. Bad room service — Dịch vụ phòng kém",
+  "subtitle": "DailyDictation • Hội thoại B1 (9 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Khách sạn & Xử lý sự cố dịch vụ phòng",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 35.1,
+  "context": "Đoạn hội thoại thực tế giữa hai vị khách đang lưu trú tại khách sạn (trình độ B1): họ phát hiện phòng mình hôm nay vẫn chưa được dọn dẹp và còn nguyên sự bừa bộn khi quay về. Hai người thống nhất sẽ gọi điện cho quầy lễ tân trước để nhờ cử nhân viên lên dọn sớm, đồng thời nhắc luôn về những chiếc gối thêm đã yêu cầu từ sáng.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.47,
+      "speaker": "A",
+      "text": "Did you notice that our room wasn't cleaned today?",
+      "vi": "Anh có để ý thấy hôm nay phòng mình chưa được dọn không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "wasn't cleaned",
+          "detail": "Câu bị động quá khứ đơn ('was not + V3') diễn tả căn phòng chưa được dọn dẹp; đuôi '-ed' sau /n/ đọc là /d/ (/kliːnd/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Did you notice that our",
+          "detail": "'Did you' gộp thành /ˈdɪdʒ.ə/; âm /t/ cuối 'that' nối với 'our' đọc thành flap T (/ðət̬‿ɑːr/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.02,
+      "end": 5.28,
+      "speaker": "B",
+      "text": "Yes, I did.",
+      "vi": "Có, anh thấy rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Yes, I did.",
+          "detail": "Câu trả lời ngắn chuẩn xác cho câu hỏi quá khứ đơn bắt đầu bằng 'Did you...?'; nhấn nhẹ vào 'did' để xác nhận."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.83,
+      "end": 10.27,
+      "speaker": "B",
+      "text": "I was quite surprised when I got back and saw the mess still there.",
+      "vi": "Anh khá bất ngờ khi quay về và thấy đống bừa bộn vẫn còn nguyên đó.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "got back / mess",
+          "detail": "'get back' là cụm động từ nghĩa là quay trở về; 'mess' (/mes/) là sự bừa bộn, cảnh lộn xộn."
+        },
+        {
+          "type": "speech",
+          "phrase": "when I got back and",
+          "detail": "Nối /n/ của 'when' sang 'I' (/wen‿aɪ/); âm /t/ cuối 'got' chặn hơi trước /b/ của 'back' và 'and' giảm thành /ən/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.82,
+      "end": 14.63,
+      "speaker": "A",
+      "text": "Do you think we should call the front desk or go down there ourselves?",
+      "vi": "Anh nghĩ mình nên gọi xuống lễ tân hay tự đi xuống đó luôn?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "front desk / ourselves",
+          "detail": "'front desk' là quầy lễ tân khách sạn; đại từ phản thân 'ourselves' đặt ở cuối câu để nhấn mạnh ý 'tự chính mình đi'."
+        },
+        {
+          "type": "speech",
+          "phrase": "Do you think ... front desk or",
+          "detail": "'Do you' giảm thành /dəjə/; âm /t/ trong 'front' chặn hơi trước /d/ của 'desk', còn 'or' đọc yếu thành /ər/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 15.18,
+      "end": 18.54,
+      "speaker": "B",
+      "text": "Let's call them first and see what they say.",
+      "vi": "Mình cứ gọi cho họ trước xem họ nói sao đã.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "see what they say",
+          "detail": "Cụm giao tiếp rất tự nhiên nghĩa là 'xem phản hồi / câu trả lời của họ thế nào'."
+        },
+        {
+          "type": "speech",
+          "phrase": "call them first and",
+          "detail": "'them' giảm âm thành /ðəm/ hoặc /əm/ nối liền sau 'call'; âm /t/ của 'first' thường lược nhẹ trước /ən/ ('and')."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 19.09,
+      "end": 22.33,
+      "speaker": "B",
+      "text": "Maybe they just missed our room by mistake.",
+      "vi": "Biết đâu họ chỉ vô tình bỏ sót phòng mình thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "missed ... by mistake",
+          "detail": "'miss' trong ngữ cảnh này là bỏ sót; 'by mistake' là cụm giới từ cố định nghĩa là 'do nhầm lẫn, do sơ suất'."
+        },
+        {
+          "type": "speech",
+          "phrase": "just missed our",
+          "detail": "Âm /t/ trong 'just' rụng trước /m/; đuôi '-ed' của 'missed' đọc là /t/ và nối trực tiếp sang 'our' (/mɪst‿ɑːr/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.88,
+      "end": 26.0,
+      "speaker": "A",
+      "text": "Okay. I hope they can send someone up soon;",
+      "vi": "Được rồi. Em hy vọng họ có thể cử người lên sớm;",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "send someone up",
+          "detail": "Cụm động từ dùng rất chuẩn ở khách sạn/tòa nhà cao tầng: cử nhân viên đi lên phòng ở tầng trên."
+        },
+        {
+          "type": "speech",
+          "phrase": "send someone up",
+          "detail": "Âm /d/ cuối 'send' mờ đi trước /s/ của 'someone'; nối âm /n/ cuối 'someone' sang 'up' (/ˈsʌm.wʌn‿ʌp/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 26.55,
+      "end": 28.91,
+      "speaker": "A",
+      "text": "it's really not comfortable like this.",
+      "vi": "ở thế này thực sự không thoải mái chút nào.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "comfortable",
+          "detail": "Trong tiếng Anh Mỹ tự nhiên, 'comfortable' chỉ đọc gọn 3 âm tiết /ˈkʌmf.tər.bəl/ ('KʌMF-tər-bəl'), bỏ qua nguyên âm giữa."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 29.46,
+      "end": 35.1,
+      "speaker": "B",
+      "text": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "vi": "Ừ, và mình cũng nhắc họ luôn về mấy chiếc gối thêm mà sáng nay mình đã xin nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "remind them about / asked for",
+          "detail": "'remind someone about something' là nhắc ai nhớ việc gì; 'ask for something' là yêu cầu, xin thêm thứ gì."
+        },
+        {
+          "type": "speech",
+          "phrase": "the extra ... asked for",
+          "detail": "'the' trước nguyên âm của 'extra' đọc là /ðiː/; cụm phụ âm /skt/ trong 'asked' thường lược nhẹ /t/ trước 'for' (/æsk fər/)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Did you notice that our room",
+      "pronounced": "dɪ-jə NOH-dɪs ðə-dɑːr room",
+      "explain": "'Did you' gộp thành /ˈdɪdʒ.ə/; âm /t/ trong 'notice' và 'that' (khi nối sang 'our') đều đọc thành flap T mềm giọng Mỹ.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "wasn't cleaned today",
+      "pronounced": "WʌZ-ən kleend tə-DAY",
+      "explain": "Âm /t/ cuối 'wasn't' chặn hơi trước /k/; âm /d/ cuối 'cleaned' giữ hơi ngắn trước âm /t/ của 'today'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.83,
+      "phrase": "when I got back and saw",
+      "pronounced": "wen-ay gɑːt bæk ən saw",
+      "explain": "Nối âm /n/ của 'when' sang 'I'; âm /t/ ở cuối 'got' chặn hơi trước /b/ của 'back', còn 'and' giảm thành /ən/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 10.82,
+      "phrase": "Do you think we should call",
+      "pronounced": "də-yə θɪŋk wee shʊd kawl",
+      "explain": "'Do you' đọc lướt rất nhanh thành /dəjə/; âm /d/ cuối 'should' chặn hơi trước /k/ của 'call'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 10.82,
+      "phrase": "front desk or go down there",
+      "pronounced": "frʌnt desk ər goh down ðer",
+      "explain": "Âm /t/ ở cuối 'front' chặn hơi ngay trước âm /d/ của 'desk'; liên từ 'or' đọc rất nhẹ thành /ər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 15.18,
+      "phrase": "Let's call them first and see",
+      "pronounced": "lets kawl-əm fərst ən see",
+      "explain": "'them' giảm âm mạnh còn /ðəm/ hoặc /əm/ nối sau 'call'; âm /t/ cuối 'first' thường nuốt nhẹ trước 'and' (/ən/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 19.09,
+      "phrase": "just missed our room by mistake",
+      "pronounced": "jəs mɪs-tɑːr room by mɪ-STAYK",
+      "explain": "Âm /t/ cuối 'just' rụng trước /m/; đuôi '-ed' đọc là /t/ trong 'missed' nối thẳng sang nguyên âm đầu của 'our' (/mɪst‿ɑːr/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 22.88,
+      "phrase": "send someone up soon",
+      "pronounced": "sen SʌM-wʌn-ʌp soon",
+      "explain": "Âm /d/ ở cuối 'send' mờ đi giữa /n/ và /s/; nối âm /n/ cuối 'someone' sang 'up' nghe thành /ˈsʌm.wʌn‿ʌp/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 26.55,
+      "phrase": "not comfortable like this",
+      "pronounced": "nɑːt KʌMF-tər-bəl layk ðɪs",
+      "explain": "Lỗi phát âm rất hay gặp: người Mỹ đọc 'comfortable' gọn 3 âm tiết /ˈkʌmf.tər.bəl/, không đọc rời 4 âm tiết 'com-for-ta-ble'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 29.46,
+      "phrase": "remind them about the extra pillows",
+      "pronounced": "rɪ-MYND-əm ə-bowt ðee EK-strə PIL-ohz",
+      "explain": "'them' giảm thành /ðəm/ hoặc /əm/; mạo từ 'the' đứng trước nguyên âm /e/ của 'extra' nên đọc là /ðiː/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 29.46,
+      "phrase": "we asked for this morning",
+      "pronounced": "wee æsk fər ðɪs MOR-nɪŋ",
+      "explain": "Giản lược cụm phụ âm: âm /t/ ở cuối 'asked' (/æskt/) thường bị nuốt khi đứng ngay trước phụ âm /f/ của 'for' (/fər/).",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "notice",
+      "ipa": "/ˈnəʊtɪs/",
+      "pos": "v",
+      "meaning": "để ý, nhận thấy",
+      "example": "Did you notice that our room wasn't cleaned today?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈnəʊtɪs/"
+    },
+    {
+      "lineId": "l1",
+      "word": "room",
+      "ipa": "/ruːm/",
+      "pos": "n",
+      "meaning": "căn phòng",
+      "example": "Did you notice that our room wasn't cleaned today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ruːm/"
+    },
+    {
+      "lineId": "l1",
+      "word": "cleaned",
+      "ipa": "/kliːnd/",
+      "pos": "v",
+      "meaning": "được dọn dẹp, lau chùi (quá khứ phân từ của clean)",
+      "example": "Did you notice that our room wasn't cleaned today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/kliːnd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm nay",
+      "example": "Did you notice that our room wasn't cleaned today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "Yes",
+      "ipa": "/jes/",
+      "pos": "interj",
+      "meaning": "vâng, có",
+      "example": "Yes, I did.",
+      "time": 3.02,
+      "level": "A1",
+      "ipaUk": "/jes/"
+    },
+    {
+      "lineId": "l3",
+      "word": "quite",
+      "ipa": "/kwaɪt/",
+      "pos": "adv",
+      "meaning": "khá là, tương đối",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A1",
+      "ipaUk": "/kwaɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "surprised",
+      "ipa": "/sərˈpraɪzd/",
+      "pos": "adj",
+      "meaning": "ngạc nhiên, bất ngờ",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A2",
+      "ipaUk": "/səˈpraɪzd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "when",
+      "ipa": "/wen/",
+      "pos": "conj",
+      "meaning": "khi, lúc",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A1",
+      "ipaUk": "/wen/"
+    },
+    {
+      "lineId": "l3",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "đã quay về (quá khứ của get trong cụm get back)",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "back",
+      "ipa": "/bæk/",
+      "pos": "adv",
+      "meaning": "trở lại, trở về",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A1",
+      "ipaUk": "/bæk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "saw",
+      "ipa": "/sɔː/",
+      "pos": "v",
+      "meaning": "đã nhìn thấy (quá khứ của see)",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A1",
+      "ipaUk": "/sɔː/"
+    },
+    {
+      "lineId": "l3",
+      "word": "mess",
+      "ipa": "/mes/",
+      "pos": "n",
+      "meaning": "đống bừa bộn, cảnh lộn xộn",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "B1",
+      "ipaUk": "/mes/"
+    },
+    {
+      "lineId": "l3",
+      "word": "still",
+      "ipa": "/stɪl/",
+      "pos": "adv",
+      "meaning": "vẫn còn",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A1",
+      "ipaUk": "/stɪl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, ngay tại chỗ đó",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, cho rằng",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "modal v",
+      "meaning": "nên",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "v",
+      "meaning": "gọi điện thoại",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A1",
+      "ipaUk": "/kɔːl/"
+    },
+    {
+      "lineId": "l4",
+      "word": "front",
+      "ipa": "/frʌnt/",
+      "pos": "adj",
+      "meaning": "phía trước (trong cụm front desk – quầy lễ tân)",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A1",
+      "ipaUk": "/frʌnt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "desk",
+      "ipa": "/desk/",
+      "pos": "n",
+      "meaning": "quầy, bàn tiếp tân",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A1",
+      "ipaUk": "/desk/"
+    },
+    {
+      "lineId": "l4",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "down",
+      "ipa": "/daʊn/",
+      "pos": "adv",
+      "meaning": "xuống (tầng dưới)",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A1",
+      "ipaUk": "/daʊn/"
+    },
+    {
+      "lineId": "l4",
+      "word": "ourselves",
+      "ipa": "/ɑːrˈselvz/",
+      "pos": "pron",
+      "meaning": "chính chúng ta, tự mình (đại từ phản thân)",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A2",
+      "ipaUk": "/ɑːˈselvz/"
+    },
+    {
+      "lineId": "l5",
+      "word": "Let's",
+      "ipa": "/lets/",
+      "pos": "v",
+      "meaning": "hãy cùng (viết tắt của let us, dùng để đề nghị)",
+      "example": "Let's call them first and see what they say.",
+      "time": 15.18,
+      "level": "A1",
+      "ipaUk": "/lets/"
+    },
+    {
+      "lineId": "l5",
+      "word": "first",
+      "ipa": "/fɜːrst/",
+      "pos": "adv",
+      "meaning": "trước tiên, trước đã",
+      "example": "Let's call them first and see what they say.",
+      "time": 15.18,
+      "level": "A1",
+      "ipaUk": "/fɜːst/"
+    },
+    {
+      "lineId": "l5",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "xem thử, tìm hiểu xem",
+      "example": "Let's call them first and see what they say.",
+      "time": 15.18,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l5",
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "v",
+      "meaning": "nói, trả lời",
+      "example": "Let's call them first and see what they say.",
+      "time": 15.18,
+      "level": "A1",
+      "ipaUk": "/seɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "Maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, biết đâu",
+      "example": "Maybe they just missed our room by mistake.",
+      "time": 19.09,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l6",
+      "word": "just",
+      "ipa": "/dʒʌst/",
+      "pos": "adv",
+      "meaning": "chỉ là, vô tình chỉ",
+      "example": "Maybe they just missed our room by mistake.",
+      "time": 19.09,
+      "level": "A1",
+      "ipaUk": "/dʒʌst/"
+    },
+    {
+      "lineId": "l6",
+      "word": "missed",
+      "ipa": "/mɪst/",
+      "pos": "v",
+      "meaning": "đã bỏ sót, bỏ qua (quá khứ của miss)",
+      "example": "Maybe they just missed our room by mistake.",
+      "time": 19.09,
+      "level": "A2",
+      "ipaUk": "/mɪst/"
+    },
+    {
+      "lineId": "l6",
+      "word": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "pos": "n",
+      "meaning": "sự nhầm lẫn, lỗi sơ suất",
+      "example": "Maybe they just missed our room by mistake.",
+      "time": 19.09,
+      "level": "A1",
+      "ipaUk": "/mɪˈsteɪk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "Okay",
+      "ipa": "/əʊˈkeɪ/",
+      "pos": "interj",
+      "meaning": "được thôi, đồng ý",
+      "example": "Okay. I hope they can send someone up soon;",
+      "time": 22.88,
+      "level": "A1",
+      "ipaUk": "/əʊˈkeɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "hope",
+      "ipa": "/həʊp/",
+      "pos": "v",
+      "meaning": "hy vọng",
+      "example": "Okay. I hope they can send someone up soon;",
+      "time": 22.88,
+      "level": "A1",
+      "ipaUk": "/həʊp/"
+    },
+    {
+      "lineId": "l7",
+      "word": "send",
+      "ipa": "/send/",
+      "pos": "v",
+      "meaning": "cử đi, gửi tới",
+      "example": "Okay. I hope they can send someone up soon;",
+      "time": 22.88,
+      "level": "A1",
+      "ipaUk": "/send/"
+    },
+    {
+      "lineId": "l7",
+      "word": "someone",
+      "ipa": "/ˈsʌmwʌn/",
+      "pos": "pron",
+      "meaning": "ai đó, một nhân viên nào đó",
+      "example": "Okay. I hope they can send someone up soon;",
+      "time": 22.88,
+      "level": "A1",
+      "ipaUk": "/ˈsʌmwʌn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "up",
+      "ipa": "/ʌp/",
+      "pos": "adv",
+      "meaning": "lên trên (phòng tầng trên)",
+      "example": "Okay. I hope they can send someone up soon;",
+      "time": 22.88,
+      "level": "A1",
+      "ipaUk": "/ʌp/"
+    },
+    {
+      "lineId": "l7",
+      "word": "soon",
+      "ipa": "/suːn/",
+      "pos": "adv",
+      "meaning": "sớm, nhanh chóng",
+      "example": "Okay. I hope they can send someone up soon;",
+      "time": 22.88,
+      "level": "A1",
+      "ipaUk": "/suːn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự",
+      "example": "it's really not comfortable like this.",
+      "time": 26.55,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l8",
+      "word": "comfortable",
+      "ipa": "/ˈkʌmftəbl/",
+      "pos": "adj",
+      "meaning": "thoải mái, dễ chịu",
+      "example": "it's really not comfortable like this.",
+      "time": 26.55,
+      "level": "A2",
+      "ipaUk": "/ˈkʌmftəbl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "prep",
+      "meaning": "như (trong cụm like this)",
+      "example": "it's really not comfortable like this.",
+      "time": 26.55,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l9",
+      "word": "Yeah",
+      "ipa": "/jeə/",
+      "pos": "interj",
+      "meaning": "ừ, đúng rồi (thân mật hơn Yes)",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "A1",
+      "ipaUk": "/jeə/"
+    },
+    {
+      "lineId": "l9",
+      "word": "also",
+      "ipa": "/ˈɔːlsəʊ/",
+      "pos": "adv",
+      "meaning": "cũng, luôn thể",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlsəʊ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "pos": "v",
+      "meaning": "nhắc nhở",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "B1",
+      "ipaUk": "/rɪˈmaɪnd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về (việc gì)",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "extra",
+      "ipa": "/ˈekstrə/",
+      "pos": "adj",
+      "meaning": "thêm, bổ sung",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "A1",
+      "ipaUk": "/ˈekstrə/"
+    },
+    {
+      "lineId": "l9",
+      "word": "pillows",
+      "ipa": "/ˈpɪləʊz/",
+      "pos": "n",
+      "meaning": "những chiếc gối (số nhiều của pillow)",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "B1",
+      "ipaUk": "/ˈpɪləʊz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "asked",
+      "ipa": "/æskt/",
+      "pos": "v",
+      "meaning": "đã yêu cầu, đã xin (quá khứ của ask)",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "A1",
+      "ipaUk": "/ɑːskt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi sáng",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "A1",
+      "ipaUk": "/ˈmɔːnɪŋ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "get back",
+      "ipa": "/ɡet bæk/",
+      "pos": "cụm động từ",
+      "meaning": "quay trở về, trở lại phòng/nhà",
+      "example": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "level": "A2",
+      "ipaUk": "/ɡet bæk/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "front desk",
+      "ipa": "/frʌnt desk/",
+      "pos": "cụm danh từ",
+      "meaning": "quầy lễ tân (khách sạn, tòa nhà)",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "B1",
+      "ipaUk": "/frʌnt desk/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "go down",
+      "ipa": "/ɡəʊ daʊn/",
+      "pos": "cụm động từ",
+      "meaning": "đi xuống (tầng dưới, sảnh dưới)",
+      "example": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ daʊn/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "by mistake",
+      "ipa": "/baɪ mɪˈsteɪk/",
+      "pos": "cụm giới từ",
+      "meaning": "do nhầm lẫn, do vô tình sơ suất",
+      "example": "Maybe they just missed our room by mistake.",
+      "time": 19.09,
+      "level": "B1",
+      "ipaUk": "/baɪ mɪˈsteɪk/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "send someone up",
+      "ipa": "/send ˈsʌmwʌn ʌp/",
+      "pos": "cụm động từ",
+      "meaning": "cử ai đó lên tầng trên / lên phòng",
+      "example": "Okay. I hope they can send someone up soon;",
+      "time": 22.88,
+      "level": "B1",
+      "ipaUk": "/send ˈsʌmwʌn ʌp/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "like this",
+      "ipa": "/laɪk ðɪs/",
+      "pos": "cụm trạng từ",
+      "meaning": "trong tình trạng như thế này",
+      "example": "it's really not comfortable like this.",
+      "time": 26.55,
+      "level": "A2",
+      "ipaUk": "/laɪk ðɪs/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "remind someone about",
+      "ipa": "/rɪˈmaɪnd ˈsʌmwʌn əˈbaʊt/",
+      "pos": "cụm động từ",
+      "meaning": "nhắc nhở ai về việc gì đó",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "B1",
+      "ipaUk": "/rɪˈmaɪnd ˈsʌmwʌn əˈbaʊt/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "ask for",
+      "ipa": "/æsk fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "yêu cầu, xin thêm thứ gì",
+      "example": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "level": "A2",
+      "ipaUk": "/ɑːsk fɔː(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Did you notice that [clause]?",
+      "meaning": "Bạn có để ý thấy rằng [mệnh đề] không?",
+      "nuance": "Cách nêu vấn đề hoặc chi tiết bất thường rất khéo léo, mở đầu cuộc trao đổi để cùng kiểm chứng.",
+      "quote": "Did you notice that our room wasn't cleaned today?",
+      "time": 0.0,
+      "examples": [
+        "Did you notice that the air conditioner is making a strange noise?",
+        "Did you notice that the client updated the spreadsheet yesterday?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "I was quite surprised when [clause].",
+      "meaning": "Tôi đã khá bất ngờ khi [mệnh đề].",
+      "nuance": "Dùng 'quite surprised' để diễn tả sự ngạc nhiên một cách điềm tĩnh, lịch sự (cả khi khen ngợi lẫn khi gặp sự cố dịch vụ).",
+      "quote": "I was quite surprised when I got back and saw the mess still there.",
+      "time": 5.83,
+      "examples": [
+        "I was quite surprised when the hotel upgraded our room for free.",
+        "I was quite surprised when the package arrived two days early."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "Do you think we should [action A] or [action B]?",
+      "meaning": "Bạn nghĩ chúng ta nên [làm A] hay [làm B]?",
+      "nuance": "Mẫu hỏi ý kiến cùng giải quyết tình huống, thể hiện tinh thần bàn bạc tôn trọng đối phương.",
+      "quote": "Do you think we should call the front desk or go down there ourselves?",
+      "time": 10.82,
+      "examples": [
+        "Do you think we should email support or use the live chat?",
+        "Do you think we should take a taxi or walk to the station?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "Let's [base verb] first and see what [subject] say(s).",
+      "meaning": "Hãy [làm gì] trước rồi xem [họ/ai đó] nói sao đã.",
+      "nuance": "Cực kỳ thực tế khi xử lý sự cố hay đàm phán: làm bước đơn giản trước rồi tùy phản hồi mà tính tiếp.",
+      "quote": "Let's call them first and see what they say.",
+      "time": 15.18,
+      "examples": [
+        "Let's send them a quick message first and see what they say.",
+        "Let's ask the manager first and see what she says."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l6",
+      "chunk": "Maybe [subject] just [past verb] by mistake.",
+      "meaning": "Có lẽ [họ/ai đó] chỉ vô tình [làm gì] do nhầm lẫn thôi.",
+      "nuance": "Giúp hạ nhiệt tình huống khó chịu bằng cách suy đoán thiện chí trước khi phàn nàn.",
+      "quote": "Maybe they just missed our room by mistake.",
+      "time": 19.09,
+      "examples": [
+        "Maybe they just sent the invoice to the wrong email by mistake.",
+        "Maybe he just left the file out of the folder by mistake."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "Let's also remind [someone] about [item / task].",
+      "meaning": "Chúng ta cũng nhắc [ai đó] luôn về [món đồ / việc gì] nhé.",
+      "nuance": "Rất hay dùng khi nhân tiện liên hệ mà muốn kết hợp nhắc thêm một yêu cầu cũ chưa được xử lý.",
+      "quote": "Yeah, and let's also remind them about the extra pillows we asked for this morning.",
+      "time": 29.46,
+      "examples": [
+        "Let's also remind them about the late checkout we requested.",
+        "Let's also remind the vendor about the delivery deadline on Friday."
+      ],
+      "level": "B1"
+    }
+  ]
+}

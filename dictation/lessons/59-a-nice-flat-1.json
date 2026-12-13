@@ -1,0 +1,749 @@
+{
+  "id": "dd-59-a-nice-flat-1",
+  "order": 54,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/59-a-nice-flat-1.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/59-a-nice-flat-1.457/listen-and-type",
+  "title": "59. A Nice Flat (1) — Một căn hộ đẹp (1)",
+  "subtitle": "DailyDictation • Hội thoại A2 (9 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Nhà ở & Tham quan căn hộ",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 28.9,
+  "context": "Đoạn hội thoại vui nhộn khi hai người đi xem một căn hộ (trình độ A2): người A khen căn hộ đẹp rồi hào hứng điểm qua các phòng cùng chi tiết bất ngờ là có cả chậu rửa vệ sinh (bidet). Người B chưa biết bidet là gì nên hỏi lại, nghe câu trả lời dí dỏm xong liền đùa rằng bạn bè chắc chắn sẽ rất ghen tị khi nghe kể.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "This is a nice flat.",
+      "vi": "Căn hộ này đẹp thật đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "flat",
+          "detail": "Từ tiếng Anh-Anh mang nghĩa 'căn hộ chung cư' (tương đương 'apartment' trong tiếng Anh-Mỹ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "This is a",
+          "detail": "Nối liên tiếp /s/ sang /ɪ/ và /z/ sang /ə/ nghe mượt thành /ðɪs‿ɪz‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.29,
+      "speaker": "B",
+      "text": "Mmm...",
+      "vi": "Ừm...",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Mmm...",
+          "detail": "Thán từ ngắn dùng để tỏ ý đồng tình, gật gù tán thưởng khi quan sát điều gì đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "Mmm...",
+          "detail": "Khép môi ngân âm mũi /mː/ nhẹ nhàng với ngữ điệu tán đồng."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.84,
+      "end": 8.64,
+      "speaker": "A",
+      "text": "There's a living room. There's a kitchen, a bedroom,",
+      "vi": "Có một phòng khách. Có một nhà bếp, một phòng ngủ,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "living room",
+          "detail": "Phòng khách; 'There's' là dạng rút gọn tự nhiên của 'There is' khi liệt kê từng không gian."
+        },
+        {
+          "type": "speech",
+          "phrase": "There's a",
+          "detail": "Nối phụ âm /z/ của 'There's' sang mạo từ giảm âm /ə/ thành /ðerz‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.19,
+      "end": 11.51,
+      "speaker": "A",
+      "text": "and a bathroom and there's a bidet!",
+      "vi": "một phòng tắm và còn có cả chậu rửa vệ sinh nữa!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "bidet",
+          "detail": "Chậu rửa vệ sinh lắp cạnh bồn cầu (từ gốc tiếng Pháp, chữ 't' cuối là âm câm: /bɪˈdeɪ/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "and a",
+          "detail": "'and' giảm âm bỏ /d/ thành /ən/, nối mượt với 'a' thành /ən‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.06,
+      "end": 13.98,
+      "speaker": "B",
+      "text": "What's a bidet?",
+      "vi": "Bidet là cái gì thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What's a ...?",
+          "detail": "Mẫu câu ngắn gọn, tự nhiên nhất để hỏi nghĩa của một đồ vật hay từ mới mình chưa biết."
+        },
+        {
+          "type": "speech",
+          "phrase": "What's a",
+          "detail": "Nối âm /s/ của 'What's' sang 'a' thành /wʌts‿ə/; nhấn trọng âm vào âm tiết 2 của 'bidet' (/bɪˈdeɪ/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.53,
+      "end": 17.17,
+      "speaker": "A",
+      "text": "It's like a toilet, only better,",
+      "vi": "Nó giống như bồn cầu vậy, chỉ có điều xịn hơn,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "only better",
+          "detail": "Cụm diễn đạt tự nhiên mang nghĩa 'chỉ khác là tốt hơn / xịn hơn thế' khi so sánh."
+        },
+        {
+          "type": "speech",
+          "phrase": "like a",
+          "detail": "Nối phụ âm cuối /k/ của 'like' sang 'a' thành /laɪk‿ə/, và 'better' đọc flap T (/ˈbet̬.ər/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.72,
+      "end": 19.6,
+      "speaker": "A",
+      "text": "I'll let you figure it out!",
+      "vi": "Tớ để cậu tự khám phá đấy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "figure it out",
+          "detail": "Cụm động từ rất phổ biến mang nghĩa 'tự tìm hiểu, tự suy ra hoặc khám phá cách dùng'."
+        },
+        {
+          "type": "speech",
+          "phrase": "figure it out",
+          "detail": "Nối /r/ của 'figure' sang 'it', rồi đổi /t/ của 'it' thành flap T nối sang 'out': /ˈfɪɡ.jər‿ɪt̬‿aʊt/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 20.15,
+      "end": 25.26,
+      "speaker": "B",
+      "text": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "vi": "À thì, chẳng đứa bạn nào của tớ có bidet cả, và ngay cả khi tớ không biết nó là gì,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "even if",
+          "detail": "Liên từ ghép mang nghĩa 'ngay cả khi / dù cho', nhấn mạnh vế sau vẫn xảy ra bất chấp điều kiện."
+        },
+        {
+          "type": "speech",
+          "phrase": "what it is",
+          "detail": "Chuỗi hai âm flap T liên tiếp rất đặc trưng của giọng Mỹ: /wʌt̬‿ɪt̬‿ɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 25.81,
+      "end": 28.9,
+      "speaker": "B",
+      "text": "they will be very jealous when I tell them!",
+      "vi": "họ sẽ ghen tị lắm khi tớ kể cho họ nghe đấy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "jealous",
+          "detail": "Tính từ nghĩa là 'ghen tị, ganh tị' (thường đi kèm giới từ 'of': jealous of someone/something)."
+        },
+        {
+          "type": "speech",
+          "phrase": "tell them",
+          "detail": "Khi nói nhanh, âm /ð/ đầu 'them' thường lược nhẹ và nối vào 'tell' nghe như /tel‿əm/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "This is a nice flat.",
+      "pronounced": "ðɪ-sɪ-zə nays flæt",
+      "explain": "Nối liên tiếp /s/ sang /ɪ/ và /z/ sang /ə/ thành /ðɪs‿ɪz‿ə/; âm /t/ cuối 'flat' thường chặn hơi nhẹ.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.84,
+      "phrase": "There's a living room.",
+      "pronounced": "ðer-zə LIV-ɪŋ room",
+      "explain": "Nối âm /z/ của 'There's' sang 'a' (/ðerz‿ə/); trọng âm danh từ ghép rơi vào 'LIV-'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.19,
+      "phrase": "and a bathroom",
+      "pronounced": "ən-ə BÆTH-room",
+      "explain": "'and a' giảm âm bỏ /d/ thành /ən‿ə/; chú ý âm /θ/ vô thanh ở giữa 'bathroom'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.19,
+      "phrase": "there's a bidet",
+      "pronounced": "ðer-zə bɪ-DAY",
+      "explain": "'bidet' là từ mượn tiếng Pháp nên chữ 't' cuối hoàn toàn câm, nhấn mạnh vào âm tiết 2 (/bɪˈdeɪ/).",
+      "level": "B2"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.06,
+      "phrase": "What's a bidet?",
+      "pronounced": "wʌt-sə bɪ-DAY",
+      "explain": "Nối âm /s/ của 'What's' sang 'a' thành /wʌts‿ə/, giữ nguyên trọng âm rơi vào âm '-DAY'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.53,
+      "phrase": "It's like a toilet, only better",
+      "pronounced": "ɪts lay-kə TOY-lɪt, OHN-lee BE-dər",
+      "explain": "Nối phụ âm /k/ trong 'like a' (/laɪk‿ə/); 'tt' trong 'better' đọc thành flap T giọng Mỹ (/ˈbet̬.ər/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.72,
+      "phrase": "I'll let you figure it out!",
+      "pronounced": "ayl LE-chə FIG-yə-rɪ-dowt",
+      "explain": "Đồng hóa /t/ + /j/ trong 'let you' thành /tʃ/ ('letcha'); nối liên hoàn 'figure it out' bằng /r/ và flap T.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.15,
+      "phrase": "none of my friends have a",
+      "pronounced": "nʌ-nəv may frenz hæ-və",
+      "explain": "Nối /n/ của 'none' sang 'of' giảm âm (/nʌn‿əv/) và nối /v/ của 'have' sang 'a' (/hæv‿ə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.15,
+      "phrase": "don't know what it is",
+      "pronounced": "dohn-NOH wʌ-dɪ-dɪz",
+      "explain": "Lược /t/ trong 'don't' trước 'know'; nối hai lần flap T liên tiếp trong 'what it is' (/wʌt̬‿ɪt̬‿ɪz/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 25.81,
+      "phrase": "when I tell them",
+      "pronounced": "we-nay TEL-əm",
+      "explain": "Nối /n/ của 'when' sang 'I' (/wen‿aɪ/); lược âm /ð/ của 'them' nối gọn vào 'tell' thành /tel‿əm/.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "đẹp, dễ chịu, khang trang",
+      "example": "This is a nice flat.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l1",
+      "word": "flat",
+      "ipa": "/flæt/",
+      "pos": "n",
+      "meaning": "căn hộ chung cư (tiếng Anh-Anh, tương đương apartment)",
+      "example": "This is a nice flat.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/flæt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "living",
+      "ipa": "/ˈlɪvɪŋ/",
+      "pos": "n",
+      "meaning": "sinh hoạt (trong living room – phòng khách)",
+      "example": "There's a living room. There's a kitchen, a bedroom,",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ˈlɪvɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "room",
+      "ipa": "/ruːm/",
+      "pos": "n",
+      "meaning": "căn phòng",
+      "example": "There's a living room. There's a kitchen, a bedroom,",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ruːm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "n",
+      "meaning": "nhà bếp, phòng bếp",
+      "example": "There's a living room. There's a kitchen, a bedroom,",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ˈkɪtʃɪn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "pos": "n",
+      "meaning": "phòng ngủ",
+      "example": "There's a living room. There's a kitchen, a bedroom,",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ˈbedruːm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "bathroom",
+      "ipa": "/ˈbæθruːm/",
+      "pos": "n",
+      "meaning": "phòng tắm, nhà vệ sinh",
+      "example": "and a bathroom and there's a bidet!",
+      "time": 9.19,
+      "level": "A1",
+      "ipaUk": "/ˈbɑːθruːm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "bidet",
+      "ipa": "/bɪˈdeɪ/",
+      "pos": "n",
+      "meaning": "chậu rửa vệ sinh lắp cạnh bồn cầu",
+      "example": "and a bathroom and there's a bidet!",
+      "time": 9.19,
+      "level": "B2",
+      "ipaUk": "/ˈbiːdeɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "prep",
+      "meaning": "giống như, tựa như",
+      "example": "It's like a toilet, only better,",
+      "time": 14.53,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l6",
+      "word": "toilet",
+      "ipa": "/ˈtɔɪlət/",
+      "pos": "n",
+      "meaning": "bồn cầu, nhà vệ sinh",
+      "example": "It's like a toilet, only better,",
+      "time": 14.53,
+      "level": "A1",
+      "ipaUk": "/ˈtɔɪlət/"
+    },
+    {
+      "lineId": "l6",
+      "word": "only",
+      "ipa": "/ˈəʊnli/",
+      "pos": "adv",
+      "meaning": "chỉ, chỉ có điều",
+      "example": "It's like a toilet, only better,",
+      "time": 14.53,
+      "level": "A1",
+      "ipaUk": "/ˈəʊnli/"
+    },
+    {
+      "lineId": "l6",
+      "word": "better",
+      "ipa": "/ˈbetər/",
+      "pos": "adj",
+      "meaning": "tốt hơn, xịn hơn (so sánh hơn của good)",
+      "example": "It's like a toilet, only better,",
+      "time": 14.53,
+      "level": "A1",
+      "ipaUk": "/ˈbetə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "let",
+      "ipa": "/let/",
+      "pos": "v",
+      "meaning": "để, cho phép",
+      "example": "I'll let you figure it out!",
+      "time": 17.72,
+      "level": "A1",
+      "ipaUk": "/let/"
+    },
+    {
+      "lineId": "l7",
+      "word": "figure",
+      "ipa": "/ˈfɪɡjər/",
+      "pos": "v",
+      "meaning": "tính toán, tìm hiểu (trong cụm figure out – tự hiểu ra)",
+      "example": "I'll let you figure it out!",
+      "time": 17.72,
+      "level": "B1",
+      "ipaUk": "/ˈfɪɡə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "out",
+      "ipa": "/aʊt/",
+      "pos": "adv",
+      "meaning": "ra (trong cụm động từ figure out)",
+      "example": "I'll let you figure it out!",
+      "time": 17.72,
+      "level": "A1",
+      "ipaUk": "/aʊt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "à thì, chà (mở đầu câu nói tự nhiên)",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l8",
+      "word": "none",
+      "ipa": "/nʌn/",
+      "pos": "pron",
+      "meaning": "không ai, không cái nào",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "A2",
+      "ipaUk": "/nʌn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "friends",
+      "ipa": "/frendz/",
+      "pos": "n",
+      "meaning": "những người bạn (số nhiều của friend)",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "A1",
+      "ipaUk": "/frendz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "v",
+      "meaning": "có, sở hữu",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "A1",
+      "ipaUk": "/hæv/"
+    },
+    {
+      "lineId": "l8",
+      "word": "even",
+      "ipa": "/ˈiːvn/",
+      "pos": "adv",
+      "meaning": "ngay cả, thậm chí",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "A1",
+      "ipaUk": "/ˈiːvn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "if",
+      "ipa": "/ɪf/",
+      "pos": "conj",
+      "meaning": "nếu, dù (trong even if – ngay cả khi)",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "A1",
+      "ipaUk": "/ɪf/"
+    },
+    {
+      "lineId": "l8",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất",
+      "example": "they will be very jealous when I tell them!",
+      "time": 25.81,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l9",
+      "word": "jealous",
+      "ipa": "/ˈdʒeləs/",
+      "pos": "adj",
+      "meaning": "ghen tị, ganh tị",
+      "example": "they will be very jealous when I tell them!",
+      "time": 25.81,
+      "level": "B1",
+      "ipaUk": "/ˈdʒeləs/"
+    },
+    {
+      "lineId": "l9",
+      "word": "when",
+      "ipa": "/wen/",
+      "pos": "conj",
+      "meaning": "khi, lúc mà",
+      "example": "they will be very jealous when I tell them!",
+      "time": 25.81,
+      "level": "A1",
+      "ipaUk": "/wen/"
+    },
+    {
+      "lineId": "l9",
+      "word": "tell",
+      "ipa": "/tel/",
+      "pos": "v",
+      "meaning": "kể, nói cho ai biết",
+      "example": "they will be very jealous when I tell them!",
+      "time": 25.81,
+      "level": "A1",
+      "ipaUk": "/tel/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "living room",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "pos": "cụm danh từ",
+      "meaning": "phòng khách",
+      "example": "There's a living room. There's a kitchen, a bedroom,",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ˈlɪvɪŋ ruːm/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "be like ...",
+      "ipa": "/biː laɪk/",
+      "pos": "cụm động từ",
+      "meaning": "giống như ... (dùng để mô tả hoặc ví von)",
+      "example": "It's like a toilet, only better,",
+      "time": 14.53,
+      "level": "A1",
+      "ipaUk": "/biː laɪk/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "only better",
+      "ipa": "/ˈəʊnli ˈbetər/",
+      "pos": "cụm giao tiếp",
+      "meaning": "chỉ có điều còn tốt hơn / xịn hơn nữa",
+      "example": "It's like a toilet, only better,",
+      "time": 14.53,
+      "level": "A2",
+      "ipaUk": "/ˈəʊnli ˈbetə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "figure something out",
+      "ipa": "/ˈfɪɡjər ˈsʌmθɪŋ aʊt/",
+      "pos": "cụm động từ",
+      "meaning": "tự tìm hiểu, suy ra hoặc khám phá cách hoạt động",
+      "example": "I'll let you figure it out!",
+      "time": 17.72,
+      "level": "B1",
+      "ipaUk": "/ˈfɪɡə ˈsʌmθɪŋ aʊt/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "none of ...",
+      "ipa": "/nʌn əv/",
+      "pos": "cụm đại từ",
+      "meaning": "chẳng ai / không cái nào trong số ...",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "A2",
+      "ipaUk": "/nʌn əv/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "even if",
+      "ipa": "/ˈiːvn ɪf/",
+      "pos": "liên từ ghép",
+      "meaning": "ngay cả khi, dù cho có ... đi nữa",
+      "example": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "level": "B1",
+      "ipaUk": "/ˈiːvn ɪf/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "be jealous",
+      "ipa": "/biː ˈdʒeləs/",
+      "pos": "cụm tính từ",
+      "meaning": "cảm thấy ghen tị, ganh tị",
+      "example": "they will be very jealous when I tell them!",
+      "time": 25.81,
+      "level": "B1",
+      "ipaUk": "/biː ˈdʒeləs/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "This is a nice [place / noun].",
+      "meaning": "[Nơi / món] này đẹp / dễ chịu thật đấy.",
+      "nuance": "Câu khen mở đầu ngắn gọn, tự nhiên khi bước vào nhà ai đó, khách sạn, văn phòng hay quán cà phê.",
+      "quote": "This is a nice flat.",
+      "time": 0.0,
+      "examples": [
+        "This is a nice office—you get so much natural light here!",
+        "This is a nice neighborhood to raise a family."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "There's a [noun], a [noun], and a [noun].",
+      "meaning": "Có một [danh từ], một [danh từ] và một [danh từ].",
+      "nuance": "Khi liệt kê nhiều danh từ số ít nối tiếp nhau, tiếng Anh dùng số ít 'There's' theo danh từ đầu tiên.",
+      "quote": "There's a living room. There's a kitchen, a bedroom,",
+      "time": 4.84,
+      "examples": [
+        "There's a gym, a swimming pool, and a rooftop garden in this building.",
+        "There's a coffee shop, a pharmacy, and a supermarket right downstairs."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "It's like [noun], only [comparative adj].",
+      "meaning": "Nó giống như [danh từ], chỉ có điều [so sánh hơn] thôi.",
+      "nuance": "Cấu trúc cực hay để giải thích một khái niệm mới bằng cách so sánh với thứ người nghe đã quen thuộc.",
+      "quote": "It's like a toilet, only better,",
+      "time": 14.53,
+      "examples": [
+        "This app is like Slack, only faster and easier to search.",
+        "The new model is like the old one, only lighter."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "I'll let you [base verb / figure it out].",
+      "meaning": "Tôi sẽ để bạn tự [làm gì / tìm hiểu].",
+      "nuance": "Cấu trúc 'let someone + V nguyên mẫu' dùng khi nhường quyền chủ động hoặc đùa vui để đối phương tự khám phá.",
+      "quote": "I'll let you figure it out!",
+      "time": 17.72,
+      "examples": [
+        "I'll let you decide which time works best for the team.",
+        "I won't spoil the movie—I'll let you see it for yourself."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "None of my [plural noun] have [something].",
+      "meaning": "Chẳng [ai / cái nào] trong số [danh từ số nhiều] của tôi có [thứ gì].",
+      "nuance": "Trong văn nói tự nhiên, 'none of + danh từ số nhiều' thường đi với động từ số nhiều ('have', 'know', 'are').",
+      "quote": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "examples": [
+        "None of my coworkers have tried that new restaurant yet.",
+        "None of my neighbors have any issues with the parking lot."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "Even if I don't know [wh-clause], [main clause].",
+      "meaning": "Ngay cả khi tôi không biết [mệnh đề hỏi], [mệnh đề chính].",
+      "nuance": "Lưu ý mệnh đề gián tiếp sau 'don't know' giữ trật tự khẳng định ('what it is', KHÔNG đảo thành 'what is it').",
+      "quote": "Well, none of my friends have a bidet, and even if I don't know what it is,",
+      "time": 20.15,
+      "examples": [
+        "Even if I don't know how it works yet, I'll learn it quickly.",
+        "Even if I don't know what the final budget is, we can start drafting the plan."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l9",
+      "chunk": "[Someone] will be very [adj] when I [present verb].",
+      "meaning": "[Ai đó] sẽ rất [tính từ] khi tôi [làm gì].",
+      "nuance": "Trong mệnh đề thời gian bắt đầu bằng 'when' chỉ tương lai, luôn dùng thì hiện tại đơn ('when I tell them', không dùng 'when I will tell').",
+      "quote": "they will be very jealous when I tell them!",
+      "time": 25.81,
+      "examples": [
+        "My parents will be very proud when I tell them about the promotion.",
+        "The client will be very happy when we show them the new design."
+      ],
+      "level": "A2"
+    }
+  ]
+}

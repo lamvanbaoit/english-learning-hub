@@ -1,0 +1,1352 @@
+{
+  "id": "dd-41-oral-exams",
+  "order": 37,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/41-oral-exams.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/41-oral-exams.439/listen-and-type",
+  "title": "41. Oral Exams — Bài thi vấn đáp",
+  "subtitle": "DailyDictation • Hội thoại B1 (26 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Thi cử & Học tiếng Anh",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 100.29,
+  "context": "Đoạn hội thoại tự nhiên giữa hai người bạn học tiếng Anh tại Canada (trình độ B1): người A hỏi thăm Cindy ngay khi cô vừa hoàn thành bài thi vấn đáp tiếng Anh với cô Lester. Cindy kể lại loạt câu hỏi gián tiếp về quê quán, sở thích, lý do học tiếng Anh và chốt lại bằng một chi tiết bất ngờ là cô Lester đang gọi người A vào thi ngay lập tức.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.98,
+      "speaker": "A",
+      "text": "Hey, Cindy! Have you finished the exam?",
+      "vi": "Này Cindy! Cậu thi xong rồi à?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "the exam",
+          "detail": "'the' đứng trước nguyên âm /ɪ/ của 'exam' nên đọc là /ðiː/ và nối bán nguyên âm /j/ thành /ðiː‿jɪɡˈzæm/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Have you finished",
+          "detail": "Thì hiện tại hoàn thành dùng để hỏi xem một việc vừa mới hoàn tất xong chưa."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.53,
+      "end": 7.29,
+      "speaker": "B",
+      "text": "Yes, I have. Whew!",
+      "vi": "Ừ, tớ xong rồi. Phù!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Whew!",
+          "detail": "Thán từ /hwjuː/ hoặc /fjuː/ biểu đạt cảm giác thở phào nhẹ nhõm sau khi qua một việc căng thẳng."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.84,
+      "end": 9.72,
+      "speaker": "A",
+      "text": "Was it hard?",
+      "vi": "Đề có khó không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Was it",
+          "detail": "Nối phụ âm cuối /z/ sang nguyên âm /ɪ/ thành /ˈwʌz‿ɪt/, âm /t/ cuối chặn hơi nhẹ."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.27,
+      "end": 14.95,
+      "speaker": "B",
+      "text": "Well, yes. It was hard, pretty hard.",
+      "vi": "Ừ, có đấy. Khó, khá là khó luôn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "pretty hard",
+          "detail": "'pretty' khi làm trạng từ trước tính từ nghĩa là 'khá là', tương đương 'quite' trong văn nói."
+        },
+        {
+          "type": "speech",
+          "phrase": "pretty",
+          "detail": "Trong giọng Mỹ, 'pretty' đọc theo flap T thành /ˈprɪt̬.i/ (nghe gần như 'prid-ee')."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 15.5,
+      "end": 17.37,
+      "speaker": "A",
+      "text": "Did you pass?",
+      "vi": "Cậu có đậu không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Did you",
+          "detail": "Đồng hóa âm /d/ + /j/ thành /dʒ/, nghe tự nhiên thành /ˈdɪdʒ.ə/ ('did-ja')."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.92,
+      "end": 22.29,
+      "speaker": "B",
+      "text": "I don't know. Mrs. Lester didn't tell me.",
+      "vi": "Tớ không biết nữa. Cô Lester không nói với tớ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "I don't know",
+          "detail": "Âm /t/ trong 'don't' thường lược đi trước /n/ của 'know', đọc liền thành /aɪ doʊnˈnoʊ/."
+        },
+        {
+          "type": "speech",
+          "phrase": "didn't tell",
+          "detail": "Âm /t/ cuối 'didn't' chặn hơi (glottal stop) ngay trước âm /t/ của 'tell'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.84,
+      "end": 24.85,
+      "speaker": "A",
+      "text": "What questions did she ask?",
+      "vi": "Cô ấy đã hỏi những câu gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "did she",
+          "detail": "Âm /d/ cuối 'did' hòa rất nhẹ vào âm /ʃ/ của 'she', đọc nhanh thành /dɪtʃi/ hoặc /dɪʃi/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 25.4,
+      "end": 28.52,
+      "speaker": "B",
+      "text": "First she asked me what my name was.",
+      "vi": "Đầu tiên cô ấy hỏi tên tớ là gì.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "what my name was",
+          "detail": "Câu hỏi gián tiếp (reported question): không đảo trợ động từ và lùi thì về quá khứ ('was')."
+        },
+        {
+          "type": "speech",
+          "phrase": "asked me",
+          "detail": "Cụm phụ âm /skt/ trong 'asked' khi đứng trước /m/ thường nuốt /t/ (hoặc cả /k/) thành /æst mi/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 29.07,
+      "end": 31.16,
+      "speaker": "A",
+      "text": "That was easy, wasn't it?",
+      "vi": "Câu đó dễ mà, đúng không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "wasn't it?",
+          "detail": "Câu hỏi đuôi (tag question) dùng để xác nhận điều người nói tin là hiển nhiên."
+        },
+        {
+          "type": "speech",
+          "phrase": "was easy",
+          "detail": "Nối âm /z/ cuối 'was' sang nguyên âm /iː/ của 'easy' thành /wəz‿ˈiː.zi/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 31.71,
+      "end": 34.73,
+      "speaker": "B",
+      "text": "Yes, except I couldn't remember!",
+      "vi": "Ừ, trừ việc tớ chẳng nhớ nổi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "except",
+          "detail": "Nghĩa là 'ngoại trừ / chỉ trừ việc' — ở đây Cindy nói đùa diễn tả mình run tới mức quên cả tên."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 35.28,
+      "end": 38.26,
+      "speaker": "B",
+      "text": "Then she asked me where I came from,",
+      "vi": "Rồi cô ấy hỏi tớ đến từ đâu,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "where I came from",
+          "detail": "Tường thuật lại câu 'Where do you come from?' với trật tự chủ ngữ + động từ lùi thì."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 38.81,
+      "end": 42.24,
+      "speaker": "B",
+      "text": "and how long it took to get here from my country.",
+      "vi": "và mất bao lâu để đi từ nước tớ đến đây.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "how long it took to get here",
+          "detail": "Cấu trúc 'it takes/took [time] to do something' dùng để nói mất bao lâu để làm gì hoặc đi tới đâu."
+        },
+        {
+          "type": "speech",
+          "phrase": "long it took",
+          "detail": "Nối âm /ŋ/ sang 'it', còn âm /t/ cuối 'it' chặn hơi nhẹ trước 'took'."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 42.79,
+      "end": 44.69,
+      "speaker": "A",
+      "text": "And what else did she ask?",
+      "vi": "Thế cô ấy còn hỏi gì nữa không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "what else",
+          "detail": "Cụm từ hỏi 'còn gì khác nữa không', rất thông dụng khi muốn nghe tiếp thông tin."
+        },
+        {
+          "type": "speech",
+          "phrase": "what else",
+          "detail": "Trong giọng Mỹ, âm /t/ giữa hai nguyên âm trong 'what else' đọc thành flap T /wʌt̬‿els/."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 45.24,
+      "end": 49.37,
+      "speaker": "B",
+      "text": "She asked how long I'd been studying English here in Canada,",
+      "vi": "Cô ấy hỏi tớ đã học tiếng Anh ở Canada này được bao lâu rồi,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'd been studying",
+          "detail": "Quá khứ hoàn thành tiếp diễn ('I had been studying'), lùi thì từ 'How long have you been studying?'."
+        },
+        {
+          "type": "speech",
+          "phrase": "I'd been",
+          "detail": "'I'd' đọc gọn /aɪd/ và 'been' trong giọng Mỹ thường giảm thành /bɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 49.92,
+      "end": 53.47,
+      "speaker": "B",
+      "text": "and she asked how I would use English in the future.",
+      "vi": "và cô ấy hỏi tớ sẽ sử dụng tiếng Anh như thế nào trong tương lai.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in the future",
+          "detail": "Cụm trạng từ chỉ thời gian nghĩa là 'trong tương lai'."
+        },
+        {
+          "type": "speech",
+          "phrase": "use English",
+          "detail": "Âm /z/ cuối 'use' nối sang nguyên âm /ɪ/ của 'English' thành /juːz‿ˈɪŋ.ɡlɪʃ/."
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "start": 54.02,
+      "end": 56.54,
+      "speaker": "A",
+      "text": "Yes, yes, go on.",
+      "vi": "Ừ, ừ, kể tiếp đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "go on",
+          "detail": "Cụm động từ nghĩa là 'tiếp tục đi / kể tiếp đi', dùng để thúc giục đối phương nói tiếp."
+        },
+        {
+          "type": "speech",
+          "phrase": "go on",
+          "detail": "Chèn bán nguyên âm /w/ tự nhiên giữa hai nguyên âm thành /ɡoʊ‿wɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "start": 57.09,
+      "end": 61.96,
+      "speaker": "B",
+      "text": "Then she asked me to explain the difference between my country and Canada.",
+      "vi": "Sau đó cô ấy yêu cầu tớ giải thích sự khác biệt giữa đất nước tớ và Canada.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "the difference between A and B",
+          "detail": "Cấu trúc chuẩn để nói 'sự khác biệt giữa A và B'."
+        },
+        {
+          "type": "speech",
+          "phrase": "to explain",
+          "detail": "'to' giảm âm nhẹ trước nguyên âm /ɪ/, nối mượt thành /tuː‿wɪkˈspleɪn/ hoặc /tə‿ɪkˈspleɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "start": 62.51,
+      "end": 64.38,
+      "speaker": "A",
+      "text": "Anything else?",
+      "vi": "Còn gì nữa không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Anything else?",
+          "detail": "Câu hỏi ngắn gọn cực hay dùng để hỏi còn món gì, ý gì hay thông tin nào nữa không."
+        }
+      ]
+    },
+    {
+      "id": "l19",
+      "start": 64.93,
+      "end": 67.21,
+      "speaker": "B",
+      "text": "I'm trying to remember.",
+      "vi": "Tớ đang cố nhớ lại đây.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "trying to",
+          "detail": "'trying to' trong văn nói tự nhiên hay rút gọn nhẹ thành /ˈtraɪ.ɪŋ tə/ hoặc 'tryna' /ˈtraɪ.nə/."
+        }
+      ]
+    },
+    {
+      "id": "l20",
+      "start": 67.76,
+      "end": 73.02,
+      "speaker": "B",
+      "text": "Oh, yes! She asked if I spoke any other language.",
+      "vi": "Ồ, đúng rồi! Cô ấy hỏi tớ có nói được ngôn ngữ nào khác không.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "asked if I spoke",
+          "detail": "Tường thuật câu hỏi Có/Không bằng 'asked if + S + V (lùi thì)'."
+        },
+        {
+          "type": "speech",
+          "phrase": "if I",
+          "detail": "Nối phụ âm /f/ của 'if' sang nguyên âm /aɪ/ của 'I' thành /ɪf‿aɪ/."
+        }
+      ]
+    },
+    {
+      "id": "l21",
+      "start": 73.57,
+      "end": 75.44,
+      "speaker": "A",
+      "text": "Is that all?",
+      "vi": "Chỉ thế thôi à?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "that all",
+          "detail": "Âm /t/ giữa hai nguyên âm trong 'that all' đọc thành flap T /ðæt̬‿ɔːl/."
+        }
+      ]
+    },
+    {
+      "id": "l22",
+      "start": 75.99,
+      "end": 82.09,
+      "speaker": "B",
+      "text": "Oh, there were a lot of other questions. She asked me what my hobbies were,",
+      "vi": "Ồ, còn nhiều câu hỏi khác lắm. Cô ấy hỏi sở thích của tớ là gì,",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "a lot of other",
+          "detail": "'a lot of' đọc lướt thành /ə ˈlɑːt̬.əv/ hoặc /ə ˈlɑːt̬.ə/, nối mượt sang 'other'."
+        }
+      ]
+    },
+    {
+      "id": "l23",
+      "start": 82.64,
+      "end": 88.13,
+      "speaker": "B",
+      "text": "where I visited in Canada. Then I was asked to read a passage.",
+      "vi": "tớ đã đi thăm những đâu ở Canada. Sau đó tớ được yêu cầu đọc một đoạn văn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "read a passage",
+          "detail": "'passage' là một đoạn văn ngắn (thường dùng trong đề thi đọc hoặc phát âm)."
+        },
+        {
+          "type": "speech",
+          "phrase": "read a",
+          "detail": "Nối phụ âm /d/ của 'read' sang 'a' thành /riːd‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l24",
+      "start": 88.68,
+      "end": 90.55,
+      "speaker": "A",
+      "text": "What did she say at the end?",
+      "vi": "Cuối buổi cô ấy nói gì thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "at the end",
+          "detail": "Nghĩa là 'vào lúc cuối / cuối cùng' (của buổi thi, bộ phim, sự kiện)."
+        },
+        {
+          "type": "speech",
+          "phrase": "at the end",
+          "detail": "'the' trước nguyên âm đọc là /ðiː/, nối /j/ nhẹ sang 'end' thành /æt ðiː‿jend/."
+        }
+      ]
+    },
+    {
+      "id": "l25",
+      "start": 91.1,
+      "end": 94.18,
+      "speaker": "B",
+      "text": "Hmm. Let's see...",
+      "vi": "Ừm. Để xem nào...",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Let's see...",
+          "detail": "Câu đệm rất phổ biến khi bạn cần vài giây để nghĩ hoặc nhớ lại điều gì đó."
+        }
+      ]
+    },
+    {
+      "id": "l26",
+      "start": 94.73,
+      "end": 100.29,
+      "speaker": "B",
+      "text": "Oh, Yes! She asked me to tell you to go in, right away.",
+      "vi": "Ồ, đúng rồi! Cô ấy nhờ tớ bảo cậu vào phòng thi ngay lập tức đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "right away",
+          "detail": "Thành ngữ trạng từ nghĩa là 'ngay lập tức, ngay bây giờ' (tương đương 'immediately')."
+        },
+        {
+          "type": "speech",
+          "phrase": "right away",
+          "detail": "Flap T nối 'right' sang 'away' thành /raɪt̬‿əˈweɪ/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "finished the exam",
+      "pronounced": "FIN-ɪʃt ðee-yɪg-ZÆM",
+      "explain": "Đuôi '-ed' sau /ʃ/ đọc là /t/; 'the' đứng trước nguyên âm đọc /ðiː/ và nối /j/ sang 'exam'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.84,
+      "phrase": "Was it hard?",
+      "pronounced": "WʌZ-ɪt hard",
+      "explain": "Nối âm /z/ cuối 'was' sang 'it', còn âm /t/ cuối 'it' chặn hơi trước /h/ của 'hard'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 15.5,
+      "phrase": "Did you pass?",
+      "pronounced": "DID-jə pæs",
+      "explain": "Đồng hóa âm /d/ + /j/ thành /dʒ/, cụm 'Did you' đọc cực gọn thành /ˈdɪdʒ.ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 17.92,
+      "phrase": "I don't know. Mrs. Lester didn't tell me.",
+      "pronounced": "ay dohn-NOH ... DID-ən tel mee",
+      "explain": "Âm /t/ trong 'don't' và 'didn't' đều bị lược hoặc chặn hơi (glottal T) trước phụ âm tiếp theo.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 25.4,
+      "phrase": "First she asked me",
+      "pronounced": "fərst shee ÆST mee",
+      "explain": "Trong cụm phụ âm khó /skt/ của 'asked' đứng trước /m/, người bản xứ thường lược âm /k/ hoặc /t/ để đọc nhẹ hơn.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 29.07,
+      "phrase": "That was easy, wasn't it?",
+      "pronounced": "ðæt wəz-EE-zee, WʌZ-ən-ɪt",
+      "explain": "Nối /z/ trong 'was easy'; ở 'wasn't it', âm /t/ ở giữa đọc nhẹ hoặc chặn hơi rồi nối nhanh sang 'it'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 42.79,
+      "phrase": "And what else did she ask?",
+      "pronounced": "ən wʌ-DELS dɪd-shee æsk",
+      "explain": "Flap T nối 'what else' thành /wʌt̬‿els/; 'and' giảm thành /ən/ và 'did she' lướt nhanh.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l14",
+      "time": 45.24,
+      "phrase": "how long I'd been studying English",
+      "pronounced": "how lɔŋ ayd bɪn STʌD-ee-ɪŋ ING-glɪsh",
+      "explain": "'I'd been' đọc lướt gọn với 'been' phát âm /bɪn/ theo giọng Mỹ; nhấn trọng âm vào 'long', 'studying', 'English'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l16",
+      "time": 54.02,
+      "phrase": "Yes, yes, go on.",
+      "pronounced": "yes, yes, goh-WAHN",
+      "explain": "Chèn bán nguyên âm /w/ mượt mà giữa 'go' (/oʊ/) và 'on' (/ɑːn/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l20",
+      "time": 67.76,
+      "phrase": "asked if I spoke any other",
+      "pronounced": "æst-ɪf-ay spohk EN-ee-yʌ-ðər",
+      "explain": "Nối liên hoàn 'asked if I' (/æst‿ɪf‿aɪ/) và chèn /j/ nhẹ giữa 'any' và 'other'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l21",
+      "time": 73.57,
+      "phrase": "Is that all?",
+      "pronounced": "ɪz ðæ-DƆL",
+      "explain": "Âm /t/ trong 'that' kẹp giữa hai nguyên âm nên biến thành flap T (/ðæt̬‿ɔːl/), nghe gần như 'tha-doll'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l22",
+      "time": 75.99,
+      "phrase": "there were a lot of other questions",
+      "pronounced": "ðer wər ə LAH-dəv ʌ-ðər KWES-chənz",
+      "explain": "'a lot of' đọc nối với flap T thành /ə ˈlɑːt̬.əv/, rồi nối /v/ sang 'other'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l24",
+      "time": 88.68,
+      "phrase": "say at the end",
+      "pronounced": "say-yæt ðee-YEND",
+      "explain": "Nối /j/ giữa 'say' và 'at', cũng như giữa 'the' (/ðiː/) và 'end'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l26",
+      "time": 94.73,
+      "phrase": "go in, right away",
+      "pronounced": "goh-WɪN, ray-də-WAY",
+      "explain": "Nối /w/ ở 'go in' (/ɡoʊ‿wɪn/) và flap T nối 'right away' (/raɪt̬‿əˈweɪ/).",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "hey",
+      "ipa": "/heɪ/",
+      "pos": "interj",
+      "meaning": "này, chào (cách gọi thân mật)",
+      "example": "Hey, Cindy! Have you finished the exam?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/heɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "finished",
+      "ipa": "/ˈfɪnɪʃt/",
+      "pos": "v",
+      "meaning": "đã hoàn thành, làm xong (quá khứ phân từ của finish)",
+      "example": "Hey, Cindy! Have you finished the exam?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈfɪnɪʃt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "exam",
+      "ipa": "/ɪɡˈzæm/",
+      "pos": "n",
+      "meaning": "kỳ thi, bài kiểm tra",
+      "example": "Hey, Cindy! Have you finished the exam?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪɡˈzæm/"
+    },
+    {
+      "lineId": "l2",
+      "word": "whew",
+      "ipa": "/hwjuː/",
+      "pos": "interj",
+      "meaning": "phù! (tiếng thở phào nhẹ nhõm)",
+      "example": "Yes, I have. Whew!",
+      "time": 3.53,
+      "level": "B2",
+      "ipaUk": "/hwjuː/"
+    },
+    {
+      "lineId": "l3",
+      "word": "hard",
+      "ipa": "/hɑːrd/",
+      "pos": "adj",
+      "meaning": "khó, hóc búa",
+      "example": "Was it hard?",
+      "time": 7.84,
+      "level": "A1",
+      "ipaUk": "/hɑːd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "pretty",
+      "ipa": "/ˈprɪti/",
+      "pos": "adv",
+      "meaning": "khá là, tương đối",
+      "example": "Well, yes. It was hard, pretty hard.",
+      "time": 10.27,
+      "level": "A2",
+      "ipaUk": "/ˈprɪti/"
+    },
+    {
+      "lineId": "l5",
+      "word": "pass",
+      "ipa": "/pæs/",
+      "pos": "v",
+      "meaning": "thi đậu, vượt qua (kỳ thi)",
+      "example": "Did you pass?",
+      "time": 15.5,
+      "level": "A2",
+      "ipaUk": "/pɑːs/"
+    },
+    {
+      "lineId": "l6",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I don't know. Mrs. Lester didn't tell me.",
+      "time": 17.92,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "tell",
+      "ipa": "/tel/",
+      "pos": "v",
+      "meaning": "nói cho biết, bảo",
+      "example": "I don't know. Mrs. Lester didn't tell me.",
+      "time": 17.92,
+      "level": "A1",
+      "ipaUk": "/tel/"
+    },
+    {
+      "lineId": "l7",
+      "word": "questions",
+      "ipa": "/ˈkwestʃənz/",
+      "pos": "n",
+      "meaning": "những câu hỏi (số nhiều của question)",
+      "example": "What questions did she ask?",
+      "time": 22.84,
+      "level": "A1",
+      "ipaUk": "/ˈkwestʃənz/"
+    },
+    {
+      "lineId": "l7",
+      "word": "ask",
+      "ipa": "/æsk/",
+      "pos": "v",
+      "meaning": "hỏi, yêu cầu",
+      "example": "What questions did she ask?",
+      "time": 22.84,
+      "level": "A1",
+      "ipaUk": "/ɑːsk/"
+    },
+    {
+      "lineId": "l8",
+      "word": "first",
+      "ipa": "/fɜːrst/",
+      "pos": "adv",
+      "meaning": "đầu tiên, trước hết",
+      "example": "First she asked me what my name was.",
+      "time": 25.4,
+      "level": "A1",
+      "ipaUk": "/fɜːst/"
+    },
+    {
+      "lineId": "l8",
+      "word": "name",
+      "ipa": "/neɪm/",
+      "pos": "n",
+      "meaning": "tên",
+      "example": "First she asked me what my name was.",
+      "time": 25.4,
+      "level": "A1",
+      "ipaUk": "/neɪm/"
+    },
+    {
+      "lineId": "l9",
+      "word": "easy",
+      "ipa": "/ˈiːzi/",
+      "pos": "adj",
+      "meaning": "dễ dàng",
+      "example": "That was easy, wasn't it?",
+      "time": 29.07,
+      "level": "A1",
+      "ipaUk": "/ˈiːzi/"
+    },
+    {
+      "lineId": "l10",
+      "word": "except",
+      "ipa": "/ɪkˈsept/",
+      "pos": "conj",
+      "meaning": "ngoại trừ, chỉ trừ việc",
+      "example": "Yes, except I couldn't remember!",
+      "time": 31.71,
+      "level": "A2",
+      "ipaUk": "/ɪkˈsept/"
+    },
+    {
+      "lineId": "l10",
+      "word": "remember",
+      "ipa": "/rɪˈmembər/",
+      "pos": "v",
+      "meaning": "nhớ, nhớ ra",
+      "example": "Yes, except I couldn't remember!",
+      "time": 31.71,
+      "level": "A1",
+      "ipaUk": "/rɪˈmembə(r)/"
+    },
+    {
+      "lineId": "l11",
+      "word": "then",
+      "ipa": "/ðen/",
+      "pos": "adv",
+      "meaning": "sau đó, tiếp theo",
+      "example": "Then she asked me where I came from,",
+      "time": 35.28,
+      "level": "A1",
+      "ipaUk": "/ðen/"
+    },
+    {
+      "lineId": "l11",
+      "word": "came",
+      "ipa": "/keɪm/",
+      "pos": "v",
+      "meaning": "đã đến, xuất thân từ (quá khứ của come)",
+      "example": "Then she asked me where I came from,",
+      "time": 35.28,
+      "level": "A1",
+      "ipaUk": "/keɪm/"
+    },
+    {
+      "lineId": "l12",
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "pos": "adv",
+      "meaning": "lâu (trong cụm how long – bao lâu)",
+      "example": "and how long it took to get here from my country.",
+      "time": 38.81,
+      "level": "A1",
+      "ipaUk": "/lɒŋ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "took",
+      "ipa": "/tʊk/",
+      "pos": "v",
+      "meaning": "đã mất (bao nhiêu thời gian) (quá khứ của take)",
+      "example": "and how long it took to get here from my country.",
+      "time": 38.81,
+      "level": "A1",
+      "ipaUk": "/tʊk/"
+    },
+    {
+      "lineId": "l12",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "đi tới, đến được (một địa điểm)",
+      "example": "and how long it took to get here from my country.",
+      "time": 38.81,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l12",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây, tới đây",
+      "example": "and how long it took to get here from my country.",
+      "time": 38.81,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l12",
+      "word": "country",
+      "ipa": "/ˈkʌntri/",
+      "pos": "n",
+      "meaning": "đất nước, quốc gia",
+      "example": "and how long it took to get here from my country.",
+      "time": 38.81,
+      "level": "A1",
+      "ipaUk": "/ˈkʌntri/"
+    },
+    {
+      "lineId": "l13",
+      "word": "else",
+      "ipa": "/els/",
+      "pos": "adv",
+      "meaning": "khác, nữa (dùng sau what, anything...)",
+      "example": "And what else did she ask?",
+      "time": 42.79,
+      "level": "A1",
+      "ipaUk": "/els/"
+    },
+    {
+      "lineId": "l14",
+      "word": "studying",
+      "ipa": "/ˈstʌdiɪŋ/",
+      "pos": "v",
+      "meaning": "đang học tập (V-ing của study)",
+      "example": "She asked how long I'd been studying English here in Canada,",
+      "time": 45.24,
+      "level": "A1",
+      "ipaUk": "/ˈstʌdiɪŋ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "English",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "pos": "n",
+      "meaning": "tiếng Anh",
+      "example": "She asked how long I'd been studying English here in Canada,",
+      "time": 45.24,
+      "level": "A1",
+      "ipaUk": "/ˈɪŋɡlɪʃ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "Canada",
+      "ipa": "/ˈkænədə/",
+      "pos": "n",
+      "meaning": "nước Canada",
+      "example": "She asked how long I'd been studying English here in Canada,",
+      "time": 45.24,
+      "level": "A1",
+      "ipaUk": "/ˈkænədə/"
+    },
+    {
+      "lineId": "l15",
+      "word": "use",
+      "ipa": "/juːz/",
+      "pos": "v",
+      "meaning": "sử dụng, dùng",
+      "example": "and she asked how I would use English in the future.",
+      "time": 49.92,
+      "level": "A1",
+      "ipaUk": "/juːz/"
+    },
+    {
+      "lineId": "l15",
+      "word": "future",
+      "ipa": "/ˈfjuːtʃər/",
+      "pos": "n",
+      "meaning": "tương lai",
+      "example": "and she asked how I would use English in the future.",
+      "time": 49.92,
+      "level": "A1",
+      "ipaUk": "/ˈfjuːtʃə(r)/"
+    },
+    {
+      "lineId": "l16",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi; tiếp tục (trong cụm go on)",
+      "example": "Yes, yes, go on.",
+      "time": 54.02,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l17",
+      "word": "explain",
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "v",
+      "meaning": "giải thích",
+      "example": "Then she asked me to explain the difference between my country and Canada.",
+      "time": 57.09,
+      "level": "A1",
+      "ipaUk": "/ɪkˈspleɪn/"
+    },
+    {
+      "lineId": "l17",
+      "word": "difference",
+      "ipa": "/ˈdɪfrəns/",
+      "pos": "n",
+      "meaning": "sự khác biệt",
+      "example": "Then she asked me to explain the difference between my country and Canada.",
+      "time": 57.09,
+      "level": "A1",
+      "ipaUk": "/ˈdɪfrəns/"
+    },
+    {
+      "lineId": "l17",
+      "word": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pos": "prep",
+      "meaning": "giữa (hai đối tượng)",
+      "example": "Then she asked me to explain the difference between my country and Canada.",
+      "time": 57.09,
+      "level": "A1",
+      "ipaUk": "/bɪˈtwiːn/"
+    },
+    {
+      "lineId": "l18",
+      "word": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pos": "pron",
+      "meaning": "bất cứ điều gì",
+      "example": "Anything else?",
+      "time": 62.51,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ/"
+    },
+    {
+      "lineId": "l19",
+      "word": "trying",
+      "ipa": "/ˈtraɪɪŋ/",
+      "pos": "v",
+      "meaning": "đang cố gắng (V-ing của try)",
+      "example": "I'm trying to remember.",
+      "time": 64.93,
+      "level": "A1",
+      "ipaUk": "/ˈtraɪɪŋ/"
+    },
+    {
+      "lineId": "l20",
+      "word": "spoke",
+      "ipa": "/spəʊk/",
+      "pos": "v",
+      "meaning": "đã nói (một ngôn ngữ) (quá khứ của speak)",
+      "example": "Oh, yes! She asked if I spoke any other language.",
+      "time": 67.76,
+      "level": "A1",
+      "ipaUk": "/spəʊk/"
+    },
+    {
+      "lineId": "l20",
+      "word": "any",
+      "ipa": "/ˈeni/",
+      "pos": "det",
+      "meaning": "bất kỳ, nào",
+      "example": "Oh, yes! She asked if I spoke any other language.",
+      "time": 67.76,
+      "level": "A1",
+      "ipaUk": "/ˈeni/"
+    },
+    {
+      "lineId": "l20",
+      "word": "other",
+      "ipa": "/ˈʌðər/",
+      "pos": "adj",
+      "meaning": "khác",
+      "example": "Oh, yes! She asked if I spoke any other language.",
+      "time": 67.76,
+      "level": "A1",
+      "ipaUk": "/ˈʌðə(r)/"
+    },
+    {
+      "lineId": "l20",
+      "word": "language",
+      "ipa": "/ˈlæŋɡwɪdʒ/",
+      "pos": "n",
+      "meaning": "ngôn ngữ",
+      "example": "Oh, yes! She asked if I spoke any other language.",
+      "time": 67.76,
+      "level": "A1",
+      "ipaUk": "/ˈlæŋɡwɪdʒ/"
+    },
+    {
+      "lineId": "l21",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "pron",
+      "meaning": "tất cả, hết thảy",
+      "example": "Is that all?",
+      "time": 73.57,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l22",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "n",
+      "meaning": "nhiều (trong cụm a lot of)",
+      "example": "Oh, there were a lot of other questions. She asked me what my hobbies were,",
+      "time": 75.99,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l22",
+      "word": "hobbies",
+      "ipa": "/ˈhɑːbiz/",
+      "pos": "n",
+      "meaning": "những sở thích (số nhiều của hobby)",
+      "example": "Oh, there were a lot of other questions. She asked me what my hobbies were,",
+      "time": 75.99,
+      "level": "A1",
+      "ipaUk": "/ˈhɒbiz/"
+    },
+    {
+      "lineId": "l23",
+      "word": "visited",
+      "ipa": "/ˈvɪzɪtɪd/",
+      "pos": "v",
+      "meaning": "đã ghé thăm, đi tham quan (quá khứ của visit)",
+      "example": "where I visited in Canada. Then I was asked to read a passage.",
+      "time": 82.64,
+      "level": "A1",
+      "ipaUk": "/ˈvɪzɪtɪd/"
+    },
+    {
+      "lineId": "l23",
+      "word": "read",
+      "ipa": "/riːd/",
+      "pos": "v",
+      "meaning": "đọc",
+      "example": "where I visited in Canada. Then I was asked to read a passage.",
+      "time": 82.64,
+      "level": "A1",
+      "ipaUk": "/riːd/"
+    },
+    {
+      "lineId": "l23",
+      "word": "passage",
+      "ipa": "/ˈpæsɪdʒ/",
+      "pos": "n",
+      "meaning": "đoạn văn, đoạn trích",
+      "example": "where I visited in Canada. Then I was asked to read a passage.",
+      "time": 82.64,
+      "level": "B2",
+      "ipaUk": "/ˈpæsɪdʒ/"
+    },
+    {
+      "lineId": "l24",
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "v",
+      "meaning": "nói",
+      "example": "What did she say at the end?",
+      "time": 88.68,
+      "level": "A1",
+      "ipaUk": "/seɪ/"
+    },
+    {
+      "lineId": "l24",
+      "word": "end",
+      "ipa": "/end/",
+      "pos": "n",
+      "meaning": "phần cuối, lúc kết thúc",
+      "example": "What did she say at the end?",
+      "time": 88.68,
+      "level": "A1",
+      "ipaUk": "/end/"
+    },
+    {
+      "lineId": "l25",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "xem, suy nghĩ (trong cụm Let's see)",
+      "example": "Hmm. Let's see...",
+      "time": 91.1,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l26",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adv",
+      "meaning": "ngay (trong cụm right away)",
+      "example": "Oh, Yes! She asked me to tell you to go in, right away.",
+      "time": 94.73,
+      "level": "A2",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l26",
+      "word": "away",
+      "ipa": "/əˈweɪ/",
+      "pos": "adv",
+      "meaning": "ngay lập tức (trong cụm right away); ra xa",
+      "example": "Oh, Yes! She asked me to tell you to go in, right away.",
+      "time": 94.73,
+      "level": "A1",
+      "ipaUk": "/əˈweɪ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l4",
+      "phrase": "pretty hard",
+      "ipa": "/ˈprɪti hɑːrd/",
+      "pos": "cụm tính từ",
+      "meaning": "khá là khó",
+      "example": "Well, yes. It was hard, pretty hard.",
+      "time": 10.27,
+      "level": "A2",
+      "ipaUk": "/ˈprɪti hɑːd/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "what else",
+      "ipa": "/wʌt els/",
+      "pos": "cụm giao tiếp",
+      "meaning": "còn gì nữa, điều gì khác nữa",
+      "example": "And what else did she ask?",
+      "time": 42.79,
+      "level": "A2",
+      "ipaUk": "/wɒt els/"
+    },
+    {
+      "lineId": "l15",
+      "phrase": "in the future",
+      "ipa": "/ɪn ðə ˈfjuːtʃər/",
+      "pos": "cụm giới từ",
+      "meaning": "trong tương lai",
+      "example": "and she asked how I would use English in the future.",
+      "time": 49.92,
+      "level": "A1",
+      "ipaUk": "/ɪn ðə ˈfjuːtʃə(r)/"
+    },
+    {
+      "lineId": "l16",
+      "phrase": "go on",
+      "ipa": "/ɡəʊ ɑːn/",
+      "pos": "cụm động từ",
+      "meaning": "tiếp tục đi, kể tiếp đi",
+      "example": "Yes, yes, go on.",
+      "time": 54.02,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ ɒn/"
+    },
+    {
+      "lineId": "l18",
+      "phrase": "Anything else?",
+      "ipa": "/ˈeniθɪŋ els/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Còn gì nữa không?",
+      "example": "Anything else?",
+      "time": 62.51,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ els/"
+    },
+    {
+      "lineId": "l21",
+      "phrase": "Is that all?",
+      "ipa": "/ɪz ðæt ɔːl/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Chỉ thế thôi à? / Còn gì nữa không?",
+      "example": "Is that all?",
+      "time": 73.57,
+      "level": "A2",
+      "ipaUk": "/ɪz ðæt ɔːl/"
+    },
+    {
+      "lineId": "l24",
+      "phrase": "at the end",
+      "ipa": "/ət ði end/",
+      "pos": "cụm giới từ",
+      "meaning": "vào lúc cuối, cuối buổi",
+      "example": "What did she say at the end?",
+      "time": 88.68,
+      "level": "A2",
+      "ipaUk": "/ət ði end/"
+    },
+    {
+      "lineId": "l25",
+      "phrase": "Let's see",
+      "ipa": "/lets siː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Để xem nào / Để tớ nhớ lại xem",
+      "example": "Hmm. Let's see...",
+      "time": 91.1,
+      "level": "A2",
+      "ipaUk": "/lets siː/"
+    },
+    {
+      "lineId": "l26",
+      "phrase": "right away",
+      "ipa": "/raɪt əˈweɪ/",
+      "pos": "cụm trạng từ",
+      "meaning": "ngay lập tức, ngay bây giờ",
+      "example": "Oh, Yes! She asked me to tell you to go in, right away.",
+      "time": 94.73,
+      "level": "B1",
+      "ipaUk": "/raɪt əˈweɪ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Have you finished [the noun / V-ing]?",
+      "meaning": "Bạn đã làm xong [việc gì] chưa?",
+      "nuance": "Cách hỏi tiến độ tự nhiên trong học tập và công việc mà không gây áp lực.",
+      "quote": "Hey, Cindy! Have you finished the exam?",
+      "time": 0.0,
+      "examples": [
+        "Have you finished the quarterly report yet?",
+        "Have you finished reviewing the design mockups?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l8",
+      "chunk": "[Someone] asked me [wh-word] [S + V (past)].",
+      "meaning": "[Ai đó] hỏi tôi [cái gì / ở đâu / như thế nào]...",
+      "nuance": "Mẫu tường thuật câu hỏi cực quan trọng ở mức B1: giữ trật tự câu khẳng định (không đảo trợ động từ) và lùi thì.",
+      "quote": "First she asked me what my name was.",
+      "time": 25.4,
+      "examples": [
+        "The interviewer asked me what my biggest strength was.",
+        "My manager asked me where the backup files were stored."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l12",
+      "chunk": "how long it took to [base verb]",
+      "meaning": "mất bao lâu để [làm gì]",
+      "nuance": "Rất hữu ích khi kể lại thời gian di chuyển, thời gian hoàn thành dự án hay làm bài thi.",
+      "quote": "and how long it took to get here from my country.",
+      "time": 38.81,
+      "examples": [
+        "I couldn't believe how long it took to get through airport security.",
+        "She asked how long it took to build the prototype."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l17",
+      "chunk": "explain the difference between [A] and [B]",
+      "meaning": "giải thích sự khác biệt giữa [A] và [B]",
+      "nuance": "Cấu trúc chuẩn mực dùng thường xuyên trong phỏng vấn, thuyết trình và câu hỏi thi nói.",
+      "quote": "Then she asked me to explain the difference between my country and Canada.",
+      "time": 57.09,
+      "examples": [
+        "Could you explain the difference between these two pricing plans?",
+        "He asked me to explain the difference between a library and a framework."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l20",
+      "chunk": "[Someone] asked if [S + V (past)].",
+      "meaning": "[Ai đó] hỏi liệu [ai đó] có [làm gì] không.",
+      "nuance": "Dùng 'if' (hoặc 'whether') để tường thuật câu hỏi Có/Không; rất phổ biến khi kể lại cuộc gọi hay buổi phỏng vấn.",
+      "quote": "Oh, yes! She asked if I spoke any other language.",
+      "time": 67.76,
+      "examples": [
+        "The client asked if we could deliver the update by Friday.",
+        "She asked if I had any experience working remotely."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l23",
+      "chunk": "I was asked to [base verb].",
+      "meaning": "Tôi được yêu cầu [làm gì].",
+      "nuance": "Thể bị động lịch sự, chuyên nghiệp khi thuật lại yêu cầu từ giám khảo, cấp trên hoặc khách hàng.",
+      "quote": "where I visited in Canada. Then I was asked to read a passage.",
+      "time": 82.64,
+      "examples": [
+        "I was asked to give a short demo during the team meeting.",
+        "During the interview, I was asked to solve a coding puzzle on the whiteboard."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l26",
+      "chunk": "[Someone] asked me to tell you to [base verb] right away.",
+      "meaning": "[Ai đó] nhờ tôi bảo bạn [làm gì] ngay lập tức.",
+      "nuance": "Mẫu câu chuyển lời nhắn khẩn ngắn gọn và rõ ràng trong văn phòng hay trường học.",
+      "quote": "Oh, Yes! She asked me to tell you to go in, right away.",
+      "time": 94.73,
+      "examples": [
+        "The director asked me to tell you to call him back right away.",
+        "HR asked me to tell you to sign the onboarding form right away."
+      ],
+      "level": "B1"
+    }
+  ]
+}

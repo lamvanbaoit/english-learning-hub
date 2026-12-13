@@ -1,0 +1,1194 @@
+{
+  "id": "dd-23-a-date-1",
+  "order": 21,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/23-a-date-1.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/23-a-date-1.421/listen-and-type",
+  "title": "23. A Date (1) — Một buổi hẹn hò (1)",
+  "subtitle": "DailyDictation • Hội thoại B1 (17 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Hẹn hò & Kế hoạch cuối tuần",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 62.15,
+  "context": "Đoạn hội thoại tự nhiên giữa hai người bạn (trình độ B1): người A thấy người B cười rạng rỡ nên hỏi chuyện và biết B sắp đi hẹn hò với Sandy vào tối thứ Sáu. Cả hai cùng bàn bạc xem nên đi ăn ở đâu (nhà hàng Trung Hoa) và mặc trang phục gì cho phù hợp (mượn chiếc áo khoác blazer thay vì bộ vest quá trang trọng).",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.38,
+      "speaker": "A",
+      "text": "What are you so happy about? You're grinning from ear to ear.",
+      "vi": "Có chuyện gì mà cậu vui thế? Cậu cười toe toét cả ra kìa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "grinning from ear to ear",
+          "detail": "Thành ngữ nghĩa là cười rất tươi, cười toe toét (từ mang tai bên này sang mang tai bên kia)."
+        },
+        {
+          "type": "speech",
+          "phrase": "What are you",
+          "detail": "Trong giọng Mỹ nói nhanh, 'What are you' đọc nối gọn thành /ˈwʌt̬.ər.jə/ (flap T)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.93,
+      "end": 7.29,
+      "speaker": "B",
+      "text": "Sandy and I are going to go out this weekend.",
+      "vi": "Sandy và tớ sắp đi hẹn hò vào cuối tuần này.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "go out",
+          "detail": "Trong ngữ cảnh tình cảm, 'go out (with someone)' mang nghĩa đi chơi hẹn hò."
+        },
+        {
+          "type": "speech",
+          "phrase": "going to go out",
+          "detail": "'going to' thường giảm âm thành 'gonna' (/ˈɡʌn.ə/); nối âm /w/ nhẹ giữa 'go' và 'out' (/ɡoʊ‿waʊt/)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.84,
+      "end": 12.02,
+      "speaker": "A",
+      "text": "Oh, yeah? That's fast work. That's great!",
+      "vi": "Ồ, thật à? Tiến triển nhanh thật đấy. Tuyệt quá!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "fast work",
+          "detail": "Cách khen vui vẻ khi ai đó làm được việc gì hay đạt tiến triển rất nhanh."
+        },
+        {
+          "type": "speech",
+          "phrase": "fast work",
+          "detail": "Âm /t/ cuối 'fast' thường đọc chặn hơi hoặc nuốt nhẹ trước phụ âm /w/ của 'work'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 12.57,
+      "end": 15.81,
+      "speaker": "A",
+      "text": "Which night are you going to see her, Friday or Saturday?",
+      "vi": "Cậu định gặp cô ấy tối nào, thứ Sáu hay thứ Bảy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "see her",
+          "detail": "Khi nói nhanh, âm /h/ của 'her' đọc rất nhẹ và nối liền sau 'see' thành /siː.ər/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "see her",
+          "detail": "'see someone' trong giao tiếp hàng ngày có nghĩa là gặp gỡ hoặc hẹn hò ai đó."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 16.36,
+      "end": 21.95,
+      "speaker": "B",
+      "text": "On Friday. She isn't going to be in town on Saturday and Sunday.",
+      "vi": "Vào thứ Sáu. Thứ Bảy và Chủ Nhật cô ấy sẽ không có mặt ở thành phố.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "in town",
+          "detail": "Cụm giới từ nghĩa là đang ở trong thành phố / địa phương (trái nghĩa: 'out of town' – đi vắng)."
+        },
+        {
+          "type": "speech",
+          "phrase": "be in",
+          "detail": "Nối bán nguyên âm /j/ giữa 'be' và 'in' nghe mượt thành /biː‿jɪn/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 22.5,
+      "end": 25.62,
+      "speaker": "B",
+      "text": "She's going to visit a friend in Quebec.",
+      "vi": "Cô ấy sẽ đi thăm một người bạn ở Quebec.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "visit a friend in",
+          "detail": "Flap T nối 'visit a' thành /ˈvɪz.ɪt̬‿ə/, nối âm /d/ ở 'friend in' thành /frend‿ɪn/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Quebec",
+          "detail": "Tỉnh bang Quebec của Canada, trong tiếng Anh nhấn âm 2: /kwɪˈbek/ hoặc /kəˈbek/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 26.17,
+      "end": 28.12,
+      "speaker": "A",
+      "text": "What are you going to do on Friday?",
+      "vi": "Thứ Sáu cậu định làm gì?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "do on",
+          "detail": "Nối âm /w/ tự nhiên giữa nguyên âm tròn môi /uː/ của 'do' và 'on': /duː‿wɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 28.67,
+      "end": 32.91,
+      "speaker": "B",
+      "text": "I don't know yet. Do you have any ideas?",
+      "vi": "Tớ vẫn chưa biết nữa. Cậu có ý tưởng gì không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "don't know",
+          "detail": "Âm /t/ trong 'don't' thường lược bỏ trước /n/ của 'know', văn nói thân mật nghe gần như /doʊn.noʊ/ hoặc 'dunno'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "not ... yet",
+          "detail": "Trạng từ 'yet' đặt cuối câu phủ định mang nghĩa 'vẫn chưa'."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 33.46,
+      "end": 36.25,
+      "speaker": "A",
+      "text": "How about taking her to a Chinese restaurant?",
+      "vi": "Hay là đưa cô ấy đi ăn ở một nhà hàng Trung Hoa xem sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How about + V-ing",
+          "detail": "Mẫu câu gợi ý cực kỳ thông dụng; sau giới từ 'about' động từ luôn ở dạng V-ing ('taking')."
+        },
+        {
+          "type": "speech",
+          "phrase": "taking her",
+          "detail": "Âm /h/ ở 'her' thường đọc nhẹ thành /ˈteɪ.kɪŋ.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 36.8,
+      "end": 39.2,
+      "speaker": "A",
+      "text": "I've heard that she likes Chinese food.",
+      "vi": "Tớ nghe nói cô ấy thích đồ ăn Trung Hoa đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I've heard that",
+          "detail": "Thì hiện tại hoàn thành dùng để chia sẻ thông tin mình từng nghe kể lại."
+        },
+        {
+          "type": "speech",
+          "phrase": "that she",
+          "detail": "Liên từ 'that' giảm âm mạnh thành /ðət/, âm /t/ nuốt nhẹ trước /ʃ/ của 'she'."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 39.75,
+      "end": 41.96,
+      "speaker": "B",
+      "text": "That's a great idea.",
+      "vi": "Ý tưởng tuyệt vời đấy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "great idea",
+          "detail": "Âm /t/ cuối 'great' nối sang 'idea' đọc thành flap T mềm như /d/: /ɡreɪt̬‿aɪˈdiː.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 42.51,
+      "end": 44.55,
+      "speaker": "A",
+      "text": "What are you going to wear on your date?",
+      "vi": "Cậu định mặc gì trong buổi hẹn?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "wear on",
+          "detail": "Nối âm /r/ cuối 'wear' sang 'on' thành /wer‿ɑːn/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "on your date",
+          "detail": "Dùng giới từ 'on' trước 'a date / your date' (on a date – trong buổi hẹn hò)."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 45.1,
+      "end": 47.69,
+      "speaker": "B",
+      "text": "I'm going to wear my new suit.",
+      "vi": "Tớ sẽ mặc bộ vest mới của tớ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "suit",
+          "detail": "Bộ com-lê / vest gồm áo khoác và quần đồng bộ; đọc là /suːt/ (không đọc như 'sweet')."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 48.24,
+      "end": 51.62,
+      "speaker": "A",
+      "text": "That's too formal. Wear your jeans and a T-shirt.",
+      "vi": "Thế thì trang trọng quá. Mặc quần jean với áo phông thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "formal",
+          "detail": "Trang trọng, nghi thức (phù hợp tiệc lớn hay phỏng vấn hơn là buổi hẹn ăn tối thân mật)."
+        },
+        {
+          "type": "speech",
+          "phrase": "jeans and a",
+          "detail": "Nối âm /z/ của 'jeans' vào 'and a' giảm âm thành /dʒiːnz‿ən‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 52.17,
+      "end": 54.86,
+      "speaker": "B",
+      "text": "How about your sports jacket?",
+      "vi": "Thế còn chiếc áo khoác blazer của cậu thì sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "sports jacket",
+          "detail": "Áo khoác dáng vest (blazer) mặc rời, lịch sự vừa phải và trẻ trung hơn bộ suit."
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "start": 55.41,
+      "end": 58.34,
+      "speaker": "B",
+      "text": "Are you going to wear it on Friday night?",
+      "vi": "Tối thứ Sáu cậu có định mặc nó không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "wear it on",
+          "detail": "Nối âm /r/ của 'wear' vào 'it' và flap T từ 'it' sang 'on': /wer‿ɪt̬‿ɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "start": 58.89,
+      "end": 62.15,
+      "speaker": "A",
+      "text": "No, I am not. Go ahead and wear it.",
+      "vi": "Không, tớ không mặc đâu. Cậu cứ tự nhiên lấy mà mặc đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Go ahead and ...",
+          "detail": "Cụm giao tiếp cực thân thiện nghĩa là 'cứ tự nhiên làm đi' (cho phép hoặc khuyến khích)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Go ahead and",
+          "detail": "Nối âm /w/ giữa 'Go' và 'ahead' (/ɡoʊ‿wəˈhed/), 'and' giảm còn /ən/ nối sang 'ahead'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "What are you so happy about?",
+      "pronounced": "wʌ-dər-yə soh HAP-ee ə-bowt",
+      "explain": "'What are you' đọc nhanh thành flap T + giảm âm (/ˈwʌt̬.ər.jə/); trọng âm rơi vào 'happy' và 'about'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "grinning from ear to ear",
+      "pronounced": "GRIN-ɪŋ frəm eer-də eer",
+      "explain": "'from' giảm âm thành /frəm/; 'to' nằm giữa hai nguyên âm 'ear' nên đọc nhẹ thành flap T /t̬ə/.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.93,
+      "phrase": "are going to go out",
+      "pronounced": "ər gən-ə goh-wawt",
+      "explain": "'going to' rút gọn thành 'gonna' (/ˈɡʌn.ə/); chèn âm nối /w/ tự nhiên giữa 'go' và 'out'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.84,
+      "phrase": "That's fast work.",
+      "pronounced": "ðæts fæs wərk /ðæts fæst wɜːrk/",
+      "explain": "Âm /t/ cuối 'fast' bị chặn hơi hoặc nuốt nhẹ trước phụ âm /w/ của 'work' để nói trôi chảy.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 12.57,
+      "phrase": "are you going to see her",
+      "pronounced": "ər-yə gən-ə SEE-ər",
+      "explain": "'are you going to' đọc lướt rất nhanh; âm /h/ của 'her' được lược nhẹ nối liền vào 'see'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 16.36,
+      "phrase": "isn't going to be in town",
+      "pronounced": "IZ-ən gən-ə bee-yɪn town",
+      "explain": "Âm /t/ ở cuối 'isn't' chặn hơi (glottal T); nối bán nguyên âm /j/ giữa 'be' và 'in'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 22.5,
+      "phrase": "visit a friend in Quebec",
+      "pronounced": "VIZ-ɪ-də FREN-dɪn kwə-BEK",
+      "explain": "Flap T nối 'visit a' (/ˈvɪz.ɪt̬‿ə/), nối /d/ trong 'friend in' (/frend‿ɪn/), nhấn âm 2 từ 'Quebec'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 28.67,
+      "phrase": "I don't know yet.",
+      "pronounced": "ay dohn-NOH yet",
+      "explain": "Âm /t/ trong 'don't' thường biến mất trước âm /n/ của 'know', nghe liền mạch như 'don-know'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 28.67,
+      "phrase": "Do you have any ideas?",
+      "pronounced": "də-yə hæ-VEN-ee ay-DEE-əz",
+      "explain": "'Do you' đọc lướt thành /dəjə/; nối âm /v/ của 'have' sang 'any' thành /hæv‿ˈen.i/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 33.46,
+      "phrase": "How about taking her to a",
+      "pronounced": "how-wə-bowt TAY-kɪŋ-ər too-wə",
+      "explain": "Nối /w/ trong 'How about' và 'to a'; giảm âm /h/ trong 'her' dính liền sau 'taking'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 36.8,
+      "phrase": "I've heard that she likes",
+      "pronounced": "ayv hərd ðət shee layks",
+      "explain": "'that' đóng vai trò liên từ nên đọc cực nhẹ /ðət/ thay vì /ðæt/, nuốt nhẹ /t/ trước 'she'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l14",
+      "time": 48.24,
+      "phrase": "jeans and a T-shirt",
+      "pronounced": "jeenz-ən-ə TEE-shərt",
+      "explain": "Cụm 'and a' luôn giảm âm thành /ən‿ə/ và nối liền sau âm /z/ của 'jeans'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l17",
+      "time": 58.89,
+      "phrase": "Go ahead and wear it.",
+      "pronounced": "goh-wə-HED-ən WER-ɪt",
+      "explain": "Nối /w/ ở 'Go ahead', giảm 'and' thành /ən/ nối sau /d/, và nối /r/ trong 'wear it'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "happy",
+      "ipa": "/ˈhæpi/",
+      "pos": "adj",
+      "meaning": "vui vẻ, hạnh phúc",
+      "example": "What are you so happy about? You're grinning from ear to ear.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈhæpi/"
+    },
+    {
+      "lineId": "l1",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về (chuyện gì đó)",
+      "example": "What are you so happy about? You're grinning from ear to ear.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "grinning",
+      "ipa": "/ˈɡrɪnɪŋ/",
+      "pos": "v",
+      "meaning": "đang cười toe toét, cười rộng miệng (V-ing của grin)",
+      "example": "What are you so happy about? You're grinning from ear to ear.",
+      "time": 0.0,
+      "level": "B2",
+      "ipaUk": "/ˈɡrɪnɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "ear",
+      "ipa": "/ɪr/",
+      "pos": "n",
+      "meaning": "tai (bộ phận cơ thể)",
+      "example": "What are you so happy about? You're grinning from ear to ear.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi (trong cụm go out – đi chơi, hẹn hò)",
+      "example": "Sandy and I are going to go out this weekend.",
+      "time": 3.93,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "weekend",
+      "ipa": "/ˈwiːkend/",
+      "pos": "n",
+      "meaning": "cuối tuần",
+      "example": "Sandy and I are going to go out this weekend.",
+      "time": 3.93,
+      "level": "A1",
+      "ipaUk": "/ˌwiːkˈend/"
+    },
+    {
+      "lineId": "l3",
+      "word": "fast",
+      "ipa": "/fæst/",
+      "pos": "adj",
+      "meaning": "nhanh, mau lẹ",
+      "example": "Oh, yeah? That's fast work. That's great!",
+      "time": 7.84,
+      "level": "A1",
+      "ipaUk": "/fɑːst/"
+    },
+    {
+      "lineId": "l3",
+      "word": "work",
+      "ipa": "/wɜːrk/",
+      "pos": "n",
+      "meaning": "việc làm, thành quả (trong cụm fast work)",
+      "example": "Oh, yeah? That's fast work. That's great!",
+      "time": 7.84,
+      "level": "A1",
+      "ipaUk": "/wɜːk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, rất hay",
+      "example": "Oh, yeah? That's fast work. That's great!",
+      "time": 7.84,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "night",
+      "ipa": "/naɪt/",
+      "pos": "n",
+      "meaning": "buổi tối, ban đêm",
+      "example": "Which night are you going to see her, Friday or Saturday?",
+      "time": 12.57,
+      "level": "A1",
+      "ipaUk": "/naɪt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "gặp gỡ, hẹn gặp",
+      "example": "Which night are you going to see her, Friday or Saturday?",
+      "time": 12.57,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l4",
+      "word": "Friday",
+      "ipa": "/ˈfraɪdeɪ/",
+      "pos": "n",
+      "meaning": "thứ Sáu",
+      "example": "Which night are you going to see her, Friday or Saturday?",
+      "time": 12.57,
+      "level": "A1",
+      "ipaUk": "/ˈfraɪdeɪ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "Saturday",
+      "ipa": "/ˈsætərdeɪ/",
+      "pos": "n",
+      "meaning": "thứ Bảy",
+      "example": "Which night are you going to see her, Friday or Saturday?",
+      "time": 12.57,
+      "level": "A1",
+      "ipaUk": "/ˈsætədeɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "town",
+      "ipa": "/taʊn/",
+      "pos": "n",
+      "meaning": "thị trấn, thành phố (trong cụm in town)",
+      "example": "On Friday. She isn't going to be in town on Saturday and Sunday.",
+      "time": 16.36,
+      "level": "A1",
+      "ipaUk": "/taʊn/"
+    },
+    {
+      "lineId": "l5",
+      "word": "Sunday",
+      "ipa": "/ˈsʌndeɪ/",
+      "pos": "n",
+      "meaning": "Chủ Nhật",
+      "example": "On Friday. She isn't going to be in town on Saturday and Sunday.",
+      "time": 16.36,
+      "level": "A1",
+      "ipaUk": "/ˈsʌndeɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "v",
+      "meaning": "đến thăm, ghé thăm",
+      "example": "She's going to visit a friend in Quebec.",
+      "time": 22.5,
+      "level": "A1",
+      "ipaUk": "/ˈvɪzɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "friend",
+      "ipa": "/frend/",
+      "pos": "n",
+      "meaning": "người bạn",
+      "example": "She's going to visit a friend in Quebec.",
+      "time": 22.5,
+      "level": "A1",
+      "ipaUk": "/frend/"
+    },
+    {
+      "lineId": "l8",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I don't know yet. Do you have any ideas?",
+      "time": 28.67,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "yet",
+      "ipa": "/jet/",
+      "pos": "adv",
+      "meaning": "vẫn chưa (dùng trong câu phủ định / nghi vấn)",
+      "example": "I don't know yet. Do you have any ideas?",
+      "time": 28.67,
+      "level": "A2",
+      "ipaUk": "/jet/"
+    },
+    {
+      "lineId": "l8",
+      "word": "any",
+      "ipa": "/ˈeni/",
+      "pos": "det",
+      "meaning": "bất kỳ, nào (dùng trong câu hỏi và phủ định)",
+      "example": "I don't know yet. Do you have any ideas?",
+      "time": 28.67,
+      "level": "A1",
+      "ipaUk": "/ˈeni/"
+    },
+    {
+      "lineId": "l8",
+      "word": "ideas",
+      "ipa": "/aɪˈdiːəz/",
+      "pos": "n",
+      "meaning": "những ý tưởng (số nhiều của idea)",
+      "example": "I don't know yet. Do you have any ideas?",
+      "time": 28.67,
+      "level": "A1",
+      "ipaUk": "/aɪˈdɪəz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "taking",
+      "ipa": "/ˈteɪkɪŋ/",
+      "pos": "v",
+      "meaning": "đưa ai đi đâu, dẫn đi (V-ing của take)",
+      "example": "How about taking her to a Chinese restaurant?",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/ˈteɪkɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "Chinese",
+      "ipa": "/ˌtʃaɪˈniːz/",
+      "pos": "adj",
+      "meaning": "thuộc Trung Quốc, kiểu Trung Hoa",
+      "example": "How about taking her to a Chinese restaurant?",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/ˌtʃaɪˈniːz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "restaurant",
+      "ipa": "/ˈrestrɑːnt/",
+      "pos": "n",
+      "meaning": "nhà hàng",
+      "example": "How about taking her to a Chinese restaurant?",
+      "time": 33.46,
+      "level": "A1",
+      "ipaUk": "/ˈrestrɒnt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "heard",
+      "ipa": "/hɜːrd/",
+      "pos": "v",
+      "meaning": "đã nghe thấy, nghe nói (quá khứ phân từ của hear)",
+      "example": "I've heard that she likes Chinese food.",
+      "time": 36.8,
+      "level": "A1",
+      "ipaUk": "/hɜːd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "likes",
+      "ipa": "/laɪks/",
+      "pos": "v",
+      "meaning": "thích (ngôi thứ 3 số ít của like)",
+      "example": "I've heard that she likes Chinese food.",
+      "time": 36.8,
+      "level": "A1",
+      "ipaUk": "/laɪks/"
+    },
+    {
+      "lineId": "l10",
+      "word": "food",
+      "ipa": "/fuːd/",
+      "pos": "n",
+      "meaning": "đồ ăn, thức ăn",
+      "example": "I've heard that she likes Chinese food.",
+      "time": 36.8,
+      "level": "A1",
+      "ipaUk": "/fuːd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "wear",
+      "ipa": "/wer/",
+      "pos": "v",
+      "meaning": "mặc (quần áo), đeo",
+      "example": "What are you going to wear on your date?",
+      "time": 42.51,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l12",
+      "word": "date",
+      "ipa": "/deɪt/",
+      "pos": "n",
+      "meaning": "buổi hẹn hò",
+      "example": "What are you going to wear on your date?",
+      "time": 42.51,
+      "level": "A2",
+      "ipaUk": "/deɪt/"
+    },
+    {
+      "lineId": "l13",
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adj",
+      "meaning": "mới",
+      "example": "I'm going to wear my new suit.",
+      "time": 45.1,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l13",
+      "word": "suit",
+      "ipa": "/suːt/",
+      "pos": "n",
+      "meaning": "bộ vest, bộ com-lê",
+      "example": "I'm going to wear my new suit.",
+      "time": 45.1,
+      "level": "A2",
+      "ipaUk": "/suːt/"
+    },
+    {
+      "lineId": "l14",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "quá (mức cần thiết)",
+      "example": "That's too formal. Wear your jeans and a T-shirt.",
+      "time": 48.24,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l14",
+      "word": "formal",
+      "ipa": "/ˈfɔːrml/",
+      "pos": "adj",
+      "meaning": "trang trọng, trịnh trọng",
+      "example": "That's too formal. Wear your jeans and a T-shirt.",
+      "time": 48.24,
+      "level": "A2",
+      "ipaUk": "/ˈfɔːml/"
+    },
+    {
+      "lineId": "l14",
+      "word": "jeans",
+      "ipa": "/dʒiːnz/",
+      "pos": "n",
+      "meaning": "quần jean, quần bò",
+      "example": "That's too formal. Wear your jeans and a T-shirt.",
+      "time": 48.24,
+      "level": "A1",
+      "ipaUk": "/dʒiːnz/"
+    },
+    {
+      "lineId": "l14",
+      "word": "T-shirt",
+      "ipa": "/ˈtiː ʃɜːrt/",
+      "pos": "n",
+      "meaning": "áo thun, áo phông",
+      "example": "That's too formal. Wear your jeans and a T-shirt.",
+      "time": 48.24,
+      "level": "A1",
+      "ipaUk": "/ˈtiː ʃɜːt/"
+    },
+    {
+      "lineId": "l15",
+      "word": "sports",
+      "ipa": "/spɔːrts/",
+      "pos": "n",
+      "meaning": "thể thao (dùng bổ nghĩa trong sports jacket)",
+      "example": "How about your sports jacket?",
+      "time": 52.17,
+      "level": "A1",
+      "ipaUk": "/spɔːts/"
+    },
+    {
+      "lineId": "l15",
+      "word": "jacket",
+      "ipa": "/ˈdʒækɪt/",
+      "pos": "n",
+      "meaning": "áo khoác",
+      "example": "How about your sports jacket?",
+      "time": 52.17,
+      "level": "A1",
+      "ipaUk": "/ˈdʒækɪt/"
+    },
+    {
+      "lineId": "l17",
+      "word": "ahead",
+      "ipa": "/əˈhed/",
+      "pos": "adv",
+      "meaning": "về phía trước (trong cụm go ahead – cứ tự nhiên)",
+      "example": "No, I am not. Go ahead and wear it.",
+      "time": 58.89,
+      "level": "B1",
+      "ipaUk": "/əˈhed/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "grin from ear to ear",
+      "ipa": "/ɡrɪn frəm ɪr tu ɪr/",
+      "pos": "thành ngữ",
+      "meaning": "cười toe toét, cười rạng rỡ vì quá vui",
+      "example": "What are you so happy about? You're grinning from ear to ear.",
+      "time": 0.0,
+      "level": "B2",
+      "ipaUk": "/ɡrɪn frəm ɪə tu ɪə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "go out",
+      "ipa": "/ɡəʊ aʊt/",
+      "pos": "cụm động từ",
+      "meaning": "đi chơi, đi hẹn hò",
+      "example": "Sandy and I are going to go out this weekend.",
+      "time": 3.93,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ aʊt/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "fast work",
+      "ipa": "/fæst wɜːrk/",
+      "pos": "cụm danh từ",
+      "meaning": "làm nhanh thật đấy, tiến triển rất nhanh",
+      "example": "Oh, yeah? That's fast work. That's great!",
+      "time": 7.84,
+      "level": "B1",
+      "ipaUk": "/fɑːst wɜːk/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "in town",
+      "ipa": "/ɪn taʊn/",
+      "pos": "cụm giới từ",
+      "meaning": "có mặt ở trong thành phố / địa phương",
+      "example": "On Friday. She isn't going to be in town on Saturday and Sunday.",
+      "time": 16.36,
+      "level": "A2",
+      "ipaUk": "/ɪn taʊn/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "How about ...?",
+      "ipa": "/haʊ əˈbaʊt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Hay là ... thì sao? / Thế còn ...?",
+      "example": "How about taking her to a Chinese restaurant?",
+      "time": 33.46,
+      "level": "A2",
+      "ipaUk": "/haʊ əˈbaʊt/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "a great idea",
+      "ipa": "/ə ɡreɪt aɪˈdiːə/",
+      "pos": "cụm danh từ",
+      "meaning": "một ý tưởng tuyệt vời",
+      "example": "That's a great idea.",
+      "time": 39.75,
+      "level": "A1",
+      "ipaUk": "/ə ɡreɪt aɪˈdɪə/"
+    },
+    {
+      "lineId": "l15",
+      "phrase": "sports jacket",
+      "ipa": "/spɔːrts ˈdʒækɪt/",
+      "pos": "cụm danh từ",
+      "meaning": "áo khoác blazer / áo khoác dáng vest mặc rời",
+      "example": "How about your sports jacket?",
+      "time": 52.17,
+      "level": "B1",
+      "ipaUk": "/spɔːts ˈdʒækɪt/"
+    },
+    {
+      "lineId": "l17",
+      "phrase": "go ahead",
+      "ipa": "/ɡəʊ əˈhed/",
+      "pos": "cụm động từ",
+      "meaning": "cứ tự nhiên, cứ làm đi",
+      "example": "No, I am not. Go ahead and wear it.",
+      "time": 58.89,
+      "level": "B1",
+      "ipaUk": "/ɡəʊ əˈhed/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "What are you so [adj] about?",
+      "meaning": "Có chuyện gì mà bạn [tính từ] thế?",
+      "nuance": "Dùng để hỏi lý do cảm xúc của đối phương một cách thân mật (happy, excited, worried, stressed).",
+      "quote": "What are you so happy about? You're grinning from ear to ear.",
+      "time": 0.0,
+      "examples": [
+        "What are you so excited about? Did you get the job?",
+        "What are you so worried about? The presentation went well."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "[Someone] and I are going to [base verb] [time].",
+      "meaning": "[Ai đó] và tôi sắp / dự định [làm gì] vào [thời điểm].",
+      "nuance": "Luôn đặt tên người kia trước 'and I' (Sandy and I, không nói 'Me and Sandy' trong văn chuẩn); 'going to' diễn tả kế hoạch đã định sẵn.",
+      "quote": "Sandy and I are going to go out this weekend.",
+      "time": 3.93,
+      "examples": [
+        "My coworker and I are going to grab lunch after the meeting.",
+        "Mark and I are going to try that new coffee shop this Saturday."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "Which [noun] are you going to [verb], [A] or [B]?",
+      "meaning": "Bạn định [làm gì] vào [lựa chọn] nào, [A] hay [B]?",
+      "nuance": "Cấu trúc hỏi lựa chọn rõ ràng giữa hai phương án cụ thể; nhớ lên giọng ở [A] và xuống giọng ở [B].",
+      "quote": "Which night are you going to see her, Friday or Saturday?",
+      "time": 12.57,
+      "examples": [
+        "Which train are you going to take, the 8:00 or the 8:30?",
+        "Which restaurant are you going to book, the Italian one or the Japanese one?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l8",
+      "chunk": "I don't know yet. Do you have any [ideas / suggestions]?",
+      "meaning": "Tôi vẫn chưa biết nữa. Bạn có [ý tưởng / gợi ý] nào không?",
+      "nuance": "Rất tự nhiên khi bạn chưa chốt kế hoạch và muốn mở lời nhờ bạn bè hoặc đồng nghiệp góp ý.",
+      "quote": "I don't know yet. Do you have any ideas?",
+      "time": 28.67,
+      "examples": [
+        "I don't know yet. Do you have any suggestions for a team-building venue?",
+        "I don't know yet. Do you have any ideas for a birthday gift?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l9",
+      "chunk": "How about [V-ing / noun]?",
+      "meaning": "Hay là [làm gì / chọn thứ gì] thì sao?",
+      "nuance": "Cách đề xuất nhẹ nhàng, gần gũi; lưu ý sau 'about' phải dùng V-ing hoặc danh từ.",
+      "quote": "How about taking her to a Chinese restaurant?",
+      "time": 33.46,
+      "examples": [
+        "How about meeting at 7 p.m. near the station?",
+        "How about ordering Thai food for dinner tonight?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "I've heard that [clause].",
+      "meaning": "Tôi nghe nói rằng [mệnh đề].",
+      "nuance": "Cực hay khi dẫn chứng thông tin nghe được để củng cố gợi ý hoặc bắt chuyện lịch sự.",
+      "quote": "I've heard that she likes Chinese food.",
+      "time": 36.8,
+      "examples": [
+        "I've heard that the new café downtown has great pastries.",
+        "I've heard that this software update fixes all the battery bugs."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l14",
+      "chunk": "That's too [adj].",
+      "meaning": "Thế thì [tính từ] quá.",
+      "nuance": "Dùng để góp ý thẳng thắn nhưng ngắn gọn khi thứ gì đó vượt quá mức phù hợp (too formal, too expensive, too late).",
+      "quote": "That's too formal. Wear your jeans and a T-shirt.",
+      "time": 48.24,
+      "examples": [
+        "That's too expensive for a short weekend trip.",
+        "That's too casual for a client meeting."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l17",
+      "chunk": "Go ahead and [base verb].",
+      "meaning": "Cứ tự nhiên [làm gì đó] đi.",
+      "nuance": "Thân thiện hơn rất nhiều so với nói cộc lốc 'You can...'; dùng cả trong đời sống lẫn khi cho đồng nghiệp triển khai việc.",
+      "quote": "No, I am not. Go ahead and wear it.",
+      "time": 58.89,
+      "examples": [
+        "Go ahead and start the meeting without me; I'll join in five minutes.",
+        "Go ahead and borrow my charger whenever you need it."
+      ],
+      "level": "B1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Có chuyện gì mà cậu vui thế? Cậu cười toe toét kìa.",
+      "en": "What are you so happy about? You're grinning from ear to ear.",
+      "tip": "Đọc nối 'What are you' (/ˈwʌt̬.ər.jə/) và giữ nhịp nhẹ cho 'from ear to ear'.",
+      "backchain": [
+        "from ear to ear.",
+        "You're grinning from ear to ear.",
+        "What are you so happy about? You're grinning from ear to ear."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Sandy và tớ sắp đi hẹn hò vào cuối tuần này.",
+      "en": "Sandy and I are going to go out this weekend.",
+      "tip": "Đọc 'going to' gọn thành 'gonna', nối /w/ ở 'go out'.",
+      "backchain": [
+        "this weekend.",
+        "go out this weekend.",
+        "Sandy and I are going to go out this weekend."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Thứ Bảy và Chủ Nhật cô ấy sẽ không có mặt ở thành phố.",
+      "en": "She isn't going to be in town on Saturday and Sunday.",
+      "tip": "Cụm 'in town' không có mạo từ 'the'; nối /j/ ở 'be in'.",
+      "backchain": [
+        "on Saturday and Sunday.",
+        "be in town on Saturday and Sunday.",
+        "She isn't going to be in town on Saturday and Sunday."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Tớ vẫn chưa biết nữa. Cậu có ý tưởng nào không?",
+      "en": "I don't know yet. Do you have any ideas?",
+      "tip": "Nối 'have_any' (/hæv‿ˈen.i/) và bỏ nhẹ /t/ ở 'don't know'.",
+      "backchain": [
+        "any ideas?",
+        "Do you have any ideas?",
+        "I don't know yet. Do you have any ideas?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Hay là đưa cô ấy tới một nhà hàng Trung Hoa xem sao?",
+      "en": "How about taking her to a Chinese restaurant?",
+      "tip": "Nhớ dùng V-ing ('taking') sau 'How about'; giảm âm /h/ ở 'her'.",
+      "backchain": [
+        "a Chinese restaurant?",
+        "taking her to a Chinese restaurant?",
+        "How about taking her to a Chinese restaurant?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Tớ nghe nói rằng cô ấy thích đồ ăn Trung Hoa.",
+      "en": "I've heard that she likes Chinese food.",
+      "tip": "Đọc 'that' nhẹ thành /ðət/, nhấn trọng âm vào 'heard' và 'Chinese food'.",
+      "backchain": [
+        "she likes Chinese food.",
+        "I've heard that she likes Chinese food."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Thế thì trang trọng quá. Mặc quần jean và áo phông đi.",
+      "en": "That's too formal. Wear your jeans and a T-shirt.",
+      "tip": "Đọc 'jeans and a' mượt thành /dʒiːnz‿ən‿ə/.",
+      "backchain": [
+        "jeans and a T-shirt.",
+        "Wear your jeans and a T-shirt.",
+        "That's too formal. Wear your jeans and a T-shirt."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Không, tớ không mặc đâu. Cậu cứ tự nhiên mặc đi.",
+      "en": "No, I am not. Go ahead and wear it.",
+      "tip": "Nối 'Go_ahead_and' (/ɡoʊ‿wəˈhed‿ən/) và 'wear_it' (/wer‿ɪt/).",
+      "backchain": [
+        "and wear it.",
+        "Go ahead and wear it.",
+        "No, I am not. Go ahead and wear it."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn thân chuẩn bị đi hẹn hò (Date Planning)",
+      "scenario": "Bạn của bạn sắp có buổi hẹn đầu tiên vào tối thứ Sáu nhưng chưa nghĩ ra nên đi ăn ở đâu, nên quay sang xin gợi ý từ bạn.",
+      "question": "I'm going out with Emma on Friday, and I don't know where to take her yet. Do you have any ideas?",
+      "targetChunks": [
+        "How about [V-ing / noun]?",
+        "I've heard that [clause]."
+      ],
+      "sampleAnswer": "How about taking her to that new Japanese restaurant downtown? I've heard that she really likes sushi and the atmosphere is super cozy."
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn cùng phòng hỏi mượn đồ (Borrowing Clothes)",
+      "scenario": "Bạn cùng phòng định mặc đồ quá trang trọng cho buổi hẹn bình thường, sau đó muốn hỏi mượn chiếc áo khoác của bạn.",
+      "question": "Okay, maybe my suit is too formal. How about your denim jacket? Are you going to wear it on Friday night?",
+      "targetChunks": [
+        "Go ahead and [base verb].",
+        "That's too [adj]."
+      ],
+      "sampleAnswer": "Yeah, a suit is way too formal for dinner! I'm not going to wear my denim jacket on Friday, so go ahead and wear it."
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp hào hứng ở văn phòng (Office Chat)",
+      "scenario": "Sáng thứ Hai bạn thấy đồng nghiệp cười tươi rạng rỡ bước vào văn phòng nên hỏi thăm xem có tin vui gì.",
+      "question": "Wait—I just got awesome news! Can you tell I'm in a great mood today?",
+      "targetChunks": [
+        "What are you so [adj] about?",
+        "[Someone] and I are going to [base verb] [time]."
+      ],
+      "sampleAnswer": "Of course, you're grinning from ear to ear! What are you so happy about? My friend and I are going to celebrate this weekend too if you want to join."
+    }
+  ],
+  "step5Prompts": [
+    "Dùng mẫu 'How about [V-ing]?' kết hợp 'I've heard that ...' để đưa ra 2 gợi ý địa điểm ăn uống hoặc đi chơi cuối tuần cho một người bạn.",
+    "Kể bằng tiếng Anh về kế hoạch cuối tuần này của bạn và một người thân, sử dụng '[Someone] and I are going to ...' và 'in town / out of town'.",
+    "Tự đặt 2 câu phản hồi ngắn dùng 'That's too [adj].' và 'Go ahead and [verb].' cho tình huống chọn trang phục hoặc cho đồng nghiệp mượn đồ."
+  ]
+}

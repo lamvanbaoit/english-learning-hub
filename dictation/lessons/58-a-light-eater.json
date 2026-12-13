@@ -1,0 +1,769 @@
+{
+  "id": "dd-58-a-light-eater",
+  "order": 53,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/58-a-light-eater.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/58-a-light-eater.456/listen-and-type",
+  "title": "58. A Light Eater — Người ăn ít",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Ẩm thực & Mời ăn uống",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.01,
+  "context": "Đoạn hội thoại lịch sự trên bàn ăn (trình độ A2): chủ nhà thấy khách ăn khá ít nên nhiệt tình mời dùng thêm đồ ăn, nhưng khách từ chối khéo vì đã no và vốn là người ăn ít. Chủ nhà bèn chuyển sang mời cà phê và hỏi sở thích pha chế (có đường, không kem) trước khi mang ra mời khách.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.43,
+      "speaker": "A",
+      "text": "Would you like anything else? You haven't eaten very much.",
+      "vi": "Bạn có muốn dùng thêm gì nữa không? Bạn ăn vẫn còn ít quá.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "anything else",
+          "detail": "Cụm từ lịch sự mang nghĩa 'còn thứ gì khác nữa không', rất hay dùng khi mời đồ ăn hoặc phục vụ khách."
+        },
+        {
+          "type": "speech",
+          "phrase": "Would you like",
+          "detail": "Âm /d/ cuối 'Would' đồng hóa với /j/ đầu 'you' thành /dʒ/, đọc lướt thành /wʊdʒ.ə laɪk/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.98,
+      "end": 8.23,
+      "speaker": "B",
+      "text": "No, thanks. I'm already full.",
+      "vi": "Không, cảm ơn bạn. Tôi no rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "already full",
+          "detail": "'full' trong ngữ cảnh ăn uống nghĩa là 'no bụng'; 'already' nhấn mạnh là đã no sẵn rồi."
+        },
+        {
+          "type": "speech",
+          "phrase": "full",
+          "detail": "Chú ý nguyên âm ngắn /ʊ/ kết hợp âm L tối (/fʊl/), tránh kéo dài thành /fuːl/ (kẻ ngốc)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 8.78,
+      "end": 11.44,
+      "speaker": "A",
+      "text": "Oh, come on. Have some more.",
+      "vi": "Ồ, thôi nào. Ăn thêm một chút nữa đi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "come on",
+          "detail": "Cụm giao tiếp thân mật dùng để thuyết phục nhẹ nhàng ('Thôi nào / Nào')."
+        },
+        {
+          "type": "speech",
+          "phrase": "come on",
+          "detail": "Nối phụ âm cuối /m/ của 'come' sang nguyên âm đầu của 'on' nghe thành /kʌˈmɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.99,
+      "end": 17.13,
+      "speaker": "B",
+      "text": "No, I really can't. I've never been much of an eater.",
+      "vi": "Không, tôi thật sự không ăn nổi nữa đâu. Tôi xưa nay vốn không phải người ăn nhiều.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "much of an eater",
+          "detail": "Cấu trúc 'not much of a [noun]' là cách nói giảm nhẹ rất tự nhiên ('không hẳn là người hay/giỏi...')."
+        },
+        {
+          "type": "speech",
+          "phrase": "much of an eater",
+          "detail": "Nối liên hoàn các âm giảm: /mʌtʃ‿əv‿ən ˈiː.t̬ər/, kèm âm flap T trong 'eater'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 17.68,
+      "end": 19.55,
+      "speaker": "A",
+      "text": "Have some coffee then.",
+      "vi": "Vậy thì uống chút cà phê nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "then",
+          "detail": "Đặt ở cuối câu mang nghĩa 'vậy thì / thế thì' khi đưa ra đề nghị thay thế."
+        },
+        {
+          "type": "speech",
+          "phrase": "some coffee",
+          "detail": "'some' không nhấn nên giảm âm thành /səm/; giọng Mỹ đọc 'coffee' là /ˈkɑː.fi/ hoặc /ˈkɔː.fi/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 20.1,
+      "end": 22.26,
+      "speaker": "B",
+      "text": "That would be nice.",
+      "vi": "Được thế thì tốt quá.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That would be nice.",
+          "detail": "Cách nhận lời mời cực kỳ lịch sự và nhã nhặn trong tiếng Anh giao tiếp."
+        },
+        {
+          "type": "speech",
+          "phrase": "That would",
+          "detail": "'would' giảm âm thành /wəd/; âm /t/ cuối 'That' chặn hơi nhẹ trước /w/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.81,
+      "end": 24.68,
+      "speaker": "A",
+      "text": "How do you take it?",
+      "vi": "Bạn uống cà phê kiểu gì?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "take it",
+          "detail": "Động từ 'take' trong ngữ cảnh trà/cà phê nghĩa là 'uống kèm với gì' (đường, sữa, kem, hay uống đen)."
+        },
+        {
+          "type": "speech",
+          "phrase": "do you take it",
+          "detail": "'do you' nói nhanh lướt thành /dəjə/; nối phụ âm /k/ của 'take' sang 'it' thành /teɪk‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 25.23,
+      "end": 28.16,
+      "speaker": "B",
+      "text": "With sugar please, no cream.",
+      "vi": "Cho tôi đường nhé, không kem.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "cream",
+          "detail": "Kem sữa tươi (hoặc kem béo pha cà phê), rất phổ biến trong văn hóa uống cà phê ở Mỹ."
+        },
+        {
+          "type": "speech",
+          "phrase": "sugar",
+          "detail": "Chữ 's' đầu từ 'sugar' đọc là âm /ʃ/ (sh) chứ không phải /s/: /ˈʃʊɡ.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 28.71,
+      "end": 30.58,
+      "speaker": "A",
+      "text": "Here you are.",
+      "vi": "Của bạn đây ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Here you are.",
+          "detail": "Câu nói tiêu chuẩn và lịch sự khi đưa tận tay đồ vật hay đồ ăn thức uống cho ai đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "Here you are",
+          "detail": "'you' giảm âm thành /jə/ và nối bán nguyên âm /w/ nhẹ sang 'are' (/hɪr jə‿wɑːr/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 31.13,
+      "end": 33.01,
+      "speaker": "B",
+      "text": "Thank you.",
+      "vi": "Cảm ơn bạn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Thank you.",
+          "detail": "Lời cảm ơn lịch sự, trang trọng hơn một chút so với 'Thanks'."
+        },
+        {
+          "type": "speech",
+          "phrase": "Thank you",
+          "detail": "Âm /k/ của 'Thank' nối liền sang 'you' (/ˈθæŋ.kjuː/), chú ý thè nhẹ đầu lưỡi cho âm /θ/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Would you like",
+      "pronounced": "wʊ-jə layk",
+      "explain": "Âm /d/ của 'Would' đồng hóa với /j/ của 'you' thành /dʒ/, nghe gọn thành /wʊdʒ.ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "anything else",
+      "pronounced": "EN-ee-thɪŋ els",
+      "explain": "Nối mượt âm mũi /ŋ/ cuối 'anything' sang nguyên âm /e/ của 'else', nhấn trọng âm vào 'else'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "You haven't eaten",
+      "pronounced": "yə HÆV-ən EE-ʔən",
+      "explain": "Âm /t/ cuối 'haven't' chặn hơi; chữ 't' trong 'eaten' thường đọc thành âm tắc thanh hầu (glottal T) trong giọng Mỹ.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.98,
+      "phrase": "I'm already full.",
+      "pronounced": "aym ɔl-RED-ee fʊl",
+      "explain": "Chú ý nguyên âm ngắn /ʊ/ và âm L tối cuối 'full' (/fʊl/) để không nhầm với 'fool' (/fuːl/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 8.78,
+      "phrase": "Oh, come on.",
+      "pronounced": "oh, kʌ-MAHN",
+      "explain": "Nối phụ âm /m/ cuối 'come' sang nguyên âm đầu của 'on', trọng âm rơi vào 'on'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.99,
+      "phrase": "much of an eater",
+      "pronounced": "Mʌ-chəv-ən EE-dər",
+      "explain": "Chuỗi nối âm giảm liên hoàn từ 'much' sang 'of' (/əv/), 'an' (/ən/) và flap T trong 'eater' (/ˈiː.t̬ər/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 17.68,
+      "phrase": "Have some coffee then.",
+      "pronounced": "hæv səm KAH-fee ðen",
+      "explain": "'some' giảm âm thành /səm/; từ 'then' ở cuối câu đọc nhẹ nhưng vẫn giữ rõ âm /ð/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 20.1,
+      "phrase": "That would be nice.",
+      "pronounced": "ðæt-wəd bee nays",
+      "explain": "'would' giảm âm thành /wəd/; âm /t/ cuối 'That' đọc chặn hơi trước /w/ để nối nhịp tự nhiên.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 22.81,
+      "phrase": "How do you take it?",
+      "pronounced": "how-də-yə TAY-kɪt",
+      "explain": "'do you' đọc lướt rất nhanh thành /dəjə/; nối âm /k/ của 'take' sang 'it' thành /teɪk‿ɪt/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 28.71,
+      "phrase": "Here you are.",
+      "pronounced": "heer yə wahr",
+      "explain": "'you' giảm âm thành /jə/ và tự nhiên xuất hiện âm nối /w/ nhẹ trước 'are'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "muốn, thích (trong mẫu mời Would you like...?)",
+      "example": "Would you like anything else? You haven't eaten very much.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pos": "pron",
+      "meaning": "bất cứ thứ gì",
+      "example": "Would you like anything else? You haven't eaten very much.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "else",
+      "ipa": "/els/",
+      "pos": "adv",
+      "meaning": "khác, nữa (đứng sau anything, something, who...)",
+      "example": "Would you like anything else? You haven't eaten very much.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/els/"
+    },
+    {
+      "lineId": "l1",
+      "word": "eaten",
+      "ipa": "/ˈiːtn/",
+      "pos": "v",
+      "meaning": "đã ăn (quá khứ phân từ của eat)",
+      "example": "Would you like anything else? You haven't eaten very much.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈiːtn/"
+    },
+    {
+      "lineId": "l1",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất, nhiều",
+      "example": "Would you like anything else? You haven't eaten very much.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l1",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "adv",
+      "meaning": "nhiều (dùng trong câu phủ định và câu hỏi)",
+      "example": "Would you like anything else? You haven't eaten very much.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "thanks",
+      "ipa": "/θæŋks/",
+      "pos": "interj",
+      "meaning": "cảm ơn",
+      "example": "No, thanks. I'm already full.",
+      "time": 3.98,
+      "level": "A1",
+      "ipaUk": "/θæŋks/"
+    },
+    {
+      "lineId": "l2",
+      "word": "already",
+      "ipa": "/ɔːlˈredi/",
+      "pos": "adv",
+      "meaning": "đã ... rồi",
+      "example": "No, thanks. I'm already full.",
+      "time": 3.98,
+      "level": "A2",
+      "ipaUk": "/ɔːlˈredi/"
+    },
+    {
+      "lineId": "l2",
+      "word": "full",
+      "ipa": "/fʊl/",
+      "pos": "adj",
+      "meaning": "no bụng, đầy",
+      "example": "No, thanks. I'm already full.",
+      "time": 3.98,
+      "level": "A1",
+      "ipaUk": "/fʊl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "come",
+      "ipa": "/kʌm/",
+      "pos": "v",
+      "meaning": "đến (trong cụm giao tiếp come on – thôi nào)",
+      "example": "Oh, come on. Have some more.",
+      "time": 8.78,
+      "level": "A1",
+      "ipaUk": "/kʌm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "v",
+      "meaning": "ăn, uống, dùng (đồ ăn/thức uống)",
+      "example": "Oh, come on. Have some more.",
+      "time": 8.78,
+      "level": "A1",
+      "ipaUk": "/hæv/"
+    },
+    {
+      "lineId": "l3",
+      "word": "some",
+      "ipa": "/sʌm/",
+      "pos": "det",
+      "meaning": "một ít, một chút",
+      "example": "Oh, come on. Have some more.",
+      "time": 8.78,
+      "level": "A1",
+      "ipaUk": "/sʌm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "more",
+      "ipa": "/mɔːr/",
+      "pos": "pron",
+      "meaning": "thêm nữa",
+      "example": "Oh, come on. Have some more.",
+      "time": 8.78,
+      "level": "A1",
+      "ipaUk": "/mɔː(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thật sự, thực sự",
+      "example": "No, I really can't. I've never been much of an eater.",
+      "time": 11.99,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l4",
+      "word": "never",
+      "ipa": "/ˈnevər/",
+      "pos": "adv",
+      "meaning": "chưa bao giờ, không bao giờ",
+      "example": "No, I really can't. I've never been much of an eater.",
+      "time": 11.99,
+      "level": "A1",
+      "ipaUk": "/ˈnevə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "eater",
+      "ipa": "/ˈiːtər/",
+      "pos": "n",
+      "meaning": "người ăn (ví dụ: a light eater – người ăn ít)",
+      "example": "No, I really can't. I've never been much of an eater.",
+      "time": 11.99,
+      "level": "B1",
+      "ipaUk": "/ˈiːtə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "coffee",
+      "ipa": "/ˈkɔːfi/",
+      "pos": "n",
+      "meaning": "cà phê",
+      "example": "Have some coffee then.",
+      "time": 17.68,
+      "level": "A1",
+      "ipaUk": "/ˈkɒfi/"
+    },
+    {
+      "lineId": "l5",
+      "word": "then",
+      "ipa": "/ðen/",
+      "pos": "adv",
+      "meaning": "vậy thì, thế thì",
+      "example": "Have some coffee then.",
+      "time": 17.68,
+      "level": "A1",
+      "ipaUk": "/ðen/"
+    },
+    {
+      "lineId": "l6",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "tốt, hay, dễ chịu",
+      "example": "That would be nice.",
+      "time": 20.1,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l7",
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "v",
+      "meaning": "uống, dùng (cà phê/trà kèm thêm gì)",
+      "example": "How do you take it?",
+      "time": 22.81,
+      "level": "A1",
+      "ipaUk": "/teɪk/"
+    },
+    {
+      "lineId": "l8",
+      "word": "with",
+      "ipa": "/wɪð/",
+      "pos": "prep",
+      "meaning": "với, kèm với",
+      "example": "With sugar please, no cream.",
+      "time": 25.23,
+      "level": "A1",
+      "ipaUk": "/wɪð/"
+    },
+    {
+      "lineId": "l8",
+      "word": "sugar",
+      "ipa": "/ˈʃʊɡər/",
+      "pos": "n",
+      "meaning": "đường",
+      "example": "With sugar please, no cream.",
+      "time": 25.23,
+      "level": "A1",
+      "ipaUk": "/ˈʃʊɡə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "interj",
+      "meaning": "làm ơn, vui lòng (thêm vào để câu nói lịch sự)",
+      "example": "With sugar please, no cream.",
+      "time": 25.23,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l8",
+      "word": "cream",
+      "ipa": "/kriːm/",
+      "pos": "n",
+      "meaning": "kem tươi, kem sữa pha cà phê",
+      "example": "With sugar please, no cream.",
+      "time": 25.23,
+      "level": "A1",
+      "ipaUk": "/kriːm/"
+    },
+    {
+      "lineId": "l9",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây (trong cụm Here you are – của bạn đây)",
+      "example": "Here you are.",
+      "time": 28.71,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you.",
+      "time": 31.13,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "anything else",
+      "ipa": "/ˈeniθɪŋ els/",
+      "pos": "cụm đại từ",
+      "meaning": "còn thứ gì khác nữa không",
+      "example": "Would you like anything else? You haven't eaten very much.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ els/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "come on",
+      "ipa": "/kʌm ɑːn/",
+      "pos": "cụm giao tiếp",
+      "meaning": "thôi nào, nào (dùng để thuyết phục, mời mọc thân mật)",
+      "example": "Oh, come on. Have some more.",
+      "time": 8.78,
+      "level": "A2",
+      "ipaUk": "/kʌm ɒn/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "have some more",
+      "ipa": "/hæv sʌm mɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "ăn thêm / uống thêm một chút nữa",
+      "example": "Oh, come on. Have some more.",
+      "time": 8.78,
+      "level": "A1",
+      "ipaUk": "/hæv sʌm mɔː(r)/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "not much of a ...",
+      "ipa": "/nɑːt mʌtʃ əv ə/",
+      "pos": "thành ngữ",
+      "meaning": "không hẳn là người giỏi / hay ... (nói giảm nhẹ lịch sự)",
+      "example": "No, I really can't. I've never been much of an eater.",
+      "time": 11.99,
+      "level": "B1",
+      "ipaUk": "/nɒt mʌtʃ əv ə/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "That would be nice.",
+      "ipa": "/ðæt wʊd biː naɪs/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Vậy thì tuyệt quá / Được thế thì tốt quá.",
+      "example": "That would be nice.",
+      "time": 20.1,
+      "level": "A2",
+      "ipaUk": "/ðæt wʊd biː naɪs/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "How do you take it?",
+      "ipa": "/haʊ duː juː teɪk ɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Bạn uống (cà phê/trà) kiểu gì? (thêm đường, sữa, kem hay không?)",
+      "example": "How do you take it?",
+      "time": 22.81,
+      "level": "B1",
+      "ipaUk": "/haʊ duː juː teɪk ɪt/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "Here you are.",
+      "ipa": "/hɪr juː ɑːr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Của bạn đây ạ (nói khi trao đồ cho ai đó).",
+      "example": "Here you are.",
+      "time": 28.71,
+      "level": "A1",
+      "ipaUk": "/hɪə juː ɑː(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Would you like [noun / anything else]?",
+      "meaning": "Bạn có muốn dùng [món gì / thêm gì khác] không?",
+      "nuance": "Cách mời lịch sự hơn nhiều so với 'Do you want...?', dùng chuẩn khi tiếp khách hoặc hỏi nhu cầu hỗ trợ.",
+      "quote": "Would you like anything else? You haven't eaten very much.",
+      "time": 0.0,
+      "examples": [
+        "Would you like a glass of water before we start the meeting?",
+        "Would you like anything else from the bakery while I'm out?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "No, thanks. I'm already [adj].",
+      "meaning": "Không, cảm ơn. Tôi đã [tính từ] rồi.",
+      "nuance": "Từ chối lời mời một cách lịch sự kèm lý do ngắn gọn để đối phương thấy thoải mái.",
+      "quote": "No, thanks. I'm already full.",
+      "time": 3.98,
+      "examples": [
+        "No, thanks. I'm already done with my part.",
+        "No, thanks. I'm already warm enough."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "Oh, come on. Have some more [noun].",
+      "meaning": "Ồ, thôi nào. Dùng thêm chút [đồ ăn/thức uống] nữa đi.",
+      "nuance": "Giọng điệu gần gũi, hiếu khách dùng với bạn bè, người thân trên bàn ăn.",
+      "quote": "Oh, come on. Have some more.",
+      "time": 8.78,
+      "examples": [
+        "Oh, come on. Have some more dessert—I made it myself!",
+        "Oh, come on. Have some more salad before it's gone."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "I've never been much of a/an [noun].",
+      "meaning": "Tôi xưa nay vốn không phải là người hay/giỏi [danh từ].",
+      "nuance": "Cấu trúc bản xứ cực tự nhiên để nói về thói quen hay sở thích cá nhân một cách khiêm tốn (cook, drinker, morning person, dancer).",
+      "quote": "No, I really can't. I've never been much of an eater.",
+      "time": 11.99,
+      "examples": [
+        "I've never been much of a morning person.",
+        "I've never been much of a cook, so I usually eat out."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l5",
+      "chunk": "Have some [food / drink] then.",
+      "meaning": "Vậy thì dùng chút [đồ ăn / thức uống] nhé.",
+      "nuance": "Dùng 'then' ở cuối câu để chuyển nhanh sang một lời mời thay thế khi đối phương vừa từ chối món trước.",
+      "quote": "Have some coffee then.",
+      "time": 17.68,
+      "examples": [
+        "Have some green tea then—it's really light.",
+        "Have some fruit then if you're not hungry for dinner."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l6",
+      "chunk": "That would be [nice / great / lovely].",
+      "meaning": "Được thế thì [tốt / tuyệt] quá.",
+      "nuance": "Câu nhận lời mời hoặc sự giúp đỡ cực kỳ lịch sự, dùng được trong cả giao tiếp đời thường lẫn công sở.",
+      "quote": "That would be nice.",
+      "time": 20.1,
+      "examples": [
+        "Can I give you a ride to the station? — That would be great, thanks!",
+        "Would you like me to send the notes over? — That would be lovely."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l7",
+      "chunk": "How do you take [your coffee / your tea / it]?",
+      "meaning": "Bạn uống [cà phê / trà] theo kiểu nào?",
+      "nuance": "Cách hỏi chuẩn xác của người bản xứ về đường, sữa, kem hay đá khi pha đồ uống cho khách hoặc đồng nghiệp.",
+      "quote": "How do you take it?",
+      "time": 22.81,
+      "examples": [
+        "How do you take your coffee—black or with milk?",
+        "How do you take your tea? Do you want lemon or honey?"
+      ],
+      "level": "B1"
+    }
+  ]
+}

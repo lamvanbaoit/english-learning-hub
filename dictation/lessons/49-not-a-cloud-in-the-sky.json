@@ -1,0 +1,733 @@
+{
+  "id": "dd-49-not-a-cloud-in-the-sky",
+  "order": 45,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/49-not-a-cloud-in-the-sky.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/49-not-a-cloud-in-the-sky.447/listen-and-type",
+  "title": "49. Not a Cloud in the Sky — Bầu trời không một gợn mây",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Thời tiết & Mùa thu",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 30.89,
+  "context": "Đoạn hội thoại nhẹ nhàng ở trình độ A2 giữa hai người đang tận hưởng một ngày tháng Mười trong lành với bầu trời quang đãng không một gợn mây và nhiệt độ khoảng 70 độ F (~21°C). Cả hai đều bày tỏ tình yêu dành cho mùa thu nhờ tiết trời ôn hòa gần như hoàn hảo cùng khung cảnh lá cây chuyển màu tuyệt đẹp.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "What a beautiful day!",
+      "vi": "Hôm nay thật là một ngày đẹp trời!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What a ...!",
+          "detail": "Câu cảm thán dùng với danh từ đếm được số ít: 'What a + tính từ + danh từ!'."
+        },
+        {
+          "type": "speech",
+          "phrase": "What a beautiful",
+          "detail": "Giọng Mỹ dùng flap T ở cả 'What a' (/ˈwʌt̬.ə/) lẫn chữ 't' trong 'beautiful' (/ˈbjuːt̬.ə.fəl/)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.66,
+      "speaker": "B",
+      "text": "Yes, there's not a cloud in the sky.",
+      "vi": "Đúng vậy, bầu trời không một gợn mây.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "not a cloud in the sky",
+          "detail": "Cách diễn đạt sinh động miêu tả bầu trời trong xanh hoàn toàn, quang đãng tuyệt đối."
+        },
+        {
+          "type": "speech",
+          "phrase": "not a cloud in",
+          "detail": "Nối flap T ở 'not a' (/nɑːt̬‿ə/) và nối phụ âm /d/ ở 'cloud in' (/klaʊd‿ɪn/)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.21,
+      "end": 8.08,
+      "speaker": "A",
+      "text": "What's the temperature?",
+      "vi": "Nhiệt độ bây giờ là bao nhiêu thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "temperature",
+          "detail": "Trong giọng Mỹ nói tự nhiên thường rút gọn còn 3 âm tiết (/ˈtem.prə.tʃər/) thay vì đọc đủ 4 âm tiết."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.63,
+      "end": 11.06,
+      "speaker": "B",
+      "text": "It's 70 degrees.",
+      "vi": "70 độ F (khoảng 21 độ C).",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "70 degrees",
+          "detail": "Ở Mỹ đo nhiệt độ theo độ Fahrenheit (°F); 70°F tương đương khoảng 21°C — mức nhiệt mát mẻ, dễ chịu nhất."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.61,
+      "end": 13.48,
+      "speaker": "A",
+      "text": "I love October.",
+      "vi": "Mình rất thích tháng Mười.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "love October",
+          "detail": "Nối âm /v/ cuối 'love' sang nguyên âm của 'October' (/lʌv‿ɑːkˈtoʊ.bər/), nhấn rõ âm 2."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.03,
+      "end": 18.71,
+      "speaker": "B",
+      "text": "Me too. It's not too hot and not too cold.",
+      "vi": "Mình cũng thế. Trời không quá nóng cũng không quá lạnh.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "not too ... and not too ...",
+          "detail": "Cấu trúc đối xứng rất tự nhiên để khen thời tiết hoặc trạng thái cân bằng, vừa phải."
+        },
+        {
+          "type": "speech",
+          "phrase": "hot and",
+          "detail": "Chuyển /t/ thành flap T nối sang 'and' giảm âm: /hɑːt̬‿ən/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.26,
+      "end": 21.3,
+      "speaker": "A",
+      "text": "Fall is my favourite season.",
+      "vi": "Mùa thu là mùa yêu thích của mình.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Fall / favourite",
+          "detail": "'Fall' là từ chỉ mùa thu trong tiếng Anh Mỹ (Anh-Anh hay dùng 'autumn'); 'favourite' là chính tả Anh-Anh/Canada (Anh-Mỹ viết 'favorite')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Fall is",
+          "detail": "Nối âm /l/ cuối 'Fall' sang 'is' thành /fɔːl‿ɪz/; 'favourite' hay đọc gọn 2 âm tiết /ˈfeɪ.vrət/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.85,
+      "end": 23.91,
+      "speaker": "B",
+      "text": "Mine, too.",
+      "vi": "Của mình cũng vậy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Mine, too",
+          "detail": "Đại từ sở hữu 'mine' thay cho 'my favourite season', dùng để đồng tình ngắn gọn về thứ thuộc về mình."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 24.46,
+      "end": 26.58,
+      "speaker": "A",
+      "text": "The weather is almost perfect.",
+      "vi": "Thời tiết gần như hoàn hảo luôn.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "weather is",
+          "detail": "Giọng Mỹ nối âm /r/ cuối 'weather' sang 'is' rất mượt: /ˈweð.ər‿ɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 27.13,
+      "end": 30.89,
+      "speaker": "B",
+      "text": "And the leaves are very pretty when they change colours.",
+      "vi": "Và những chiếc lá trông thật đẹp khi chúng chuyển màu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "leaves / change colours",
+          "detail": "'leaves' là số nhiều bất quy tắc của 'leaf'; 'colours' viết theo kiểu Anh-Anh/Canada (Anh-Mỹ là 'colors')."
+        },
+        {
+          "type": "speech",
+          "phrase": "leaves are very pretty",
+          "detail": "Nối âm /z/ ở 'leaves are' (/liːvz‿ər/); 'pretty' phát âm với nguyên âm /ɪ/ và flap T (/ˈprɪt̬.i/)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "What a beautiful day!",
+      "pronounced": "wʌ-də BYOO-də-fəl day",
+      "explain": "Cả 'What a' (/ˈwʌt̬.ə/) và âm /t/ giữa từ 'beautiful' (/ˈbjuːt̬.ə.fəl/) đều biến thành flap T mềm mại trong giọng Mỹ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "not a cloud in the sky",
+      "pronounced": "nɑ-də KLOW-dɪn ðə skay",
+      "explain": "Nối flap T ở 'not a' (/nɑːt̬‿ə/) và nối phụ âm /d/ trong 'cloud in' (/klaʊd‿ɪn/); 'there's' đọc gọn /ðerz/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.21,
+      "phrase": "What's the temperature?",
+      "pronounced": "wʌts ðə TEM-prə-chər",
+      "explain": "Trong tiếng Anh Mỹ tự nhiên, 'temperature' thường rút gọn còn 3 âm tiết (/ˈtem.prə.tʃər/), âm cuối phát âm /tʃər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.63,
+      "phrase": "It's 70 degrees.",
+      "pronounced": "ɪts SEV-ən-dee dɪ-GREEZ",
+      "explain": "Giọng Mỹ đọc lướt 'seventy' với flap T hoặc nuốt nhẹ /t/ (/ˈsev.ən.t̬i/); 'degrees' nhấn âm 2 và có âm /z/ cuối.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.61,
+      "phrase": "I love October.",
+      "pronounced": "ay lʌ-vɑk-TOH-bər",
+      "explain": "Nối âm /v/ cuối 'love' sang nguyên âm mở đầu của 'October' (/lʌv‿ɑːkˈtoʊ.bər/), nhấn mạnh âm tiết 2 'TOH'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.03,
+      "phrase": "not too hot and not too cold",
+      "pronounced": "nɑt too hɑ-dən nɑt too kohld",
+      "explain": "'hot and' nối flap T + giảm 'and' thành /hɑːt̬‿ən/; âm /t/ cuối 'not' chặn hơi trước /t/ của 'too'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.26,
+      "phrase": "Fall is my favourite season.",
+      "pronounced": "faw-lɪz may FAY-vrət SEE-zən",
+      "explain": "Nối âm /l/ giữa 'Fall' và 'is' (/fɔːl‿ɪz/); 'favourite' thường rút gọn thành 2 âm tiết (/ˈfeɪ.vrət/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 24.46,
+      "phrase": "The weather is almost perfect.",
+      "pronounced": "ðə WE-ðə-rɪz AWL-mohst PƏR-fɪkt",
+      "explain": "Nối âm /r/ giọng Mỹ giữa 'weather' và 'is' (/ˈweð.ər‿ɪz/); âm /t/ cuối 'almost' chặn nhẹ trước /p/ của 'perfect'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 27.13,
+      "phrase": "And the leaves are very pretty",
+      "pronounced": "ən ðə leev-zər VER-ee PRɪ-dee",
+      "explain": "'And' giảm thành /ən/; nối /z/ ở 'leaves are' (/liːvz‿ər/); 'pretty' đọc với âm /ɪ/ (không phải /e/) và flap T (/ˈprɪt̬.i/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 27.13,
+      "phrase": "when they change colours.",
+      "pronounced": "wen ðay chaynj Kʌ-lərz",
+      "explain": "Giữ rõ âm cuối /dʒ/ của 'change' (/tʃeɪndʒ/) và âm /z/ ở đuôi số nhiều 'colours' (/ˈkʌl.ərz/).",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "beautiful",
+      "ipa": "/ˈbjuːtɪfl/",
+      "pos": "adj",
+      "meaning": "đẹp, đẹp trời, tươi đẹp",
+      "example": "What a beautiful day!",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈbjuːtɪfl/"
+    },
+    {
+      "lineId": "l1",
+      "word": "day",
+      "ipa": "/deɪ/",
+      "pos": "n",
+      "meaning": "ngày",
+      "example": "What a beautiful day!",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/deɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "cloud",
+      "ipa": "/klaʊd/",
+      "pos": "n",
+      "meaning": "đám mây, gợn mây",
+      "example": "Yes, there's not a cloud in the sky.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/klaʊd/"
+    },
+    {
+      "lineId": "l2",
+      "word": "sky",
+      "ipa": "/skaɪ/",
+      "pos": "n",
+      "meaning": "bầu trời",
+      "example": "Yes, there's not a cloud in the sky.",
+      "time": 2.42,
+      "level": "A2",
+      "ipaUk": "/skaɪ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "temperature",
+      "ipa": "/ˈtemprətʃər/",
+      "pos": "n",
+      "meaning": "nhiệt độ",
+      "example": "What's the temperature?",
+      "time": 6.21,
+      "level": "A2",
+      "ipaUk": "/ˈtemprətʃə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "70",
+      "ipa": "/ˈsevnti/",
+      "pos": "num",
+      "meaning": "bảy mươi (seventy)",
+      "example": "It's 70 degrees.",
+      "time": 8.63,
+      "level": "A1",
+      "ipaUk": "/ˈsevnti/"
+    },
+    {
+      "lineId": "l4",
+      "word": "degrees",
+      "ipa": "/dɪˈɡriːz/",
+      "pos": "n",
+      "meaning": "độ (đơn vị đo nhiệt độ; số nhiều của degree)",
+      "example": "It's 70 degrees.",
+      "time": 8.63,
+      "level": "A2",
+      "ipaUk": "/dɪˈɡriːz/"
+    },
+    {
+      "lineId": "l5",
+      "word": "love",
+      "ipa": "/lʌv/",
+      "pos": "v",
+      "meaning": "yêu thích, rất thích",
+      "example": "I love October.",
+      "time": 11.61,
+      "level": "A1",
+      "ipaUk": "/lʌv/"
+    },
+    {
+      "lineId": "l5",
+      "word": "October",
+      "ipa": "/ɑːkˈtəʊbər/",
+      "pos": "n",
+      "meaning": "tháng Mười",
+      "example": "I love October.",
+      "time": 11.61,
+      "level": "A1",
+      "ipaUk": "/ɒkˈtəʊbə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy (Me too); quá mức (too hot, too cold)",
+      "example": "Me too. It's not too hot and not too cold.",
+      "time": 14.03,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l6",
+      "word": "hot",
+      "ipa": "/hɑːt/",
+      "pos": "adj",
+      "meaning": "nóng bức",
+      "example": "Me too. It's not too hot and not too cold.",
+      "time": 14.03,
+      "level": "A1",
+      "ipaUk": "/hɒt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "cold",
+      "ipa": "/kəʊld/",
+      "pos": "adj",
+      "meaning": "lạnh lẽo",
+      "example": "Me too. It's not too hot and not too cold.",
+      "time": 14.03,
+      "level": "A1",
+      "ipaUk": "/kəʊld/"
+    },
+    {
+      "lineId": "l7",
+      "word": "fall",
+      "ipa": "/fɔːl/",
+      "pos": "n",
+      "meaning": "mùa thu (tiếng Anh Mỹ, tương đương autumn)",
+      "example": "Fall is my favourite season.",
+      "time": 19.26,
+      "level": "A2",
+      "ipaUk": "/fɔːl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "favourite",
+      "ipa": "/ˈfeɪvərɪt/",
+      "pos": "adj",
+      "meaning": "yêu thích nhất (chính tả Anh-Mỹ viết là favorite)",
+      "example": "Fall is my favourite season.",
+      "time": 19.26,
+      "level": "A1",
+      "ipaUk": "/ˈfeɪvərɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "season",
+      "ipa": "/ˈsiːzn/",
+      "pos": "n",
+      "meaning": "mùa (trong năm)",
+      "example": "Fall is my favourite season.",
+      "time": 19.26,
+      "level": "A2",
+      "ipaUk": "/ˈsiːzn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "mine",
+      "ipa": "/maɪn/",
+      "pos": "pron",
+      "meaning": "của tôi (đại từ sở hữu, thay cho 'my + danh từ')",
+      "example": "Mine, too.",
+      "time": 21.85,
+      "level": "A2",
+      "ipaUk": "/maɪn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "weather",
+      "ipa": "/ˈweðər/",
+      "pos": "n",
+      "meaning": "thời tiết",
+      "example": "The weather is almost perfect.",
+      "time": 24.46,
+      "level": "A1",
+      "ipaUk": "/ˈweðə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "almost",
+      "ipa": "/ˈɔːlməʊst/",
+      "pos": "adv",
+      "meaning": "gần như, hầu như",
+      "example": "The weather is almost perfect.",
+      "time": 24.46,
+      "level": "A2",
+      "ipaUk": "/ˈɔːlməʊst/"
+    },
+    {
+      "lineId": "l9",
+      "word": "perfect",
+      "ipa": "/ˈpɜːrfɪkt/",
+      "pos": "adj",
+      "meaning": "hoàn hảo, tuyệt mỹ",
+      "example": "The weather is almost perfect.",
+      "time": 24.46,
+      "level": "A1",
+      "ipaUk": "/ˈpɜːfɪkt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "leaves",
+      "ipa": "/liːvz/",
+      "pos": "n",
+      "meaning": "những chiếc lá (số nhiều bất quy tắc của leaf)",
+      "example": "And the leaves are very pretty when they change colours.",
+      "time": 27.13,
+      "level": "A2",
+      "ipaUk": "/liːvz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất, vô cùng",
+      "example": "And the leaves are very pretty when they change colours.",
+      "time": 27.13,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l10",
+      "word": "pretty",
+      "ipa": "/ˈprɪti/",
+      "pos": "adj",
+      "meaning": "đẹp mắt, xinh xắn",
+      "example": "And the leaves are very pretty when they change colours.",
+      "time": 27.13,
+      "level": "A1",
+      "ipaUk": "/ˈprɪti/"
+    },
+    {
+      "lineId": "l10",
+      "word": "when",
+      "ipa": "/wen/",
+      "pos": "conj",
+      "meaning": "khi, vào lúc",
+      "example": "And the leaves are very pretty when they change colours.",
+      "time": 27.13,
+      "level": "A1",
+      "ipaUk": "/wen/"
+    },
+    {
+      "lineId": "l10",
+      "word": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pos": "v",
+      "meaning": "thay đổi, chuyển biến",
+      "example": "And the leaves are very pretty when they change colours.",
+      "time": 27.13,
+      "level": "A1",
+      "ipaUk": "/tʃeɪndʒ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "colours",
+      "ipa": "/ˈkʌlərz/",
+      "pos": "n",
+      "meaning": "màu sắc (số nhiều của colour; chính tả Anh-Mỹ là colors)",
+      "example": "And the leaves are very pretty when they change colours.",
+      "time": 27.13,
+      "level": "A1",
+      "ipaUk": "/ˈkʌləz/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "What a beautiful day!",
+      "ipa": "/wʌt ə ˈbjuːtɪfl deɪ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Thật là một ngày đẹp trời làm sao!",
+      "example": "What a beautiful day!",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wɒt ə ˈbjuːtɪfl deɪ/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "not a cloud in the sky",
+      "ipa": "/nɑːt ə klaʊd ɪn ðə skaɪ/",
+      "pos": "thành ngữ",
+      "meaning": "bầu trời quang đãng không một gợn mây (nghĩa bóng: mọi việc suôn sẻ)",
+      "example": "Yes, there's not a cloud in the sky.",
+      "time": 2.42,
+      "level": "B1",
+      "ipaUk": "/nɒt ə klaʊd ɪn ðə skaɪ/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "70 degrees",
+      "ipa": "/ˈsevnti dɪˈɡriːz/",
+      "pos": "cụm danh từ",
+      "meaning": "70 độ (tại Mỹ là độ F, tương đương khoảng 21°C mát mẻ)",
+      "example": "It's 70 degrees.",
+      "time": 8.63,
+      "level": "A2",
+      "ipaUk": "/ˈsevnti dɪˈɡriːz/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "not too hot and not too cold",
+      "ipa": "/nɑːt tuː hɑːt ənd nɑːt tuː kəʊld/",
+      "pos": "cụm tính từ",
+      "meaning": "không quá nóng cũng không quá lạnh (tiết trời ôn hòa)",
+      "example": "Me too. It's not too hot and not too cold.",
+      "time": 14.03,
+      "level": "A2",
+      "ipaUk": "/nɒt tuː hɒt ənd nɒt tuː kəʊld/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "favourite season",
+      "ipa": "/ˈfeɪvərɪt ˈsiːzn/",
+      "pos": "cụm danh từ",
+      "meaning": "mùa yêu thích nhất trong năm",
+      "example": "Fall is my favourite season.",
+      "time": 19.26,
+      "level": "A1",
+      "ipaUk": "/ˈfeɪvərɪt ˈsiːzn/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "Mine, too",
+      "ipa": "/maɪn tuː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Của tôi cũng vậy",
+      "example": "Mine, too.",
+      "time": 21.85,
+      "level": "A2",
+      "ipaUk": "/maɪn tuː/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "change colours",
+      "ipa": "/tʃeɪndʒ ˈkʌlərz/",
+      "pos": "cụm động từ",
+      "meaning": "chuyển màu, đổi sắc (lá cây mùa thu)",
+      "example": "And the leaves are very pretty when they change colours.",
+      "time": 27.13,
+      "level": "A2",
+      "ipaUk": "/tʃeɪndʒ ˈkʌləz/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "What a [adj] [singular noun]!",
+      "meaning": "Thật là một [danh từ] [tính từ] làm sao!",
+      "nuance": "Câu cảm thán cực kỳ phổ biến để bắt chuyện xã giao (small talk) về thời tiết, khung cảnh hay bất ngờ thú vị.",
+      "quote": "What a beautiful day!",
+      "time": 0.0,
+      "examples": [
+        "What a great view from this balcony!",
+        "What a nice surprise to see you here!"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "There's not a [noun] in [place].",
+      "meaning": "Chẳng có lấy một [vật gì] nào ở [đâu đó].",
+      "nuance": "Nhấn mạnh sự vắng bóng hoàn toàn, biểu cảm mạnh hơn 'There are no...'.",
+      "quote": "Yes, there's not a cloud in the sky.",
+      "time": 2.42,
+      "examples": [
+        "There's not a single empty seat in the café.",
+        "There's not a car in sight on this road."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "What's the temperature [optional time / place]?",
+      "meaning": "Nhiệt độ [lúc này / ở đâu] là bao nhiêu?",
+      "nuance": "Cách hỏi thẳng nhiệt độ chuẩn xác, dùng hằng ngày trước khi ra khỏi nhà hoặc lên kế hoạch du lịch.",
+      "quote": "What's the temperature?",
+      "time": 6.21,
+      "examples": [
+        "What's the temperature outside right now?",
+        "What's the temperature usually like in Da Lat in December?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "It's not too [adj 1] and not too [adj 2].",
+      "meaning": "Nó không quá [tính từ 1] mà cũng không quá [tính từ 2].",
+      "nuance": "Rất tiện để nhận xét thứ gì đó ở mức vừa vặn hoàn hảo (thời tiết, đồ ăn, căn phòng, tốc độ).",
+      "quote": "Me too. It's not too hot and not too cold.",
+      "time": 14.03,
+      "examples": [
+        "This coffee is great—it's not too sweet and not too bitter.",
+        "The apartment is ideal; it's not too big and not too small."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "[Noun] is my favourite [category].",
+      "meaning": "[Thứ gì đó] là [loại] yêu thích nhất của tôi.",
+      "nuance": "Cấu trúc cơ bản nhưng rất linh hoạt để chia sẻ sở thích cá nhân trong các cuộc trò chuyện làm quen.",
+      "quote": "Fall is my favourite season.",
+      "time": 19.26,
+      "examples": [
+        "Japanese food is my favourite cuisine.",
+        "Friday is my favourite day of the week."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "The [noun] is almost [adj].",
+      "meaning": "[Thứ gì đó] gần như [tính từ] rồi.",
+      "nuance": "Dùng 'almost' để diễn đạt mức độ sát với trạng thái hoàn chỉnh (almost ready, almost full, almost perfect).",
+      "quote": "The weather is almost perfect.",
+      "time": 24.46,
+      "examples": [
+        "Dinner is almost ready; let's set the table.",
+        "The presentation is almost finished—just one more slide."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "[Plural noun] are very pretty when [clause].",
+      "meaning": "[Những thứ gì đó] trông rất đẹp khi [mệnh đề].",
+      "nuance": "Cách miêu tả khung cảnh thiên nhiên hoặc khoảnh khắc ấn tượng một cách tự nhiên, sinh động.",
+      "quote": "And the leaves are very pretty when they change colours.",
+      "time": 27.13,
+      "examples": [
+        "The city lights are very pretty when it rains at night.",
+        "The cherry blossoms are very pretty when they bloom in April."
+      ],
+      "level": "A2"
+    }
+  ]
+}

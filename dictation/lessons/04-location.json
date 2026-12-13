@@ -1,0 +1,694 @@
+{
+  "id": "dd-04-location",
+  "order": 4,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/04-location.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/4-location.402/listen-and-type",
+  "title": "4. Location — Hỏi đường & vị trí",
+  "subtitle": "DailyDictation • Hội thoại A1 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Chỉ đường & Địa điểm",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 28.16,
+  "context": "Đoạn hội thoại hỏi–đáp vị trí 5 địa điểm quen thuộc trong khu phố (trường học, bưu điện, ngân hàng, trạm xăng, tiệm cắt tóc) giúp nắm chắc 5 cụm giới từ chỉ vị trí quan trọng: between, across from, next to, around the corner from và near.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Where is the school?",
+      "vi": "Trường học ở đâu vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where is the",
+          "detail": "Âm /r/ của 'Where' nối sang 'is', từ 'the' đọc lướt nhẹ /ðə/ trước từ nhấn chính 'school'."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.52,
+      "speaker": "B",
+      "text": "It's between the library and the park.",
+      "vi": "Nó nằm giữa thư viện và công viên.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "between ... and ...",
+          "detail": "Ở giữa A và B (luôn đi kèm liên từ 'and')."
+        },
+        {
+          "type": "speech",
+          "phrase": "library",
+          "detail": "Đọc đủ 2 âm /r/: /ˈlaɪ.brer.i/, tránh nuốt âm /r/ thứ nhất."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.07,
+      "end": 7.94,
+      "speaker": "A",
+      "text": "Where is the post office?",
+      "vi": "Bưu điện ở đâu vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "post office",
+          "detail": "Âm /t/ cuối 'post' nối sang 'office' thành /poʊst‿ˈɔː.fɪs/, trọng âm chính rơi vào chữ 'post'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.49,
+      "end": 11.25,
+      "speaker": "B",
+      "text": "It's across from the movie theater.",
+      "vi": "Nó ở đối diện rạp chiếu phim.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "across from / movie theater",
+          "detail": "'Across from' (Anh–Mỹ) nghĩa là đối diện bên kia đường; 'movie theater' là rạp chiếu phim (Anh–Anh dùng 'cinema')."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.8,
+      "end": 13.67,
+      "speaker": "A",
+      "text": "Where is the royal bank?",
+      "vi": "Ngân hàng Royal ở đâu vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "royal bank",
+          "detail": "'Royal' đọc là /ˈrɔɪ.əl/ (2 âm tiết); 'bank' đọc /bæŋk/ với âm mũi /ŋ/ trước /k/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.22,
+      "end": 16.91,
+      "speaker": "B",
+      "text": "It's next to the supermarket.",
+      "vi": "Nó nằm ngay bên cạnh siêu thị.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "next to",
+          "detail": "Hai âm /t/ sát nhau gộp làm một, nói nhanh nghe rất gọn thành /nekst‿tə/ ('neks-tuh')."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.46,
+      "end": 19.33,
+      "speaker": "A",
+      "text": "Where is the gas station?",
+      "vi": "Trạm xăng ở đâu vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "gas station",
+          "detail": "Trạm xăng trong tiếng Anh Mỹ (Anh–Anh gọi là 'petrol station'); nhấn trọng âm vào 'gas'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.88,
+      "end": 22.74,
+      "speaker": "B",
+      "text": "It's around the corner from the church.",
+      "vi": "Nó ở ngay góc phố chỗ nhà thờ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "around the corner from",
+          "detail": "Âm /d/ cuối 'around' giảm nhẹ trước 'the', từ 'from' đọc lướt thành /frəm/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 23.29,
+      "end": 25.16,
+      "speaker": "A",
+      "text": "Where is the barbershop?",
+      "vi": "Tiệm cắt tóc nam ở đâu vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "barbershop",
+          "detail": "Tiệm cắt tóc nam / cạo râu; nhấn âm 1 /ˈbɑːr.bər.ʃɑːp/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 25.71,
+      "end": 28.16,
+      "speaker": "B",
+      "text": "It's near the bus station.",
+      "vi": "Nó ở gần bến xe buýt.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "bus station",
+          "detail": "Hai âm /s/ cuối 'bus' và đầu 'station' nối liền thành một âm kéo dài nhẹ /ˈbʌs ˌsteɪ.ʃən/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Where is the school?",
+      "pronounced": "where-iz-da school",
+      "explain": "Nối /r/ của 'Where' sang 'is'; chú ý phụ âm kép /sk/ đầu 'school'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "library and the park",
+      "pronounced": "LY-brer-ee un-da park /ˈlaɪ.brer.i ən ðə pɑːrk/",
+      "explain": "Chú ý phát âm rõ cụm 'br' trong 'library' (/ˈlaɪ.brer.i/); từ 'and' đọc yếu thành /ən/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.07,
+      "phrase": "post office",
+      "pronounced": "POHS-taw-fis /ˈpoʊst‿ˌɔː.fɪs/",
+      "explain": "Âm /t/ cuối 'post' nối liền sang nguyên âm mở đầu của 'office', nghe như một từ ghép trơn tru.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.49,
+      "phrase": "across from the movie theater",
+      "pronounced": "uh-KRAWS frum da MOO-vee THEE-uh-der",
+      "explain": "Từ 'theater' trong giọng Mỹ đọc âm 'th' vô thanh /θ/ (đặt lưỡi giữa răng) và âm 't' ở giữa mềm thành /d/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.8,
+      "phrase": "Where is the royal bank?",
+      "pronounced": "where-iz-da royal bank",
+      "explain": "Nối 'Where_is' và nhấn trọng âm vào 'royal' và 'bank'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.22,
+      "phrase": "next to the supermarket",
+      "pronounced": "NEKS-tuh da SOO-per-mar-kit /ˈnekst‿tə ðə ˈsuː.pərˌmɑːr.kɪt/",
+      "explain": "Khi 'next' gặp 'to', không bật tách rời 2 âm /t/ mà gộp lại thành 'neks-tuh'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.46,
+      "phrase": "gas station",
+      "pronounced": "ga-station /ˈɡæs‿ˌsteɪ.ʃən/",
+      "explain": "Âm /s/ cuối 'gas' gặp /s/ đầu 'station' gộp thành 1 âm /s/ giữ hơi thay vì bật tách 2 lần.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 19.88,
+      "phrase": "around the corner from",
+      "pronounced": "uh-ROWN da KOR-ner frum /əˈraʊnd ðə ˈkɔːr.nər frəm/",
+      "explain": "Nhấn vào hai từ nội dung 'ROWN' và 'KOR-ner'; âm /d/ của 'around' đọc rất nhẹ và 'from' lướt thành /frəm/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 23.29,
+      "phrase": "Where is the barbershop?",
+      "pronounced": "where-iz-da BAR-ber-shop",
+      "explain": "Danh từ ghép 'barbershop' nhấn mạnh âm đầu tiên /ˈbɑːr/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 25.71,
+      "phrase": "bus station",
+      "pronounced": "BUS-stay-shun /ˈbʌs ˌsteɪ.ʃən/",
+      "explain": "Hai phụ âm /s/ đứng liền nhau được nối mượt thành một hơi xì dài thay vì ngắt nghỉ giữa chừng.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "school",
+      "ipa": "/skuːl/",
+      "pos": "n",
+      "meaning": "trường học",
+      "example": "Where is the school?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/skuːl/"
+    },
+    {
+      "lineId": "l1",
+      "word": "where",
+      "ipa": "/wer/",
+      "pos": "adv",
+      "meaning": "ở đâu (từ để hỏi vị trí)",
+      "example": "Where is the school?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pos": "prep",
+      "meaning": "ở giữa (hai đối tượng)",
+      "example": "It's between the library and the park.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/bɪˈtwiːn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "library",
+      "ipa": "/ˈlaɪbreri/",
+      "pos": "n",
+      "meaning": "thư viện",
+      "example": "It's between the library and the park.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈlaɪbrəri/"
+    },
+    {
+      "lineId": "l2",
+      "word": "park",
+      "ipa": "/pɑːrk/",
+      "pos": "n",
+      "meaning": "công viên",
+      "example": "It's between the library and the park.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/pɑːk/"
+    },
+    {
+      "lineId": "l5",
+      "word": "bank",
+      "ipa": "/bæŋk/",
+      "pos": "n",
+      "meaning": "ngân hàng",
+      "example": "Where is the royal bank?",
+      "time": 11.8,
+      "level": "A1",
+      "ipaUk": "/bæŋk/"
+    },
+    {
+      "lineId": "l6",
+      "word": "supermarket",
+      "ipa": "/ˈsuːpərmɑːrkɪt/",
+      "pos": "n",
+      "meaning": "siêu thị",
+      "example": "It's next to the supermarket.",
+      "time": 14.22,
+      "level": "A1",
+      "ipaUk": "/ˈsuːpəmɑːkɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "pos": "n",
+      "meaning": "trạm, nhà ga, bến",
+      "example": "Where is the gas station?",
+      "time": 17.46,
+      "level": "A1",
+      "ipaUk": "/ˈsteɪʃn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "corner",
+      "ipa": "/ˈkɔːrnər/",
+      "pos": "n",
+      "meaning": "góc phố, góc phòng",
+      "example": "It's around the corner from the church.",
+      "time": 19.88,
+      "level": "A2",
+      "ipaUk": "/ˈkɔːnə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "church",
+      "ipa": "/tʃɜːrtʃ/",
+      "pos": "n",
+      "meaning": "nhà thờ",
+      "example": "It's around the corner from the church.",
+      "time": 19.88,
+      "level": "A2",
+      "ipaUk": "/tʃɜːtʃ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "barbershop",
+      "ipa": "/ˈbɑːrbərʃɑːp/",
+      "pos": "n",
+      "meaning": "tiệm cắt tóc nam",
+      "example": "Where is the barbershop?",
+      "time": 23.29,
+      "level": "B1",
+      "ipaUk": "/ˈbɑːbəʃɒp/"
+    },
+    {
+      "lineId": "l10",
+      "word": "near",
+      "ipa": "/nɪr/",
+      "pos": "prep",
+      "meaning": "ở gần (không thêm 'to')",
+      "example": "It's near the bus station.",
+      "time": 25.71,
+      "level": "A1",
+      "ipaUk": "/nɪə(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "post office",
+      "ipa": "/pəʊst ˈɑːfɪs/",
+      "pos": "cụm danh từ",
+      "meaning": "bưu điện",
+      "example": "Where is the post office?",
+      "time": 6.07,
+      "level": "A1",
+      "ipaUk": "/pəʊst ˈɒfɪs/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "across from",
+      "ipa": "/əˈkrɔːs frʌm/",
+      "pos": "cụm giới từ",
+      "meaning": "ở đối diện (bên kia đường)",
+      "example": "It's across from the movie theater.",
+      "time": 8.49,
+      "level": "A2",
+      "ipaUk": "/əˈkrɒs frɒm/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "movie theater",
+      "ipa": "/ˈmuːvi ˈθiːətər/",
+      "pos": "cụm danh từ",
+      "meaning": "rạp chiếu phim (Anh–Mỹ)",
+      "example": "It's across from the movie theater.",
+      "time": 8.49,
+      "level": "A1",
+      "ipaUk": "/ˈmuːvi ˈθɪətə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "royal bank",
+      "ipa": "/ˈrɔɪəl bæŋk/",
+      "pos": "cụm danh từ",
+      "meaning": "ngân hàng Hoàng gia (tên ngân hàng)",
+      "example": "Where is the royal bank?",
+      "time": 11.8,
+      "level": "B1",
+      "ipaUk": "/ˈrɔɪəl bæŋk/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "next to",
+      "ipa": "/nekst tuː/",
+      "pos": "cụm giới từ",
+      "meaning": "ở ngay bên cạnh",
+      "example": "It's next to the supermarket.",
+      "time": 14.22,
+      "level": "A1",
+      "ipaUk": "/nekst tuː/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "gas station",
+      "ipa": "/ɡæs ˈsteɪʃn/",
+      "pos": "cụm danh từ",
+      "meaning": "trạm xăng, cây xăng",
+      "example": "Where is the gas station?",
+      "time": 17.46,
+      "level": "A2",
+      "ipaUk": "/ɡæs ˈsteɪʃn/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "around the corner from",
+      "ipa": "/əˈraʊnd ðə ˈkɔːrnər frʌm/",
+      "pos": "cụm giới từ",
+      "meaning": "ở ngay góc phố / rẽ góc là tới từ...",
+      "example": "It's around the corner from the church.",
+      "time": 19.88,
+      "level": "B1",
+      "ipaUk": "/əˈraʊnd ðə ˈkɔːnə frɒm/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "bus station",
+      "ipa": "/bʌs ˈsteɪʃn/",
+      "pos": "cụm danh từ",
+      "meaning": "bến xe buýt, trạm xe buýt",
+      "example": "It's near the bus station.",
+      "time": 25.71,
+      "level": "A1",
+      "ipaUk": "/bʌs ˈsteɪʃn/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c6",
+      "lineId": "l1",
+      "chunk": "Where is the [public place]?",
+      "meaning": "[Địa điểm công cộng] nằm ở đâu vậy?",
+      "nuance": "Mẫu hỏi vị trí chuẩn khi hỏi đường hoặc tìm địa điểm trong thành phố.",
+      "quote": "Where is the school? / Where is the post office?",
+      "time": 0.0,
+      "examples": [
+        "Where is the nearest subway station?",
+        "Where is the pharmacy?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "It's between [place A] and [place B].",
+      "meaning": "Nó nằm giữa [địa điểm A] và [địa điểm B].",
+      "nuance": "Cực kỳ rõ ràng khi chỉ đường vì người nghe có ngay hai mốc nhận diện hai bên.",
+      "quote": "It's between the library and the park.",
+      "time": 2.42,
+      "examples": [
+        "The coffee shop is between the bank and the bookstore.",
+        "My desk is between the window and the printer."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "It's across from [the place].",
+      "meaning": "Nó nằm ở đối diện [địa điểm].",
+      "nuance": "Cụm chỉ vị trí đối diện phổ biến nhất trong tiếng Anh Mỹ (đừng quên chữ 'from' sau 'across').",
+      "quote": "It's across from the movie theater.",
+      "time": 8.49,
+      "examples": [
+        "Our office is across from the central park.",
+        "There is a pharmacy across from the hospital."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "It's next to [the place].",
+      "meaning": "Nó nằm ngay bên cạnh [địa điểm].",
+      "nuance": "Chỉ hai địa điểm sát vách hoặc nằm liền kề nhau. Lưu ý luôn có giới từ 'to' sau 'next'.",
+      "quote": "It's next to the supermarket.",
+      "time": 14.22,
+      "examples": [
+        "The ATM is right next to the convenience store.",
+        "The meeting room is next to the pantry."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l8",
+      "chunk": "It's around the corner from [the place].",
+      "meaning": "Nó nằm ngay góc phố gần [địa điểm] (rẽ qua góc là thấy).",
+      "nuance": "Cách nói rất tự nhiên của người bản xứ khi địa điểm chỉ cách một khúc rẽ ngắn.",
+      "quote": "It's around the corner from the church.",
+      "time": 19.88,
+      "examples": [
+        "My apartment is just around the corner from the subway station.",
+        "There's a great noodle shop around the corner from our office."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l10",
+      "chunk": "It's near [the place].",
+      "meaning": "Nó ở gần [địa điểm].",
+      "nuance": "Dùng trực tiếp 'near + danh từ', tuyệt đối không nói 'near to the...' trong giao tiếp hiện đại.",
+      "quote": "It's near the bus station.",
+      "time": 25.71,
+      "examples": [
+        "The hotel is near the airport.",
+        "Is there a good lunch spot near the office?"
+      ],
+      "level": "A1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Trường học nằm giữa thư viện và công viên.",
+      "en": "The school is between the library and the park.",
+      "tip": "Đọc rõ 2 âm /r/ trong 'library' (/ˈlaɪ.brer.i/).",
+      "backchain": [
+        "and the park.",
+        "between the library and the park.",
+        "The school is between the library and the park."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Bưu điện ở đâu vậy?",
+      "en": "Where is the post office?",
+      "tip": "Nối post_office → 'POHS-taw-fis'.",
+      "backchain": [
+        "the post office?",
+        "Where is the post office?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Nó ở đối diện rạp chiếu phim.",
+      "en": "It's across from the movie theater.",
+      "tip": "Đừng quên chữ 'from' sau 'across'.",
+      "backchain": [
+        "the movie theater.",
+        "across from the movie theater.",
+        "It's across from the movie theater."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Nó nằm ngay bên cạnh siêu thị.",
+      "en": "It's next to the supermarket.",
+      "tip": "Gộp 2 âm /t/ của next_to → 'neks-tuh'.",
+      "backchain": [
+        "the supermarket.",
+        "next to the supermarket.",
+        "It's next to the supermarket."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Trạm xăng ở ngay góc phố chỗ nhà thờ.",
+      "en": "The gas station is around the corner from the church.",
+      "tip": "Nhấn 'gas', 'round', 'corner' và 'church'.",
+      "backchain": [
+        "from the church.",
+        "around the corner from the church.",
+        "The gas station is around the corner from the church."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Tiệm cắt tóc nam ở gần bến xe buýt.",
+      "en": "The barbershop is near the bus station.",
+      "tip": "Dùng trực tiếp 'near the' (không thêm 'to') và nối bus_station.",
+      "backchain": [
+        "near the bus station.",
+        "The barbershop is near the bus station."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Văn phòng của chúng tôi nằm đối diện công viên.",
+      "en": "Our office is across from the park.",
+      "tip": "Áp dụng mẫu 'across from [the place]' vào thực tế.",
+      "backchain": [
+        "across from the park.",
+        "Our office is across from the park."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Quán cà phê nằm giữa ngân hàng và siêu thị.",
+      "en": "The coffee shop is between the bank and the supermarket.",
+      "tip": "Áp dụng mẫu 'between [A] and [B]'.",
+      "backchain": [
+        "and the supermarket.",
+        "between the bank and the supermarket.",
+        "The coffee shop is between the bank and the supermarket."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Du khách hỏi đường trong khu phố (Tourist)",
+      "scenario": "Một du khách hỏi bạn bưu điện và trạm xăng gần nhất nằm ở đâu.",
+      "question": "Excuse me, where is the post office? And is there a gas station nearby?",
+      "targetChunks": [
+        "It's across from [the place]",
+        "It's around the corner from [the place]"
+      ],
+      "sampleAnswer": "The post office is across from the movie theater. And the gas station is just around the corner from the church."
+    },
+    {
+      "id": "rp2",
+      "role": "Bạn bè hỏi địa chỉ quán ăn (Meeting Up)",
+      "scenario": "Bạn của bạn đang tìm địa điểm hẹn ăn trưa và gọi hỏi vị trí xung quanh để dễ nhận ra.",
+      "question": "I'm almost there! Where is the restaurant exactly?",
+      "targetChunks": [
+        "It's between [A] and [B]",
+        "It's next to [the place]"
+      ],
+      "sampleAnswer": "It's easy to find! It's between the library and the park, right next to the supermarket."
+    },
+    {
+      "id": "rp3",
+      "role": "Đồng nghiệp mới hỏi tiện ích quanh công ty (New Coworker)",
+      "scenario": "Đồng nghiệp mới muốn biết ngân hàng hoặc bến xe buýt ở đâu quanh tòa nhà công ty.",
+      "question": "Hey, do you know where the nearest bank is? And where is the bus station?",
+      "targetChunks": [
+        "It's next to [the place]",
+        "It's near [the place]"
+      ],
+      "sampleAnswer": "The bank is right next to the supermarket across the street, and the bus station is near the barbershop."
+    }
+  ],
+  "step5Prompts": [
+    "Mô tả vị trí nhà hoặc công ty của bạn bằng ít nhất 2 cụm giới từ: 'between ... and ...', 'across from', hoặc 'next to'.",
+    "Kể tên 2 địa điểm gần nơi bạn ở (quán cà phê, siêu thị, ngân hàng...) dùng 'around the corner from' và 'near'.",
+    "Tự tập hỏi–đáp nhanh vị trí của 3 địa điểm quen thuộc trong thành phố của bạn."
+  ]
+}

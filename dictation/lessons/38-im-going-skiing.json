@@ -1,0 +1,792 @@
+{
+  "id": "dd-38-im-going-skiing",
+  "order": 35,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/38-im-going-skiing.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/38-im-going-skiing.436/listen-and-type",
+  "title": "38. I'm Going Skiing — Mình sắp đi trượt tuyết",
+  "subtitle": "DailyDictation • Hội thoại A2 (9 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Thể thao & Thời tiết",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 27.56,
+  "context": "Đoạn hội thoại dí dỏm (trình độ A2) giữa hai người bạn sau một trận tuyết rơi dày tới 10 inch (~25 cm): người B hào hứng tuyên bố sắp đi trượt tuyết và khuyên bạn hãy 'sống mạo hiểm một chút' (live on the edge), còn người A lo lắng nhắc khéo đừng ngã khỏi 'bờ vực' đó.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.02,
+      "speaker": "A",
+      "text": "We got ten inches of snow.",
+      "vi": "Chỗ mình có tận mười inch tuyết rơi rồi đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "ten inches of snow",
+          "detail": "1 inch ≈ 2,54 cm nên 10 inch tương đương khoảng 25 cm tuyết dày — đủ dày để ảnh hưởng giao thông hoặc đi trượt tuyết."
+        },
+        {
+          "type": "speech",
+          "phrase": "inches of",
+          "detail": "Nối âm /z/ cuối 'inches' sang 'of' đọc yếu /əv/ thành /ˈɪn.tʃɪz‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.57,
+      "end": 5.97,
+      "speaker": "B",
+      "text": "Wow! That's terrific!",
+      "vi": "Ồ! Tuyệt vời quá!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "terrific",
+          "detail": "Mang nghĩa tích cực ('tuyệt vời, cực kỳ hay'), đừng nhầm với 'terrible' (kinh khủng, tồi tệ)!"
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.52,
+      "end": 8.4,
+      "speaker": "A",
+      "text": "What's so terrific about it?",
+      "vi": "Có gì mà tuyệt vời thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "about it",
+          "detail": "Chữ 't' cuối 'about' nối sang 'it' biến thành flap T (/t̬/ nghe như /d/): /əˈbaʊt̬‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.95,
+      "end": 11.06,
+      "speaker": "B",
+      "text": "I'm going skiing.",
+      "vi": "Mình sắp đi trượt tuyết.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "go skiing",
+          "detail": "Cấu trúc 'go + V-ing' dùng cho các môn thể thao, hoạt động ngoài trời (go skiing, go swimming, go hiking)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.61,
+      "end": 13.94,
+      "speaker": "A",
+      "text": "Skiing? Are you serious?",
+      "vi": "Trượt tuyết á? Cậu nói thật đấy à?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Are you serious?",
+          "detail": "Cách hỏi cực phổ biến khi bất ngờ hoặc khó tin trước ý định của ai đó."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.49,
+      "end": 18.23,
+      "speaker": "B",
+      "text": "Yes. It's a lot of fun.",
+      "vi": "Thật chứ. Vui lắm đấy.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "a lot of",
+          "detail": "Trong giọng Mỹ tự nhiên, 'lot of' thường lược âm /v/ và dùng flap T nghe thành 'lotta' (/ˈlɑːt̬.ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.78,
+      "end": 21.32,
+      "speaker": "A",
+      "text": "Maybe, but it's also dangerous.",
+      "vi": "Có thể đấy, nhưng nó cũng nguy hiểm nữa.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "dangerous",
+          "detail": "Chữ 'g' đọc là /dʒ/ (/ˈdeɪn.dʒər.əs/), nhấn trọng âm ở âm tiết đầu tiên."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.87,
+      "end": 24.44,
+      "speaker": "B",
+      "text": "You need to live on the edge!",
+      "vi": "Cậu cần phải sống mạo hiểm một chút đi!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "live on the edge",
+          "detail": "Thành ngữ nghĩa là sống liều lĩnh, thích phiêu lưu và mạo hiểm để tận hưởng cảm giác mạnh."
+        },
+        {
+          "type": "speech",
+          "phrase": "the edge",
+          "detail": "'the' đứng trước nguyên âm 'edge' đọc là /ðiː/ và nối âm đệm /j/: /ðiː‿jedʒ/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 24.99,
+      "end": 27.56,
+      "speaker": "A",
+      "text": "And you need to make sure you don't fall off of it!",
+      "vi": "Còn cậu thì nhớ đừng để ngã khỏi bờ vực đó nhé!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "fall off of it",
+          "detail": "Cách chơi chữ duyên dáng đáp lại 'live on the edge': 'it' ám chỉ 'the edge' (mép vực); 'off of' rất hay gặp trong tiếng Anh Mỹ thân mật."
+        },
+        {
+          "type": "speech",
+          "phrase": "off of it",
+          "detail": "Chuỗi nối phụ âm – nguyên âm cực mượt: /ɔːf‿əv‿ɪt/, nghe liền như 'aw-fə-vit'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "ten inches of snow",
+      "pronounced": "ten IN-chɪ-zəv snoh /ten ˈɪn.tʃɪz‿əv snoʊ/",
+      "explain": "Đuôi '-es' của 'inches' tạo thành âm tiết /ɪz/, nối liền /z/ sang 'of' giảm âm (/əv/) nghe thành 'IN-chɪ-zəv'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.57,
+      "phrase": "That's terrific!",
+      "pronounced": "ðæts tə-RIF-ɪk /ðæts təˈrɪf.ɪk/",
+      "explain": "Trọng âm của 'terrific' rơi vào âm tiết thứ 2 ('-RIF-'), còn âm tiết đầu đọc rất nhẹ là /tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.52,
+      "phrase": "What's so terrific about it?",
+      "pronounced": "wʌts soh tə-RIF-ɪk ə-BAU-t̬ɪt",
+      "explain": "Nối /k/ cuối 'terrific' sang 'about', rồi biến âm /t/ cuối 'about' thành flap T nối sang 'it' ('ə-BAU-dɪt').",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.95,
+      "phrase": "I'm going skiing.",
+      "pronounced": "aɪm GOH-ɪŋ SKEE-ɪŋ /aɪm ˈɡoʊ.ɪŋ ˈskiː.ɪŋ/",
+      "explain": "Ở đây 'going' là động từ chính (đi trượt tuyết) chứ không phải 'going to', nên KHÔNG rút thành 'gonna'; đọc rõ 2 âm tiết 'SKEE-ɪŋ'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.61,
+      "phrase": "Are you serious?",
+      "pronounced": "ɑːr yə SIR-ee-əs /ɑːr jə ˈsɪr.i.əs/",
+      "explain": "'you' giảm âm nhẹ thành /jə/; 'serious' có 3 âm tiết và ngữ điệu lên cao ở cuối để nhấn mạnh sự bất ngờ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.49,
+      "phrase": "It's a lot of fun.",
+      "pronounced": "ɪt-sə Lɑː-t̬ə fʌn /ɪts‿ə ˈlɑːt̬.ə fʌn/",
+      "explain": "Nối 'It's_a' thành 'ɪt-sə'; cụm 'lot of' trong giọng Mỹ thường bỏ /v/ kèm flap T đọc gọn như 'lotta' (/ˈlɑːt̬.ə/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.78,
+      "phrase": "but it's also dangerous",
+      "pronounced": "bə-t̬ɪts ɔːl-soh DAYN-dʒər-əs",
+      "explain": "'but it's' nối bằng flap T nghe thành 'bə-dɪts'; chú ý âm /dʒ/ ở giữa từ 'dangerous' (không đọc là /g/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.87,
+      "phrase": "You need to live on the edge!",
+      "pronounced": "yə NEE-tə lɪ-vɑːn ðiː-jedʒ /jə ˈniːd.tə lɪv‿ɑːn ðiː‿jedʒ/",
+      "explain": "'need to' nuốt nhẹ /d/ thành 'nee-tə'; nối /v/ của 'live' sang 'on'; 'the' trước nguyên âm 'edge' đọc là /ðiː/ nối /j/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 24.99,
+      "phrase": "make sure you don't",
+      "pronounced": "meɪk ʃʊr yə doʊnt /meɪk ʃʊr jə doʊnt/",
+      "explain": "'sure' đọc với âm /ʃ/ cong môi (/ʃʊr/), 'you' đọc lướt /jə/, còn âm /t/ cuối 'don't' chặn hơi nhẹ trước 'fall'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 24.99,
+      "phrase": "fall off of it",
+      "pronounced": "fɔːl ɔː-fə-vɪt /fɔːl ˈɔːf‿əv‿ɪt/",
+      "explain": "Ba từ cuối dính liền thành một nhịp duy nhất 'aw-fə-vit' nhờ nối /f/ sang 'of' (/əv/) và /v/ sang 'it'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "nhận được, có được (quá khứ của get)",
+      "example": "We got ten inches of snow.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "ten",
+      "ipa": "/ten/",
+      "pos": "num",
+      "meaning": "mười (10)",
+      "example": "We got ten inches of snow.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ten/"
+    },
+    {
+      "lineId": "l1",
+      "word": "inches",
+      "ipa": "/ɪntʃɪz/",
+      "pos": "n",
+      "meaning": "inch (đơn vị đo độ dài ≈ 2,54 cm, số nhiều của inch)",
+      "example": "We got ten inches of snow.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ɪntʃɪz/"
+    },
+    {
+      "lineId": "l1",
+      "word": "snow",
+      "ipa": "/snəʊ/",
+      "pos": "n",
+      "meaning": "tuyết",
+      "example": "We got ten inches of snow.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/snəʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "wow",
+      "ipa": "/waʊ/",
+      "pos": "excl",
+      "meaning": "chà, ồ (thán từ bày tỏ sự thích thú hoặc ngạc nhiên)",
+      "example": "Wow! That's terrific!",
+      "time": 2.57,
+      "level": "A2",
+      "ipaUk": "/waʊ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "terrific",
+      "ipa": "/təˈrɪfɪk/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, cực kỳ tuyệt",
+      "example": "Wow! That's terrific!",
+      "time": 2.57,
+      "level": "B1",
+      "ipaUk": "/təˈrɪfɪk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về, liên quan đến",
+      "example": "What's so terrific about it?",
+      "time": 6.52,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang sắp đi (V-ing của go, dùng cho kế hoạch gần)",
+      "example": "I'm going skiing.",
+      "time": 8.95,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "skiing",
+      "ipa": "/ˈskiːɪŋ/",
+      "pos": "n",
+      "meaning": "môn trượt tuyết, hoạt động trượt tuyết",
+      "example": "I'm going skiing.",
+      "time": 8.95,
+      "level": "A2",
+      "ipaUk": "/ˈskiːɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "serious",
+      "ipa": "/ˈsɪriəs/",
+      "pos": "adj",
+      "meaning": "nghiêm túc, nói thật (không đùa)",
+      "example": "Skiing? Are you serious?",
+      "time": 11.61,
+      "level": "A2",
+      "ipaUk": "/ˈsɪəriəs/"
+    },
+    {
+      "lineId": "l6",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "n",
+      "meaning": "nhiều (dùng trong cụm 'a lot of')",
+      "example": "Yes. It's a lot of fun.",
+      "time": 14.49,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "fun",
+      "ipa": "/fʌn/",
+      "pos": "n",
+      "meaning": "niềm vui, sự thú vị",
+      "example": "Yes. It's a lot of fun.",
+      "time": 14.49,
+      "level": "A1",
+      "ipaUk": "/fʌn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, có thể",
+      "example": "Maybe, but it's also dangerous.",
+      "time": 18.78,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l7",
+      "word": "also",
+      "ipa": "/ˈɔːlsəʊ/",
+      "pos": "adv",
+      "meaning": "cũng, ngoài ra",
+      "example": "Maybe, but it's also dangerous.",
+      "time": 18.78,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlsəʊ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "dangerous",
+      "ipa": "/ˈdeɪndʒərəs/",
+      "pos": "adj",
+      "meaning": "nguy hiểm",
+      "example": "Maybe, but it's also dangerous.",
+      "time": 18.78,
+      "level": "A1",
+      "ipaUk": "/ˈdeɪndʒərəs/"
+    },
+    {
+      "lineId": "l8",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần",
+      "example": "You need to live on the edge!",
+      "time": 21.87,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l8",
+      "word": "live",
+      "ipa": "/lɪv/",
+      "pos": "v",
+      "meaning": "sống",
+      "example": "You need to live on the edge!",
+      "time": 21.87,
+      "level": "A1",
+      "ipaUk": "/lɪv/"
+    },
+    {
+      "lineId": "l8",
+      "word": "edge",
+      "ipa": "/edʒ/",
+      "pos": "n",
+      "meaning": "mép, rìa, bờ vực",
+      "example": "You need to live on the edge!",
+      "time": 21.87,
+      "level": "B1",
+      "ipaUk": "/edʒ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "make",
+      "ipa": "/meɪk/",
+      "pos": "v",
+      "meaning": "làm cho, khiến cho (trong cụm 'make sure')",
+      "example": "And you need to make sure you don't fall off of it!",
+      "time": 24.99,
+      "level": "A1",
+      "ipaUk": "/meɪk/"
+    },
+    {
+      "lineId": "l9",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adj",
+      "meaning": "chắc chắn, đảm bảo",
+      "example": "And you need to make sure you don't fall off of it!",
+      "time": 24.99,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "fall",
+      "ipa": "/fɔːl/",
+      "pos": "v",
+      "meaning": "ngã, rơi xuống",
+      "example": "And you need to make sure you don't fall off of it!",
+      "time": 24.99,
+      "level": "A1",
+      "ipaUk": "/fɔːl/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "inches of snow",
+      "ipa": "/ɪntʃɪz əv snəʊ/",
+      "pos": "cụm danh từ",
+      "meaning": "(bao nhiêu) inch tuyết rơi",
+      "example": "We got ten inches of snow.",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ɪntʃɪz əv snəʊ/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "go skiing",
+      "ipa": "/ɡəʊ ˈskiːɪŋ/",
+      "pos": "cụm động từ",
+      "meaning": "đi trượt tuyết",
+      "example": "I'm going skiing.",
+      "time": 8.95,
+      "level": "A2",
+      "ipaUk": "/ɡəʊ ˈskiːɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "Are you serious?",
+      "ipa": "/ɑːr juː ˈsɪriəs/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Cậu nói thật đấy à? / Cậu nghiêm túc chứ?",
+      "example": "Skiing? Are you serious?",
+      "time": 11.61,
+      "level": "A2",
+      "ipaUk": "/ɑː juː ˈsɪəriəs/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "a lot of fun",
+      "ipa": "/ə lɑːt əv fʌn/",
+      "pos": "cụm danh từ",
+      "meaning": "rất vui, cực kỳ thú vị",
+      "example": "Yes. It's a lot of fun.",
+      "time": 14.49,
+      "level": "A1",
+      "ipaUk": "/ə lɒt əv fʌn/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "live on the edge",
+      "ipa": "/lɪv ɑːn ði edʒ/",
+      "pos": "thành ngữ",
+      "meaning": "sống mạo hiểm, thích trải nghiệm cảm giác mạnh",
+      "example": "You need to live on the edge!",
+      "time": 21.87,
+      "level": "B2",
+      "ipaUk": "/lɪv ɒn ði edʒ/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "make sure",
+      "ipa": "/meɪk ʃʊr/",
+      "pos": "cụm động từ",
+      "meaning": "đảm bảo, chắc chắn rằng",
+      "example": "And you need to make sure you don't fall off of it!",
+      "time": 24.99,
+      "level": "A2",
+      "ipaUk": "/meɪk ʃʊə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "fall off",
+      "ipa": "/fɔːl ɔːf/",
+      "pos": "cụm động từ",
+      "meaning": "ngã khỏi, rơi xuống khỏi (bề mặt / cạnh gì đó)",
+      "example": "And you need to make sure you don't fall off of it!",
+      "time": 24.99,
+      "level": "B1",
+      "ipaUk": "/fɔːl ɒf/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l3",
+      "chunk": "What's so [adj] about [it / something]?",
+      "meaning": "[Điều đó] có gì mà [tính từ] đến thế?",
+      "nuance": "Câu hỏi tự nhiên khi bạn không hiểu tại sao người khác lại quá khen ngợi hoặc quá phấn khích về một chuyện gì đó.",
+      "quote": "What's so terrific about it?",
+      "time": 6.52,
+      "examples": [
+        "What's so special about that new coffee shop?",
+        "What's so funny about what I just said?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "I'm going [V-ing (activity)].",
+      "meaning": "Mình sắp đi [hoạt động thể thao / giải trí].",
+      "nuance": "Hiện tại tiếp diễn diễn tả kế hoạch đã định sẵn; không dùng 'to' giữa 'going' và V-ing (nói 'going skiing', không nói 'going to skiing').",
+      "quote": "I'm going skiing.",
+      "time": 8.95,
+      "examples": [
+        "I'm going hiking with my coworkers this Saturday.",
+        "I'm going swimming right after work."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "[Repeat word]? Are you serious?",
+      "meaning": "[Nhắc lại từ]? Cậu nói thật đấy à?",
+      "nuance": "Nhắc lại từ khóa với ngữ điệu lên giọng rồi hỏi 'Are you serious?' để bày tỏ sự sửng sốt cực tự nhiên như người bản xứ.",
+      "quote": "Skiing? Are you serious?",
+      "time": 11.61,
+      "examples": [
+        "Skydiving? Are you serious?",
+        "Moving to Tokyo next month? Are you serious?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "It's a lot of [fun / work / trouble].",
+      "meaning": "Việc đó rất [vui / nhiều việc / rắc rối].",
+      "nuance": "Nhớ dùng 'a lot of' + danh từ không đếm được ('fun', 'work') và đọc mượt giọng Mỹ 'lotta' (/ˈlɑːt̬.ə/).",
+      "quote": "Yes. It's a lot of fun.",
+      "time": 14.49,
+      "examples": [
+        "Learning to surf is a lot of fun once you get the hang of it.",
+        "Organizing a company retreat is a lot of work."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "Maybe, but it's also [adj].",
+      "meaning": "Có thể đấy, nhưng nó cũng [tính từ] nữa.",
+      "nuance": "Cách phản biện mềm mỏng: thừa nhận ý của người kia trước bằng 'Maybe', rồi bổ sung góc nhìn còn lại với 'but it's also...'.",
+      "quote": "Maybe, but it's also dangerous.",
+      "time": 18.78,
+      "examples": [
+        "Maybe, but it's also really expensive.",
+        "Maybe, but it's also a great learning opportunity."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "You need to [base verb]!",
+      "meaning": "Cậu cần phải [làm gì đó] đi!",
+      "nuance": "Khuyên nhủ hoặc khích lệ thân mật giữa bạn bè; khi nói nhanh 'need to' nuốt nhẹ /d/ thành 'nee-tə'.",
+      "quote": "You need to live on the edge!",
+      "time": 21.87,
+      "examples": [
+        "You need to take a break and get some rest.",
+        "You need to try this new ramen place downtown."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l9",
+      "chunk": "Make sure you don't [base verb]!",
+      "meaning": "Nhớ đảm bảo đừng [làm gì đó] nhé!",
+      "nuance": "Mẫu câu dặn dò cực hữu ích trong đời sống lẫn công việc để nhắc người khác tránh sai sót hay rủi ro.",
+      "quote": "And you need to make sure you don't fall off of it!",
+      "time": 24.99,
+      "examples": [
+        "Make sure you don't forget your passport at home.",
+        "Make sure you don't miss the deadline on Friday."
+      ],
+      "level": "B1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Chỗ mình có tận mười inch tuyết rơi rồi đấy.",
+      "en": "We got ten inches of snow.",
+      "tip": "Nối mượt 'inches_of' (/ˈɪn.tʃɪz‿əv/), nhấn rõ vào 'ten' và 'snow'.",
+      "backchain": [
+        "inches of snow.",
+        "ten inches of snow.",
+        "We got ten inches of snow."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Ồ! Tuyệt vời quá! — Có gì mà tuyệt vời thế?",
+      "en": "Wow! That's terrific! — What's so terrific about it?",
+      "tip": "Nhấn âm 2 của 'terrific' (/təˈrɪf.ɪk/), nối flap T 'about_it' (/əˈbaʊt̬‿ɪt/).",
+      "backchain": [
+        "about it?",
+        "What's so terrific about it?",
+        "Wow! That's terrific! — What's so terrific about it?"
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Mình sắp đi trượt tuyết. — Trượt tuyết á? Cậu nói thật đấy à?",
+      "en": "I'm going skiing. — Skiing? Are you serious?",
+      "tip": "Không dùng 'gonna' trước 'skiing'; lên giọng cuối 'Skiing?' và 'Are you serious?'.",
+      "backchain": [
+        "Are you serious?",
+        "Skiing? Are you serious?",
+        "I'm going skiing. — Skiing? Are you serious?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Đúng rồi. Nó vui lắm đấy.",
+      "en": "Yes. It's a lot of fun.",
+      "tip": "Đọc giọng Mỹ tự nhiên: 'It's_a lotta fun' (/ɪts‿ə ˈlɑːt̬.ə fʌn/).",
+      "backchain": [
+        "a lot of fun.",
+        "Yes. It's a lot of fun."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Có thể đấy, nhưng nó cũng nguy hiểm nữa.",
+      "en": "Maybe, but it's also dangerous.",
+      "tip": "Nối 'but_it's' (/bət̬‿ɪts/) và đọc rõ âm /dʒ/ trong 'dangerous' (/ˈdeɪn.dʒər.əs/).",
+      "backchain": [
+        "also dangerous.",
+        "but it's also dangerous.",
+        "Maybe, but it's also dangerous."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Cậu cần phải sống mạo hiểm một chút đi!",
+      "en": "You need to live on the edge!",
+      "tip": "Đọc lướt 'need to' (/ˈniːd.tə/), nối 'live_on' và đọc 'the edge' là /ðiː‿jedʒ/.",
+      "backchain": [
+        "live on the edge!",
+        "You need to live on the edge!"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Và cậu cần chắc chắn đừng để ngã khỏi nó nhé!",
+      "en": "And you need to make sure you don't fall off of it!",
+      "tip": "Nối liền 'off_of_it' thành /ɔːf‿əv‿ɪt/, nhấn vào 'sure' và 'fall'.",
+      "backchain": [
+        "don't fall off of it!",
+        "make sure you don't fall off of it!",
+        "And you need to make sure you don't fall off of it!"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Nhớ đảm bảo cậu đừng bỏ lỡ hạn chót vào thứ Sáu nhé.",
+      "en": "Make sure you don't miss the deadline on Friday.",
+      "tip": "Ứng dụng mẫu 'Make sure you don't [verb]' vào giao tiếp công việc.",
+      "backchain": [
+        "the deadline on Friday.",
+        "don't miss the deadline on Friday.",
+        "Make sure you don't miss the deadline on Friday."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn thân thích thể thao mạo hiểm (Extreme Sports)",
+      "scenario": "Bạn của bạn bất ngờ tuyên bố cuối tuần này sẽ đi nhảy dù hoặc leo núi ngoài trời; bạn ngạc nhiên hỏi lại và nêu lo ngại về độ nguy hiểm.",
+      "question": "Guess what? I'm going rock climbing on a real cliff this weekend!",
+      "targetChunks": [
+        "[Repeat word]? Are you serious?",
+        "Maybe, but it's also [adj]."
+      ],
+      "sampleAnswer": "Rock climbing? Are you serious? I know it might be a lot of fun, maybe, but it's also pretty dangerous!"
+    },
+    {
+      "id": "rp2",
+      "role": "Người bạn rủ trải nghiệm điều mới (Trying Something New)",
+      "scenario": "Bạn muốn đi trượt tuyết hoặc lướt sóng lần đầu và bạn bè can ngăn vì sợ nguy hiểm; bạn bảo vệ kế hoạch của mình một cách hào hứng.",
+      "question": "I heard you're going surfing in this weather. What's so terrific about freezing cold waves?",
+      "targetChunks": [
+        "It's a lot of [fun / work / trouble].",
+        "You need to [base verb]!"
+      ],
+      "sampleAnswer": "Trust me, it's a lot of fun once you catch a wave! You need to live on the edge and try it with me sometime!"
+    },
+    {
+      "id": "rp3",
+      "role": "Trưởng nhóm dặn dò trước chuyến đi / dự án (Safety & Prep)",
+      "scenario": "Đồng nghiệp sắp đi công tác hoặc tham gia một hoạt động ngoài trời lần đầu và hỏi có cần lưu ý gì không.",
+      "question": "I'm going skiing for the first time tomorrow morning. Any last-minute advice?",
+      "targetChunks": [
+        "Make sure you don't [base verb]!",
+        "You need to [base verb]!"
+      ],
+      "sampleAnswer": "You need to wear warm layers and take a beginner lesson first. And make sure you don't go down the steep trails on day one!"
+    }
+  ],
+  "step5Prompts": [
+    "Kể về một môn thể thao hoặc hoạt động ngoài trời bạn thích (hoặc muốn thử) trong 4–5 câu, dùng 'I'm going...', 'It's a lot of fun', và 'Maybe, but it's also...'.",
+    "Đặt 2 câu dặn dò thực tế trong công việc hoặc du lịch với mẫu 'Make sure you don't ...'.",
+    "Luyện phản xạ nối âm nhanh cho 3 cụm nói tự nhiên: 'What's so terrific about it?', 'It's a lot of fun', và 'fall off of it'."
+  ]
+}

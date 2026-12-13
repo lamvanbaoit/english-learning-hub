@@ -1,0 +1,853 @@
+{
+  "id": "dd-28-is-english-difficult",
+  "order": 26,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/28-is-english-difficult.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/28-is-english-difficult.426/listen-and-type",
+  "title": "28. Is English Difficult? — Tiếng Anh có khó không?",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Học tập & Du học",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 35.31,
+  "context": "Đoạn hội thoại thực tế (trình độ A2) về kế hoạch đi du học ngôn ngữ: người B chuẩn bị sang Canada học tiếng Anh tại một ngôi trường ở St. Catharines, bang Ontario. Hai người trao đổi về độ khó của việc học tiếng Anh, nỗ lực cần bỏ ra và cảm xúc vừa háo hức vừa lo lắng trước chuyến đi.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Where are you going?",
+      "vi": "Bạn định đi đâu vậy?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where are you",
+          "detail": "Trong văn nói, 'Where are' nối mượt thành /wɛr‿ər/ và 'you' đọc lướt thành /jə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.29,
+      "speaker": "B",
+      "text": "To Canada.",
+      "vi": "Đến Canada.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Canada",
+          "detail": "Nhấn mạnh âm tiết đầu tiên: /ˈkæn.ə.də/, hai âm sau đọc nhẹ /ə/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.84,
+      "end": 6.72,
+      "speaker": "A",
+      "text": "Why are you going there?",
+      "vi": "Sao bạn lại sang đó?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Why are you",
+          "detail": "Đọc nối lướt cụm từ chức năng thành /waɪ‿jər jə/, trọng âm chính rơi vào 'Why' và 'there'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.27,
+      "end": 9.67,
+      "speaker": "B",
+      "text": "I'm going to learn English;",
+      "vi": "Mình sắp sang đó để học tiếng Anh;",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "going to",
+          "detail": "Khi diễn tả dự định, 'going to' giọng Mỹ nói tự nhiên thường rút gọn thành 'gonna' (/ˈɡʌn.ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.22,
+      "end": 13.77,
+      "speaker": "B",
+      "text": "there's a school there that has an excellent program.",
+      "vi": "ở đó có một ngôi trường có chương trình đào tạo rất xuất sắc.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "has an excellent",
+          "detail": "Nối âm liên hoàn /z/ → /ən/ → /e/ thành /hæz‿ən‿ˈek.sə.lənt/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "excellent program",
+          "detail": "Chương trình học / chương trình đào tạo xuất sắc (trong tiếng Anh Mỹ viết là 'program', Anh–Anh viết 'programme')."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.32,
+      "end": 16.74,
+      "speaker": "A",
+      "text": "Is learning English going to be difficult?",
+      "vi": "Việc học tiếng Anh có sắp khó khăn không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "learning English",
+          "detail": "Danh động từ (V-ing) làm chủ ngữ ('Việc học tiếng Anh') luôn đi với động từ số ít 'is'."
+        },
+        {
+          "type": "speech",
+          "phrase": "difficult",
+          "detail": "Nhấn âm tiết đầu tiên /ˈdɪf.ɪ.kəlt/, không nhấn vào âm thứ hai."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.29,
+      "end": 21.9,
+      "speaker": "B",
+      "text": "Yes. I have to study and practice a lot.",
+      "vi": "Có chứ. Mình phải học và luyện tập rất nhiều.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "have to",
+          "detail": "Khi mang nghĩa 'phải làm gì', âm /v/ chuyển thành /f/ và đọc gọn là /ˈhæf.tə/."
+        },
+        {
+          "type": "speech",
+          "phrase": "practice a lot",
+          "detail": "Nối âm /s/ cuối 'practice' sang 'a': /ˈpræk.tɪs‿ə lɑːt/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 22.45,
+      "end": 24.32,
+      "speaker": "A",
+      "text": "Where's your school?",
+      "vi": "Trường của bạn ở đâu?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Where's your",
+          "detail": "'your' giảm âm thành /jər/ nối gọn sau 'Where's': /wɛrz jər/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 24.87,
+      "end": 28.59,
+      "speaker": "B",
+      "text": "It's in a town called St. Catharines in Ontario.",
+      "vi": "Trường ở một thị trấn tên là St. Catharines thuộc bang Ontario.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "called",
+          "detail": "Dùng rút gọn mệnh đề quan hệ: 'a town called X' = một thị trấn tên là X."
+        },
+        {
+          "type": "speech",
+          "phrase": "It's in a",
+          "detail": "Nối liên hoàn 3 từ ngắn /ɪts‿ɪn‿ə/, còn 'St.' là viết tắt của 'Saint' (/seɪnt/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 29.14,
+      "end": 31.49,
+      "speaker": "A",
+      "text": "I'm jealous, I'll bet you're excited.",
+      "vi": "Mình ghen tị quá đi, chắc hẳn bạn đang hào hứng lắm nhỉ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'll bet",
+          "detail": "Cách nói thân mật nghĩa là 'Tôi cá là / Tôi chắc chắn là...' (rất phổ biến trong văn nói Mỹ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "bet you're",
+          "detail": "Biến âm kinh điển /t/ + /j/ → /tʃ/, nghe mượt thành 'betcher' (/ˈbetʃ.ər/)."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 32.04,
+      "end": 35.31,
+      "speaker": "B",
+      "text": "Yes, but I'm also really nervous.",
+      "vi": "Ừ, nhưng mình cũng thực sự rất hồi hộp lo lắng nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "nervous",
+          "detail": "Hồi hộp, lo lắng (thường đi kèm cảm giác bồn chồn trước một trải nghiệm mới hoặc kỳ thi)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Where are you going?",
+      "pronounced": "wer-er-yuh GOH-ing /wɛr‿ər jə ˈɡoʊ.ɪŋ/",
+      "explain": "'Where are' nối liền nhau không tách rời, 'you' giảm âm mạnh thành /jə/ để giữ nhịp tự nhiên.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.84,
+      "phrase": "Why are you going there?",
+      "pronounced": "wy-yer-yuh GOH-ing ther /waɪ‿jər jə/",
+      "explain": "Giữa 'Why' và 'are' xuất hiện âm đệm /j/, khiến cả cụm 'Why are you' trượt nhanh về phía trọng âm 'going there'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.27,
+      "phrase": "I'm going to learn English",
+      "pronounced": "aym GUH-nuh lern ING-glish /aɪm ˈɡʌn.ə lɜːrn ˈɪŋ.ɡlɪʃ/",
+      "explain": "'going to' rút gọn tự nhiên thành 'gonna'; chú ý chữ 'ng' trong 'English' có cả âm /ŋ/ và /ɡ/ (/ˈɪŋ.ɡlɪʃ/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.22,
+      "phrase": "there's a school there",
+      "pronounced": "ther-zuh skool ther /ðɛrz‿ə skuːl ðɛr/",
+      "explain": "Nối âm /z/ cuối 'there's' sang mạo từ 'a' đọc yếu /ə/ thành 'ther-zuh'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.22,
+      "phrase": "that has an excellent program",
+      "pronounced": "thuht ha-zuh-NEK-suh-luhnt PROH-gram /ðət hæz‿ən‿ˈek.sə.lənt/",
+      "explain": "'that' giảm âm thành /ðət/, nối liên hoàn 3 từ 'has an excellent' và nhấn âm đầu của 'excellent' lẫn 'program'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.32,
+      "phrase": "going to be difficult",
+      "pronounced": "GUH-nuh bee DIF-ih-kuhlt /ˈɡʌn.ə biː ˈdɪf.ɪ.kəlt/",
+      "explain": "'going to' đọc lướt thành 'gonna', nhấn dứt khoát âm tiết đầu của 'difficult' và nuốt nhẹ /t/ cuối câu.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.29,
+      "phrase": "have to study and practice a lot",
+      "pronounced": "HAF-tuh STUH-dee uhn PRAK-ti-suh laht /ˈhæf.tə ˈstʌd.i ən ˈpræk.tɪs‿ə lɑːt/",
+      "explain": "'have to' đổi /v/ → /f/ thành /ˈhæf.tə/, 'and' giảm còn /ən/, và nối /s/ của 'practice' sang 'a'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.45,
+      "phrase": "Where's your school?",
+      "pronounced": "werz-yer skool /wɛrz jər skuːl/",
+      "explain": "Giảm âm 'your' thành /jər/ bám sát sau 'Where's', nhấn mạnh vào 'Where's' và 'school'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 24.87,
+      "phrase": "It's in a town called",
+      "pronounced": "it-si-nuh town kawld /ɪts‿ɪn‿ə taʊn kɔːld/",
+      "explain": "Nối liên hoàn 3 từ chức năng 'It's in a' thành một cụm nhịp mượt 'it-si-nuh'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 24.87,
+      "phrase": "St. Catharines in Ontario",
+      "pronounced": "saynt KA-thrin-zin ahn-TER-ee-oh /seɪnt ˈkæθ.rɪnz‿ɪn‿ɑːnˈtɛr.i.oʊ/",
+      "explain": "'St.' đọc là 'Saint', nối /z/ cuối 'Catharines' sang 'in' và /n/ của 'in' sang nguyên âm đầu của 'Ontario'.",
+      "level": "B2"
+    },
+    {
+      "lineId": "l10",
+      "time": 29.14,
+      "phrase": "I'll bet you're excited",
+      "pronounced": "ayl BE-cher ik-SY-did /aɪl ˈbetʃ.ər ɪkˈsaɪ.t̬ɪd/",
+      "explain": "Biến âm /t/ + /j/ ở 'bet you're' thành âm /tʃ/ ('betcher'), đồng thời chữ 't' trong 'excited' giọng Mỹ thành flap T (/d/).",
+      "level": "B2"
+    },
+    {
+      "lineId": "l11",
+      "time": 32.04,
+      "phrase": "also really nervous",
+      "pronounced": "AWL-soh REE-lee NER-vuhs /ˈɔːl.soʊ ˈriː.li ˈnɜːr.vəs/",
+      "explain": "'nervous' đọc gọn 2 âm tiết với âm /ɜːr/ tròn môi giọng Mỹ và đuôi /vəs/ nhẹ.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang / sắp đi (V-ing của go)",
+      "example": "Where are you going?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, đến đó",
+      "example": "Why are you going there?",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "learn",
+      "ipa": "/lɜːrn/",
+      "pos": "v",
+      "meaning": "học, học hỏi",
+      "example": "I'm going to learn English;",
+      "time": 7.27,
+      "level": "A1",
+      "ipaUk": "/lɜːn/"
+    },
+    {
+      "lineId": "l4",
+      "word": "English",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "pos": "n",
+      "meaning": "tiếng Anh",
+      "example": "I'm going to learn English;",
+      "time": 7.27,
+      "level": "A1",
+      "ipaUk": "/ˈɪŋɡlɪʃ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "school",
+      "ipa": "/skuːl/",
+      "pos": "n",
+      "meaning": "trường học",
+      "example": "there's a school there that has an excellent program.",
+      "time": 10.22,
+      "level": "A1",
+      "ipaUk": "/skuːl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "excellent",
+      "ipa": "/ˈeksələnt/",
+      "pos": "adj",
+      "meaning": "xuất sắc, tuyệt vời",
+      "example": "there's a school there that has an excellent program.",
+      "time": 10.22,
+      "level": "A2",
+      "ipaUk": "/ˈeksələnt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "program",
+      "ipa": "/ˈprəʊɡræm/",
+      "pos": "n",
+      "meaning": "chương trình (đào tạo, học tập)",
+      "example": "there's a school there that has an excellent program.",
+      "time": 10.22,
+      "level": "A1",
+      "ipaUk": "/ˈprəʊɡræm/"
+    },
+    {
+      "lineId": "l6",
+      "word": "learning",
+      "ipa": "/ˈlɜːrnɪŋ/",
+      "pos": "n",
+      "meaning": "việc học tập (danh động từ của learn)",
+      "example": "Is learning English going to be difficult?",
+      "time": 14.32,
+      "level": "A2",
+      "ipaUk": "/ˈlɜːnɪŋ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "difficult",
+      "ipa": "/ˈdɪfɪkəlt/",
+      "pos": "adj",
+      "meaning": "khó khăn, khó",
+      "example": "Is learning English going to be difficult?",
+      "time": 14.32,
+      "level": "A1",
+      "ipaUk": "/ˈdɪfɪkəlt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "study",
+      "ipa": "/ˈstʌdi/",
+      "pos": "v",
+      "meaning": "học bài, nghiên cứu",
+      "example": "Yes. I have to study and practice a lot.",
+      "time": 17.29,
+      "level": "A1",
+      "ipaUk": "/ˈstʌdi/"
+    },
+    {
+      "lineId": "l7",
+      "word": "practice",
+      "ipa": "/ˈpræktɪs/",
+      "pos": "v",
+      "meaning": "luyện tập, thực hành",
+      "example": "Yes. I have to study and practice a lot.",
+      "time": 17.29,
+      "level": "A1",
+      "ipaUk": "/ˈpræktɪs/"
+    },
+    {
+      "lineId": "l7",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "n",
+      "meaning": "rất nhiều (trong cụm 'a lot')",
+      "example": "Yes. I have to study and practice a lot.",
+      "time": 17.29,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "town",
+      "ipa": "/taʊn/",
+      "pos": "n",
+      "meaning": "thị trấn, thành phố nhỏ",
+      "example": "It's in a town called St. Catharines in Ontario.",
+      "time": 24.87,
+      "level": "A1",
+      "ipaUk": "/taʊn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "called",
+      "ipa": "/kɔːld/",
+      "pos": "v",
+      "meaning": "được gọi là, tên là (quá khứ phân từ của call)",
+      "example": "It's in a town called St. Catharines in Ontario.",
+      "time": 24.87,
+      "level": "A1",
+      "ipaUk": "/kɔːld/"
+    },
+    {
+      "lineId": "l10",
+      "word": "jealous",
+      "ipa": "/ˈdʒeləs/",
+      "pos": "adj",
+      "meaning": "ghen tị, ngưỡng mộ (nói vui thân mật)",
+      "example": "I'm jealous, I'll bet you're excited.",
+      "time": 29.14,
+      "level": "B1",
+      "ipaUk": "/ˈdʒeləs/"
+    },
+    {
+      "lineId": "l10",
+      "word": "bet",
+      "ipa": "/bet/",
+      "pos": "v",
+      "meaning": "cá cược, tin chắc rằng",
+      "example": "I'm jealous, I'll bet you're excited.",
+      "time": 29.14,
+      "level": "B2",
+      "ipaUk": "/bet/"
+    },
+    {
+      "lineId": "l10",
+      "word": "excited",
+      "ipa": "/ɪkˈsaɪtɪd/",
+      "pos": "adj",
+      "meaning": "hào hứng, phấn khích",
+      "example": "I'm jealous, I'll bet you're excited.",
+      "time": 29.14,
+      "level": "A1",
+      "ipaUk": "/ɪkˈsaɪtɪd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "also",
+      "ipa": "/ˈɔːlsəʊ/",
+      "pos": "adv",
+      "meaning": "cũng, ngoài ra",
+      "example": "Yes, but I'm also really nervous.",
+      "time": 32.04,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlsəʊ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "Yes, but I'm also really nervous.",
+      "time": 32.04,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l11",
+      "word": "nervous",
+      "ipa": "/ˈnɜːrvəs/",
+      "pos": "adj",
+      "meaning": "hồi hộp, lo lắng",
+      "example": "Yes, but I'm also really nervous.",
+      "time": 32.04,
+      "level": "A2",
+      "ipaUk": "/ˈnɜːvəs/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l4",
+      "phrase": "learn English",
+      "ipa": "/lɜːrn ˈɪŋɡlɪʃ/",
+      "pos": "cụm động từ",
+      "meaning": "học tiếng Anh",
+      "example": "I'm going to learn English;",
+      "time": 7.27,
+      "level": "A1",
+      "ipaUk": "/lɜːn ˈɪŋɡlɪʃ/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "excellent program",
+      "ipa": "/ˈeksələnt ˈprəʊɡræm/",
+      "pos": "cụm danh từ",
+      "meaning": "chương trình đào tạo xuất sắc",
+      "example": "there's a school there that has an excellent program.",
+      "time": 10.22,
+      "level": "A2",
+      "ipaUk": "/ˈeksələnt ˈprəʊɡræm/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "have to",
+      "ipa": "/hæv tuː/",
+      "pos": "cụm động từ",
+      "meaning": "phải (làm điều gì đó)",
+      "example": "Yes. I have to study and practice a lot.",
+      "time": 17.29,
+      "level": "A1",
+      "ipaUk": "/hæv tuː/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "practice a lot",
+      "ipa": "/ˈpræktɪs ə lɑːt/",
+      "pos": "cụm động từ",
+      "meaning": "luyện tập rất nhiều",
+      "example": "Yes. I have to study and practice a lot.",
+      "time": 17.29,
+      "level": "A1",
+      "ipaUk": "/ˈpræktɪs ə lɒt/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "a town called",
+      "ipa": "/ə taʊn kɔːld/",
+      "pos": "cụm danh từ",
+      "meaning": "một thị trấn tên là...",
+      "example": "It's in a town called St. Catharines in Ontario.",
+      "time": 24.87,
+      "level": "A2",
+      "ipaUk": "/ə taʊn kɔːld/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "I'm jealous",
+      "ipa": "/aɪm ˈdʒeləs/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Mình ghen tị quá! (cách nói vui để tỏ ý ngưỡng mộ)",
+      "example": "I'm jealous, I'll bet you're excited.",
+      "time": 29.14,
+      "level": "B1",
+      "ipaUk": "/aɪm ˈdʒeləs/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "I'll bet",
+      "ipa": "/aɪl bet/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi cá là, chắc chắn là...",
+      "example": "I'm jealous, I'll bet you're excited.",
+      "time": 29.14,
+      "level": "B2",
+      "ipaUk": "/aɪl bet/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l3",
+      "chunk": "Why are you going [there / to + place]?",
+      "meaning": "Tại sao bạn lại đi [đến đó / nơi đó]?",
+      "nuance": "Câu hỏi trực tiếp, thân thiện khi hỏi mục đích chuyến đi du lịch, công tác hay du học của ai đó.",
+      "quote": "Why are you going there?",
+      "time": 4.84,
+      "examples": [
+        "Why are you going to Singapore next week?",
+        "Why are you going there in the middle of winter?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "I'm going to [base verb] ...",
+      "meaning": "Mình dự định / sắp sửa [làm gì đó]...",
+      "nuance": "Cấu trúc 'be going to + V' chuẩn để nói về kế hoạch đã quyết định sẵn; khi nói nhanh đọc gọn 'gonna'.",
+      "quote": "I'm going to learn English;",
+      "time": 7.27,
+      "examples": [
+        "I'm going to take a coding bootcamp this summer.",
+        "I'm going to apply for a master's degree abroad."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "There's a [place] there that has [a/an + adj + noun].",
+      "meaning": "Ở đó có một [nơi] có [thứ gì đó rất hay/tốt].",
+      "nuance": "Cách dùng mệnh đề quan hệ 'that has...' cực tự nhiên để giải thích lý do bạn chọn một ngôi trường, công ty hay thành phố.",
+      "quote": "there's a school there that has an excellent program.",
+      "time": 10.22,
+      "examples": [
+        "There's a cafe nearby that has an amazing workspace.",
+        "There's a university in Melbourne that has a great design program."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "Is [V-ing] going to be [adj]?",
+      "meaning": "Việc [làm gì đó] sắp tới có [tính từ] không?",
+      "nuance": "Dùng danh động từ (V-ing) làm chủ ngữ để hỏi đánh giá hoặc dự đoán về độ khó, chi phí hay cảm giác của một trải nghiệm mới.",
+      "quote": "Is learning English going to be difficult?",
+      "time": 14.32,
+      "examples": [
+        "Is living alone going to be expensive?",
+        "Is switching to a new team going to be stressful?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "I have to [verb 1] and [verb 2] a lot.",
+      "meaning": "Mình phải [làm việc 1] và [làm việc 2] rất nhiều.",
+      "nuance": "Mẫu câu rõ ràng để mô tả những việc cần nỗ lực thực hiện; nhớ đọc 'have to' thành /ˈhæf.tə/.",
+      "quote": "Yes. I have to study and practice a lot.",
+      "time": 17.29,
+      "examples": [
+        "I have to read and write a lot for this course.",
+        "To improve speaking, I have to listen and shadow a lot."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "It's in a [town / city] called [Name] in [Region].",
+      "meaning": "Nó nằm ở một [thị trấn / thành phố] tên là [Tên] thuộc [vùng / bang / tỉnh].",
+      "nuance": "Mẫu giới thiệu vị trí địa lý cực hữu ích khi giới thiệu quê quán, trường học hoặc nơi công tác của bạn.",
+      "quote": "It's in a town called St. Catharines in Ontario.",
+      "time": 24.87,
+      "examples": [
+        "It's in a coastal city called Da Nang in central Vietnam.",
+        "It's in a small town called Delft in the Netherlands."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l10",
+      "chunk": "I'm jealous, I'll bet you're [adj].",
+      "meaning": "Mình ghen tị quá, chắc hẳn bạn đang [cảm xúc] lắm nhỉ.",
+      "nuance": "Câu phản hồi cực thân thiện và tự nhiên khi bạn bè chia sẻ tin sắp đi du lịch, du học hay có cơ hội tuyệt vời.",
+      "quote": "I'm jealous, I'll bet you're excited.",
+      "time": 29.14,
+      "examples": [
+        "You're going to Japan? I'm jealous, I'll bet you're thrilled!",
+        "You get to work remotely from Bali? I'm jealous, I'll bet you're excited."
+      ],
+      "level": "B2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l11",
+      "chunk": "Yes, but I'm also really [adj].",
+      "meaning": "Ừ, nhưng mình cũng thực sự rất [cảm xúc đối lập].",
+      "nuance": "Cấu trúc thể hiện cảm xúc đan xen (vừa vui vừa lo, vừa hào hứng vừa hồi hộp) rất chân thực trong giao tiếp.",
+      "quote": "Yes, but I'm also really nervous.",
+      "time": 32.04,
+      "examples": [
+        "Yes, but I'm also really nervous about speaking in public.",
+        "Yes, but I'm also really grateful for the chance."
+      ],
+      "level": "A2"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Bạn định đi đâu vậy? — Đến Canada.",
+      "en": "Where are you going? — To Canada.",
+      "tip": "Nối 'Where are you' thành /wɛr‿ər jə/, nhấn âm 1 ở 'Canada'.",
+      "backchain": [
+        "To Canada.",
+        "you going? — To Canada.",
+        "Where are you going? — To Canada."
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Mình sắp sang đó để học tiếng Anh.",
+      "en": "I'm going to learn English.",
+      "tip": "Đọc tự nhiên 'going to' thành 'gonna' (/ˈɡʌn.ə/).",
+      "backchain": [
+        "learn English.",
+        "going to learn English.",
+        "I'm going to learn English."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Ở đó có một ngôi trường có chương trình rất xuất sắc.",
+      "en": "There's a school there that has an excellent program.",
+      "tip": "Nối 'There's_a' (/ðɛrz‿ə/) và 'has_an_excellent' (/hæz‿ən‿ˈek.sə.lənt/).",
+      "backchain": [
+        "an excellent program.",
+        "that has an excellent program.",
+        "There's a school there that has an excellent program."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Việc học tiếng Anh có sắp khó không?",
+      "en": "Is learning English going to be difficult?",
+      "tip": "Nhấn âm 1 của 'difficult' (/ˈdɪf.ɪ.kəlt/), chủ ngữ 'learning English' đi với 'Is'.",
+      "backchain": [
+        "going to be difficult?",
+        "learning English going to be difficult?",
+        "Is learning English going to be difficult?"
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Có chứ. Mình phải học và luyện tập rất nhiều.",
+      "en": "Yes. I have to study and practice a lot.",
+      "tip": "Đọc 'have to' thành /ˈhæf.tə/, nối 'practice_a' (/ˈpræk.tɪs‿ə/).",
+      "backchain": [
+        "practice a lot.",
+        "study and practice a lot.",
+        "Yes. I have to study and practice a lot."
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Trường ở một thị trấn tên là St. Catharines thuộc bang Ontario.",
+      "en": "It's in a town called St. Catharines in Ontario.",
+      "tip": "Nối 'It's_in_a' (/ɪts‿ɪn‿ə/) và đọc 'St.' là 'Saint'.",
+      "backchain": [
+        "St. Catharines in Ontario.",
+        "a town called St. Catharines in Ontario.",
+        "It's in a town called St. Catharines in Ontario."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Mình ghen tị quá, chắc hẳn bạn đang hào hứng lắm nhỉ.",
+      "en": "I'm jealous, I'll bet you're excited.",
+      "tip": "Biến âm 'bet you're' thành 'betcher' (/ˈbetʃ.ər/).",
+      "backchain": [
+        "you're excited.",
+        "I'll bet you're excited.",
+        "I'm jealous, I'll bet you're excited."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Ừ, nhưng mình cũng thực sự rất hồi hộp lo lắng.",
+      "en": "Yes, but I'm also really nervous.",
+      "tip": "Đọc 'nervous' 2 âm tiết rõ âm /r/ giọng Mỹ: /ˈnɜːr.vəs/.",
+      "backchain": [
+        "really nervous.",
+        "I'm also really nervous.",
+        "Yes, but I'm also really nervous."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Bạn bè hỏi chuyện du học (Study Abroad Chat)",
+      "scenario": "Bạn sắp đi học ngoại ngữ hoặc học một khóa chuyên sâu ở nước ngoài và bạn thân hỏi lý do bạn chọn nơi đó.",
+      "question": "I heard you're leaving next month! Where are you going and why are you going there?",
+      "targetChunks": [
+        "I'm going to [base verb] ...",
+        "There's a [place] there that has [a/an + adj + noun]."
+      ],
+      "sampleAnswer": "I'm going to Canada to learn English. There's a school there that has an excellent program, and it's in a nice town called St. Catharines."
+    },
+    {
+      "id": "rp2",
+      "role": "Đồng nghiệp tò mò về thử thách mới (New Challenge)",
+      "scenario": "Đồng nghiệp biết bạn sắp bắt đầu một khóa học hoặc vị trí mới đầy thử thách và hỏi bạn xem có khó không.",
+      "question": "Is learning a new language while working full-time going to be difficult?",
+      "targetChunks": [
+        "I have to [verb 1] and [verb 2] a lot.",
+        "Yes, but I'm also really [adj]."
+      ],
+      "sampleAnswer": "Yes, I have to study and practice a lot every evening. It won't be easy, and I'm also really nervous, but I'm excited to start!"
+    },
+    {
+      "id": "rp3",
+      "role": "Phản hồi tin vui của bạn bè (Expressing Excitement)",
+      "scenario": "Bạn của bạn vừa báo tin sắp sang châu Âu làm việc 6 tháng; bạn muốn bày tỏ sự ngưỡng mộ vui vẻ và hỏi thăm địa điểm cụ thể.",
+      "question": "I finally got approved to transfer to our European office for six months!",
+      "targetChunks": [
+        "I'm jealous, I'll bet you're [adj].",
+        "It's in a [town / city] called [Name] in [Region]."
+      ],
+      "sampleAnswer": "Wow, I'm jealous, I'll bet you're excited! Where's your office—is it in a big city or a smaller town?"
+    }
+  ],
+  "step5Prompts": [
+    "Dùng mẫu 'It's in a [town / city] called ... in ...' để giới thiệu quê hương hoặc nơi trường học/công ty bạn đang tọa lạc.",
+    "Kể về một kỹ năng bạn đang học bằng hai mẫu 'Is [V-ing] going to be difficult?' và 'I have to ... and ... a lot.'",
+    "Tưởng tượng bạn sắp bắt đầu một hành trình mới (du học, đổi việc, du lịch một mình) và diễn tả cảm xúc đan xen bằng 'I'll bet you're excited' và 'Yes, but I'm also really nervous'."
+  ]
+}

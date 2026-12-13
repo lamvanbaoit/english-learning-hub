@@ -1,0 +1,738 @@
+{
+  "id": "dd-71-to-buy-a-bus-ticket",
+  "order": 64,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/71-to-buy-a-bus-ticket.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/71-to-buy-a-bus-ticket.469/listen-and-type",
+  "title": "71. To Buy a Bus Ticket — Mua vé xe buýt",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Du lịch & Mua vé xe buýt",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 32.45,
+  "context": "Đoạn hội thoại ngắn gọn, thực tế tại quầy bán vé bến xe (trình độ A2): hành khách ghé quầy hỏi thông tin chuyến xe buýt đi Toronto vào chiều thứ Bảy tới khoảng ba giờ. Nhân viên bán vé hỏi nhanh điểm đến và thời gian rồi báo có chuyến lúc 3 giờ 20 phút, và hành khách hài lòng chốt mua ngay lập tức.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Excuse me...",
+      "vi": "Xin lỗi cho tôi hỏi...",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Excuse me",
+          "detail": "Câu mở lời lịch sự chuẩn mực để thu hút sự chú ý của nhân viên quầy vé hoặc người lạ."
+        },
+        {
+          "type": "speech",
+          "phrase": "Excuse me",
+          "detail": "Nhấn rõ âm tiết thứ hai /ɪkˈskjuːz/, kéo dài nhẹ cuối từ 'me' với ngữ điệu lên lịch sự."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.81,
+      "speaker": "B",
+      "text": "Yes. Can I help you?",
+      "vi": "Vâng. Tôi có thể giúp gì cho anh ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Can I help you?",
+          "detail": "Câu chào phục vụ phổ biến nhất tại cửa hàng, quầy lễ tân hoặc phòng vé."
+        },
+        {
+          "type": "speech",
+          "phrase": "Can I help you",
+          "detail": "'Can I' nối gọn thành /kən‿aɪ/; nối nhẹ /p/ sang 'you' với ngữ điệu lên cuối câu hỏi Yes/No."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.36,
+      "end": 9.74,
+      "speaker": "A",
+      "text": "Yes, I'd like some information about buses please.",
+      "vi": "Vâng, cho tôi hỏi một chút thông tin về các chuyến xe buýt nhé.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "some information",
+          "detail": "'information' là danh từ KHÔNG đếm được (không bao giờ thêm '-s' hay dùng 'an information')."
+        },
+        {
+          "type": "speech",
+          "phrase": "I'd like some information",
+          "detail": "Chặn nhẹ âm /d/ của 'I'd' trước 'like'; 'some' đọc giảm thành /səm/ và nối liền sang 'information'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.29,
+      "end": 12.16,
+      "speaker": "B",
+      "text": "Where to?",
+      "vi": "Anh định đi đâu ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Where to?",
+          "detail": "Cách hỏi cực gọn và tự nhiên của nhân viên bán vé hoặc tài xế taxi (rút gọn từ 'Where are you going to?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Where to?",
+          "detail": "Nhấn trọng âm vào 'Where' (/wer/), đọc rõ 'to' (/tuː/) vì nằm ở cuối cụm ngắn."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.71,
+      "end": 14.58,
+      "speaker": "A",
+      "text": "...to Toronto.",
+      "vi": "...đi Toronto ạ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "to Toronto",
+          "detail": "Trong giọng Bắc Mỹ tự nhiên, người bản xứ hay đọc 'Toronto' thành /təˈrɑːn.t̬oʊ/ hoặc thậm chí lược /t/ thứ hai thành /təˈrɑːn.oʊ/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.13,
+      "end": 17.01,
+      "speaker": "B",
+      "text": "When?",
+      "vi": "Khi nào ạ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "When?",
+          "detail": "Câu hỏi ngắn một từ xuống giọng tự nhiên (WH-question) giúp hỏi thông tin nhanh gọn tại quầy."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.56,
+      "end": 19.43,
+      "speaker": "A",
+      "text": "This Saturday.",
+      "vi": "Thứ Bảy tuần này.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "This Saturday",
+          "detail": "Khi dùng 'this' trước thứ trong tuần thì KHÔNG thêm giới từ 'on' (nói 'This Saturday', không nói 'on this Saturday')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Saturday",
+          "detail": "Trong giọng Mỹ, chữ 't' ở giữa biến thành flap T rất mượt: /ˈsæt̬.ər.deɪ/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.98,
+      "end": 22.21,
+      "speaker": "B",
+      "text": "Morning or afternoon?",
+      "vi": "Buổi sáng hay buổi chiều ạ?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Morning or afternoon?",
+          "detail": "Câu hỏi lựa chọn: lên giọng ở 'Morning', giảm 'or' thành /ər/, rồi xuống giọng dứt khoát ở 'afternoon'."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 22.76,
+      "end": 25.62,
+      "speaker": "A",
+      "text": "In the afternoon. About three o'clock.",
+      "vi": "Vào buổi chiều. Khoảng ba giờ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "About three o'clock",
+          "detail": "Khi đứng trước con số hoặc giờ giấc, 'about' mang nghĩa 'khoảng chừng, xấp xỉ'."
+        },
+        {
+          "type": "speech",
+          "phrase": "the afternoon / three o'clock",
+          "detail": "'the' đứng trước nguyên âm 'afternoon' đọc là /ðiː/ và nối /j/ (/ðiː‿ˌjæf.tərˈnuːn/); nối /j/ ở 'three o'clock' (/θriː‿jəˈklɑːk/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 26.17,
+      "end": 28.64,
+      "speaker": "B",
+      "text": "There's one at 3:20.",
+      "vi": "Có một chuyến lúc 3 giờ 20 ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "one / 3:20",
+          "detail": "'one' thay thế cho 'a bus' để tránh lặp từ; giờ '3:20' đọc tự nhiên là 'three twenty'."
+        },
+        {
+          "type": "speech",
+          "phrase": "There's one at 3:20",
+          "detail": "Nối /n/ của 'one' sang 'at' (/wʌn‿ət/), chặn nhẹ /t/ trước âm /θ/ của 'three'."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 29.19,
+      "end": 32.45,
+      "speaker": "A",
+      "text": "Thank you! That sounds perfect; I'll take it!",
+      "vi": "Cảm ơn nhiều! Nghe tuyệt quá; tôi lấy vé chuyến đó luôn!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'll take it",
+          "detail": "Câu chốt mua hàng / mua vé chuẩn mực nhất trong tiếng Anh ('Tôi lấy cái/chuyến này')."
+        },
+        {
+          "type": "speech",
+          "phrase": "I'll take it",
+          "detail": "Nối phụ âm cuối /k/ của 'take' sang nguyên âm /ɪ/ của 'it' thành /aɪl ˈteɪk‿ɪt/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Excuse me...",
+      "pronounced": "ɪk-SKYOOZ mee",
+      "explain": "Nhấn trọng âm vào âm tiết thứ hai 'scuse' với âm /z/ hữu thanh ở cuối (động từ đọc /z/, không đọc /s/).",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "Can I help you?",
+      "pronounced": "kə-nay HELP yoo",
+      "explain": "'Can' giảm âm thành /kən/ và nối /n/ sang 'I' (/kən‿aɪ/), trọng âm chính rơi vào 'help'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.36,
+      "phrase": "I'd like some information",
+      "pronounced": "ayd layk səm ɪn-fər-MAY-shən",
+      "explain": "'I'd' chặn nhẹ âm /d/ trước /l/; 'some' giảm thành /səm/; nhấn âm 3 của 'information'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.36,
+      "phrase": "about buses please",
+      "pronounced": "ə-bowt BʌS-ɪz pleez",
+      "explain": "Chặn nhẹ âm /t/ ở cuối 'about' trước /b/ của 'buses'; đuôi '-es' của 'buses' đọc thêm một âm tiết /ɪz/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.71,
+      "phrase": "...to Toronto.",
+      "pronounced": "tə tə-RɑN-doh",
+      "explain": "Từ 'to' giảm thành /tə/; 'Toronto' nhấn âm tiết thứ hai và âm /t/ cuối thường đọc rất nhẹ theo giọng Bắc Mỹ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 17.56,
+      "phrase": "This Saturday.",
+      "pronounced": "ðɪs SÆ-dər-day",
+      "explain": "Âm /s/ cuối 'This' nối liền sang /s/ đầu 'Saturday'; chữ 't' trong 'Saturday' biến thành flap T (/ˈsæt̬.ər.deɪ/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 19.98,
+      "phrase": "Morning or afternoon?",
+      "pronounced": "MOR-nɪŋ-ər æf-tər-NOON",
+      "explain": "'or' đọc rất lướt thành /ər/; nhớ nhấn âm cuối 'noon' của 'afternoon', lên giọng ở vế 1 và xuống giọng ở vế 2.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 22.76,
+      "phrase": "In the afternoon. About three o'clock.",
+      "pronounced": "ɪn ðee-yæf-tər-NOON. ə-bowt θree-yə-KLɑK",
+      "explain": "'the' đọc /ðiː/ nối /j/ sang 'afternoon'; 'three o'clock' nối mượt /j/ giữa hai nguyên âm.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 26.17,
+      "phrase": "There's one at 3:20.",
+      "pronounced": "ðerz wʌ-nət θree TWEN-ee",
+      "explain": "Nối /n/ của 'one' sang 'at' giảm âm (/wʌn‿ət/); đọc '20' lướt âm /t/ thứ hai kiểu Mỹ (/ˈtwen.i/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 29.19,
+      "phrase": "That sounds perfect; I'll take it!",
+      "pronounced": "ðæt sowndz PƏR-fɪkt; ayl TAY-kɪt",
+      "explain": "Âm /d/ trong 'sounds' đọc rất nhẹ giữa /n/ và /z/; nối mượt /k/ sang /ɪ/ trong 'take it' (/ˈteɪk‿ɪt/).",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "excuse",
+      "ipa": "/ɪkˈskjuːz/",
+      "pos": "v",
+      "meaning": "xin lỗi, thứ lỗi (trong cụm Excuse me)",
+      "example": "Excuse me...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪkˈskjuːz/"
+    },
+    {
+      "lineId": "l2",
+      "word": "yes",
+      "ipa": "/jes/",
+      "pos": "interj",
+      "meaning": "vâng, dạ",
+      "example": "Yes. Can I help you?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/jes/"
+    },
+    {
+      "lineId": "l2",
+      "word": "can",
+      "ipa": "/kæn/",
+      "pos": "modal",
+      "meaning": "có thể",
+      "example": "Yes. Can I help you?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/kæn/"
+    },
+    {
+      "lineId": "l2",
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "v",
+      "meaning": "giúp đỡ, hỗ trợ",
+      "example": "Yes. Can I help you?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/help/"
+    },
+    {
+      "lineId": "l3",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "muốn (trong cụm lịch sự would like)",
+      "example": "Yes, I'd like some information about buses please.",
+      "time": 6.36,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "some",
+      "ipa": "/sʌm/",
+      "pos": "det",
+      "meaning": "một ít, một số",
+      "example": "Yes, I'd like some information about buses please.",
+      "time": 6.36,
+      "level": "A1",
+      "ipaUk": "/sʌm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "information",
+      "ipa": "/ˌɪnfərˈmeɪʃn/",
+      "pos": "n",
+      "meaning": "thông tin (danh từ không đếm được)",
+      "example": "Yes, I'd like some information about buses please.",
+      "time": 6.36,
+      "level": "A1",
+      "ipaUk": "/ˌɪnfəˈmeɪʃn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về (chủ đề); cũng mang nghĩa 'khoảng chừng' trước số giờ",
+      "example": "Yes, I'd like some information about buses please.",
+      "time": 6.36,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "buses",
+      "ipa": "/bʌsɪz/",
+      "pos": "n",
+      "meaning": "các chuyến xe buýt (số nhiều của bus)",
+      "example": "Yes, I'd like some information about buses please.",
+      "time": 6.36,
+      "level": "A1",
+      "ipaUk": "/bʌsɪz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "interj",
+      "meaning": "làm ơn, vui lòng",
+      "example": "Yes, I'd like some information about buses please.",
+      "time": 6.36,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "where",
+      "ipa": "/wer/",
+      "pos": "adv",
+      "meaning": "ở đâu, đi đâu",
+      "example": "Where to?",
+      "time": 10.29,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "to",
+      "ipa": "/tuː/",
+      "pos": "prep",
+      "meaning": "tới, đến (chỉ hướng / điểm đến)",
+      "example": "Where to?",
+      "time": 10.29,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l6",
+      "word": "when",
+      "ipa": "/wen/",
+      "pos": "adv",
+      "meaning": "khi nào, lúc nào",
+      "example": "When?",
+      "time": 15.13,
+      "level": "A1",
+      "ipaUk": "/wen/"
+    },
+    {
+      "lineId": "l7",
+      "word": "Saturday",
+      "ipa": "/ˈsætərdeɪ/",
+      "pos": "n",
+      "meaning": "thứ Bảy",
+      "example": "This Saturday.",
+      "time": 17.56,
+      "level": "A1",
+      "ipaUk": "/ˈsætədeɪ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi sáng",
+      "example": "Morning or afternoon?",
+      "time": 19.98,
+      "level": "A1",
+      "ipaUk": "/ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "or",
+      "ipa": "/ɔːr/",
+      "pos": "conj",
+      "meaning": "hay, hoặc",
+      "example": "Morning or afternoon?",
+      "time": 19.98,
+      "level": "A1",
+      "ipaUk": "/ɔː(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "afternoon",
+      "ipa": "/ˌæftərˈnuːn/",
+      "pos": "n",
+      "meaning": "buổi chiều",
+      "example": "Morning or afternoon?",
+      "time": 19.98,
+      "level": "A1",
+      "ipaUk": "/ˌɑːftəˈnuːn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "three",
+      "ipa": "/θriː/",
+      "pos": "num",
+      "meaning": "ba (3)",
+      "example": "In the afternoon. About three o'clock.",
+      "time": 22.76,
+      "level": "A1",
+      "ipaUk": "/θriː/"
+    },
+    {
+      "lineId": "l9",
+      "word": "o'clock",
+      "ipa": "/əˈklɑːk/",
+      "pos": "adv",
+      "meaning": "giờ đúng",
+      "example": "In the afternoon. About three o'clock.",
+      "time": 22.76,
+      "level": "A1",
+      "ipaUk": "/əˈklɒk/"
+    },
+    {
+      "lineId": "l10",
+      "word": "one",
+      "ipa": "/wʌn/",
+      "pos": "pron",
+      "meaning": "một chuyến (đại từ thay thế cho 'a bus' đã nhắc trước đó)",
+      "example": "There's one at 3:20.",
+      "time": 26.17,
+      "level": "A1",
+      "ipaUk": "/wʌn/"
+    },
+    {
+      "lineId": "l11",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "v",
+      "meaning": "cảm ơn",
+      "example": "Thank you! That sounds perfect; I'll take it!",
+      "time": 29.19,
+      "level": "A1",
+      "ipaUk": "/θæŋk/"
+    },
+    {
+      "lineId": "l11",
+      "word": "sounds",
+      "ipa": "/saʊndz/",
+      "pos": "v",
+      "meaning": "nghe có vẻ (chia ngôi thứ ba số ít của sound)",
+      "example": "Thank you! That sounds perfect; I'll take it!",
+      "time": 29.19,
+      "level": "A2",
+      "ipaUk": "/saʊndz/"
+    },
+    {
+      "lineId": "l11",
+      "word": "perfect",
+      "ipa": "/ˈpɜːrfɪkt/",
+      "pos": "adj",
+      "meaning": "hoàn hảo, quá hợp lý",
+      "example": "Thank you! That sounds perfect; I'll take it!",
+      "time": 29.19,
+      "level": "A1",
+      "ipaUk": "/ˈpɜːfɪkt/"
+    },
+    {
+      "lineId": "l11",
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "v",
+      "meaning": "lấy, mua, chốt chọn",
+      "example": "Thank you! That sounds perfect; I'll take it!",
+      "time": 29.19,
+      "level": "A1",
+      "ipaUk": "/teɪk/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "Excuse me",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "xin lỗi, cho tôi hỏi",
+      "example": "Excuse me...",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɪkˈskjuːz miː/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "Can I help you?",
+      "ipa": "/kən aɪ help juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi có thể giúp gì cho anh/chị?",
+      "example": "Yes. Can I help you?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/kən aɪ help juː/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "would like",
+      "ipa": "/wʊd laɪk/",
+      "pos": "cụm động từ",
+      "meaning": "muốn (cách nói lịch sự hơn want)",
+      "example": "Yes, I'd like some information about buses please.",
+      "time": 6.36,
+      "level": "A1",
+      "ipaUk": "/wʊd laɪk/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "Where to?",
+      "ipa": "/wer tuː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "đi đâu ạ? (hỏi nhanh điểm đến)",
+      "example": "Where to?",
+      "time": 10.29,
+      "level": "A2",
+      "ipaUk": "/weə tuː/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "this Saturday",
+      "ipa": "/ðɪs ˈsætərdeɪ/",
+      "pos": "cụm danh từ",
+      "meaning": "thứ Bảy tuần này",
+      "example": "This Saturday.",
+      "time": 17.56,
+      "level": "A1",
+      "ipaUk": "/ðɪs ˈsætədeɪ/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "in the afternoon",
+      "ipa": "/ɪn ði ˌæftərˈnuːn/",
+      "pos": "cụm giới từ",
+      "meaning": "vào buổi chiều",
+      "example": "In the afternoon. About three o'clock.",
+      "time": 22.76,
+      "level": "A1",
+      "ipaUk": "/ɪn ði ˌɑːftəˈnuːn/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "I'll take it",
+      "ipa": "/aɪl teɪk ɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi lấy nó / tôi mua vé chuyến đó luôn",
+      "example": "Thank you! That sounds perfect; I'll take it!",
+      "time": 29.19,
+      "level": "A2",
+      "ipaUk": "/aɪl teɪk ɪt/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "Yes. Can I help you [with + noun]?",
+      "meaning": "Vâng. Tôi có thể giúp anh/chị [việc gì] ạ?",
+      "nuance": "Câu chào đón thân thiện, mở ra cuộc giao dịch nhanh gọn tại cửa hàng, bến xe hoặc bàn hỗ trợ.",
+      "quote": "Yes. Can I help you?",
+      "time": 2.42,
+      "examples": [
+        "Hi there! Can I help you with your luggage?",
+        "Good afternoon. Can I help you find a specific train?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "I'd like some information about [topic], please.",
+      "meaning": "Cho tôi xin một ít thông tin về [chủ đề], làm ơn.",
+      "nuance": "Mẫu câu siêu chuẩn khi hỏi thông tin ở sân bay, khách sạn hay trung tâm hỗ trợ; nhớ không thêm '-s' sau 'information'.",
+      "quote": "Yes, I'd like some information about buses please.",
+      "time": 6.36,
+      "examples": [
+        "I'd like some information about airport shuttle schedules, please.",
+        "I'd like some information about your monthly gym membership, please."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "Where to? — To [destination].",
+      "meaning": "Đi đâu ạ? — Đến [điểm đến].",
+      "nuance": "Cặp hỏi đáp cực ngắn gọn hay gặp khi bắt taxi, mua vé tàu hoặc vé xe buýt.",
+      "quote": "Where to?",
+      "time": 10.29,
+      "examples": [
+        "Where to? — To Union Station, please.",
+        "Where to? — Just to the downtown airport terminal."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l9",
+      "chunk": "In the [morning / afternoon / evening]. About [time].",
+      "meaning": "Vào buổi [sáng / chiều / tối]. Khoảng [mấy giờ].",
+      "nuance": "Cách nêu khung giờ mong muốn linh hoạt khi đặt vé, đặt bàn hoặc hẹn giao hàng.",
+      "quote": "In the afternoon. About three o'clock.",
+      "time": 22.76,
+      "examples": [
+        "In the morning. About nine o'clock would work best for me.",
+        "In the evening. About seven-thirty, right after I get off work."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l10",
+      "chunk": "There's one at [time].",
+      "meaning": "Có một chuyến / suất lúc [mấy giờ].",
+      "nuance": "Dùng đại từ 'one' thay cho bus/train/flight/movie giúp câu ngắn gọn và tự nhiên đúng kiểu bản xứ.",
+      "quote": "There's one at 3:20.",
+      "time": 26.17,
+      "examples": [
+        "If you miss the 9:00 ferry, there's another one at 9:45.",
+        "There's one at 7:15 p.m. with plenty of window seats left."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l11",
+      "chunk": "That sounds [perfect / great]; I'll take it!",
+      "meaning": "Nghe [tuyệt quá / ổn quá]; tôi chọn/lấy luôn!",
+      "nuance": "Cách chốt mua vé, mua đồ hoặc chốt phương án dứt khoát và đầy hào hứng.",
+      "quote": "Thank you! That sounds perfect; I'll take it!",
+      "time": 29.19,
+      "examples": [
+        "A direct flight with no layover? That sounds perfect; I'll take it!",
+        "It's on sale for twenty dollars? That sounds great; I'll take it!"
+      ],
+      "level": "A2"
+    }
+  ]
+}

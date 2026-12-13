@@ -1,0 +1,690 @@
+{
+  "id": "dd-46-how-about-a-drink",
+  "order": 42,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/46-how-about-a-drink.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/46-how-about-a-drink.444/listen-and-type",
+  "title": "46. How About a Drink? — Tối nay đi làm một ly nhé?",
+  "subtitle": "DailyDictation • Hội thoại A1 (9 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Hẹn gặp & Rủ đi uống nước",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 24.7,
+  "context": "Đoạn hội thoại ngắn gọn, gần gũi ở trình độ A1 giữa hai người bạn rủ nhau đi uống nước vào buổi tối. Cả hai nhanh chóng chốt địa điểm gặp mặt tại quán Relax Bar lúc 8 giờ tối và đều rất háo hức mong chờ cuộc hẹn.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.02,
+      "speaker": "A",
+      "text": "How about a drink, tonight?",
+      "vi": "Tối nay đi làm một ly nhé?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How about ...?",
+          "detail": "Mẫu câu gợi ý, rủ rê cực kỳ phổ biến trong giao tiếp thân mật: 'Hay là ... nhé?' / 'Thế còn ... thì sao?'."
+        },
+        {
+          "type": "speech",
+          "phrase": "How about a",
+          "detail": "Nối bán nguyên âm /w/ giữa 'How' và 'about', sau đó chuyển âm /t/ sang flap T nối với 'a' thành /haʊ‿wəˈbaʊt̬‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.57,
+      "end": 4.44,
+      "speaker": "B",
+      "text": "I'd love to.",
+      "vi": "Mình rất sẵn lòng.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'd love to",
+          "detail": "Cách nhận lời mời vừa lịch sự vừa nhiệt tình ('I'd' là viết tắt của 'I would')."
+        },
+        {
+          "type": "speech",
+          "phrase": "love to",
+          "detail": "Vì 'to' đứng ở cuối câu nên giữ nguyên nguyên âm tròn /tuː/ thay vì đọc lướt thành /tə/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.99,
+      "end": 6.86,
+      "speaker": "A",
+      "text": "Where can we meet?",
+      "vi": "Chúng ta có thể gặp nhau ở đâu?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "can we",
+          "detail": "Trợ động từ 'can' không mang trọng âm câu nên đọc giảm rất nhẹ thành /kən/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.41,
+      "end": 9.93,
+      "speaker": "B",
+      "text": "How about the Relax Bar?",
+      "vi": "Quán Relax Bar thì sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Relax Bar",
+          "detail": "Tên riêng của một quán bar/quán rượu nhỏ; 'bar' là nơi mọi người thường gặp gỡ uống nước, trò chuyện buổi tối."
+        },
+        {
+          "type": "speech",
+          "phrase": "about the",
+          "detail": "Âm /t/ cuối 'about' được chặn hơi (unreleased T) trước âm /ð/ của 'the' để nói mượt hơn."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.48,
+      "end": 12.5,
+      "speaker": "A",
+      "text": "All right. What time?",
+      "vi": "Được đấy. Mấy giờ nhỉ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "All right",
+          "detail": "Cụm từ xác nhận đồng ý ngắn gọn, tự nhiên tương đương 'OK' hoặc 'Được thôi'."
+        },
+        {
+          "type": "speech",
+          "phrase": "What time",
+          "detail": "Hai âm /t/ gặp nhau giữa cuối 'What' và đầu 'time' gộp thành một âm /t/ kéo dài nhẹ (/wʌtːaɪm/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 13.05,
+      "end": 15.35,
+      "speaker": "B",
+      "text": "Is eight o'clock OK?",
+      "vi": "Tám giờ có ổn không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "o'clock",
+          "detail": "Dùng sau số giờ chẵn từ 1 đến 12 để chỉ giờ đúng (eight o'clock = 8 giờ đúng)."
+        },
+        {
+          "type": "speech",
+          "phrase": "eight o'clock",
+          "detail": "Âm /t/ cuối 'eight' nằm giữa hai nguyên âm nên biến thành flap T nối sang 'o'clock': /eɪt̬‿əˈklɑːk/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 15.9,
+      "end": 17.77,
+      "speaker": "A",
+      "text": "Yes that's fine.",
+      "vi": "Ừ, thế cũng ổn.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "that's fine",
+          "detail": "Cách đồng ý thoải mái khi chốt giờ giấc hoặc kế hoạch ('Thế là ổn rồi / Mình thấy được đấy')."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 18.32,
+      "end": 22.28,
+      "speaker": "B",
+      "text": "I will meet you there; I'm really looking forward to it!",
+      "vi": "Mình sẽ gặp bạn ở đó; mình thực sự rất mong chờ đấy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "looking forward to",
+          "detail": "Cụm động từ quen thuộc nghĩa là mong đợi, háo hức chờ đến sự kiện sắp tới; sau 'to' dùng danh từ hoặc V-ing."
+        },
+        {
+          "type": "speech",
+          "phrase": "meet you",
+          "detail": "Khi nói nhanh, /t/ cuối 'meet' kết hợp với /j/ đầu 'you' tạo thành âm /tʃ/ (nghe như /miːtʃuː/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 22.83,
+      "end": 24.7,
+      "speaker": "A",
+      "text": "Me too!",
+      "vi": "Mình cũng vậy!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Me too",
+          "detail": "Cách bày tỏ sự đồng cảm ngắn gọn, tự nhiên nhất trong tiếng Anh giao tiếp cho câu khẳng định."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "How about a drink, tonight?",
+      "pronounced": "how-wə-BOW-də drɪŋk tə-NAYT",
+      "explain": "Nối bán nguyên âm /w/ giữa 'How' và 'about', dùng flap T nối 'about a' (/əˈbaʊt̬‿ə/), và giảm âm tiết đầu của 'tonight' thành /təˈnaɪt/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.57,
+      "phrase": "I'd love to.",
+      "pronounced": "ayd LʌV too",
+      "explain": "'I'd' rút gọn từ 'I would' với âm /d/ chặn nhẹ trước /l/; 'to' đứng cuối câu không giảm âm mà đọc rõ /tuː/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.99,
+      "phrase": "Where can we meet?",
+      "pronounced": "wer kən wee MEET",
+      "explain": "Trợ động từ 'can' đọc lướt rất nhanh thành /kən/; trọng âm câu dồn vào từ hỏi 'Where' và động từ chính 'meet'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.41,
+      "phrase": "How about the Relax Bar?",
+      "pronounced": "how-wə-bowt ðə rɪ-LÆKS bar",
+      "explain": "Âm /t/ cuối 'about' bị chặn hơi trước âm /ð/ của 'the'; từ 'Relax' nhấn trọng âm 2 (/rɪˈlæks/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.48,
+      "phrase": "All right. What time?",
+      "pronounced": "awl RAYT | wʌt-TAYM",
+      "explain": "Hai âm /t/ đứng sát nhau ở 'What time' gộp thành một lần giữ hơi rồi bật ra, không tách rời hai âm /t/ rời rạc.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 13.05,
+      "phrase": "Is eight o'clock OK?",
+      "pronounced": "ɪz AY-də-klɑk oh-KAY",
+      "explain": "Nối flap T giọng Mỹ giữa 'eight' và 'o'clock' (/eɪt̬‿əˈklɑːk/); lên giọng ở âm 'KAY' cuối câu hỏi Yes/No.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 15.9,
+      "phrase": "Yes that's fine.",
+      "pronounced": "yes ðæts FAYN",
+      "explain": "'that's' đọc gọn một âm tiết /ðæts/; nhấn vào 'fine' và hạ giọng nhẹ để tỏ thái độ đồng ý thoải mái.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l8",
+      "time": 18.32,
+      "phrase": "I will meet you there",
+      "pronounced": "ay wɪl MEE-choo ðer",
+      "explain": "Hiện tượng đồng hóa (palatalization): /t/ cuối 'meet' gặp /j/ đầu 'you' biến đổi thành âm /tʃ/ nghe như 'mee-choo'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 18.32,
+      "phrase": "looking forward to it",
+      "pronounced": "LʊK-ɪŋ FOR-wərd too-wɪt",
+      "explain": "Giọng Mỹ phát âm rõ /r/ ở cả hai âm tiết của 'forward' (/ˈfɔːr.wərd/); chèn âm nối /w/ nhẹ giữa 'to' và 'it' (/tuː‿wɪt/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 22.83,
+      "phrase": "Me too!",
+      "pronounced": "mee TOO",
+      "explain": "Trọng âm dồn vào 'too' với ngữ điệu tươi vui để đáp lại sự hào hứng của đối phương.",
+      "level": "A1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về, còn ... thì sao (trong cụm gợi ý How about)",
+      "example": "How about a drink, tonight?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "drink",
+      "ipa": "/drɪŋk/",
+      "pos": "n",
+      "meaning": "ly đồ uống (thường chỉ nước giải khát hoặc đồ uống có cồn khi rủ đi chơi)",
+      "example": "How about a drink, tonight?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/drɪŋk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "tonight",
+      "ipa": "/təˈnaɪt/",
+      "pos": "adv",
+      "meaning": "tối nay",
+      "example": "How about a drink, tonight?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/təˈnaɪt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "love",
+      "ipa": "/lʌv/",
+      "pos": "v",
+      "meaning": "rất thích, rất sẵn lòng (trong cụm I'd love to)",
+      "example": "I'd love to.",
+      "time": 2.57,
+      "level": "A1",
+      "ipaUk": "/lʌv/"
+    },
+    {
+      "lineId": "l3",
+      "word": "where",
+      "ipa": "/wer/",
+      "pos": "adv",
+      "meaning": "ở đâu",
+      "example": "Where can we meet?",
+      "time": 4.99,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "meet",
+      "ipa": "/miːt/",
+      "pos": "v",
+      "meaning": "gặp gỡ, hẹn gặp",
+      "example": "Where can we meet?",
+      "time": 4.99,
+      "level": "A1",
+      "ipaUk": "/miːt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "v",
+      "meaning": "thư giãn, nghỉ ngơi (trong tên quán Relax Bar)",
+      "example": "How about the Relax Bar?",
+      "time": 7.41,
+      "level": "A1",
+      "ipaUk": "/rɪˈlæks/"
+    },
+    {
+      "lineId": "l4",
+      "word": "bar",
+      "ipa": "/bɑːr/",
+      "pos": "n",
+      "meaning": "quán bar, quầy đồ uống",
+      "example": "How about the Relax Bar?",
+      "time": 7.41,
+      "level": "A2",
+      "ipaUk": "/bɑː(r)/"
+    },
+    {
+      "lineId": "l5",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "adv",
+      "meaning": "hoàn toàn (dùng trong cụm all right – được thôi)",
+      "example": "All right. What time?",
+      "time": 10.48,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "được, ổn, đúng (trong cụm all right)",
+      "example": "All right. What time?",
+      "time": 10.48,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l5",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian, giờ giấc",
+      "example": "All right. What time?",
+      "time": 10.48,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l6",
+      "word": "eight",
+      "ipa": "/eɪt/",
+      "pos": "num",
+      "meaning": "số tám (8)",
+      "example": "Is eight o'clock OK?",
+      "time": 13.05,
+      "level": "A1",
+      "ipaUk": "/eɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "o'clock",
+      "ipa": "/əˈklɑːk/",
+      "pos": "adv",
+      "meaning": "giờ đúng",
+      "example": "Is eight o'clock OK?",
+      "time": 13.05,
+      "level": "A1",
+      "ipaUk": "/əˈklɒk/"
+    },
+    {
+      "lineId": "l6",
+      "word": "OK",
+      "ipa": "/əʊˈkeɪ/",
+      "pos": "adj",
+      "meaning": "ổn, được, phù hợp",
+      "example": "Is eight o'clock OK?",
+      "time": 13.05,
+      "level": "A1",
+      "ipaUk": "/əʊˈkeɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "yes",
+      "ipa": "/jes/",
+      "pos": "interj",
+      "meaning": "vâng, ừ, đúng vậy",
+      "example": "Yes that's fine.",
+      "time": 15.9,
+      "level": "A1",
+      "ipaUk": "/jes/"
+    },
+    {
+      "lineId": "l7",
+      "word": "fine",
+      "ipa": "/faɪn/",
+      "pos": "adj",
+      "meaning": "ổn, tốt, không vấn đề gì",
+      "example": "Yes that's fine.",
+      "time": 15.9,
+      "level": "A1",
+      "ipaUk": "/faɪn/"
+    },
+    {
+      "lineId": "l8",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, tại nơi đó",
+      "example": "I will meet you there; I'm really looking forward to it!",
+      "time": 18.32,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "I will meet you there; I'm really looking forward to it!",
+      "time": 18.32,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l8",
+      "word": "looking",
+      "ipa": "/ˈlʊkɪŋ/",
+      "pos": "v",
+      "meaning": "đang hướng về / mong chờ (V-ing của look trong cụm look forward to)",
+      "example": "I will meet you there; I'm really looking forward to it!",
+      "time": 18.32,
+      "level": "A1",
+      "ipaUk": "/ˈlʊkɪŋ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "forward",
+      "ipa": "/ˈfɔːrwərd/",
+      "pos": "adv",
+      "meaning": "về phía trước (trong cụm look forward to – mong chờ)",
+      "example": "I will meet you there; I'm really looking forward to it!",
+      "time": 18.32,
+      "level": "A2",
+      "ipaUk": "/ˈfɔːwəd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy, cũng thế",
+      "example": "Me too!",
+      "time": 22.83,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "How about ...?",
+      "ipa": "/haʊ əˈbaʊt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Hay là ... nhé? / Thế còn ... thì sao?",
+      "example": "How about a drink, tonight?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/haʊ əˈbaʊt/"
+    },
+    {
+      "lineId": "l1",
+      "phrase": "a drink",
+      "ipa": "/ə drɪŋk/",
+      "pos": "cụm danh từ",
+      "meaning": "một ly đồ uống (thường ngụ ý đi uống nước/bia rượu thư giãn)",
+      "example": "How about a drink, tonight?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ə drɪŋk/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "I'd love to",
+      "ipa": "/aɪd lʌv tuː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi rất sẵn lòng / Mình thích lắm",
+      "example": "I'd love to.",
+      "time": 2.57,
+      "level": "A2",
+      "ipaUk": "/aɪd lʌv tuː/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "All right",
+      "ipa": "/ɔːl raɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Được thôi, đồng ý",
+      "example": "All right. What time?",
+      "time": 10.48,
+      "level": "A1",
+      "ipaUk": "/ɔːl raɪt/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "eight o'clock",
+      "ipa": "/eɪt əˈklɑːk/",
+      "pos": "cụm trạng từ",
+      "meaning": "tám giờ đúng",
+      "example": "Is eight o'clock OK?",
+      "time": 13.05,
+      "level": "A1",
+      "ipaUk": "/eɪt əˈklɒk/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "that's fine",
+      "ipa": "/ðæts faɪn/",
+      "pos": "cụm giao tiếp",
+      "meaning": "thế là ổn, không vấn đề gì",
+      "example": "Yes that's fine.",
+      "time": 15.9,
+      "level": "A1",
+      "ipaUk": "/ðæts faɪn/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "look forward to",
+      "ipa": "/lʊk ˈfɔːrwərd tuː/",
+      "pos": "cụm động từ",
+      "meaning": "mong chờ, háo hức đợi đến (điều gì đó)",
+      "example": "I will meet you there; I'm really looking forward to it!",
+      "time": 18.32,
+      "level": "B1",
+      "ipaUk": "/lʊk ˈfɔːwəd tuː/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "Me too",
+      "ipa": "/miː tuː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi cũng vậy",
+      "example": "Me too!",
+      "time": 22.83,
+      "level": "A1",
+      "ipaUk": "/miː tuː/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "How about [noun / V-ing], [time]?",
+      "meaning": "Hay là [làm gì / chọn gì] vào [thời điểm] nhé?",
+      "nuance": "Cách rủ rê nhẹ nhàng, tự nhiên với bạn bè hoặc đồng nghiệp; dùng được cả cho hoạt động lẫn địa điểm.",
+      "quote": "How about a drink, tonight?",
+      "time": 0.0,
+      "examples": [
+        "How about coffee after work today?",
+        "How about grabbing lunch together tomorrow?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "I'd love to.",
+      "meaning": "Tôi rất sẵn lòng / Mình thích lắm!",
+      "nuance": "Thân thiện và hào hứng hơn nhiều so với chỉ nói 'Yes'; dùng để nhận lời mời ăn uống, đi chơi hay họp mặt.",
+      "quote": "I'd love to.",
+      "time": 2.57,
+      "examples": [
+        "Would you like to join us for dinner? — I'd love to.",
+        "Want to see a movie this Friday? — Sure, I'd love to!"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "Where can we [base verb]?",
+      "meaning": "Chúng ta có thể [làm gì] ở đâu?",
+      "nuance": "Dùng để hỏi mở khi cả hai đang cùng tìm địa điểm phù hợp để hẹn gặp, ăn uống hoặc trao đổi công việc.",
+      "quote": "Where can we meet?",
+      "time": 4.99,
+      "examples": [
+        "Where can we park near the office?",
+        "Where can we talk quietly for a few minutes?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "All right. What time?",
+      "meaning": "Được đấy. Mấy giờ nhỉ?",
+      "nuance": "Cực kỳ gọn và thực tế để chốt nhanh khung giờ ngay sau khi đã đồng ý về địa điểm hoặc hoạt động.",
+      "quote": "All right. What time?",
+      "time": 10.48,
+      "examples": [
+        "Let's meet at the café on Main Street. — All right. What time?",
+        "Can we review the slides tomorrow? — All right. What time?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l6",
+      "chunk": "Is [time / day] OK?",
+      "meaning": "[Giờ / Ngày] có tiện không?",
+      "nuance": "Cách hỏi kiểm tra lịch rảnh lịch sự để xác nhận đối phương có sắp xếp được thời gian đề xuất không.",
+      "quote": "Is eight o'clock OK?",
+      "time": 13.05,
+      "examples": [
+        "Is 3:30 OK for our quick call?",
+        "Is Saturday afternoon OK for you?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "I will meet you [place].",
+      "meaning": "Tôi sẽ gặp bạn ở [địa điểm].",
+      "nuance": "Dùng khi hai người tự di chuyển riêng và hẹn gặp trực tiếp tại điểm đến.",
+      "quote": "I will meet you there; I'm really looking forward to it!",
+      "time": 18.32,
+      "examples": [
+        "I will meet you at the main entrance at 7:00.",
+        "I'll meet you in the lobby after my call ends."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l8",
+      "chunk": "I'm really looking forward to [noun / V-ing]!",
+      "meaning": "Tôi thực sự rất mong chờ [điều gì đó]!",
+      "nuance": "Dùng để kết thúc cuộc hẹn hoặc email một cách ấm áp; nhớ luôn dùng danh từ hoặc V-ing sau giới từ 'to'.",
+      "quote": "I will meet you there; I'm really looking forward to it!",
+      "time": 18.32,
+      "examples": [
+        "I'm really looking forward to the weekend trip!",
+        "I'm really looking forward to working with your team."
+      ],
+      "level": "B1"
+    }
+  ]
+}

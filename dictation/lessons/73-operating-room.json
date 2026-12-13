@@ -1,0 +1,683 @@
+{
+  "id": "dd-73-operating-room",
+  "order": 66,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/73-operating-room.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/73-operating-room.471/listen-and-type",
+  "title": "73. Operating Room — Phòng phẫu thuật",
+  "subtitle": "DailyDictation • Hội thoại B1 (9 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Y tế & Cấp cứu tại bệnh viện",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 34.18,
+  "context": "Đoạn hội thoại căng thẳng tại bệnh viện (trình độ B1): bác sĩ Thomas gặp bà Martin để thông báo rằng chồng bà cần phải phẫu thuật khẩn cấp. Dù bà Martin lo lắng vì ông vốn rất sợ phẫu thuật, bác sĩ giải thích bệnh nhân đã mất nhiều máu và cần mổ ngay để cứu mạng, khiến bà đồng ý để bác sĩ làm mọi điều cần thiết.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 3.29,
+      "speaker": "A",
+      "text": "Mrs, Martin? I'm Dr. Thomas.",
+      "vi": "Bà Martin phải không ạ? Tôi là bác sĩ Thomas.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Dr.",
+          "detail": "Viết tắt chuẩn của 'Doctor' khi đứng trước họ bác sĩ (hoặc tiến sĩ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Mrs, Martin?",
+          "detail": "'Mrs.' phát âm là /ˈmɪs.ɪz/; lên giọng nhẹ ở cuối câu để xác nhận đúng người nhà bệnh nhân."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.84,
+      "end": 6.89,
+      "speaker": "B",
+      "text": "Oh, doctor, how is he?",
+      "vi": "Ôi, thưa bác sĩ, ông ấy sao rồi ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "how is he?",
+          "detail": "Cách hỏi thăm tình trạng sức khỏe của ai đó trong ngữ cảnh bệnh viện hoặc khi họ đang ốm."
+        },
+        {
+          "type": "speech",
+          "phrase": "how is he",
+          "detail": "Nối /w/ giữa 'how' và 'is', đồng thời lược nhẹ âm /h/ của 'he' thành /haʊ‿wɪz‿i/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.44,
+      "end": 10.1,
+      "speaker": "A",
+      "text": "Well, I'm afraid we'll have to operate.",
+      "vi": "À thì, tôi e là chúng tôi sẽ phải tiến hành phẫu thuật.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm afraid",
+          "detail": "Không mang nghĩa 'sợ hãi' mà là cách mở đầu lịch sự, tế nhị trước khi báo một tin không vui ('tôi e rằng / rất tiếc là')."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to operate",
+          "detail": "'have to' đồng hóa âm /v/ thành /f/ (/ˈhæf.tə/) rồi nối nhẹ sang 'operate'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 10.65,
+      "end": 15.76,
+      "speaker": "B",
+      "text": "Oh, no! He's always been afraid of operations.",
+      "vi": "Ôi không! Ông ấy trước giờ vốn rất sợ phẫu thuật.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "afraid of",
+          "detail": "Khác với 'I'm afraid...' ở câu trước, 'be afraid of + danh từ' mang nghĩa gốc là sợ hãi điều gì đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "been afraid of",
+          "detail": "'been' giảm âm còn /bɪn/ và nối liền qua /n/, /d/, /v/: /bɪn‿əˈfreɪ.d‿əv/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 16.31,
+      "end": 20.08,
+      "speaker": "A",
+      "text": "Don't worry. If we operate now, he'll be all right.",
+      "vi": "Đừng lo lắng. Nếu chúng tôi phẫu thuật ngay bây giờ, ông ấy sẽ ổn thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "all right",
+          "detail": "Ổn thỏa, bình an vô sự (thường dùng để trấn an người đang lo lắng)."
+        },
+        {
+          "type": "speech",
+          "phrase": "be all right",
+          "detail": "Chèn bán nguyên âm /j/ nối giữa 'be' và 'all' nghe mượt thành /biː‿jɔːl raɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 20.63,
+      "end": 24.06,
+      "speaker": "B",
+      "text": "Oh, doctor, do you really have to?",
+      "vi": "Ôi bác sĩ ơi, ông có thực sự phải mổ không ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "do you really have to?",
+          "detail": "Rút gọn động từ phía sau ('operate') vì cả hai đều đã hiểu ngữ cảnh, nhấn mạnh vào 'really' để bày tỏ sự khẩn thiết."
+        },
+        {
+          "type": "speech",
+          "phrase": "have to",
+          "detail": "Đứng ở cuối câu nên 'to' không giảm âm thành /tə/ mà giữ nguyên âm rõ /tuː/ (/ˈhæf.tuː/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 24.61,
+      "end": 27.73,
+      "speaker": "A",
+      "text": "I'm afraid so. He's lost a lot of blood.",
+      "vi": "Tôi e là phải vậy. Ông ấy đã mất rất nhiều máu rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm afraid so",
+          "detail": "Cách trả lời 'đúng là như vậy' một cách tiếc nuối, nhẹ nhàng khi xác nhận tin xấu (trái nghĩa: 'I'm afraid not')."
+        },
+        {
+          "type": "speech",
+          "phrase": "a lot of",
+          "detail": "Trong giọng Mỹ nói tự nhiên, 'a lot of' đọc nối flap T thành /ə ˈlɑːt̬.əv/ hoặc rút gọn /ə ˈlɑːt̬.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 28.28,
+      "end": 30.59,
+      "speaker": "A",
+      "text": "If we don't operate, he'll die!",
+      "vi": "Nếu chúng tôi không phẫu thuật, ông ấy sẽ chết mất!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "If we don't operate, he'll die",
+          "detail": "Câu điều kiện loại 1 diễn tả hậu quả nghiêm trọng có thật nếu không hành động kịp thời."
+        },
+        {
+          "type": "speech",
+          "phrase": "don't operate",
+          "detail": "Nhấn giọng mạnh vào 'don't' và 'die' để truyền đạt tính cấp bách của tình huống."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 31.14,
+      "end": 34.18,
+      "speaker": "B",
+      "text": "Oh, please do whatever you have to.",
+      "vi": "Ôi, xin bác sĩ hãy làm bất cứ điều gì cần thiết ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "whatever you have to",
+          "detail": "Bất cứ điều gì ông/bạn cần phải làm (lược bớt 'do' ở cuối để tránh lặp từ)."
+        },
+        {
+          "type": "speech",
+          "phrase": "whatever",
+          "detail": "Âm /t/ giữa hai nguyên âm đọc thành flap T mềm giống âm 'đ' nhẹ: /wʌt̬ˈev.ər/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Mrs, Martin? I'm Dr. Thomas.",
+      "pronounced": "MIS-ɪz MAR-tən? aym DɑːK-tər Tɑː-məs",
+      "explain": "'Mrs.' đọc hai âm tiết /ˈmɪs.ɪz/; 'Martin' thường nuốt nhẹ nguyên âm thành glottal T + /n/ (/ˈmɑːr.ʔn̩/) trong giọng Mỹ.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.84,
+      "phrase": "how is he?",
+      "pronounced": "how-wɪ-zee",
+      "explain": "Nối /w/ giữa 'how' và 'is', đồng thời giảm âm /h/ trong 'he' nối liền sau /z/ nghe như 'how-wɪ-zee'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.44,
+      "phrase": "I'm afraid we'll have to operate.",
+      "pronounced": "aym ə-FRAYD wɪl HÆF-tə ɑː-pə-rayt",
+      "explain": "'we'll' đọc lướt thành /wɪl/; 'have to' biến âm /v/ thành /f/ (/ˈhæf.tə/) và nối mượt sang 'operate'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 10.65,
+      "phrase": "He's always been afraid of operations.",
+      "pronounced": "heez ɔːl-wayz bɪn ə-FRAY-dəv ɑː-pə-RAY-shənz",
+      "explain": "Trợ động từ 'been' giảm âm còn /bɪn/; nối liên tiếp 'afraid of operations' qua /d/ và /v/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 16.31,
+      "phrase": "Don't worry.",
+      "pronounced": "dohn WOR-ee",
+      "explain": "Âm /t/ ở cuối 'Don't' bị chặn hơi hoặc lược nhẹ trước âm /w/ của 'worry'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 16.31,
+      "phrase": "he'll be all right",
+      "pronounced": "hɪl bee-yɔːl rayt",
+      "explain": "'he'll' rút gọn thành /hɪl/; nối bán nguyên âm /j/ giữa 'be' và 'all' (/biː‿jɔːl/); âm /t/ cuối 'right' chặn hơi.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l6",
+      "time": 20.63,
+      "phrase": "do you really have to?",
+      "pronounced": "də-yə REE-lee HÆF-too",
+      "explain": "'do you' đọc lướt /dəjə/; vì 'have to' đứng cuối câu nên 'to' giữ âm rõ /tuː/ chứ không đọc /tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 24.61,
+      "phrase": "He's lost a lot of blood.",
+      "pronounced": "heez lɔːs-tə Lɑː-dəv blʌd",
+      "explain": "Nối /t/ trong 'lost a', chuyển sang flap T + giảm âm 'of' trong 'lot of' (/ˈlɑːt̬.əv/); lưu ý 'blood' phát âm là /blʌd/ (không phải /bluːd/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 28.28,
+      "phrase": "If we don't operate",
+      "pronounced": "ɪf wee dohn-Tɑː-pə-rayt",
+      "explain": "Nhấn mạnh vào 'don't' để tạo đối lập với câu l5, nối âm /t/ sang nguyên âm /ɑː/ của 'operate'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l9",
+      "time": 31.14,
+      "phrase": "whatever you have to",
+      "pronounced": "wʌ-DEV-ər yə HÆF-too",
+      "explain": "Flap T trong 'whatever' (/wʌt̬ˈev.ər/); 'you' giảm âm /jə/; cuối câu 'have to' giữ nguyên âm /tuː/.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "Mrs",
+      "ipa": "/ˈmɪsɪz/",
+      "pos": "n",
+      "meaning": "bà (danh xưng lịch sự trước họ phụ nữ đã kết hôn, thường viết Mrs.)",
+      "example": "Mrs, Martin? I'm Dr. Thomas.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈmɪsɪz/"
+    },
+    {
+      "lineId": "l1",
+      "word": "Dr.",
+      "ipa": "/ˈdɑːktər/",
+      "pos": "n",
+      "meaning": "bác sĩ, tiến sĩ (viết tắt của Doctor)",
+      "example": "Mrs, Martin? I'm Dr. Thomas.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈdɒktə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "doctor",
+      "ipa": "/ˈdɑːktər/",
+      "pos": "n",
+      "meaning": "bác sĩ",
+      "example": "Oh, doctor, how is he?",
+      "time": 3.84,
+      "level": "A1",
+      "ipaUk": "/ˈdɒktə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "excl",
+      "meaning": "à thì, thật ra là (từ mở lời khi sắp thông báo điều khó nói)",
+      "example": "Well, I'm afraid we'll have to operate.",
+      "time": 7.44,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l3",
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "meaning": "e rằng, rất tiếc (khi báo tin xấu); sợ hãi",
+      "example": "Well, I'm afraid we'll have to operate.",
+      "time": 7.44,
+      "level": "A1",
+      "ipaUk": "/əˈfreɪd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "operate",
+      "ipa": "/ˈɑːpəreɪt/",
+      "pos": "v",
+      "meaning": "phẫu thuật, tiến hành mổ",
+      "example": "Well, I'm afraid we'll have to operate.",
+      "time": 7.44,
+      "level": "B2",
+      "ipaUk": "/ˈɒpəreɪt/"
+    },
+    {
+      "lineId": "l4",
+      "word": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pos": "adv",
+      "meaning": "luôn luôn, lúc nào cũng",
+      "example": "Oh, no! He's always been afraid of operations.",
+      "time": 10.65,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlweɪz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "operations",
+      "ipa": "/ˌɑːpəˈreɪʃnz/",
+      "pos": "n",
+      "meaning": "các ca phẫu thuật (số nhiều của operation)",
+      "example": "Oh, no! He's always been afraid of operations.",
+      "time": 10.65,
+      "level": "B1",
+      "ipaUk": "/ˌɒpəˈreɪʃnz/"
+    },
+    {
+      "lineId": "l5",
+      "word": "worry",
+      "ipa": "/ˈwɜːri/",
+      "pos": "v",
+      "meaning": "lo lắng, bận tâm",
+      "example": "Don't worry. If we operate now, he'll be all right.",
+      "time": 16.31,
+      "level": "A1",
+      "ipaUk": "/ˈwʌri/"
+    },
+    {
+      "lineId": "l5",
+      "word": "if",
+      "ipa": "/ɪf/",
+      "pos": "conj",
+      "meaning": "nếu, giá như",
+      "example": "Don't worry. If we operate now, he'll be all right.",
+      "time": 16.31,
+      "level": "A1",
+      "ipaUk": "/ɪf/"
+    },
+    {
+      "lineId": "l5",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "ngay bây giờ, lúc này",
+      "example": "Don't worry. If we operate now, he'll be all right.",
+      "time": 16.31,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "ổn, khỏe mạnh (trong cụm all right)",
+      "example": "Don't worry. If we operate now, he'll be all right.",
+      "time": 16.31,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, thật sự",
+      "example": "Oh, doctor, do you really have to?",
+      "time": 20.63,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l7",
+      "word": "so",
+      "ipa": "/səʊ/",
+      "pos": "adv",
+      "meaning": "như vậy, đúng thế (thay thế cho cả mệnh đề trước đó)",
+      "example": "I'm afraid so. He's lost a lot of blood.",
+      "time": 24.61,
+      "level": "A1",
+      "ipaUk": "/səʊ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "lost",
+      "ipa": "/lɔːst/",
+      "pos": "v",
+      "meaning": "đã mất (quá khứ phân từ của lose)",
+      "example": "I'm afraid so. He's lost a lot of blood.",
+      "time": 24.61,
+      "level": "A2",
+      "ipaUk": "/lɒst/"
+    },
+    {
+      "lineId": "l7",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "n",
+      "meaning": "lượng lớn, rất nhiều (trong cụm a lot of)",
+      "example": "I'm afraid so. He's lost a lot of blood.",
+      "time": 24.61,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "blood",
+      "ipa": "/blʌd/",
+      "pos": "n",
+      "meaning": "máu",
+      "example": "I'm afraid so. He's lost a lot of blood.",
+      "time": 24.61,
+      "level": "A2",
+      "ipaUk": "/blʌd/"
+    },
+    {
+      "lineId": "l8",
+      "word": "die",
+      "ipa": "/daɪ/",
+      "pos": "v",
+      "meaning": "chết, qua đời",
+      "example": "If we don't operate, he'll die!",
+      "time": 28.28,
+      "level": "A1",
+      "ipaUk": "/daɪ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "excl",
+      "meaning": "xin hãy, làm ơn",
+      "example": "Oh, please do whatever you have to.",
+      "time": 31.14,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "whatever",
+      "ipa": "/wətˈevər/",
+      "pos": "pron",
+      "meaning": "bất cứ điều gì",
+      "example": "Oh, please do whatever you have to.",
+      "time": 31.14,
+      "level": "B1",
+      "ipaUk": "/wɒtˈevə(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "I'm afraid",
+      "ipa": "/aɪm əˈfreɪd/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tôi e rằng, rất tiếc là (mở đầu trước tin xấu)",
+      "example": "Well, I'm afraid we'll have to operate.",
+      "time": 7.44,
+      "level": "A2",
+      "ipaUk": "/aɪm əˈfreɪd/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "have to",
+      "ipa": "/hæv tuː/",
+      "pos": "cụm động từ",
+      "meaning": "phải, bắt buộc phải làm gì",
+      "example": "Well, I'm afraid we'll have to operate.",
+      "time": 7.44,
+      "level": "A1",
+      "ipaUk": "/hæv tuː/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "be afraid of",
+      "ipa": "/biː əˈfreɪd əv/",
+      "pos": "cụm tính từ",
+      "meaning": "sợ hãi, e sợ điều gì",
+      "example": "Oh, no! He's always been afraid of operations.",
+      "time": 10.65,
+      "level": "A2",
+      "ipaUk": "/biː əˈfreɪd əv/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "Don't worry",
+      "ipa": "/dəʊnt ˈwɜːri/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Đừng lo lắng",
+      "example": "Don't worry. If we operate now, he'll be all right.",
+      "time": 16.31,
+      "level": "A1",
+      "ipaUk": "/dəʊnt ˈwʌri/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "all right",
+      "ipa": "/ɔːl raɪt/",
+      "pos": "cụm tính từ",
+      "meaning": "ổn, bình an vô sự",
+      "example": "Don't worry. If we operate now, he'll be all right.",
+      "time": 16.31,
+      "level": "A1",
+      "ipaUk": "/ɔːl raɪt/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "I'm afraid so",
+      "ipa": "/aɪm əˈfreɪd səʊ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi e là vậy / Rất tiếc là đúng như thế",
+      "example": "I'm afraid so. He's lost a lot of blood.",
+      "time": 24.61,
+      "level": "B1",
+      "ipaUk": "/aɪm əˈfreɪd səʊ/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "a lot of",
+      "ipa": "/ə lɑːt əv/",
+      "pos": "cụm lượng từ",
+      "meaning": "rất nhiều",
+      "example": "I'm afraid so. He's lost a lot of blood.",
+      "time": 24.61,
+      "level": "A1",
+      "ipaUk": "/ə lɒt əv/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l2",
+      "chunk": "How is [someone]?",
+      "meaning": "[Ai đó] thế nào rồi / sức khỏe ra sao?",
+      "nuance": "Dùng rất tự nhiên để hỏi thăm sức khỏe người thân, bạn bè hoặc bệnh nhân trong tình huống khẩn cấp.",
+      "quote": "Oh, doctor, how is he?",
+      "time": 3.84,
+      "examples": [
+        "How is your mother after the surgery?",
+        "How is your dog? Is he feeling better today?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "Well, I'm afraid [clause].",
+      "meaning": "À thì, tôi e rằng / rất tiếc là [mệnh đề].",
+      "nuance": "Cấu trúc cực kỳ lịch sự để làm dịu thông báo không vui hoặc lời từ chối trong cả đời sống lẫn công việc.",
+      "quote": "Well, I'm afraid we'll have to operate.",
+      "time": 7.44,
+      "examples": [
+        "Well, I'm afraid we'll have to reschedule tomorrow's meeting.",
+        "Well, I'm afraid the flight has been delayed by two hours."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "[Someone] has always been afraid of [noun / V-ing].",
+      "meaning": "[Ai đó] trước giờ vẫn luôn sợ [điều gì / làm gì].",
+      "nuance": "Thì hiện tại hoàn thành với 'always' nhấn mạnh nỗi sợ kéo dài từ quá khứ cho đến tận hiện tại.",
+      "quote": "Oh, no! He's always been afraid of operations.",
+      "time": 10.65,
+      "examples": [
+        "She's always been afraid of flying on small planes.",
+        "I've always been afraid of speaking in front of large crowds."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l5",
+      "chunk": "Don't worry. If we [present simple], [subject] will [base verb].",
+      "meaning": "Đừng lo. Nếu chúng ta [làm gì], [ai đó / mọi thứ] sẽ [kết quả tốt].",
+      "nuance": "Mẫu câu trấn an kết hợp câu điều kiện loại 1 để tạo sự yên tâm và đề xuất hành động cụ thể.",
+      "quote": "Don't worry. If we operate now, he'll be all right.",
+      "time": 16.31,
+      "examples": [
+        "Don't worry. If we leave now, we'll catch the train on time.",
+        "Don't worry. If we fix this bug today, the release will go smoothly."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l6",
+      "chunk": "Do you really have to [base verb]?",
+      "meaning": "Bạn có thực sự phải [làm gì] không?",
+      "nuance": "Thể hiện sự lo lắng, do dự hoặc mong muốn xác nhận lại xem một quyết định khó khăn có thực sự bắt buộc không.",
+      "quote": "Oh, doctor, do you really have to?",
+      "time": 20.63,
+      "examples": [
+        "Do you really have to work late again tonight?",
+        "Do you really have to cancel the whole trip?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l7",
+      "chunk": "I'm afraid so.",
+      "meaning": "Tôi e là vậy / Rất tiếc là đúng như thế.",
+      "nuance": "Cách xác nhận ngắn gọn, tế nhị cho một câu hỏi có/không khi câu trả lời 'có' là điều đối phương không mong muốn.",
+      "quote": "I'm afraid so. He's lost a lot of blood.",
+      "time": 24.61,
+      "examples": [
+        "\"Is the road still closed?\" — \"I'm afraid so.\"",
+        "\"Do we have to pay the extra fee?\" — \"I'm afraid so.\""
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l9",
+      "chunk": "Please do whatever you have to.",
+      "meaning": "Xin hãy làm bất cứ điều gì bạn cần phải làm.",
+      "nuance": "Thể hiện sự tin tưởng và ủy quyền hoàn toàn cho người có chuyên môn xử lý tình huống khẩn cấp.",
+      "quote": "Oh, please do whatever you have to.",
+      "time": 31.14,
+      "examples": [
+        "Please do whatever you have to to protect the customer data.",
+        "Please do whatever you have to to get the server back online."
+      ],
+      "level": "B1"
+    }
+  ]
+}

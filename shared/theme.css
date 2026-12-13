@@ -1,0 +1,150 @@
+/*
+ * Bảng màu chung cho mọi web trong English Learning Hub.
+ * Nạp file này SAU stylesheet riêng của từng app để ghi đè.
+ * Muốn đổi màu chủ đạo cho tất cả: chỉ sửa nhóm --primary* dưới đây.
+ *
+ * Màu chủ đạo: Indigo. Nền/viền/chữ: Slate. Trạng thái: xanh lá / đỏ / hổ phách.
+ * (Chấm màu nhỏ phân biệt từng cuốn ở thanh chuyển cuốn được giữ nguyên.)
+ */
+
+:root {
+  /* ---- Token chuẩn ---- */
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-soft: #eef2ff;
+  --primary-border: #c7d2fe;
+  --primary-light: #818cf8;   /* dùng trên nền tối (hộp audio, video) */
+  --primary-lighter: #a5b4fc;
+  --primary-deep-1: #1e1b4b;  /* gradient banner */
+  --primary-deep-2: #312e81;
+
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-light: #64748b;
+
+  --accent: #4f46e5;
+  --accent-soft: #eef2ff;
+  --success: #16a34a;
+  --success-soft: #f0fdf4;
+  --success-border: #86efac;
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --danger-border: #fca5a5;
+  --warning: #d97706;
+  --warning-soft: #fffbeb;
+
+  /* ---- Tên biến riêng của Speak Now → trỏ về token chuẩn ---- */
+  --bg-main: var(--bg);
+  --bg-card: var(--surface);
+  --bg-sidebar: var(--surface);
+  --text-primary: var(--text);
+  --text-secondary: var(--text-muted);
+  --border-color: var(--border);
+  --success-bg: #dcfce7;
+  --danger-bg: #fee2e2;
+  --warning-bg: #fef3c7;
+
+  /* ---- Tên biến riêng của Mẫu Câu ---- */
+  --subtle: var(--bg);
+  --hover: var(--primary-soft);
+  --text2: var(--text-muted);
+  --muted: var(--text-light);
+  --green: #059669;
+  --green-soft: #d1fae5;
+  --red: var(--danger);
+  --amber: var(--warning);
+  --amber-soft: #fef3c7;
+  --code-bg: var(--primary-soft);
+  --code-text: var(--primary-hover);
+}
+
+/* Chế độ tối (Mẫu Câu có nút sáng/tối) — cùng tông với dashboard */
+[data-theme="dark"] {
+  --primary: #818cf8;
+  --primary-hover: #a5b4fc;
+  --primary-soft: rgba(129, 140, 248, 0.16);
+  --primary-border: rgba(129, 140, 248, 0.4);
+  --bg: #0b1120;
+  --surface: #131c2f;
+  --surface-alt: #0f172a;
+  --border: #26324a;
+  --border-strong: #334155;
+  --text: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --text-light: #94a3b8;
+  --subtle: #0f172a;
+  --hover: #1e293b;
+  --text2: #cbd5e1;
+  --muted: #94a3b8;
+  --green: #4ade80;
+  --green-soft: rgba(74, 222, 128, 0.14);
+  --amber-soft: rgba(251, 191, 36, 0.14);
+  --code-bg: rgba(129, 140, 248, 0.14);
+  --code-text: #a5b4fc;
+}
+
+/* =========================================================
+   Thành phần dùng chung (Tactics for Listening + Speak Now)
+   ========================================================= */
+.brand-badge {
+  background: linear-gradient(135deg, var(--primary-light), var(--primary-hover)) !important;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.28) !important;
+}
+.progress-bar-fill { background: linear-gradient(90deg, var(--primary), var(--primary-light)) !important; }
+.unit-hero,
+.hero-card {
+  background: linear-gradient(135deg, var(--primary-deep-1) 0%, var(--primary-deep-2) 55%, var(--primary-hover) 100%) !important;
+}
+.hero-card.video-hero {
+  background: linear-gradient(135deg, #0f172a 0%, var(--primary-deep-2) 55%, var(--primary) 100%) !important;
+}
+.search-box input:focus,
+.text-input:focus,
+.match-select:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14) !important;
+}
+.sec-tab.active { box-shadow: 0 3px 10px rgba(79, 70, 229, 0.25) !important; }
+.skill-pill { border-color: var(--primary-border) !important; }
+
+/* Hộp audio / video nền tối */
+.audio-track-badge { color: var(--primary-lighter) !important; }
+.audio-btn.active {
+  background: var(--primary-light) !important;
+  border-color: var(--primary-light) !important;
+  color: #0f172a !important;
+}
+.media-label,
+.transcript-speaker { color: var(--primary-lighter) !important; }
+
+/* =========================================================
+   Speak Now: sidebar chuyển từ nền tối sang nền sáng như Tactics
+   ========================================================= */
+.app-sn .sidebar { background: var(--surface); color: var(--text); border-right-color: var(--border); }
+.app-sn .sidebar-header { background: var(--surface); border-bottom-color: var(--border); }
+.app-sn .level-switcher { background: var(--surface-alt); border-color: var(--border); }
+.app-sn .level-link { color: var(--text-muted); }
+.app-sn .level-link:hover { color: var(--text); background: rgba(15, 23, 42, 0.05); }
+.app-sn .level-link.active { color: #fff; }
+.app-sn .brand-text p { color: var(--text-light); }
+.app-sn .overall-progress { background: var(--surface-alt); border-color: var(--border); }
+.app-sn .progress-meta { color: var(--text-muted); }
+.app-sn .progress-bar-bg { background: var(--border); }
+.app-sn .search-box input { background: var(--surface); border-color: var(--border); color: var(--text); }
+.app-sn .mode-tab { background: var(--surface); border-color: var(--border); color: var(--text-muted); }
+.app-sn .mode-tab:hover { background: var(--surface-alt); color: var(--text); }
+.app-sn .mode-tab.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.app-sn .unit-group-header { color: var(--text-light); background: var(--surface-alt); }
+.app-sn .unit-item:hover { background: var(--surface-alt); }
+.app-sn .unit-item.active { background: var(--primary-soft); border-color: var(--primary); }
+.app-sn .unit-num { background: var(--surface-alt); color: var(--text-muted); border-color: var(--border); }
+.app-sn .unit-item.active .unit-num { background: var(--primary); color: #fff; border-color: var(--primary); }
+.app-sn .unit-item.completed .unit-num { background: var(--success); color: #fff; border-color: var(--success); }
+.app-sn .unit-title { color: var(--text); }
+.app-sn .unit-sub { color: var(--text-light); }
+.app-sn .unit-video-shortcut { background: var(--primary-soft); border-color: var(--primary-border); color: var(--primary-hover); }

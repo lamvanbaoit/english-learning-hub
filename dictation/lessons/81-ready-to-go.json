@@ -1,0 +1,798 @@
+{
+  "id": "dd-81-ready-to-go",
+  "order": 73,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/81-ready-to-go.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/81-ready-to-go.479/listen-and-type",
+  "title": "81. Ready to Go — Sẵn sàng đi chưa?",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Chuẩn bị ra ngoài & Quản lý thời gian",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 37.16,
+  "context": "Đoạn hội thoại ngắn giữa hai người đang chuẩn bị đi xem phim vào suất chiếu 7 giờ 30 tối (trình độ A2). Vì Grace vẫn còn trong phòng và quanh rạp chiếu phim rất ít chỗ đậu xe, hai người nhận ra cần phải giục Grace khẩn trương vì cô ấy thường mất hàng giờ để sửa soạn.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Are you ready?",
+      "vi": "Cậu đã sẵn sàng chưa?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Are you",
+          "detail": "Đọc nối và giảm âm nhanh thành /ər.jə/ thay vì đọc tách rời từng từ."
+        },
+        {
+          "type": "vocab",
+          "phrase": "ready",
+          "detail": "Tính từ nghĩa là sẵn sàng (thường dùng trong câu hỏi quen thuộc 'Are you ready?')."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.97,
+      "speaker": "B",
+      "text": "Grace is still in her room.",
+      "vi": "Grace vẫn đang ở trong phòng.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "still",
+          "detail": "Trạng từ diễn tả một trạng thái vẫn đang tiếp diễn đến hiện tại (vẫn còn)."
+        },
+        {
+          "type": "speech",
+          "phrase": "in her",
+          "detail": "Âm /h/ của 'her' đọc rất nhẹ khi nói nhanh, nối sau 'in' nghe như /ɪn.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.52,
+      "end": 8.66,
+      "speaker": "A",
+      "text": "She needs to rush. We don't have enough time.",
+      "vi": "Cô ấy cần phải nhanh lên. Chúng ta không có đủ thời gian đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "rush",
+          "detail": "Động từ nghĩa là vội vã, khẩn trương, làm nhanh lên kẻo trễ."
+        },
+        {
+          "type": "speech",
+          "phrase": "don't have enough",
+          "detail": "Âm /t/ trong 'don't' thường chặn hơi nhẹ; nối /v/ của 'have' sang 'enough' thành /hæv‿ɪˈnʌf/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.21,
+      "end": 11.8,
+      "speaker": "B",
+      "text": "What time does the movie begin?",
+      "vi": "Mấy giờ phim bắt đầu?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "begin",
+          "detail": "Động từ nghĩa là bắt đầu (đồng nghĩa với 'start', sắc thái trang trọng hơn một chút)."
+        },
+        {
+          "type": "speech",
+          "phrase": "What time",
+          "detail": "Hai âm /t/ đứng liền nhau gộp làm một, đọc liền mạch thành /wʌt‿taɪm/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.35,
+      "end": 14.22,
+      "speaker": "A",
+      "text": "It starts at 7:30.",
+      "vi": "Phim bắt đầu lúc 7 giờ 30.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "starts at",
+          "detail": "Nối âm /s/ cuối 'starts' sang giới từ giảm âm 'at' (/ət/) thành /stɑːrts‿ət/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "starts",
+          "detail": "Thì hiện tại đơn dùng cho lịch trình cố định (giờ chiếu phim, giờ tàu xe)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.77,
+      "end": 16.91,
+      "speaker": "B",
+      "text": "What's the time now?",
+      "vi": "Bây giờ là mấy giờ rồi?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What's the time",
+          "detail": "Cách hỏi giờ tự nhiên, tương đương với 'What time is it?'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.46,
+      "end": 19.33,
+      "speaker": "A",
+      "text": "About 7:10.",
+      "vi": "Khoảng 7 giờ 10.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "About",
+          "detail": "Dùng trước con số hoặc mốc giờ với nghĩa 'khoảng chừng, xấp xỉ'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 19.88,
+      "end": 25.5,
+      "speaker": "B",
+      "text": "There's no hurry. It only takes ten minutes by car to get there.",
+      "vi": "Không việc gì phải vội. Đi ô tô đến đó chỉ mất mười phút thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "There's no hurry",
+          "detail": "Cụm giao tiếp dùng để trấn an đối phương: không cần vội đâu, cứ từ từ."
+        },
+        {
+          "type": "speech",
+          "phrase": "takes ten",
+          "detail": "Nối mượt phụ âm /s/ của 'takes' sang /t/ của 'ten' mà không ngắt hơi."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.05,
+      "end": 29.89,
+      "speaker": "A",
+      "text": "I know, but there aren't enough parking spaces around the theatre.",
+      "vi": "Tớ biết, nhưng quanh rạp chiếu phim không có đủ chỗ đậu xe đâu.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "parking spaces",
+          "detail": "Cụm danh từ chỉ các chỗ đậu xe / bãi đỗ xe; 'theatre' là cách viết kiểu Anh/Canada của 'theater'."
+        },
+        {
+          "type": "speech",
+          "phrase": "aren't enough",
+          "detail": "Nối âm /t/ cuối 'aren't' sang nguyên âm đầu của 'enough' thành /ɑːrnt‿ɪˈnʌf/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 30.44,
+      "end": 33.77,
+      "speaker": "B",
+      "text": "Well, I'd better tell Grace to hurry up.",
+      "vi": "Ừ nhỉ, tốt hơn hết tớ nên bảo Grace nhanh lên mới được.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'd better",
+          "detail": "Viết tắt của 'I had better + V nguyên mẫu', nghĩa là 'tốt hơn hết tôi nên làm gì đó'."
+        },
+        {
+          "type": "speech",
+          "phrase": "hurry up",
+          "detail": "Chèn bán nguyên âm /j/ nối mượt giữa 'hurry' và 'up' nghe thành /ˈhɜːr.i‿jʌp/."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 34.32,
+      "end": 37.16,
+      "speaker": "B",
+      "text": "She can take hours to get ready.",
+      "vi": "Cô ấy có thể mất hàng giờ đồng hồ để chuẩn bị đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "take hours",
+          "detail": "Mất hàng giờ đồng hồ (cách nói nhấn mạnh hoặc phóng đại nhẹ khi ai đó chuẩn bị rất lâu)."
+        },
+        {
+          "type": "speech",
+          "phrase": "take hours",
+          "detail": "Chữ 'h' trong 'hours' là âm câm nên nối trực tiếp âm /k/ của 'take' sang thành /teɪk‿ˈaʊ.ərz/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Are you ready?",
+      "pronounced": "ər-yə RED-ee",
+      "explain": "'Are you' không nhấn trọng âm nên đọc lướt rất nhanh thành /ər.jə/; trọng âm chính rơi vào 'ready' và lên giọng cuối câu hỏi Yes/No.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "Grace is still in her room.",
+      "pronounced": "GRAY-sɪz stɪ-lɪn-ər room",
+      "explain": "Nối /s/ ở 'Grace is', nối /l/ ở 'still in', và lược nhẹ âm /h/ của 'her' nghe dính liền thành /stɪl‿ɪn‿ər/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.52,
+      "phrase": "She needs to rush.",
+      "pronounced": "shee needz tə rʌsh",
+      "explain": "'to' đọc giảm âm thành /tə/ rất gọn; nhấn mạnh hai động từ chính 'needs' và 'rush'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.52,
+      "phrase": "We don't have enough time.",
+      "pronounced": "wee dohn hæ-vɪ-NʌF taym",
+      "explain": "Âm /t/ trong 'don't' bị nuốt hoặc chặn hơi trước 'have'; nối âm /v/ của 'have' sang 'enough' (/hæv‿ɪˈnʌf/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.21,
+      "phrase": "What time does the movie begin?",
+      "pronounced": "wʌt-taym dəz ðə MOO-vee bɪ-GɪN",
+      "explain": "Hai âm /t/ ở cuối 'What' và đầu 'time' gộp thành một âm giữ hơi; 'does' đọc giảm âm thành /dəz/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.35,
+      "phrase": "It starts at 7:30.",
+      "pronounced": "ɪt start-sət SEV-ən THER-dee",
+      "explain": "Nối /s/ của 'starts' sang 'at' giảm âm (/ət/); âm /t/ trong 'thirty' ở giọng Mỹ đọc mềm thành flap T (/ˈθɜːr.t̬i/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 19.88,
+      "phrase": "It only takes ten minutes by car",
+      "pronounced": "ɪ-DOHN-lee tayks ten MIN-ɪts bay kar",
+      "explain": "Flap T nối 'It only' (/ɪt̬‿ˈoʊn.li/); lưu ý từ 'minutes' đọc là /ˈmɪn.ɪts/, không đọc sai thành /maɪˈnuːts/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 26.05,
+      "phrase": "there aren't enough parking spaces",
+      "pronounced": "ðer arn-tɪ-NʌF PAR-kɪŋ SPAY-sɪz",
+      "explain": "Nối âm /t/ cuối 'aren't' sang 'enough'; đuôi '-es' của 'spaces' phát âm thêm một âm tiết /ɪz/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 30.44,
+      "phrase": "I'd better tell Grace to hurry up.",
+      "pronounced": "ayd BED-ər tel grays tə HER-ee-yʌp",
+      "explain": "Flap T trong 'better' (/ˈbet̬.ər/); nối bán nguyên âm /j/ tự nhiên giữa 'hurry' và 'up' (/ˈhɜːr.i‿jʌp/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 34.32,
+      "phrase": "She can take hours to get ready.",
+      "pronounced": "shee kən tay-KOW-ərz tə get RED-ee",
+      "explain": "'can' giảm âm thành /kən/; chữ 'h' trong 'hours' câm nên nối thẳng /k/ của 'take' sang /aʊ/ thành /teɪk‿ˈaʊ.ərz/.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "ready",
+      "ipa": "/ˈredi/",
+      "pos": "adj",
+      "meaning": "sẵn sàng",
+      "example": "Are you ready?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈredi/"
+    },
+    {
+      "lineId": "l2",
+      "word": "still",
+      "ipa": "/stɪl/",
+      "pos": "adv",
+      "meaning": "vẫn, vẫn còn",
+      "example": "Grace is still in her room.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/stɪl/"
+    },
+    {
+      "lineId": "l2",
+      "word": "room",
+      "ipa": "/ruːm/",
+      "pos": "n",
+      "meaning": "căn phòng",
+      "example": "Grace is still in her room.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ruːm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "needs",
+      "ipa": "/niːdz/",
+      "pos": "v",
+      "meaning": "cần (ngôi thứ 3 số ít của need)",
+      "example": "She needs to rush. We don't have enough time.",
+      "time": 5.52,
+      "level": "A1",
+      "ipaUk": "/niːdz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "rush",
+      "ipa": "/rʌʃ/",
+      "pos": "v",
+      "meaning": "vội vã, khẩn trương, làm gấp",
+      "example": "She needs to rush. We don't have enough time.",
+      "time": 5.52,
+      "level": "B1",
+      "ipaUk": "/rʌʃ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "enough",
+      "ipa": "/ɪˈnʌf/",
+      "pos": "det",
+      "meaning": "đủ (số lượng hoặc mức độ)",
+      "example": "She needs to rush. We don't have enough time.",
+      "time": 5.52,
+      "level": "A2",
+      "ipaUk": "/ɪˈnʌf/"
+    },
+    {
+      "lineId": "l3",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian",
+      "example": "She needs to rush. We don't have enough time.",
+      "time": 5.52,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "movie",
+      "ipa": "/ˈmuːvi/",
+      "pos": "n",
+      "meaning": "bộ phim",
+      "example": "What time does the movie begin?",
+      "time": 9.21,
+      "level": "A1",
+      "ipaUk": "/ˈmuːvi/"
+    },
+    {
+      "lineId": "l4",
+      "word": "begin",
+      "ipa": "/bɪˈɡɪn/",
+      "pos": "v",
+      "meaning": "bắt đầu",
+      "example": "What time does the movie begin?",
+      "time": 9.21,
+      "level": "A1",
+      "ipaUk": "/bɪˈɡɪn/"
+    },
+    {
+      "lineId": "l5",
+      "word": "starts",
+      "ipa": "/stɑːrts/",
+      "pos": "v",
+      "meaning": "bắt đầu (ngôi thứ 3 số ít của start)",
+      "example": "It starts at 7:30.",
+      "time": 12.35,
+      "level": "A1",
+      "ipaUk": "/stɑːts/"
+    },
+    {
+      "lineId": "l6",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "bây giờ, hiện tại",
+      "example": "What's the time now?",
+      "time": 14.77,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "About",
+      "ipa": "/əˈbaʊt/",
+      "pos": "adv",
+      "meaning": "khoảng, chừng, xấp xỉ",
+      "example": "About 7:10.",
+      "time": 17.46,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l8",
+      "word": "hurry",
+      "ipa": "/ˈhɜːri/",
+      "pos": "n",
+      "meaning": "sự vội vàng, gấp gáp (trong cụm no hurry)",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "B1",
+      "ipaUk": "/ˈhʌri/"
+    },
+    {
+      "lineId": "l8",
+      "word": "only",
+      "ipa": "/ˈəʊnli/",
+      "pos": "adv",
+      "meaning": "chỉ, duy nhất",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A1",
+      "ipaUk": "/ˈəʊnli/"
+    },
+    {
+      "lineId": "l8",
+      "word": "takes",
+      "ipa": "/teɪks/",
+      "pos": "v",
+      "meaning": "mất, tốn (thời gian; ngôi thứ 3 số ít của take)",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A1",
+      "ipaUk": "/teɪks/"
+    },
+    {
+      "lineId": "l8",
+      "word": "ten",
+      "ipa": "/ten/",
+      "pos": "num",
+      "meaning": "mười (số 10)",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A1",
+      "ipaUk": "/ten/"
+    },
+    {
+      "lineId": "l8",
+      "word": "minutes",
+      "ipa": "/ˈmɪnɪts/",
+      "pos": "n",
+      "meaning": "phút (số nhiều của minute)",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A1",
+      "ipaUk": "/ˈmɪnɪts/"
+    },
+    {
+      "lineId": "l8",
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "pos": "n",
+      "meaning": "xe hơi, ô tô",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A1",
+      "ipaUk": "/kɑː(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "đến, tới nơi (trong cụm get there)",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l8",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, đến nơi đó",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "know",
+      "ipa": "/nəʊ/",
+      "pos": "v",
+      "meaning": "biết",
+      "example": "I know, but there aren't enough parking spaces around the theatre.",
+      "time": 26.05,
+      "level": "A1",
+      "ipaUk": "/nəʊ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "parking",
+      "ipa": "/ˈpɑːrkɪŋ/",
+      "pos": "n",
+      "meaning": "việc đậu xe, đỗ xe",
+      "example": "I know, but there aren't enough parking spaces around the theatre.",
+      "time": 26.05,
+      "level": "A2",
+      "ipaUk": "/ˈpɑːkɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "spaces",
+      "ipa": "/speɪsɪz/",
+      "pos": "n",
+      "meaning": "chỗ trống, khoảng trống (số nhiều của space)",
+      "example": "I know, but there aren't enough parking spaces around the theatre.",
+      "time": 26.05,
+      "level": "A2",
+      "ipaUk": "/speɪsɪz/"
+    },
+    {
+      "lineId": "l9",
+      "word": "around",
+      "ipa": "/əˈraʊnd/",
+      "pos": "prep",
+      "meaning": "xung quanh, quanh khu vực",
+      "example": "I know, but there aren't enough parking spaces around the theatre.",
+      "time": 26.05,
+      "level": "A1",
+      "ipaUk": "/əˈraʊnd/"
+    },
+    {
+      "lineId": "l9",
+      "word": "theatre",
+      "ipa": "/ˈθiːətər/",
+      "pos": "n",
+      "meaning": "rạp chiếu phim, nhà hát (cách viết Anh/Canada của theater)",
+      "example": "I know, but there aren't enough parking spaces around the theatre.",
+      "time": 26.05,
+      "level": "A1",
+      "ipaUk": "/ˈθɪətə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "Well",
+      "ipa": "/wel/",
+      "pos": "interj",
+      "meaning": "chà, à, ừ nhỉ (từ mở đầu khi suy nghĩ hoặc đồng ý)",
+      "example": "Well, I'd better tell Grace to hurry up.",
+      "time": 30.44,
+      "level": "A1",
+      "ipaUk": "/wel/"
+    },
+    {
+      "lineId": "l10",
+      "word": "better",
+      "ipa": "/ˈbetər/",
+      "pos": "adv",
+      "meaning": "tốt hơn (trong cấu trúc had better – tốt hơn hết là nên)",
+      "example": "Well, I'd better tell Grace to hurry up.",
+      "time": 30.44,
+      "level": "A2",
+      "ipaUk": "/ˈbetə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "tell",
+      "ipa": "/tel/",
+      "pos": "v",
+      "meaning": "bảo, nói với ai đó",
+      "example": "Well, I'd better tell Grace to hurry up.",
+      "time": 30.44,
+      "level": "A1",
+      "ipaUk": "/tel/"
+    },
+    {
+      "lineId": "l11",
+      "word": "hours",
+      "ipa": "/ˈaʊərz/",
+      "pos": "n",
+      "meaning": "hàng giờ đồng hồ (số nhiều của hour)",
+      "example": "She can take hours to get ready.",
+      "time": 34.32,
+      "level": "A1",
+      "ipaUk": "/ˈaʊəz/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "enough time",
+      "ipa": "/ɪˈnʌf taɪm/",
+      "pos": "cụm danh từ",
+      "meaning": "đủ thời gian",
+      "example": "She needs to rush. We don't have enough time.",
+      "time": 5.52,
+      "level": "A2",
+      "ipaUk": "/ɪˈnʌf taɪm/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "no hurry",
+      "ipa": "/nəʊ ˈhɜːri/",
+      "pos": "cụm giao tiếp",
+      "meaning": "không cần vội, không có gì gấp",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "B1",
+      "ipaUk": "/nəʊ ˈhʌri/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "by car",
+      "ipa": "/baɪ kɑːr/",
+      "pos": "cụm giới từ",
+      "meaning": "bằng xe ô tô",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A1",
+      "ipaUk": "/baɪ kɑː(r)/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "get there",
+      "ipa": "/ɡet ðer/",
+      "pos": "cụm động từ",
+      "meaning": "đến nơi đó, tới đó",
+      "example": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "level": "A2",
+      "ipaUk": "/ɡet ðeə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "parking spaces",
+      "ipa": "/ˈpɑːrkɪŋ speɪsɪz/",
+      "pos": "cụm danh từ",
+      "meaning": "các chỗ đậu xe",
+      "example": "I know, but there aren't enough parking spaces around the theatre.",
+      "time": 26.05,
+      "level": "A2",
+      "ipaUk": "/ˈpɑːkɪŋ speɪsɪz/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "hurry up",
+      "ipa": "/ˈhɜːri ʌp/",
+      "pos": "cụm động từ",
+      "meaning": "nhanh lên, khẩn trương lên",
+      "example": "Well, I'd better tell Grace to hurry up.",
+      "time": 30.44,
+      "level": "A2",
+      "ipaUk": "/ˈhʌri ʌp/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "get ready",
+      "ipa": "/ɡet ˈredi/",
+      "pos": "cụm động từ",
+      "meaning": "chuẩn bị sẵn sàng, sửa soạn",
+      "example": "She can take hours to get ready.",
+      "time": 34.32,
+      "level": "A2",
+      "ipaUk": "/ɡet ˈredi/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l3",
+      "chunk": "[Someone] needs to [verb]. We don't have enough [noun].",
+      "meaning": "[Ai đó] cần phải [làm gì]. Chúng ta không có đủ [danh từ] đâu.",
+      "nuance": "Dùng để nhắc nhở khẩn trương khi thiếu thời gian, nhân lực hoặc tài nguyên cho việc sắp diễn ra.",
+      "quote": "She needs to rush. We don't have enough time.",
+      "time": 5.52,
+      "examples": [
+        "He needs to leave now. We don't have enough time before boarding.",
+        "We need to order more chairs. We don't have enough seats for all the guests."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l4",
+      "chunk": "What time does [event] begin?",
+      "meaning": "[Sự kiện] bắt đầu lúc mấy giờ?",
+      "nuance": "Mẫu câu chuẩn hỏi giờ khai mạc, giờ chiếu phim, giờ họp hoặc buổi biểu diễn.",
+      "quote": "What time does the movie begin?",
+      "time": 9.21,
+      "examples": [
+        "What time does the client meeting begin?",
+        "What time does the concert begin tonight?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l8",
+      "chunk": "There's no hurry. It only takes [duration] by [transport] to get there.",
+      "meaning": "Không cần vội đâu. Đi bằng [phương tiện] đến đó chỉ mất [thời gian] thôi.",
+      "nuance": "Rất tự nhiên khi trấn an người đi cùng về thời gian di chuyển; sau 'by' không dùng mạo từ (by car, by bus, by subway).",
+      "quote": "There's no hurry. It only takes ten minutes by car to get there.",
+      "time": 19.88,
+      "examples": [
+        "There's no hurry. It only takes fifteen minutes by taxi to get there.",
+        "There's no hurry. It only takes twenty minutes by subway to get there."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l9",
+      "chunk": "I know, but there aren't enough [plural noun] around [place].",
+      "meaning": "Tôi biết, nhưng quanh [địa điểm] không có đủ [danh từ số nhiều].",
+      "nuance": "Cách phản biện khéo léo: thừa nhận ý của đối phương trước ('I know, but...') rồi đưa ra vấn đề thực tế.",
+      "quote": "I know, but there aren't enough parking spaces around the theatre.",
+      "time": 26.05,
+      "examples": [
+        "I know, but there aren't enough restaurants around the office.",
+        "I know, but there aren't enough quiet cafes around the station."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l10",
+      "chunk": "Well, I'd better tell [someone] to [verb].",
+      "meaning": "Chà, tốt hơn hết tôi nên bảo [ai đó] [làm gì].",
+      "nuance": "'I'd better' (I had better) diễn tả quyết định khôn ngoan cần làm ngay để tránh rắc rối hoặc trễ hẹn.",
+      "quote": "Well, I'd better tell Grace to hurry up.",
+      "time": 30.44,
+      "examples": [
+        "Well, I'd better tell the team to join the call early.",
+        "Well, I'd better tell Tom to bring an umbrella."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l11",
+      "chunk": "[Someone] can take hours to [verb].",
+      "meaning": "[Ai đó] có thể mất hàng giờ đồng hồ để [làm gì].",
+      "nuance": "Cách nói đời thường (hơi nhấn mạnh vui) về việc ai đó làm một việc rất chậm hoặc quá kỹ lưỡng.",
+      "quote": "She can take hours to get ready.",
+      "time": 34.32,
+      "examples": [
+        "My brother can take hours to choose a restaurant.",
+        "He can take hours to pack for a short weekend trip."
+      ],
+      "level": "A2"
+    }
+  ]
+}

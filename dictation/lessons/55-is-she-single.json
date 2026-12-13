@@ -1,0 +1,762 @@
+{
+  "id": "dd-55-is-she-single",
+  "order": 50,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/55-is-she-single.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/55-is-she-single.453/listen-and-type",
+  "title": "55. Is She Single? — Cô ấy có độc thân không?",
+  "subtitle": "DailyDictation • Hội thoại A1 (12 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Gia đình, Ngoại hình & Tình trạng hôn nhân",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 34.3,
+  "context": "Đoạn hội thoại vui nhộn giữa hai người bạn (trình độ A1): người A nhắc đến sinh nhật của cô chị/em họ Kathy, khiến người B lập tức tò mò dò hỏi từ tuổi tác, ngoại hình cho đến tính cách. Đến khi B hào hứng hỏi cô ấy có còn độc thân không thì mới biết cô ấy đã lập gia đình và có hai con, kéo theo màn đối đáp cực duyên ở cuối.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.18,
+      "speaker": "A",
+      "text": "Today is my cousin's birthday.",
+      "vi": "Hôm nay là sinh nhật anh/chị/em họ của tớ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "cousin's",
+          "detail": "'cousin' dùng chung cho anh, chị hoặc em họ (cả nam lẫn nữ); thêm 's để chỉ sở hữu."
+        },
+        {
+          "type": "speech",
+          "phrase": "Today is",
+          "detail": "Chèn bán nguyên âm /j/ nối mượt 'Today' sang 'is' thành /təˈdeɪ‿jɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.73,
+      "end": 5.01,
+      "speaker": "B",
+      "text": "What's your cousin's name?",
+      "vi": "Anh/chị/em họ cậu tên gì thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What's your",
+          "detail": "Khi nói nhanh, 'What's your' hay nối mượt thành /wʌts jər/ hoặc biến nhẹ thành /wʌtʃ.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.56,
+      "end": 8.66,
+      "speaker": "A",
+      "text": "Kathy. I'm going to her house after dinner.",
+      "vi": "Kathy. Tối nay ăn xong tớ sẽ qua nhà cô ấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "after dinner",
+          "detail": "Sau bữa tối; không dùng mạo từ 'the' trước tên các bữa ăn nói chung (breakfast, lunch, dinner)."
+        },
+        {
+          "type": "speech",
+          "phrase": "to her house",
+          "detail": "Âm /h/ đầu của 'her' đọc rất nhẹ nối sau 'to' thành /tuː‿wər/ hoặc /tə‿ər/, nhấn rõ vào 'house'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.21,
+      "end": 11.23,
+      "speaker": "B",
+      "text": "How old is she?",
+      "vi": "Cô ấy bao nhiêu tuổi rồi?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "How old is she?",
+          "detail": "Nối /w/ ở 'How old', nối /d/ ở 'old is' và gộp âm xát ở 'is she' (/haʊ‿woʊl.dɪʃ.i/)."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 11.78,
+      "end": 13.65,
+      "speaker": "A",
+      "text": "She's 24",
+      "vi": "Cô ấy 24 tuổi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "24",
+          "detail": "Trong giọng Mỹ, 'twenty-four' thường đọc lược âm /t/ thứ hai thành 'twen-ny-four' (/ˌtwen.iˈfɔːr/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 14.2,
+      "end": 17.61,
+      "speaker": "B",
+      "text": "Hmm. She's my age.",
+      "vi": "Ừm. Cô ấy bằng tuổi tớ đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "my age",
+          "detail": "Cụm 'be my age' nghĩa là bằng tuổi tôi, cùng độ tuổi với tôi."
+        },
+        {
+          "type": "speech",
+          "phrase": "my age",
+          "detail": "Nối bán nguyên âm /j/ giữa 'my' và 'age' nghe mượt thành /maɪ‿jeɪdʒ/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 18.16,
+      "end": 20.03,
+      "speaker": "B",
+      "text": "Is she pretty?",
+      "vi": "Cô ấy có xinh không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Is she pretty?",
+          "detail": "'Is she' gộp âm xát thành /ɪʃ.i/; 'tt' trong 'pretty' đọc thành flap T giọng Mỹ (/ˈprɪt̬.i/)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 20.58,
+      "end": 23.1,
+      "speaker": "A",
+      "text": "Yes, and she's very nice, too.",
+      "vi": "Có chứ, và cô ấy cũng rất tốt bụng nữa.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "nice",
+          "detail": "Khi mô tả người, 'nice' mang nghĩa tử tế, thân thiện, dễ mến."
+        },
+        {
+          "type": "vocab",
+          "phrase": "too",
+          "detail": "Đặt cuối câu sau dấu phẩy mang nghĩa 'cũng vậy, nữa' (khác với 'too' = 'quá' ở câu l11)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 23.65,
+      "end": 25.57,
+      "speaker": "B",
+      "text": "Is she single?",
+      "vi": "Cô ấy có còn độc thân không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "single",
+          "detail": "Tính từ chỉ tình trạng hôn nhân: độc thân, chưa kết hôn (trái nghĩa với 'married')."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 26.12,
+      "end": 29.17,
+      "speaker": "A",
+      "text": "No, she's married and has two children.",
+      "vi": "Không, cô ấy kết hôn rồi và có hai đứa con.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "children",
+          "detail": "Dạng số nhiều bất quy tắc của 'child' (đứa trẻ / con cái), không thêm '-s'."
+        },
+        {
+          "type": "speech",
+          "phrase": "married and has",
+          "detail": "Nối /d/ cuối 'married' sang 'and' giảm âm (/ˈmer.id‿ən/), lược /d/ của 'and' trước 'has'."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 29.72,
+      "end": 31.88,
+      "speaker": "B",
+      "text": "Oh that's too bad.",
+      "vi": "Ồ, thế thì tiếc quá.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "that's too bad",
+          "detail": "Cụm giao tiếp nghĩa là 'tiếc quá / thật đáng tiếc' (ở đây 'too' mang nghĩa 'quá')."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 32.43,
+      "end": 34.3,
+      "speaker": "A",
+      "text": "Not for her!",
+      "vi": "Không tiếc với cô ấy đâu!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Not for her!",
+          "detail": "Câu đáp trả hóm hỉnh hàm ý: cậu thấy tiếc thôi chứ cô ấy đang hạnh phúc lắm!"
+        },
+        {
+          "type": "speech",
+          "phrase": "Not for her",
+          "detail": "Âm /t/ cuối 'Not' chặn hơi trước 'for' (/fər/), nhấn giọng thật rõ vào 'her' để tạo đối lập."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Today is my cousin's birthday.",
+      "pronounced": "tə-DAY-yɪz may KʌZ-ənz BƏRTH-day",
+      "explain": "Nối bán nguyên âm /j/ giữa 'Today' và 'is'; lưu ý đuôi sở hữu cách 'cousin's' đọc thành âm /z/ hữu thanh.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.73,
+      "phrase": "What's your cousin's name?",
+      "pronounced": "wʌts-yər KʌZ-ənz naym",
+      "explain": "'What's your' đọc lướt nhanh, đôi khi đồng hóa nhẹ thành /wʌtʃ.ər/; nhấn chính vào 'cousin's' và 'name'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.56,
+      "phrase": "I'm going to her house",
+      "pronounced": "aym GOH-ɪŋ tə-ər hows",
+      "explain": "Âm /h/ của 'her' đọc rất nhẹ khi không nhấn mạnh, nối mượt ngay sau 'to' để dồn trọng âm vào 'house'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.56,
+      "phrase": "after dinner",
+      "pronounced": "ÆF-tər DIN-ər",
+      "explain": "Cả hai từ đều kết thúc bằng âm /ər/ cuộn lưỡi đặc trưng giọng Mỹ và nhấn mạnh ở âm tiết đầu tiên.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.21,
+      "phrase": "How old is she?",
+      "pronounced": "how-wohl-dɪʃ-ee",
+      "explain": "Nối /w/ trong 'How old', nối /d/ trong 'old is', và gộp âm xát /z/ + /ʃ/ của 'is she' thành /ɪʃ.i/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 11.78,
+      "phrase": "She's 24",
+      "pronounced": "sheez twen-ee-FOR",
+      "explain": "Trong giọng Mỹ tự nhiên, âm /t/ thứ hai trong 'twenty' thường lược bỏ sau /n/, nghe như 'twen-ny-four'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 14.2,
+      "phrase": "She's my age.",
+      "pronounced": "sheez may-yayj",
+      "explain": "Chèn bán nguyên âm /j/ nối mượt 'my' và 'age' (/maɪ‿jeɪdʒ/), phát âm rõ âm cuối /dʒ/ của 'age'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 18.16,
+      "phrase": "Is she pretty?",
+      "pronounced": "ɪʃ-ee PRID-ee",
+      "explain": "'Is she' nối gộp thành /ɪʃ.i/; chữ 'tt' trong 'pretty' đọc mềm thành flap T (/ˈprɪt̬.i/); lên giọng ở cuối câu hỏi Yes/No.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.58,
+      "phrase": "and she's very nice, too",
+      "pronounced": "ən sheez VER-ee nays too",
+      "explain": "'and' đọc rất nhẹ thành /ən/; phát âm rõ âm /s/ cuối 'nice' trước khi ngắt nhịp nhẹ sang 'too'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l10",
+      "time": 26.12,
+      "phrase": "married and has two children",
+      "pronounced": "MER-ee-dən hæz too CHIL-drən",
+      "explain": "Nối âm /d/ cuối 'married' sang 'and' giảm âm (/ən/), đồng thời lược nhẹ /d/ của 'and' trước 'has'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 29.72,
+      "phrase": "Oh that's too bad.",
+      "pronounced": "oh ðæts too bæd",
+      "explain": "Hạ thấp ngữ điệu để thể hiện sự tiếc nuối; nhấn đều cả 'too' và 'bad'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l12",
+      "time": 32.43,
+      "phrase": "Not for her!",
+      "pronounced": "nɑːt̚ fər HƏR",
+      "explain": "Chặn hơi âm /t/ cuối 'Not'; giảm 'for' thành /fər/; nhấn thật mạnh vào đại từ 'her' để tạo ý trêu đùa đối lập.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "n",
+      "meaning": "ngày hôm nay",
+      "example": "Today is my cousin's birthday.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "cousin",
+      "ipa": "/ˈkʌzn/",
+      "pos": "n",
+      "meaning": "anh, chị hoặc em họ",
+      "example": "Today is my cousin's birthday.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈkʌzn/"
+    },
+    {
+      "lineId": "l1",
+      "word": "birthday",
+      "ipa": "/ˈbɜːrθdeɪ/",
+      "pos": "n",
+      "meaning": "ngày sinh nhật",
+      "example": "Today is my cousin's birthday.",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈbɜːθdeɪ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "name",
+      "ipa": "/neɪm/",
+      "pos": "n",
+      "meaning": "tên gọi",
+      "example": "What's your cousin's name?",
+      "time": 2.73,
+      "level": "A1",
+      "ipaUk": "/neɪm/"
+    },
+    {
+      "lineId": "l3",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi, sắp đến (V-ing của go)",
+      "example": "Kathy. I'm going to her house after dinner.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "house",
+      "ipa": "/haʊs/",
+      "pos": "n",
+      "meaning": "ngôi nhà",
+      "example": "Kathy. I'm going to her house after dinner.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/haʊs/"
+    },
+    {
+      "lineId": "l3",
+      "word": "after",
+      "ipa": "/ˈæftər/",
+      "pos": "prep",
+      "meaning": "sau, sau khi",
+      "example": "Kathy. I'm going to her house after dinner.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/ˈɑːftə(r)/"
+    },
+    {
+      "lineId": "l3",
+      "word": "dinner",
+      "ipa": "/ˈdɪnər/",
+      "pos": "n",
+      "meaning": "bữa tối",
+      "example": "Kathy. I'm going to her house after dinner.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/ˈdɪnə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "old",
+      "ipa": "/əʊld/",
+      "pos": "adj",
+      "meaning": "tuổi (trong câu hỏi tuổi how old)",
+      "example": "How old is she?",
+      "time": 9.21,
+      "level": "A1",
+      "ipaUk": "/əʊld/"
+    },
+    {
+      "lineId": "l6",
+      "word": "age",
+      "ipa": "/eɪdʒ/",
+      "pos": "n",
+      "meaning": "tuổi tác, độ tuổi",
+      "example": "Hmm. She's my age.",
+      "time": 14.2,
+      "level": "A1",
+      "ipaUk": "/eɪdʒ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "pretty",
+      "ipa": "/ˈprɪti/",
+      "pos": "adj",
+      "meaning": "xinh đẹp, dễ thương",
+      "example": "Is she pretty?",
+      "time": 18.16,
+      "level": "A1",
+      "ipaUk": "/ˈprɪti/"
+    },
+    {
+      "lineId": "l8",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất",
+      "example": "Yes, and she's very nice, too.",
+      "time": 20.58,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l8",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "tốt bụng, dễ mến, tử tế",
+      "example": "Yes, and she's very nice, too.",
+      "time": 20.58,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l8",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy, nữa (đứng cuối câu)",
+      "example": "Yes, and she's very nice, too.",
+      "time": 20.58,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l9",
+      "word": "single",
+      "ipa": "/ˈsɪŋɡl/",
+      "pos": "adj",
+      "meaning": "độc thân, chưa lập gia đình",
+      "example": "Is she single?",
+      "time": 23.65,
+      "level": "A2",
+      "ipaUk": "/ˈsɪŋɡl/"
+    },
+    {
+      "lineId": "l10",
+      "word": "married",
+      "ipa": "/ˈmærid/",
+      "pos": "adj",
+      "meaning": "đã kết hôn, có gia đình",
+      "example": "No, she's married and has two children.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/ˈmærid/"
+    },
+    {
+      "lineId": "l10",
+      "word": "has",
+      "ipa": "/hæz/",
+      "pos": "v",
+      "meaning": "có (ngôi thứ 3 số ít của have)",
+      "example": "No, she's married and has two children.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/hæz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "two",
+      "ipa": "/tuː/",
+      "pos": "num",
+      "meaning": "hai (số 2)",
+      "example": "No, she's married and has two children.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l10",
+      "word": "children",
+      "ipa": "/ˈtʃɪldrən/",
+      "pos": "n",
+      "meaning": "con cái, trẻ em (số nhiều của child)",
+      "example": "No, she's married and has two children.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/ˈtʃɪldrən/"
+    },
+    {
+      "lineId": "l11",
+      "word": "bad",
+      "ipa": "/bæd/",
+      "pos": "adj",
+      "meaning": "tệ, đáng tiếc (trong cụm too bad)",
+      "example": "Oh that's too bad.",
+      "time": 29.72,
+      "level": "A1",
+      "ipaUk": "/bæd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "not",
+      "ipa": "/nɑːt/",
+      "pos": "adv",
+      "meaning": "không phải",
+      "example": "Not for her!",
+      "time": 32.43,
+      "level": "A1",
+      "ipaUk": "/nɒt/"
+    },
+    {
+      "lineId": "l12",
+      "word": "for",
+      "ipa": "/fɔːr/",
+      "pos": "prep",
+      "meaning": "đối với, dành cho",
+      "example": "Not for her!",
+      "time": 32.43,
+      "level": "A1",
+      "ipaUk": "/fɔː(r)/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "after dinner",
+      "ipa": "/ˈæftər ˈdɪnər/",
+      "pos": "cụm giới từ",
+      "meaning": "sau bữa tối",
+      "example": "Kathy. I'm going to her house after dinner.",
+      "time": 5.56,
+      "level": "A1",
+      "ipaUk": "/ˈɑːftə ˈdɪnə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "How old ...?",
+      "ipa": "/haʊ əʊld/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Bao nhiêu tuổi ...?",
+      "example": "How old is she?",
+      "time": 9.21,
+      "level": "A1",
+      "ipaUk": "/haʊ əʊld/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "my age",
+      "ipa": "/maɪ eɪdʒ/",
+      "pos": "cụm danh từ",
+      "meaning": "bằng tuổi tôi, cùng độ tuổi với tôi",
+      "example": "Hmm. She's my age.",
+      "time": 14.2,
+      "level": "A2",
+      "ipaUk": "/maɪ eɪdʒ/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "very nice",
+      "ipa": "/ˈveri naɪs/",
+      "pos": "cụm tính từ",
+      "meaning": "rất tốt bụng, rất dễ mến",
+      "example": "Yes, and she's very nice, too.",
+      "time": 20.58,
+      "level": "A1",
+      "ipaUk": "/ˈveri naɪs/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "be single",
+      "ipa": "/biː ˈsɪŋɡl/",
+      "pos": "cụm tính từ",
+      "meaning": "còn độc thân, chưa kết hôn",
+      "example": "Is she single?",
+      "time": 23.65,
+      "level": "A2",
+      "ipaUk": "/biː ˈsɪŋɡl/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "have two children",
+      "ipa": "/hæv tuː ˈtʃɪldrən/",
+      "pos": "cụm động từ",
+      "meaning": "có hai người con",
+      "example": "No, she's married and has two children.",
+      "time": 26.12,
+      "level": "A1",
+      "ipaUk": "/hæv tuː ˈtʃɪldrən/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "that's too bad",
+      "ipa": "/ðæts tuː bæd/",
+      "pos": "cụm giao tiếp",
+      "meaning": "tiếc quá, thật đáng tiếc",
+      "example": "Oh that's too bad.",
+      "time": 29.72,
+      "level": "A2",
+      "ipaUk": "/ðæts tuː bæd/"
+    },
+    {
+      "lineId": "l12",
+      "phrase": "Not for her!",
+      "ipa": "/nɑːt fər hɜːr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Không (tiếc) với cô ấy đâu!",
+      "example": "Not for her!",
+      "time": 32.43,
+      "level": "A2",
+      "ipaUk": "/nɒt fə hɜː(r)/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Today is [someone's] birthday.",
+      "meaning": "Hôm nay là sinh nhật của [ai đó].",
+      "nuance": "Cách mở đầu câu chuyện tự nhiên về gia đình hoặc bạn bè; nhớ thêm sở hữu cách 's sau danh từ chỉ người.",
+      "quote": "Today is my cousin's birthday.",
+      "time": 0.0,
+      "examples": [
+        "Today is my manager's birthday, so we bought a cake.",
+        "Today is my best friend's birthday."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "I'm going to [place] after [meal / event].",
+      "meaning": "Tôi sắp đi đến [địa điểm] sau [bữa ăn / sự kiện].",
+      "nuance": "Dùng hiện tại tiếp diễn để nêu lịch trình cụ thể trong ngày; không dùng 'the' trước tên bữa ăn (breakfast, lunch, dinner).",
+      "quote": "Kathy. I'm going to her house after dinner.",
+      "time": 5.56,
+      "examples": [
+        "I'm going to the gym after work.",
+        "I'm going to my parents' house after lunch."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "[He / She] is my age.",
+      "meaning": "[Anh ấy / Cô ấy] bằng tuổi tôi.",
+      "nuance": "Cách nói gọn và chuẩn bản xứ hơn nhiều so với dịch từng chữ 'same age as me'.",
+      "quote": "Hmm. She's my age.",
+      "time": 14.2,
+      "examples": [
+        "My new coworker is about my age.",
+        "Your brother is my age, right?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l8",
+      "chunk": "Yes, and [he / she]'s very [adj], too.",
+      "meaning": "Đúng vậy, và [anh ấy / cô ấy] cũng rất [tính từ] nữa.",
+      "nuance": "Rất hữu ích khi muốn bổ sung thêm một lời khen tích cực về ngoại hình hay tính cách của ai đó.",
+      "quote": "Yes, and she's very nice, too.",
+      "time": 20.58,
+      "examples": [
+        "Yes, and he's very helpful, too.",
+        "Yes, and she's very funny, too."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l9",
+      "chunk": "Is [he / she] [single / married]?",
+      "meaning": "[Anh ấy / Cô ấy] còn độc thân / đã kết hôn chưa?",
+      "nuance": "Câu hỏi trực tiếp về tình trạng hôn nhân; thường dùng khi trò chuyện thân mật với bạn bè.",
+      "quote": "Is she single?",
+      "time": 23.65,
+      "examples": [
+        "Is your older brother single or married?",
+        "Is she married? I saw a ring on her finger."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "[He / She]'s married and has [number] children.",
+      "meaning": "[Anh ấy / Cô ấy] đã kết hôn và có [số] người con.",
+      "nuance": "Mẫu câu chuẩn để giới thiệu nhanh tình trạng gia đình của người thân, bạn bè hoặc đồng nghiệp.",
+      "quote": "No, she's married and has two children.",
+      "time": 26.12,
+      "examples": [
+        "My sister is married and has three children.",
+        "He's married and has one young daughter."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l11",
+      "chunk": "Oh, that's too bad.",
+      "meaning": "Ồ, thế thì tiếc quá / thật đáng tiếc.",
+      "nuance": "Câu bày tỏ sự cảm thông hoặc tiếc nuối nhẹ nhàng trong hầu hết các tình huống không như ý.",
+      "quote": "Oh that's too bad.",
+      "time": 29.72,
+      "examples": [
+        "Oh, that's too bad. I hoped you could make it to the party.",
+        "Oh, that's too bad. Did the rain cancel your flight?"
+      ],
+      "level": "A2"
+    }
+  ]
+}

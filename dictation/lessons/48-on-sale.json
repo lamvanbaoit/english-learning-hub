@@ -1,0 +1,891 @@
+{
+  "id": "dd-48-on-sale",
+  "order": 44,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/48-on-sale.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/48-on-sale.446/listen-and-type",
+  "title": "48. On Sale — Đang giảm giá",
+  "subtitle": "DailyDictation • Hội thoại A2 (14 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Mua sắm & Săn hàng giảm giá",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 38.88,
+  "context": "Đoạn hội thoại đời thường ở trình độ A2 xoay quanh chủ đề mua sắm: người A khoe chiếc áo khoác mới mua được với giá hời 80 đô nhờ đợt giảm giá tại cửa hàng bách hóa Sears. Người B cũng rất thích mua đồ ở đó nên lập tức hưởng ứng khi nghe tin hôm nay cửa hàng đang giảm giá áo sơ mi.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Do you like my new coat?",
+      "vi": "Bạn có thích chiếc áo khoác mới của mình không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Do you",
+          "detail": "Nói nhanh giảm âm thành /dəjə/; giọng Mỹ đọc 'new' là /nuː/ (không có âm /j/ như Anh-Anh)."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.56,
+      "speaker": "B",
+      "text": "It looks terrific!",
+      "vi": "Trông tuyệt lắm luôn!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "terrific",
+          "detail": "Tính từ khen ngợi mức độ cao nghĩa là 'tuyệt vời, xuất sắc' (cẩn thận kẻo nhầm với 'terrible' – tệ hại)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.11,
+      "end": 6.98,
+      "speaker": "A",
+      "text": "I'm glad you like it.",
+      "vi": "Mình mừng là bạn thích nó.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I'm glad ...",
+          "detail": "Cách đáp lại lời khen rất lịch sự và tự nhiên: 'Mình rất vui khi bạn thích...'."
+        },
+        {
+          "type": "speech",
+          "phrase": "glad you like it",
+          "detail": "Đồng hóa /d/ + /j/ -> /dʒ/ ở 'glad you' (/ɡlædʒuː/) và nối âm /k/ ở 'like it' (/laɪk‿ɪt/)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 7.53,
+      "end": 9.59,
+      "speaker": "B",
+      "text": "How much was it?",
+      "vi": "Chiếc áo đó bao nhiêu tiền thế?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "was it",
+          "detail": "Nối âm /z/ cuối 'was' sang nguyên âm của 'it' nghe liền thành /wʌz‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.14,
+      "end": 12.02,
+      "speaker": "A",
+      "text": "$80.",
+      "vi": "80 đô la.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "$80",
+          "detail": "Ký hiệu '$' đặt trước con số nhưng luôn đọc 'dollars' phía sau: 'eighty dollars' (/ˈeɪt̬.i ˈdɑː.lərz/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 12.57,
+      "end": 14.85,
+      "speaker": "B",
+      "text": "That's a good price.",
+      "vi": "Giá đó hời thật đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a good price",
+          "detail": "Nghĩa là mức giá hợp lý, giá rẻ/hời so với chất lượng món đồ."
+        },
+        {
+          "type": "speech",
+          "phrase": "That's a",
+          "detail": "Nối âm /s/ sang 'a' đọc gọn thành /ðæts‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 15.4,
+      "end": 17.27,
+      "speaker": "A",
+      "text": "Yeah, it was on sale.",
+      "vi": "Ừ, lúc đó nó đang giảm giá mà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "on sale",
+          "detail": "Nghĩa là đang được giảm giá/khuyến mãi (phân biệt với 'for sale' nghĩa là được rao bán)."
+        },
+        {
+          "type": "speech",
+          "phrase": "was on",
+          "detail": "'was' giảm âm thành /wəz/ rồi nối /z/ sang 'on': /wəz‿ɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 17.82,
+      "end": 19.86,
+      "speaker": "B",
+      "text": "Where did you get it?",
+      "vi": "Bạn mua nó ở đâu thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get it",
+          "detail": "Trong văn nói mua sắm, 'get' rất hay được dùng thay cho 'buy' (mua)."
+        },
+        {
+          "type": "speech",
+          "phrase": "did you get it",
+          "detail": "'did you' đồng hóa thành /ˈdɪdʒ.ə/ và 'get it' nối flap T giọng Mỹ thành /ˈɡet̬.ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 20.41,
+      "end": 22.28,
+      "speaker": "A",
+      "text": "At Sears.",
+      "vi": "Ở cửa hàng Sears.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Sears",
+          "detail": "Tên một chuỗi cửa hàng bách hóa lâu đời, nổi tiếng tại Mỹ và Canada."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 22.83,
+      "end": 25.66,
+      "speaker": "B",
+      "text": "I like to shop there, too;",
+      "vi": "Mình cũng thích mua sắm ở đó;",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "shop",
+          "detail": "Động từ 'shop' nghĩa là đi mua sắm, chọn mua đồ tại một cửa hàng."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 26.21,
+      "end": 29.12,
+      "speaker": "B",
+      "text": "they always have really good sales!",
+      "vi": "ở đó lúc nào cũng có mấy đợt giảm giá cực hời!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "good sales",
+          "detail": "'sales' (số nhiều) ở đây chỉ các chương trình/đợt khuyến mãi giảm giá."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 29.67,
+      "end": 31.68,
+      "speaker": "A",
+      "text": "Maybe you should go there today,",
+      "vi": "Hay là hôm nay bạn ghé qua đó xem sao,",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Maybe you should ...",
+          "detail": "Cách gợi ý nhẹ nhàng, lịch sự ('Có lẽ bạn nên...' / 'Hay là bạn thử...')."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 32.23,
+      "end": 34.75,
+      "speaker": "A",
+      "text": "they have a sale on shirts if you're interested.",
+      "vi": "họ đang giảm giá áo sơ mi nếu bạn quan tâm đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a sale on shirts",
+          "detail": "Dùng giới từ 'on' sau 'a sale' để chỉ mặt hàng cụ thể đang được giảm giá."
+        },
+        {
+          "type": "speech",
+          "phrase": "interested",
+          "detail": "Trong tiếng Anh Mỹ thường rút gọn từ 4 âm tiết xuống còn 3 âm tiết: /ˈɪn.trə.stɪd/."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 35.3,
+      "end": 38.88,
+      "speaker": "B",
+      "text": "Good idea! I need some.",
+      "vi": "Ý kiến hay đấy! Mình cũng đang cần mua vài chiếc.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "some",
+          "detail": "'some' ở đây đóng vai trò đại từ thay cho 'some shirts' (vài chiếc áo sơ mi) để tránh lặp từ."
+        },
+        {
+          "type": "speech",
+          "phrase": "Good idea",
+          "detail": "Nối âm /d/ cuối 'Good' sang 'idea' thành /ɡʊd‿aɪˈdiː.ə/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Do you like my new coat?",
+      "pronounced": "də-yə layk may noo koht",
+      "explain": "'Do you' đọc lướt thành /dəjə/; giọng Mỹ phát âm 'new' là /nuː/ và kết thúc gọn ở âm /t/ của 'coat'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "It looks terrific!",
+      "pronounced": "ɪt lʊks tə-RIF-ɪk",
+      "explain": "Âm /t/ cuối 'It' chặn hơi trước /l/; từ 'terrific' nhấn trọng âm 2 (/təˈrɪf.ɪk/) với âm tiết đầu đọc nhẹ /tə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.11,
+      "phrase": "I'm glad you like it.",
+      "pronounced": "aym glæ-joo LAY-kɪt",
+      "explain": "Đồng hóa /d/ cuối 'glad' với /j/ đầu 'you' thành âm /dʒ/ (/ɡlædʒuː/); nối phụ âm /k/ trong 'like it' (/laɪk‿ɪt/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 7.53,
+      "phrase": "How much was it?",
+      "pronounced": "how mʌch Wʌ-zɪt",
+      "explain": "Nối âm /z/ cuối 'was' sang nguyên âm đầu của 'it' nghe liền mạch thành /wʌz‿ɪt/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 10.14,
+      "phrase": "$80.",
+      "pronounced": "AY-dee Dɑ-lərz",
+      "explain": "Giọng Mỹ đọc 'eighty' với flap T (/ˈeɪt̬.i/); luôn đọc đơn vị 'dollars' ở phía sau con số dù ký hiệu '$' viết phía trước.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 12.57,
+      "phrase": "That's a good price.",
+      "pronounced": "ðæt-sə gʊd prays",
+      "explain": "Nối âm /s/ trong 'That's a' (/ðæts‿ə/); âm /d/ cuối 'good' đọc chặn hơi nhẹ trước /p/ của 'price'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 15.4,
+      "phrase": "Yeah, it was on sale.",
+      "pronounced": "yæ ɪt wə-zɑn sayl",
+      "explain": "'was' không nhấn trọng âm nên giảm còn /wəz/ rồi nối âm /z/ sang 'on' (/wəz‿ɑːn/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 17.82,
+      "phrase": "Where did you get it?",
+      "pronounced": "wer dɪ-jə GE-dɪt",
+      "explain": "'did you' đồng hóa thành /ˈdɪdʒ.ə/ (/d/ + /j/ -> /dʒ/); 'get it' nối flap T giọng Mỹ nghe như /ˈɡet̬.ɪt/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 22.83,
+      "phrase": "I like to shop there, too;",
+      "pronounced": "ay layk tə shɑp ðer too",
+      "explain": "'to' giảm âm nhanh thành /tə/; giữ âm /p/ cuối 'shop' rõ gọn trước khi chuyển sang âm /ð/ của 'there'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l13",
+      "time": 32.23,
+      "phrase": "have a sale on shirts",
+      "pronounced": "hæ-və say-lɑn shərts",
+      "explain": "Nối âm liên hoàn ở 'have a' (/hæv‿ə/) và 'sale on' (/seɪl‿ɑːn/); phát âm rõ /ʃ/ và nguyên âm có /r/ trong 'shirts' (/ʃɜːrts/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l13",
+      "time": 32.23,
+      "phrase": "if you're interested.",
+      "pronounced": "ɪf yər IN-trəs-təd",
+      "explain": "'you're' đọc lướt /jər/; trong tiếng Anh Mỹ, 'interested' thường rút gọn còn 3 âm tiết (/ˈɪn.trə.stɪd/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l14",
+      "time": 35.3,
+      "phrase": "Good idea! I need some.",
+      "pronounced": "gʊ-day-DEE-ə | ay need sʌm",
+      "explain": "Nối âm /d/ ở 'Good idea' (/ɡʊd‿aɪˈdiː.ə/); 'some' đứng cuối câu làm đại từ nên đọc rõ nguyên âm /sʌm/ thay vì giảm âm.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "v",
+      "meaning": "thích",
+      "example": "Do you like my new coat?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/laɪk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adj",
+      "meaning": "mới",
+      "example": "Do you like my new coat?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/njuː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "coat",
+      "ipa": "/kəʊt/",
+      "pos": "n",
+      "meaning": "áo khoác (thường là áo khoác ngoài dáng dài hoặc áo khoác mùa lạnh)",
+      "example": "Do you like my new coat?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/kəʊt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "looks",
+      "ipa": "/lʊks/",
+      "pos": "v",
+      "meaning": "trông có vẻ (chia ngôi thứ 3 số ít của look)",
+      "example": "It looks terrific!",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/lʊks/"
+    },
+    {
+      "lineId": "l2",
+      "word": "terrific",
+      "ipa": "/təˈrɪfɪk/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, xuất sắc, cực đẹp",
+      "example": "It looks terrific!",
+      "time": 2.42,
+      "level": "B2",
+      "ipaUk": "/təˈrɪfɪk/"
+    },
+    {
+      "lineId": "l3",
+      "word": "glad",
+      "ipa": "/ɡlæd/",
+      "pos": "adj",
+      "meaning": "vui mừng, hài lòng",
+      "example": "I'm glad you like it.",
+      "time": 5.11,
+      "level": "B1",
+      "ipaUk": "/ɡlæd/"
+    },
+    {
+      "lineId": "l4",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "pron",
+      "meaning": "bao nhiêu (dùng trong câu hỏi giá tiền How much)",
+      "example": "How much was it?",
+      "time": 7.53,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "$80",
+      "ipa": "/ˈeɪti ˈdɑːlərz/",
+      "pos": "n",
+      "meaning": "80 đô la Mỹ (đọc là eighty dollars)",
+      "example": "$80.",
+      "time": 10.14,
+      "level": "A1",
+      "ipaUk": "/ˈeɪti ˈdɒləz/"
+    },
+    {
+      "lineId": "l6",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, hời, hợp lý",
+      "example": "That's a good price.",
+      "time": 12.57,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l6",
+      "word": "price",
+      "ipa": "/praɪs/",
+      "pos": "n",
+      "meaning": "giá cả, mức giá",
+      "example": "That's a good price.",
+      "time": 12.57,
+      "level": "A1",
+      "ipaUk": "/praɪs/"
+    },
+    {
+      "lineId": "l7",
+      "word": "yeah",
+      "ipa": "/jeə/",
+      "pos": "interj",
+      "meaning": "ừ, vâng (cách nói thân mật của yes)",
+      "example": "Yeah, it was on sale.",
+      "time": 15.4,
+      "level": "A1",
+      "ipaUk": "/jeə/"
+    },
+    {
+      "lineId": "l7",
+      "word": "on",
+      "ipa": "/ɑːn/",
+      "pos": "prep",
+      "meaning": "đang trong diện (dùng trong cụm on sale – đang giảm giá)",
+      "example": "Yeah, it was on sale.",
+      "time": 15.4,
+      "level": "A1",
+      "ipaUk": "/ɒn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "sale",
+      "ipa": "/seɪl/",
+      "pos": "n",
+      "meaning": "đợt giảm giá, sự bán hạ giá",
+      "example": "Yeah, it was on sale.",
+      "time": 15.4,
+      "level": "A2",
+      "ipaUk": "/seɪl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "where",
+      "ipa": "/wer/",
+      "pos": "adv",
+      "meaning": "ở đâu",
+      "example": "Where did you get it?",
+      "time": 17.82,
+      "level": "A1",
+      "ipaUk": "/weə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "mua, lấy được",
+      "example": "Where did you get it?",
+      "time": 17.82,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l9",
+      "word": "Sears",
+      "ipa": "/sɪrz/",
+      "pos": "n",
+      "meaning": "Sears (tên chuỗi cửa hàng bách hóa nổi tiếng ở Mỹ)",
+      "example": "At Sears.",
+      "time": 20.41,
+      "level": "A2",
+      "ipaUk": "/sɪəz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "shop",
+      "ipa": "/ʃɑːp/",
+      "pos": "v",
+      "meaning": "mua sắm, đi chọn mua đồ",
+      "example": "I like to shop there, too;",
+      "time": 22.83,
+      "level": "A2",
+      "ipaUk": "/ʃɒp/"
+    },
+    {
+      "lineId": "l10",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó",
+      "example": "I like to shop there, too;",
+      "time": 22.83,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l10",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "cũng vậy",
+      "example": "I like to shop there, too;",
+      "time": 22.83,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l11",
+      "word": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pos": "adv",
+      "meaning": "luôn luôn, lúc nào cũng",
+      "example": "they always have really good sales!",
+      "time": 26.21,
+      "level": "A1",
+      "ipaUk": "/ˈɔːlweɪz/"
+    },
+    {
+      "lineId": "l11",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thực sự, rất",
+      "example": "they always have really good sales!",
+      "time": 26.21,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l11",
+      "word": "sales",
+      "ipa": "/seɪlz/",
+      "pos": "n",
+      "meaning": "các đợt giảm giá, chương trình khuyến mãi (số nhiều của sale)",
+      "example": "they always have really good sales!",
+      "time": 26.21,
+      "level": "A2",
+      "ipaUk": "/seɪlz/"
+    },
+    {
+      "lineId": "l12",
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv",
+      "meaning": "có lẽ, hay là",
+      "example": "Maybe you should go there today,",
+      "time": 29.67,
+      "level": "A1",
+      "ipaUk": "/ˈmeɪbi/"
+    },
+    {
+      "lineId": "l12",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "modal v",
+      "meaning": "nên",
+      "example": "Maybe you should go there today,",
+      "time": 29.67,
+      "level": "A1",
+      "ipaUk": "/ʃʊd/"
+    },
+    {
+      "lineId": "l12",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi, ghé qua",
+      "example": "Maybe you should go there today,",
+      "time": 29.67,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    },
+    {
+      "lineId": "l12",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm nay",
+      "example": "Maybe you should go there today,",
+      "time": 29.67,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l13",
+      "word": "shirts",
+      "ipa": "/ʃɜːrts/",
+      "pos": "n",
+      "meaning": "áo sơ mi (số nhiều của shirt)",
+      "example": "they have a sale on shirts if you're interested.",
+      "time": 32.23,
+      "level": "A1",
+      "ipaUk": "/ʃɜːts/"
+    },
+    {
+      "lineId": "l13",
+      "word": "if",
+      "ipa": "/ɪf/",
+      "pos": "conj",
+      "meaning": "nếu",
+      "example": "they have a sale on shirts if you're interested.",
+      "time": 32.23,
+      "level": "A1",
+      "ipaUk": "/ɪf/"
+    },
+    {
+      "lineId": "l13",
+      "word": "interested",
+      "ipa": "/ˈɪntrəstɪd/",
+      "pos": "adj",
+      "meaning": "quan tâm, có hứng thú",
+      "example": "they have a sale on shirts if you're interested.",
+      "time": 32.23,
+      "level": "A1",
+      "ipaUk": "/ˈɪntrəstɪd/"
+    },
+    {
+      "lineId": "l14",
+      "word": "idea",
+      "ipa": "/aɪˈdiːə/",
+      "pos": "n",
+      "meaning": "ý tưởng, ý kiến",
+      "example": "Good idea! I need some.",
+      "time": 35.3,
+      "level": "A1",
+      "ipaUk": "/aɪˈdɪə/"
+    },
+    {
+      "lineId": "l14",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần",
+      "example": "Good idea! I need some.",
+      "time": 35.3,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l14",
+      "word": "some",
+      "ipa": "/sʌm/",
+      "pos": "pron",
+      "meaning": "một ít, vài cái (thay cho danh từ số nhiều đã nhắc trước đó)",
+      "example": "Good idea! I need some.",
+      "time": 35.3,
+      "level": "A1",
+      "ipaUk": "/sʌm/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "look terrific",
+      "ipa": "/lʊk təˈrɪfɪk/",
+      "pos": "cụm động từ",
+      "meaning": "trông thật tuyệt vời, rất đẹp",
+      "example": "It looks terrific!",
+      "time": 2.42,
+      "level": "B2",
+      "ipaUk": "/lʊk təˈrɪfɪk/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "be glad (that) ...",
+      "ipa": "/biː ɡlæd ðæt/",
+      "pos": "cụm tính từ",
+      "meaning": "vui mừng vì ...",
+      "example": "I'm glad you like it.",
+      "time": 5.11,
+      "level": "B1",
+      "ipaUk": "/biː ɡlæd ðæt/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "How much ...?",
+      "ipa": "/haʊ mʌtʃ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Giá bao nhiêu tiền?",
+      "example": "How much was it?",
+      "time": 7.53,
+      "level": "A1",
+      "ipaUk": "/haʊ mʌtʃ/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "a good price",
+      "ipa": "/ə ɡʊd praɪs/",
+      "pos": "cụm danh từ",
+      "meaning": "mức giá tốt, giá hời",
+      "example": "That's a good price.",
+      "time": 12.57,
+      "level": "A1",
+      "ipaUk": "/ə ɡʊd praɪs/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "on sale",
+      "ipa": "/ɑːn seɪl/",
+      "pos": "cụm giới từ",
+      "meaning": "đang được giảm giá, khuyến mãi",
+      "example": "Yeah, it was on sale.",
+      "time": 15.4,
+      "level": "A2",
+      "ipaUk": "/ɒn seɪl/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "have a sale on ...",
+      "ipa": "/hæv ə seɪl ɑːn/",
+      "pos": "cụm động từ",
+      "meaning": "đang tổ chức giảm giá cho mặt hàng ...",
+      "example": "they have a sale on shirts if you're interested.",
+      "time": 32.23,
+      "level": "B1",
+      "ipaUk": "/hæv ə seɪl ɒn/"
+    },
+    {
+      "lineId": "l13",
+      "phrase": "if you're interested",
+      "ipa": "/ɪf jʊr ˈɪntrəstɪd/",
+      "pos": "cụm giao tiếp",
+      "meaning": "nếu bạn quan tâm / có hứng thú",
+      "example": "they have a sale on shirts if you're interested.",
+      "time": 32.23,
+      "level": "A2",
+      "ipaUk": "/ɪf jʊər ˈɪntrəstɪd/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Do you like my new [noun]?",
+      "meaning": "Bạn có thích [đồ vật] mới của mình không?",
+      "nuance": "Câu mở chuyện thân mật khi muốn khoe món đồ, trang phục hoặc kiểu tóc mới với bạn bè.",
+      "quote": "Do you like my new coat?",
+      "time": 0.0,
+      "examples": [
+        "Do you like my new laptop bag?",
+        "Do you like my new sneakers? I just bought them yesterday."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "It looks [adj]!",
+      "meaning": "Trông nó thật [tính từ]!",
+      "nuance": "Mẫu câu khen ngợi ngắn gọn, đầy thiện chí (great, amazing, terrific, super stylish).",
+      "quote": "It looks terrific!",
+      "time": 2.42,
+      "examples": [
+        "It looks great on you!",
+        "Your new desk setup looks terrific!"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "I'm glad you [verb / clause].",
+      "meaning": "Tôi mừng là bạn [thích / hài lòng / ...].",
+      "nuance": "Dùng rất lịch sự để đáp lại lời khen hoặc phản hồi tích cực cả trong đời sống lẫn công việc.",
+      "quote": "I'm glad you like it.",
+      "time": 5.11,
+      "examples": [
+        "I'm glad you enjoyed the dinner!",
+        "I'm glad you found the report helpful."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "How much was [it / the noun]?",
+      "meaning": "[Món đồ đó] giá bao nhiêu tiền thế?",
+      "nuance": "Dùng thì quá khứ 'was' khi hỏi giá của món đồ người kia đã mua rồi (số nhiều dùng 'were').",
+      "quote": "How much was it?",
+      "time": 7.53,
+      "examples": [
+        "How much was your flight to Tokyo?",
+        "How much was that coffee maker?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "It was on sale.",
+      "meaning": "Món đó đang giảm giá (lúc mình mua).",
+      "nuance": "Câu trả lời kinh điển khi giải thích vì sao mua được món đồ chất lượng với mức giá hời.",
+      "quote": "Yeah, it was on sale.",
+      "time": 15.4,
+      "examples": [
+        "I got this jacket for half price because it was on sale.",
+        "I wasn't planning to buy headphones, but they were on sale."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l8",
+      "chunk": "Where did you get [it / your noun]?",
+      "meaning": "Bạn mua [món đồ đó] ở đâu thế?",
+      "nuance": "Cách hỏi nơi mua tự nhiên nhất trong giao tiếp hàng ngày (người bản xứ chuộng 'get' hơn 'buy').",
+      "quote": "Where did you get it?",
+      "time": 17.82,
+      "examples": [
+        "Where did you get that notebook? I love the cover.",
+        "Where did you get those pastries? They're delicious."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c7",
+      "lineId": "l13",
+      "chunk": "They have a sale on [plural noun] if you're interested.",
+      "meaning": "Họ đang giảm giá [mặt hàng] nếu bạn quan tâm đấy.",
+      "nuance": "Cấu trúc cực tự nhiên để mách bạn bè tin khuyến mãi mà không tạo cảm giác ép buộc.",
+      "quote": "they have a sale on shirts if you're interested.",
+      "time": 32.23,
+      "examples": [
+        "They have a sale on running shoes this weekend if you're interested.",
+        "The bookstore has a sale on novels if you're interested."
+      ],
+      "level": "B1"
+    }
+  ]
+}

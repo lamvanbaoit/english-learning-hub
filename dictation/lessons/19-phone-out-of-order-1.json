@@ -1,0 +1,751 @@
+{
+  "id": "dd-19-phone-out-of-order-1",
+  "order": 18,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/19-phone-out-of-order-1.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/19-phone-out-of-order-1.417/listen-and-type",
+  "title": "19. Phone Out of Order (1) — Điện thoại bị hỏng (1)",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Sự cố & Liên lạc",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 34.01,
+  "context": "Tình huống gọi điện gặp trục trặc đường dây rất thực tế: người A nghe thấy tiếng ồn lạ và mất tín hiệu nên tưởng điện thoại công cộng bị hỏng, bèn chuyển sang một máy khác gọi lại. Tuy nhiên tiếng rè vẫn còn, hóa ra điện thoại bên phía người B mới gặp sự cố và cần liên hệ nhà mạng.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Hey! Hey!",
+      "vi": "Này! Này!",
+      "notes": []
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 4.29,
+      "speaker": "B",
+      "text": "What's wrong?",
+      "vi": "Có chuyện gì vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "What's wrong?",
+          "detail": "Cách hỏi cực nhanh và tự nhiên khi nhận thấy có sự cố hoặc ai đó đang gặp vấn đề."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 4.84,
+      "end": 8.68,
+      "speaker": "A",
+      "text": "There's something wrong with the phone. I'm getting a strange noise.",
+      "vi": "Điện thoại có vấn đề gì đó rồi. Mình cứ nghe thấy tiếng ồn lạ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "getting a",
+          "detail": "Âm /t/ kép trong 'getting' giọng Mỹ bật mềm thành /d/ và nối sang 'a': /ˈɡɛd.ɪŋ‿ə/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "getting a strange noise",
+          "detail": "Trong ngữ cảnh điện thoại/âm thanh, 'get a noise' nghĩa là nghe thấy tiếng rè hoặc nhiễu từ đường truyền."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.23,
+      "end": 13.07,
+      "speaker": "B",
+      "text": "Are you? I can hear you clearly.",
+      "vi": "Thật sao? Mình nghe cậu nói rõ lắm mà.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Are you?",
+          "detail": "Câu hỏi ngắn thể hiện sự ngạc nhiên ('Thế á?'), cần lên giọng ở cuối câu."
+        },
+        {
+          "type": "speech",
+          "phrase": "can hear",
+          "detail": "'can' ở câu khẳng định đọc lướt nhẹ thành /kən/, nhấn trọng âm vào 'hear' và 'clearly'."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 13.62,
+      "end": 15.5,
+      "speaker": "A",
+      "text": "Hello! Hello!",
+      "vi": "Alô! Alô!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Hello! Hello!",
+          "detail": "Khi đường dây chập chờn hoặc mất tiếng, người bản xứ gọi lại 'Hello? Hello!' lên giọng để kiểm tra đầu dây bên kia."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 16.05,
+      "end": 18.47,
+      "speaker": "A",
+      "text": "This pay phone might be out of order.",
+      "vi": "Cái điện thoại công cộng này có thể bị hỏng rồi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "out of order",
+          "detail": "Nối âm liên hoàn: âm /t/ của 'out' thành flap /d/ nối vào 'of' (/əv/) rồi sang 'order': /aʊd‿əv‿ˈɔːr.dər/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "out of order",
+          "detail": "Bị hỏng, không hoạt động (thường dùng cho máy móc, thang máy, ATM, điện thoại công cộng)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 19.02,
+      "end": 21.59,
+      "speaker": "A",
+      "text": "I'll call you again with another phone....",
+      "vi": "Để mình gọi lại cho cậu bằng một máy khác nhé....",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "you again",
+          "detail": "Giữa nguyên âm tròn môi /uː/ ('you') và /ə/ ('again') tự sinh âm đệm nhẹ /w/: /juː‿w‿əˈɡɛn/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 22.14,
+      "end": 26.15,
+      "speaker": "A",
+      "text": "Hello! How about now? Is there still a strange noise?",
+      "vi": "Alô! Giờ thì sao rồi? Vẫn còn tiếng ồn lạ à?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "How about",
+          "detail": "Nối âm đệm /w/ mượt từ 'How' sang 'about': /haʊ‿w‿əˈbaʊt/."
+        },
+        {
+          "type": "speech",
+          "phrase": "still a",
+          "detail": "Âm /l/ cuối 'still' nối liền sang 'a' thành /stɪl‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.7,
+      "end": 30.99,
+      "speaker": "B",
+      "text": "Yes. Perhaps my phone is out of order.",
+      "vi": "Ừ. Có lẽ điện thoại của mình bị hỏng rồi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "phone is out",
+          "detail": "Nối âm liên hoàn /n/→/ɪz/→/aʊt/: /foʊn‿ɪz‿aʊt/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "perhaps",
+          "detail": "Có lẽ, có thể (lịch sự và trang trọng hơn 'maybe' một chút)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 31.54,
+      "end": 34.01,
+      "speaker": "A",
+      "text": "You should get in touch with the phone company.",
+      "vi": "Cậu nên liên hệ với công ty điện thoại đi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "get in",
+          "detail": "Âm /t/ cuối 'get' nằm giữa 2 nguyên âm bật nhẹ thành flap /d/ nối sang 'in': /ɡɛd‿ɪn/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "get in touch with",
+          "detail": "Liên hệ, kết nối với ai đó hoặc bộ phận hỗ trợ/nhà cung cấp dịch vụ."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "What's wrong?",
+      "pronounced": "wuts rawng",
+      "explain": "Chữ 'w' trong 'wrong' hoàn toàn câm (/rɔːŋ/), chỉ phát âm từ /r/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.84,
+      "phrase": "getting a",
+      "pronounced": "geh-ding-uh /ˈɡɛd.ɪŋ‿ə/",
+      "explain": "Giọng Mỹ làm mềm âm /t/ kép trong 'getting' thành flap /d/ và nối liền âm mũi /ŋ/ sang 'a'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 4.84,
+      "phrase": "There's something wrong with the phone",
+      "pronounced": "therz sum-thing rawng with-da phone",
+      "explain": "Nối 'with_the' thành 1 âm /ð/ kéo dài (/wɪð‿ðə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.23,
+      "phrase": "Are you? I can hear you clearly",
+      "pronounced": "ar-yoo? I kən hear-yoo clearly",
+      "explain": "'can' khẳng định không nhấn đọc yếu thành /kən/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.05,
+      "phrase": "might be",
+      "pronounced": "my-bee /maɪt̚ biː/",
+      "explain": "Âm /t/ cuối 'might' bị chặn hơi (stop T) không bật rõ ra khi đứng ngay trước phụ âm /b/ của 'be'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 16.05,
+      "phrase": "out of order",
+      "pronounced": "ow-duv-OR-der /aʊd‿əv‿ˈɔːr.dər/",
+      "explain": "Cụm nối âm kinh điển: /t/ của 'out' biến thành /d/ nhẹ nối vào 'of' đọc yếu (/əv/), rồi dính liền vào 'order'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 19.02,
+      "phrase": "call you again with another phone",
+      "pronounced": "call-yoo-wuh-gen with-uh-nuth-er phone",
+      "explain": "Nối lướt /w/ giữa 'you_again' và nối /ð/ giữa 'with_another' (/wɪð‿əˈnʌð.ər/).",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.14,
+      "phrase": "How about now",
+      "pronounced": "how-wuh-bowt now /haʊ‿w‿əˈbaʊt naʊ/",
+      "explain": "Nối âm đệm /w/ giữa 'How' và 'about' giúp câu hỏi kiểm tra tín hiệu nghe trôi chảy, tự nhiên.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 22.14,
+      "phrase": "Is there still a strange noise?",
+      "pronounced": "iz-ther stil-uh strange noise /stɪl‿ə/",
+      "explain": "Âm /l/ cuối 'still' nối thẳng sang 'a' (/stɪl‿ə/).",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 26.7,
+      "phrase": "my phone is out of order",
+      "pronounced": "my fone-iz-aud-uv order",
+      "explain": "Nối liên hoàn 4 từ 'phone_is_out_of' thành 1 hơi mượt duy nhất!",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 31.54,
+      "phrase": "get in touch with",
+      "pronounced": "geh-din tuch with /ɡɛd‿ɪn tʌtʃ wɪð/",
+      "explain": "Flap T nối 'get in' thành /ɡɛd‿ɪn/; trọng âm chính rơi vào từ 'touch'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l2",
+      "word": "wrong",
+      "ipa": "/rɔːŋ/",
+      "pos": "adj",
+      "meaning": "sai, trục trặc, có vấn đề (âm 'w' câm)",
+      "example": "What's wrong?",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/rɒŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "strange",
+      "ipa": "/streɪndʒ/",
+      "pos": "adj",
+      "meaning": "kỳ lạ, khác thường",
+      "example": "There's something wrong with the phone. I'm getting a strange noise.",
+      "time": 4.84,
+      "level": "A2",
+      "ipaUk": "/streɪndʒ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "noise",
+      "ipa": "/nɔɪz/",
+      "pos": "n",
+      "meaning": "tiếng ồn, tiếng rè/nhiễu",
+      "example": "There's something wrong with the phone. I'm getting a strange noise.",
+      "time": 4.84,
+      "level": "A2",
+      "ipaUk": "/nɔɪz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "getting",
+      "ipa": "/ˈɡetɪŋ/",
+      "pos": "v",
+      "meaning": "đang nghe thấy / nhận được (V-ing của get)",
+      "example": "There's something wrong with the phone. I'm getting a strange noise.",
+      "time": 4.84,
+      "level": "A1",
+      "ipaUk": "/ˈɡetɪŋ/"
+    },
+    {
+      "lineId": "l4",
+      "word": "hear",
+      "ipa": "/hɪr/",
+      "pos": "v",
+      "meaning": "nghe thấy",
+      "example": "Are you? I can hear you clearly.",
+      "time": 9.23,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "clearly",
+      "ipa": "/ˈklɪrli/",
+      "pos": "adv",
+      "meaning": "một cách rõ ràng",
+      "example": "Are you? I can hear you clearly.",
+      "time": 9.23,
+      "level": "A2",
+      "ipaUk": "/ˈklɪəli/"
+    },
+    {
+      "lineId": "l6",
+      "word": "might",
+      "ipa": "/maɪt/",
+      "pos": "v",
+      "meaning": "có thể, có lẽ (động từ khuyết thiếu chỉ khả năng)",
+      "example": "This pay phone might be out of order.",
+      "time": 16.05,
+      "level": "A2",
+      "ipaUk": "/maɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "another",
+      "ipa": "/əˈnʌðər/",
+      "pos": "pron",
+      "meaning": "một cái khác",
+      "example": "I'll call you again with another phone....",
+      "time": 19.02,
+      "level": "A1",
+      "ipaUk": "/əˈnʌðə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "v",
+      "meaning": "gọi điện thoại",
+      "example": "I'll call you again with another phone....",
+      "time": 19.02,
+      "level": "A1",
+      "ipaUk": "/kɔːl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "again",
+      "ipa": "/əˈɡen/",
+      "pos": "adv",
+      "meaning": "lại, một lần nữa",
+      "example": "I'll call you again with another phone....",
+      "time": 19.02,
+      "level": "A1",
+      "ipaUk": "/əˈɡen/"
+    },
+    {
+      "lineId": "l8",
+      "word": "still",
+      "ipa": "/stɪl/",
+      "pos": "adv",
+      "meaning": "vẫn, vẫn còn",
+      "example": "Hello! How about now? Is there still a strange noise?",
+      "time": 22.14,
+      "level": "A1",
+      "ipaUk": "/stɪl/"
+    },
+    {
+      "lineId": "l9",
+      "word": "perhaps",
+      "ipa": "/pərˈhæps/",
+      "pos": "adv",
+      "meaning": "có lẽ, có thể",
+      "example": "Yes. Perhaps my phone is out of order.",
+      "time": 26.7,
+      "level": "A2",
+      "ipaUk": "/pəˈhæps/"
+    },
+    {
+      "lineId": "l10",
+      "word": "company",
+      "ipa": "/ˈkʌmpəni/",
+      "pos": "n",
+      "meaning": "công ty, nhà cung cấp dịch vụ",
+      "example": "You should get in touch with the phone company.",
+      "time": 31.54,
+      "level": "A1",
+      "ipaUk": "/ˈkʌmpəni/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l3",
+      "phrase": "something wrong with",
+      "ipa": "/ˈsʌmθɪŋ rɔːŋ wɪð/",
+      "pos": "cụm giao tiếp",
+      "meaning": "có trục trặc / vấn đề với (cái gì)",
+      "example": "There's something wrong with the phone. I'm getting a strange noise.",
+      "time": 4.84,
+      "level": "A2",
+      "ipaUk": "/ˈsʌmθɪŋ rɒŋ wɪð/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "strange noise",
+      "ipa": "/streɪndʒ nɔɪz/",
+      "pos": "cụm danh từ",
+      "meaning": "tiếng ồn lạ, âm thanh lạ",
+      "example": "There's something wrong with the phone. I'm getting a strange noise.",
+      "time": 4.84,
+      "level": "A2",
+      "ipaUk": "/streɪndʒ nɔɪz/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "pay phone",
+      "ipa": "/peɪ fəʊn/",
+      "pos": "cụm danh từ",
+      "meaning": "điện thoại công cộng",
+      "example": "This pay phone might be out of order.",
+      "time": 16.05,
+      "level": "B1",
+      "ipaUk": "/peɪ fəʊn/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "out of order",
+      "ipa": "/aʊt əv ˈɔːrdər/",
+      "pos": "cụm giới từ",
+      "meaning": "bị hỏng, ngừng hoạt động (máy móc, thiết bị)",
+      "example": "This pay phone might be out of order.",
+      "time": 16.05,
+      "level": "B1",
+      "ipaUk": "/aʊt əv ˈɔːdə(r)/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "How about now?",
+      "ipa": "/haʊ əˈbaʊt naʊ/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Còn bây giờ thì sao? (hỏi kiểm tra sau khi vừa chỉnh sửa/thử lại)",
+      "example": "Hello! How about now? Is there still a strange noise?",
+      "time": 22.14,
+      "level": "A2",
+      "ipaUk": "/haʊ əˈbaʊt naʊ/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "get in touch with",
+      "ipa": "/ɡet ɪn tʌtʃ wɪð/",
+      "pos": "cụm động từ",
+      "meaning": "liên hệ, liên lạc với (ai / công ty nào)",
+      "example": "You should get in touch with the phone company.",
+      "time": 31.54,
+      "level": "B1",
+      "ipaUk": "/ɡet ɪn tʌtʃ wɪð/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "phone company",
+      "ipa": "/fəʊn ˈkʌmpəni/",
+      "pos": "cụm danh từ",
+      "meaning": "công ty điện thoại / nhà mạng",
+      "example": "You should get in touch with the phone company.",
+      "time": 31.54,
+      "level": "A2",
+      "ipaUk": "/fəʊn ˈkʌmpəni/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c6",
+      "lineId": "l2",
+      "chunk": "What's wrong?",
+      "meaning": "Có chuyện gì thế? Có gì không ổn à?",
+      "nuance": "Câu hỏi ngắn gọn 2 từ cực phổ biến khi nghe thấy tín hiệu bất thường hoặc thấy ai đó gặp trục trặc.",
+      "quote": "What's wrong?",
+      "time": 2.42,
+      "examples": [
+        "Hey, you look pale. What's wrong?",
+        "The screen froze — what's wrong?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c1",
+      "lineId": "l3",
+      "chunk": "There's something wrong with [the + thing].",
+      "meaning": "Có vấn đề / trục trặc gì đó với [thiết bị / vật gì].",
+      "nuance": "Mẫu câu số 1 để thông báo lỗi máy móc, phần mềm, đường truyền mạng hoặc micro trong cuộc họp.",
+      "quote": "There's something wrong with the phone.",
+      "time": 4.84,
+      "examples": [
+        "There's something wrong with my Wi-Fi connection.",
+        "There's something wrong with the printer on the second floor."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l4",
+      "chunk": "I can [hear / see] you clearly.",
+      "meaning": "Tôi nghe / nhìn thấy bạn rất rõ.",
+      "nuance": "Câu cửa miệng số 1 trong mọi cuộc họp online Zoom/Meet khi kiểm tra mic và loa!",
+      "quote": "Are you? I can hear you clearly.",
+      "time": 9.23,
+      "examples": [
+        "Can you hear me? — Yes, I can hear you clearly.",
+        "I can see your screen clearly now."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l6",
+      "chunk": "[The machine / thing] might be out of order.",
+      "meaning": "[Thiết bị / Máy móc] có thể bị hỏng rồi.",
+      "nuance": "Kết hợp 'might be' (phỏng đoán nhẹ nhàng) với cụm 'out of order' — rất chuẩn cho thang máy, máy bán nước, ATM hay thiết bị văn phòng.",
+      "quote": "This pay phone might be out of order.",
+      "time": 16.05,
+      "examples": [
+        "The elevator might be out of order today.",
+        "That coffee machine is out of order again."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l7",
+      "chunk": "I'll call you again with [another device / app].",
+      "meaning": "Tôi sẽ gọi lại cho bạn bằng [thiết bị / kênh khác].",
+      "nuance": "Cực hữu ích khi đường truyền bị nhiễu, rè tiếng và bạn muốn đổi máy hoặc đổi ứng dụng gọi lại.",
+      "quote": "I'll call you again with another phone....",
+      "time": 19.02,
+      "examples": [
+        "Hold on, I'll call you again with a different headset.",
+        "The signal is weak here—I'll call you again from my laptop."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l8",
+      "chunk": "How about now? Is there still [a problem]?",
+      "meaning": "Bây giờ thì sao rồi? Vẫn còn [sự cố] à?",
+      "nuance": "Cặp câu siêu thực tế trong họp online (Zoom/Teams/Meet) ngay sau khi bạn chỉnh lại micro, loa hoặc chia sẻ màn hình.",
+      "quote": "How about now? Is there still a strange noise?",
+      "time": 22.14,
+      "examples": [
+        "I just switched my mic. How about now? Is there still an echo?",
+        "I restarted the router. How about now? Is the video still freezing?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l9",
+      "chunk": "Perhaps [my + device] is [out of order / broken].",
+      "meaning": "Có lẽ [thiết bị của tôi] bị [hỏng / trục trặc] rồi.",
+      "nuance": "Dùng 'Perhaps' để đưa ra phán đoán lịch sự, trang trọng hơn một chút so với 'Maybe'.",
+      "quote": "Yes. Perhaps my phone is out of order.",
+      "time": 26.7,
+      "examples": [
+        "Perhaps my headset is disconnected.",
+        "Perhaps the server is overloaded."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l10",
+      "chunk": "You should get in touch with [someone / a team].",
+      "meaning": "Bạn nên liên hệ với [ai đó / bộ phận nào].",
+      "nuance": "Cách khuyên chuyên nghiệp, lịch sự hơn 'call' hay 'text', áp dụng được cả khi gọi điện, gửi email hoặc chat hỗ trợ.",
+      "quote": "You should get in touch with the phone company.",
+      "time": 31.54,
+      "examples": [
+        "You should get in touch with IT support right away.",
+        "You should get in touch with customer service about the refund."
+      ],
+      "level": "B1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Có chuyện gì xảy ra vậy?",
+      "en": "What's wrong?",
+      "tip": "Chữ 'w' trong 'wrong' hoàn toàn câm: /rɔːŋ/.",
+      "backchain": [
+        "wrong?",
+        "What's wrong?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Điện thoại có vấn đề gì đó rồi.",
+      "en": "There's something wrong with the phone.",
+      "tip": "Nhấn vào 'something wrong' và 'phone'.",
+      "backchain": [
+        "with the phone.",
+        "something wrong with the phone.",
+        "There's something wrong with the phone."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Mình nghe cậu nói rõ lắm.",
+      "en": "I can hear you clearly.",
+      "tip": "Đọc lướt 'can' → /kən/, nhấn 'hear' và 'clearly'.",
+      "backchain": [
+        "clearly.",
+        "hear you clearly.",
+        "I can hear you clearly."
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Cái điện thoại công cộng này có thể bị hỏng rồi.",
+      "en": "This pay phone might be out of order.",
+      "tip": "Nối cụm 'out_of_order' → /aʊd‿əv‿ˈɔːr.dər/.",
+      "backchain": [
+        "out of order.",
+        "might be out of order.",
+        "This pay phone might be out of order."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Bây giờ thì sao rồi? Vẫn còn tiếng ồn lạ à?",
+      "en": "How about now? Is there still a strange noise?",
+      "tip": "Nối 'How_about' và 'still_a' → /stɪl‿ə/.",
+      "backchain": [
+        "a strange noise?",
+        "Is there still a strange noise?",
+        "How about now? Is there still a strange noise?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Cậu nên liên hệ với công ty điện thoại đi.",
+      "en": "You should get in touch with the phone company.",
+      "tip": "Nối flap T 'get_in' → /ɡɛd‿ɪn/, nhấn 'touch' và 'phone company'.",
+      "backchain": [
+        "the phone company.",
+        "get in touch with the phone company.",
+        "You should get in touch with the phone company."
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Mạng Wi-Fi của tôi có vấn đề gì đó rồi.",
+      "en": "There's something wrong with my Wi-Fi.",
+      "tip": "Áp dụng mẫu 'There's something wrong with...'.",
+      "backchain": [
+        "with my Wi-Fi.",
+        "something wrong with my Wi-Fi.",
+        "There's something wrong with my Wi-Fi."
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Bạn nên liên hệ với bộ phận IT ngay lập tức.",
+      "en": "You should get in touch with IT support right away.",
+      "tip": "Áp dụng mẫu 'You should get in touch with...'.",
+      "backchain": [
+        "IT support right away.",
+        "get in touch with IT support right away.",
+        "You should get in touch with IT support right away."
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Đồng nghiệp trong cuộc họp online (Video Call)",
+      "scenario": "Bạn đang họp Zoom thì nghe tiếng rè rất lớn từ mic của đồng nghiệp. Bạn vừa chỉnh lại tai nghe bên mình và hỏi kiểm tra lại.",
+      "question": "Hey, can you hear me? You froze for a second—what's wrong?",
+      "targetChunks": [
+        "There's something wrong with [the + thing]",
+        "How about now? Is there still [a problem]?"
+      ],
+      "sampleAnswer": "I think there's something wrong with the audio. I'm getting a strange noise on the line. Let me switch my headset... How about now? Can you hear me clearly, and is there still a strange noise?"
+    },
+    {
+      "id": "rp2",
+      "role": "Đồng nghiệp ở văn phòng (Office Equipment)",
+      "scenario": "Đồng nghiệp loay hoay mãi bên máy in công ty nhưng không in được và hỏi bạn ý kiến.",
+      "question": "I've been trying to print this report for ten minutes, but nothing is coming out!",
+      "targetChunks": [
+        "[The machine] might be out of order",
+        "You should get in touch with [someone / a team]"
+      ],
+      "sampleAnswer": "Hmm, that printer might be out of order again. You should get in touch with the IT team, or try using the printer on the third floor."
+    },
+    {
+      "id": "rp3",
+      "role": "Người thân gọi điện (Phone Call)",
+      "scenario": "Bố mẹ hoặc bạn bè gọi điện nhưng đường dây bên họ cứ bị rè, dù bạn đã thử gọi lại bằng số khác.",
+      "question": "Hello? Are you still hearing that static noise even from your other phone?",
+      "targetChunks": [
+        "Perhaps [something] is out of order",
+        "You should get in touch with [someone / a company]"
+      ],
+      "sampleAnswer": "Yes, there's still a strange noise. Perhaps your phone or SIM card is out of order. You should get in touch with the phone company to check it."
+    }
+  ],
+  "step5Prompts": [
+    "Báo lỗi 2 thiết bị bạn hay gặp trục trặc (Wi-Fi, micro, máy in, thang máy...) bằng 'There's something wrong with...' và 'out of order'.",
+    "Tự đóng vai lúc họp online bị rè tiếng: đặt 2 câu kiểm tra âm thanh dùng 'How about now?' và 'hear you clearly'.",
+    "Đưa ra lời khuyên cho đồng nghiệp nên liên hệ với bộ phận nào (HR, IT, CSKH) bằng mẫu 'You should get in touch with...'."
+  ]
+}

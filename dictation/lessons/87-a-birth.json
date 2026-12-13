@@ -1,0 +1,801 @@
+{
+  "id": "dd-87-a-birth",
+  "order": 79,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/87-a-birth.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/87-a-birth.486/listen-and-type",
+  "title": "87. A Birth — Tin vui chào đời",
+  "subtitle": "DailyDictation • Hội thoại B1 (9 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "B1",
+  "topic": "Gia đình & Tin vui sinh nở",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 35.0,
+  "context": "Đoạn hội thoại vui vẻ giữa hai người quen khi báo tin bà Wallace vừa hạ sinh một bé gái vào đêm qua (trình độ B1). Hai người trò chuyện về việc gia đình Wallace trước đó đã có một bé trai năm tuổi, mong có con gái từ lâu và việc bà sinh mổ.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.86,
+      "speaker": "A",
+      "text": "Have you heard about the good news in the Wallace family?",
+      "vi": "Bạn đã nghe tin vui của gia đình nhà Wallace chưa?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "good news",
+          "detail": "'news' là danh từ không đếm được (luôn có 's' nhưng đi với động từ số ít, không dùng 'a good news')."
+        },
+        {
+          "type": "speech",
+          "phrase": "heard about",
+          "detail": "Nối phụ âm cuối /d/ của 'heard' sang nguyên âm đầu /ə/ của 'about' nghe liền thành /hɜːrd‿əˈbaʊt/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.41,
+      "end": 6.09,
+      "speaker": "B",
+      "text": "No, I've been out of town.",
+      "vi": "Chưa, dạo này tôi đi vắng khỏi thành phố.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "out of town",
+          "detail": "Cụm giới từ rất thông dụng nghĩa là đi công tác, đi du lịch hoặc tạm vắng mặt khỏi thành phố mình sống."
+        },
+        {
+          "type": "speech",
+          "phrase": "out of town",
+          "detail": "'out of' đọc nối nhanh bằng flap T + giảm âm thành 'outta' (/ˈaʊt̬.ə taʊn/)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.64,
+      "end": 12.6,
+      "speaker": "A",
+      "text": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "vi": "Tối qua bà Wallace nhập viện và bảy tiếng sau thì hạ sinh một bé gái.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "gave birth to",
+          "detail": "Cụm động từ chuẩn để nói 'sinh con, hạ sinh' (nguyên mẫu: give birth to someone)."
+        },
+        {
+          "type": "speech",
+          "phrase": "seven hours later",
+          "detail": "Âm 'h' trong 'hours' là âm câm (/ˈaʊ.ərz/), nối liền từ /n/ của 'seven' sang thành /ˈsev.ən‿ˈaʊ.ərz/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 13.15,
+      "end": 18.5,
+      "speaker": "B",
+      "text": "That's very good. But they already have a little girl, don't they?",
+      "vi": "Tuyệt quá. Nhưng họ đã có một bé gái nhỏ rồi, phải không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "don't they?",
+          "detail": "Câu hỏi đuôi (tag question) lên giọng ở cuối dùng để kiểm tra lại thông tin mình chưa chắc chắn."
+        },
+        {
+          "type": "speech",
+          "phrase": "have a little",
+          "detail": "Nối /v/ sang 'a' (/hæv‿ə/) và đọc 'little' với flap T + âm L tối thành /ˈlɪt̬.əl/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 19.05,
+      "end": 21.66,
+      "speaker": "A",
+      "text": "No, they have a 5-year-old boy.",
+      "vi": "Không, họ có một bé trai 5 tuổi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "5-year-old",
+          "detail": "Tính từ ghép chỉ tuổi đứng trước danh từ luôn ở dạng số ít 'year' (không thêm 's') và có gạch nối."
+        },
+        {
+          "type": "speech",
+          "phrase": "5-year-old",
+          "detail": "Nối mượt phụ âm /r/ của 'year' sang 'old' thành /faɪv jɪr‿oʊld/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 22.21,
+      "end": 25.41,
+      "speaker": "B",
+      "text": "So they wanted a girl this time, right?",
+      "vi": "Vậy lần này họ mong có con gái, đúng không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "this time",
+          "detail": "Cụm trạng ngữ nghĩa là 'lần này, đợt này'."
+        },
+        {
+          "type": "speech",
+          "phrase": "wanted a",
+          "detail": "Trong giọng Mỹ nói nhanh, âm /t/ sau /n/ trong 'wanted' thường đọc lướt thành /ˈwɑːn.ɪd/ rồi nối /d/ sang 'a' (/ˈwɑːn.ɪd‿ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 25.96,
+      "end": 28.86,
+      "speaker": "A",
+      "text": "Yes, they wanted a girl for a long time.",
+      "vi": "Đúng rồi, họ đã mong có một cô con gái từ lâu lắm rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "for a long time",
+          "detail": "Cụm trạng ngữ chỉ thời gian rất phổ biến nghĩa là 'trong một thời gian dài, từ lâu'."
+        },
+        {
+          "type": "speech",
+          "phrase": "for a long",
+          "detail": "Cụm 'for a' giảm âm và nối liền thành /fər‿ə/ trước trọng âm ở 'long'."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 29.41,
+      "end": 31.91,
+      "speaker": "B",
+      "text": "Was it natural childbirth?",
+      "vi": "Bà ấy sinh thường à?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "natural childbirth",
+          "detail": "Cụm từ chuyên ngành y tế dễ dùng trong đời sống, nghĩa là sinh thường (không mổ lấy thai)."
+        },
+        {
+          "type": "speech",
+          "phrase": "Was it",
+          "detail": "Nối âm /z/ của 'Was' sang 'it' nghe liền thành /wʌz‿ɪt/, chặn hơi nhẹ ở /t/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 32.46,
+      "end": 35.0,
+      "speaker": "A",
+      "text": "No, she had to have a caesarean.",
+      "vi": "Không, bà ấy phải sinh mổ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "caesarean",
+          "detail": "Ca sinh mổ / mổ lấy thai (trong tiếng Anh-Mỹ hay viết 'cesarean' hoặc gọi ngắn gọn là 'C-section')."
+        },
+        {
+          "type": "speech",
+          "phrase": "had to have a",
+          "detail": "'had to' đồng hóa âm /d/ thành vô thanh /hæt.tə/ rồi nối gọn 'have a' thành /hæv‿ə/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Have you heard about",
+      "pronounced": "həv-yə hərd-ə-bowt",
+      "explain": "'Have you' đọc lướt nhẹ thành /həv.jə/; nối phụ âm /d/ cuối 'heard' sang 'about' thành /hɜːrd‿əˈbaʊt/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.41,
+      "phrase": "I've been out of town.",
+      "pronounced": "ayv bɪn ow-də town",
+      "explain": "'been' giảm thành /bɪn/; 'out of' đọc nhanh theo kiểu Mỹ thành 'outta' (/ˈaʊt̬.ə/), nuốt âm /v/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.64,
+      "phrase": "went into the hospital last night",
+      "pronounced": "wen-ɪn-tə ðə HOS-pɪ-dəl læs nayt",
+      "explain": "Nuốt nhẹ /t/ sau /n/ ở 'went' và cuối 'last' trước /n/; 'hospital' có flap T ở âm tiết cuối /ˈhɑːs.pɪt̬.əl/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.64,
+      "phrase": "gave birth to a baby girl",
+      "pronounced": "gayv bərθ too-wə BAY-bee gərl",
+      "explain": "Chèn âm nối /w/ nhẹ giữa 'to' và 'a' (/tuː‿wə/); giữ rõ âm /θ/ cuối 'birth' và âm /r/ uốn lưỡi trong 'girl'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.64,
+      "phrase": "seven hours later",
+      "pronounced": "SEV-ən-ow-ərz LAY-dər",
+      "explain": "'hours' có âm 'h' câm nên nối trực tiếp với /n/ của 'seven'; 'later' đọc flap T thành /ˈleɪt̬.ər/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 13.15,
+      "phrase": "already have a little girl, don't they?",
+      "pronounced": "awl-RED-ee hæv-ə LI-dəl gərl, dohn ðay",
+      "explain": "Nối /v/ trong 'have a', flap T trong 'little' (/ˈlɪt̬.əl/), và chặn/nuốt /t/ ở 'don't' trước 'they'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l5",
+      "time": 19.05,
+      "phrase": "a 5-year-old boy",
+      "pronounced": "ə fayv yɪr-ohld boy",
+      "explain": "Nối âm /r/ của 'year' sang nguyên âm /oʊ/ của 'old'; âm /d/ cuối 'old' đọc chặn hơi nhẹ trước /b/ của 'boy'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 22.21,
+      "phrase": "wanted a girl this time",
+      "pronounced": "WON-ɪ-də gərl ðɪs taym",
+      "explain": "Giọng Mỹ hay lược /t/ sau /n/ trong 'wanted' thành /ˈwɑːn.ɪd/, nối /d/ sang 'a' thành /ˈwɑːn.ɪd‿ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 25.96,
+      "phrase": "for a long time",
+      "pronounced": "fər-ə lawŋ taym",
+      "explain": "'for a' luôn giảm âm rất nhanh thành /fər‿ə/ để dồn nhịp nhấn vào 'long time'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 32.46,
+      "phrase": "had to have a caesarean",
+      "pronounced": "hæ-tə hæv-ə sɪ-ZER-ee-ən",
+      "explain": "'had to' đọc đồng hóa thành /ˈhæt.tə/; 'caesarean' nhấn mạnh âm tiết thứ hai /sɪˈzer.i.ən/.",
+      "level": "B2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "heard",
+      "ipa": "/hɜːrd/",
+      "pos": "v",
+      "meaning": "đã nghe, nghe tin (phân từ 2 của hear)",
+      "example": "Have you heard about the good news in the Wallace family?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/hɜːd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về (sự việc gì đó)",
+      "example": "Have you heard about the good news in the Wallace family?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l1",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt lành, vui (good news – tin vui)",
+      "example": "Have you heard about the good news in the Wallace family?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "news",
+      "ipa": "/nuːz/",
+      "pos": "n",
+      "meaning": "tin tức",
+      "example": "Have you heard about the good news in the Wallace family?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/njuːz/"
+    },
+    {
+      "lineId": "l1",
+      "word": "family",
+      "ipa": "/ˈfæməli/",
+      "pos": "n",
+      "meaning": "gia đình",
+      "example": "Have you heard about the good news in the Wallace family?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈfæməli/"
+    },
+    {
+      "lineId": "l2",
+      "word": "out",
+      "ipa": "/aʊt/",
+      "pos": "adv",
+      "meaning": "ra ngoài, đi vắng (trong cụm out of town)",
+      "example": "No, I've been out of town.",
+      "time": 3.41,
+      "level": "A1",
+      "ipaUk": "/aʊt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "town",
+      "ipa": "/taʊn/",
+      "pos": "n",
+      "meaning": "thị trấn, thành phố",
+      "example": "No, I've been out of town.",
+      "time": 3.41,
+      "level": "A1",
+      "ipaUk": "/taʊn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "went",
+      "ipa": "/went/",
+      "pos": "v",
+      "meaning": "đã đi vào (quá khứ của go)",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/went/"
+    },
+    {
+      "lineId": "l3",
+      "word": "into",
+      "ipa": "/ˈɪntə/",
+      "pos": "prep",
+      "meaning": "vào trong",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ˈɪntə/"
+    },
+    {
+      "lineId": "l3",
+      "word": "hospital",
+      "ipa": "/ˈhɑːspɪtl/",
+      "pos": "n",
+      "meaning": "bệnh viện",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ˈhɒspɪtl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "last",
+      "ipa": "/læst/",
+      "pos": "adj",
+      "meaning": "vừa qua, trước (last night – tối qua)",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/lɑːst/"
+    },
+    {
+      "lineId": "l3",
+      "word": "night",
+      "ipa": "/naɪt/",
+      "pos": "n",
+      "meaning": "buổi tối, đêm",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/naɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "gave",
+      "ipa": "/ɡeɪv/",
+      "pos": "v",
+      "meaning": "đã trao, đã sinh (quá khứ của give, trong cụm give birth)",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ɡeɪv/"
+    },
+    {
+      "lineId": "l3",
+      "word": "birth",
+      "ipa": "/bɜːrθ/",
+      "pos": "n",
+      "meaning": "sự sinh nở, sự ra đời",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A2",
+      "ipaUk": "/bɜːθ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "pos": "n",
+      "meaning": "em bé sơ sinh",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ˈbeɪbi/"
+    },
+    {
+      "lineId": "l3",
+      "word": "girl",
+      "ipa": "/ɡɜːrl/",
+      "pos": "n",
+      "meaning": "bé gái, con gái",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ɡɜːl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "seven",
+      "ipa": "/ˈsevn/",
+      "pos": "num",
+      "meaning": "số bảy (7)",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ˈsevn/"
+    },
+    {
+      "lineId": "l3",
+      "word": "hours",
+      "ipa": "/ˈaʊərz/",
+      "pos": "n",
+      "meaning": "giờ đồng hồ, tiếng (số nhiều của hour)",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ˈaʊəz/"
+    },
+    {
+      "lineId": "l3",
+      "word": "later",
+      "ipa": "/ˈleɪtər/",
+      "pos": "adv",
+      "meaning": "sau đó",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ˈleɪtə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "very",
+      "ipa": "/ˈveri/",
+      "pos": "adv",
+      "meaning": "rất",
+      "example": "That's very good. But they already have a little girl, don't they?",
+      "time": 13.15,
+      "level": "A1",
+      "ipaUk": "/ˈveri/"
+    },
+    {
+      "lineId": "l4",
+      "word": "already",
+      "ipa": "/ɔːlˈredi/",
+      "pos": "adv",
+      "meaning": "đã ... rồi",
+      "example": "That's very good. But they already have a little girl, don't they?",
+      "time": 13.15,
+      "level": "A2",
+      "ipaUk": "/ɔːlˈredi/"
+    },
+    {
+      "lineId": "l4",
+      "word": "little",
+      "ipa": "/ˈlɪtl/",
+      "pos": "adj",
+      "meaning": "nhỏ bé, bé nhỏ",
+      "example": "That's very good. But they already have a little girl, don't they?",
+      "time": 13.15,
+      "level": "A1",
+      "ipaUk": "/ˈlɪtl/"
+    },
+    {
+      "lineId": "l5",
+      "word": "5-year-old",
+      "ipa": "/ˈfaɪv jɪr əʊld/",
+      "pos": "adj",
+      "meaning": "5 tuổi (tính từ ghép đứng trước danh từ)",
+      "example": "No, they have a 5-year-old boy.",
+      "time": 19.05,
+      "level": "A2",
+      "ipaUk": "/ˈfaɪv jɪər əʊld/"
+    },
+    {
+      "lineId": "l5",
+      "word": "boy",
+      "ipa": "/bɔɪ/",
+      "pos": "n",
+      "meaning": "bé trai, con trai",
+      "example": "No, they have a 5-year-old boy.",
+      "time": 19.05,
+      "level": "A1",
+      "ipaUk": "/bɔɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "wanted",
+      "ipa": "/ˈwɑːntɪd/",
+      "pos": "v",
+      "meaning": "đã muốn, đã mong (quá khứ của want)",
+      "example": "So they wanted a girl this time, right?",
+      "time": 22.21,
+      "level": "A1",
+      "ipaUk": "/ˈwɒntɪd/"
+    },
+    {
+      "lineId": "l6",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "lần, thời gian",
+      "example": "So they wanted a girl this time, right?",
+      "time": 22.21,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l6",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adv",
+      "meaning": "đúng không, phải không (đặt cuối câu hỏi xác nhận)",
+      "example": "So they wanted a girl this time, right?",
+      "time": 22.21,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "pos": "adj",
+      "meaning": "dài, lâu",
+      "example": "Yes, they wanted a girl for a long time.",
+      "time": 25.96,
+      "level": "A1",
+      "ipaUk": "/lɒŋ/"
+    },
+    {
+      "lineId": "l8",
+      "word": "natural",
+      "ipa": "/ˈnætʃrəl/",
+      "pos": "adj",
+      "meaning": "tự nhiên (sinh thường)",
+      "example": "Was it natural childbirth?",
+      "time": 29.41,
+      "level": "A2",
+      "ipaUk": "/ˈnætʃrəl/"
+    },
+    {
+      "lineId": "l8",
+      "word": "childbirth",
+      "ipa": "/ˈtʃaɪldbɜːrθ/",
+      "pos": "n",
+      "meaning": "việc sinh con, ca sinh nở",
+      "example": "Was it natural childbirth?",
+      "time": 29.41,
+      "level": "B2",
+      "ipaUk": "/ˈtʃaɪldbɜːθ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "caesarean",
+      "ipa": "/sɪˈzeriən/",
+      "pos": "n",
+      "meaning": "ca sinh mổ, phẫu thuật mổ lấy thai",
+      "example": "No, she had to have a caesarean.",
+      "time": 32.46,
+      "level": "B2",
+      "ipaUk": "/sɪˈzeəriən/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "good news",
+      "ipa": "/ɡʊd nuːz/",
+      "pos": "cụm danh từ",
+      "meaning": "tin vui, tin tốt lành",
+      "example": "Have you heard about the good news in the Wallace family?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd njuːz/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "out of town",
+      "ipa": "/aʊt əv taʊn/",
+      "pos": "cụm giới từ",
+      "meaning": "đi vắng, ra khỏi thành phố",
+      "example": "No, I've been out of town.",
+      "time": 3.41,
+      "level": "A2",
+      "ipaUk": "/aʊt əv taʊn/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "give birth to",
+      "ipa": "/ɡɪv bɜːrθ tuː/",
+      "pos": "cụm động từ",
+      "meaning": "sinh con, hạ sinh (một em bé)",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "B1",
+      "ipaUk": "/ɡɪv bɜːθ tuː/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "a baby girl",
+      "ipa": "/ə ˈbeɪbi ɡɜːrl/",
+      "pos": "cụm danh từ",
+      "meaning": "một bé gái sơ sinh",
+      "example": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "level": "A1",
+      "ipaUk": "/ə ˈbeɪbi ɡɜːl/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "this time",
+      "ipa": "/ðɪs taɪm/",
+      "pos": "cụm trạng ngữ",
+      "meaning": "lần này, đợt này",
+      "example": "So they wanted a girl this time, right?",
+      "time": 22.21,
+      "level": "A1",
+      "ipaUk": "/ðɪs taɪm/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "for a long time",
+      "ipa": "/fər ə lɔːŋ taɪm/",
+      "pos": "cụm trạng ngữ",
+      "meaning": "trong một thời gian dài, từ lâu rồi",
+      "example": "Yes, they wanted a girl for a long time.",
+      "time": 25.96,
+      "level": "A2",
+      "ipaUk": "/fər ə lɒŋ taɪm/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "natural childbirth",
+      "ipa": "/ˈnætʃrəl ˈtʃaɪldbɜːrθ/",
+      "pos": "cụm danh từ",
+      "meaning": "sinh thường, sinh tự nhiên",
+      "example": "Was it natural childbirth?",
+      "time": 29.41,
+      "level": "B2",
+      "ipaUk": "/ˈnætʃrəl ˈtʃaɪldbɜːθ/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "have a caesarean",
+      "ipa": "/hæv ə sɪˈzeriən/",
+      "pos": "cụm động từ",
+      "meaning": "sinh mổ, mổ lấy thai",
+      "example": "No, she had to have a caesarean.",
+      "time": 32.46,
+      "level": "B2",
+      "ipaUk": "/hæv ə sɪˈzeəriən/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Have you heard about [the good news / event]?",
+      "meaning": "Bạn đã nghe tin về [tin vui / sự kiện] chưa?",
+      "nuance": "Dùng thì hiện tại hoàn thành 'Have you heard...' rất tự nhiên khi muốn báo một tin mới xảy ra gần đây.",
+      "quote": "Have you heard about the good news in the Wallace family?",
+      "time": 0.0,
+      "examples": [
+        "Have you heard about the good news regarding our bonus?",
+        "Have you heard about Sarah's engagement?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "No, I've been [out of town / busy / away].",
+      "meaning": "Chưa, dạo này tôi [đi vắng khỏi thành phố / bận rộn / đi xa].",
+      "nuance": "Cách giải thích khéo léo lý do vì sao mình chưa cập nhật tin tức gần đây.",
+      "quote": "No, I've been out of town.",
+      "time": 3.41,
+      "examples": [
+        "No, I've been out of town on a business trip all week.",
+        "No, I've been offline since Friday—what did I miss?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "[Someone] gave birth to [a baby boy / girl] [time] later.",
+      "meaning": "[Ai đó] đã hạ sinh [một bé trai / bé gái] sau đó [bao lâu].",
+      "nuance": "Cấu trúc chuẩn xác và tự nhiên nhất để chia sẻ tin mừng sinh con.",
+      "quote": "Mrs Wallace went into the hospital last night and gave birth to a baby girl seven hours later.",
+      "time": 6.64,
+      "examples": [
+        "My sister gave birth to a healthy baby boy two hours later.",
+        "She gave birth to twins early this morning."
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l4",
+      "chunk": "But they already have [noun], don't they?",
+      "meaning": "Nhưng họ đã có [cái gì / ai] rồi, phải không?",
+      "nuance": "Dùng câu hỏi đuôi 'don't they?' để xác nhận lại trí nhớ một cách lịch sự, mềm mại.",
+      "quote": "That's very good. But they already have a little girl, don't they?",
+      "time": 13.15,
+      "examples": [
+        "But they already have a house in the suburbs, don't they?",
+        "But you already have an account with us, don't you?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c5",
+      "lineId": "l6",
+      "chunk": "So [subject] wanted [noun] this time, right?",
+      "meaning": "Vậy lần này [ai đó] muốn [cái gì], đúng không?",
+      "nuance": "Mở đầu bằng 'So...' và chốt bằng ', right?' giúp nối tiếp mạch trò chuyện và xác nhận suy luận rất tự nhiên.",
+      "quote": "So they wanted a girl this time, right?",
+      "time": 22.21,
+      "examples": [
+        "So you wanted a window seat this time, right?",
+        "So the client wanted a simpler design this time, right?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l9",
+      "chunk": "No, [subject] had to [base verb].",
+      "meaning": "Không, [ai đó] đã phải [làm gì].",
+      "nuance": "Dùng 'had to' để nói về điều bắt buộc phải làm trong quá khứ do hoàn cảnh khách quan.",
+      "quote": "No, she had to have a caesarean.",
+      "time": 32.46,
+      "examples": [
+        "No, we had to reschedule the flight because of the storm.",
+        "No, he had to stay overnight at the clinic for observation."
+      ],
+      "level": "A2"
+    }
+  ]
+}

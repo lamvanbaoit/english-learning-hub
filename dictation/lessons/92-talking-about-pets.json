@@ -1,0 +1,737 @@
+{
+  "id": "dd-92-talking-about-pets",
+  "order": 83,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/92-talking-about-pets.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/92-talking-about-pets.1387/listen-and-type",
+  "title": "92. Talking about pets — Nói chuyện về thú cưng",
+  "subtitle": "DailyDictation • Hội thoại A1 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A1",
+  "topic": "Thú cưng & Đời sống thường ngày",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.37,
+  "context": "Đoạn hội thoại ngắn và thân mật giữa hai người bạn (trình độ A1) hỏi thăm nhau về thú cưng ở nhà. Người B kể về chú chó Max và chú mèo Whiskers rất thân thiện, còn người A chia sẻ kỷ niệm về chú rùa nhỏ tên Tiny mà mình từng nuôi trước đây.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Do you have any pets at home?",
+      "vi": "Ở nhà cậu có nuôi thú cưng nào không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Do you have any",
+          "detail": "'Do you' giảm âm thành /də.jə/ và nối âm /v/ của 'have' sang 'any' thành /hæv‿ˈen.i/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "at home",
+          "detail": "Cụm giới từ quen thuộc nghĩa là ở nhà (không dùng mạo từ 'the' trước 'home')."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.59,
+      "speaker": "B",
+      "text": "Yes, I have a dog and a cat.",
+      "vi": "Có, tớ có một con chó và một con mèo.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "dog and a",
+          "detail": "'and a' giảm âm rất nhẹ thành /ən‿ə/ và nối liền sau âm /ɡ/ của 'dog' (/dɔːɡ‿ən‿ə/)."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.14,
+      "end": 8.61,
+      "speaker": "B",
+      "text": "They're both really friendly.",
+      "vi": "Cả hai đứa đều rất thân thiện.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "both",
+          "detail": "Dùng để chỉ cả hai đối tượng (chú chó và chú mèo); thường đứng sau động từ 'be' ('They're both...')."
+        },
+        {
+          "type": "speech",
+          "phrase": "friendly",
+          "detail": "Âm /d/ giữa /n/ và /l/ trong 'friendly' thường được lược rất nhẹ khi nói nhanh (/ˈfren.li/)."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.16,
+      "end": 12.02,
+      "speaker": "A",
+      "text": "That sounds nice! What are their names?",
+      "vi": "Nghe dễ thương quá! Tên của chúng là gì vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "That sounds nice!",
+          "detail": "Câu phản hồi tự nhiên để bày tỏ sự thích thú khi nghe ai đó kể điều dễ thương hoặc thú vị."
+        },
+        {
+          "type": "speech",
+          "phrase": "What are",
+          "detail": "Giọng Mỹ đọc nối 'What are' bằng âm flap T thành /ˈwʌt̬.ər/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.57,
+      "end": 16.89,
+      "speaker": "B",
+      "text": "The dog's name is Max, and the cat's name is Whiskers.",
+      "vi": "Con chó tên là Max, còn con mèo tên là Whiskers.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Whiskers",
+          "detail": "Tên rất phổ biến cho mèo trong tiếng Anh, xuất phát từ danh từ 'whiskers' (bộ ria mép của mèo)."
+        },
+        {
+          "type": "speech",
+          "phrase": "dog's name / cat's name",
+          "detail": "Sở hữu cách 's sau âm hữu thanh /ɡ/ đọc là /z/ (/dɔːɡz/), còn sau âm vô thanh /t/ đọc là /s/ (/kæts/)."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 17.44,
+      "end": 19.67,
+      "speaker": "B",
+      "text": "Do you have any pets?",
+      "vi": "Thế cậu có nuôi thú cưng nào không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Do you have any pets?",
+          "detail": "Khi hỏi ngược lại đối phương, giọng nói thường nhấn nhẹ vào từ 'you' để tạo sự đối chiếu."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 20.22,
+      "end": 23.68,
+      "speaker": "A",
+      "text": "Not right now, but I used to have a turtle named Tiny.",
+      "vi": "Hiện tại thì không, nhưng trước đây tớ từng nuôi một con rùa tên là Tiny.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "used to",
+          "detail": "Cấu trúc 'used to + V' diễn tả một thói quen hoặc việc từng xảy ra trong quá khứ nhưng nay không còn nữa."
+        },
+        {
+          "type": "vocab",
+          "phrase": "named Tiny",
+          "detail": "'named + Tên' nghĩa là 'có tên là...'; 'tiny' là tính từ nghĩa là nhỏ xíu — cách đặt tên rất đáng yêu cho một chú rùa nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 24.23,
+      "end": 26.1,
+      "speaker": "A",
+      "text": "He was really cute.",
+      "vi": "Nó dễ thương lắm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "He",
+          "detail": "Người bản xứ thường gọi thú cưng thân thiết bằng 'he' hoặc 'she' thay vì 'it'."
+        },
+        {
+          "type": "speech",
+          "phrase": "was really",
+          "detail": "'was' không mang trọng âm nên giảm thành /wəz/, nhấn mạnh vào 'really' và 'cute'."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 26.65,
+      "end": 28.78,
+      "speaker": "B",
+      "text": "Turtles are great!",
+      "vi": "Rùa thì tuyệt lắm!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Turtles are",
+          "detail": "Giọng Mỹ đọc 'Turtles' với âm flap T (/ˈtɜːr.t̬əlz/) và nối âm /z/ sang 'are' giảm âm (/ˈtɜːr.t̬əl.zər/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 29.33,
+      "end": 33.37,
+      "speaker": "B",
+      "text": "They don't need too much attention but are still fun to watch.",
+      "vi": "Chúng không cần quá nhiều sự chăm sóc nhưng ngắm chúng vẫn rất vui.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "too much attention",
+          "detail": "'attention' là danh từ không đếm được (sự chú ý, sự quan tâm chăm sóc) nên đi với 'too much'."
+        },
+        {
+          "type": "vocab",
+          "phrase": "fun to watch",
+          "detail": "Cấu trúc 'fun to + V' diễn tả một việc gì đó rất thú vị khi làm (ngắm nhìn rất vui)."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Do you have any",
+      "pronounced": "də-yə hæ-VEN-ee",
+      "explain": "'Do you' đọc lướt thành /də.jə/; nối âm /v/ cuối 'have' sang 'any' thành /hæv‿ˈen.i/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "pets at home",
+      "pronounced": "pet-sət HOHM",
+      "explain": "Nối âm /s/ cuối 'pets' sang 'at' giảm âm (/sət/), rồi chặn nhẹ âm /t/ trước /h/ của 'home'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "a dog and a cat",
+      "pronounced": "ə DAW-gən-ə kæt",
+      "explain": "'and a' luôn giảm âm thành /ən‿ə/ và nối liền sau phụ âm cuối /ɡ/ của 'dog'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.14,
+      "phrase": "They're both really friendly.",
+      "pronounced": "ðer bohth RIL-ee FREN-lee",
+      "explain": "Dạng rút gọn 'They're' đọc gọn /ðer/; âm /d/ trong 'friendly' thường nuốt nhẹ giữa /n/ và /l/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.16,
+      "phrase": "That sounds nice!",
+      "pronounced": "ðæt sownz nays",
+      "explain": "Trong cụm phụ âm /ndz/ của 'sounds', âm /d/ thường được lược nhẹ để chuyển mượt sang /z/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.16,
+      "phrase": "What are their names?",
+      "pronounced": "wʌ-dər ðer naymz",
+      "explain": "'What are' biến thành flap T /ˈwʌt̬.ər/ trong giọng Mỹ; chú ý âm cuối /z/ hữu thanh ở 'names'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 20.22,
+      "phrase": "Not right now",
+      "pronounced": "nɑːt rayt now",
+      "explain": "Âm /t/ ở cuối 'Not' và 'right' đều đọc chặn hơi (unreleased T) trước các phụ âm /r/ và /n/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 20.22,
+      "phrase": "I used to have a",
+      "pronounced": "ay YOOS-tə hæ-və",
+      "explain": "'used to' đọc đồng hóa thành /ˈjuːs.tə/ (âm /s/ vô thanh, không đọc /juːzd tuː/); nối 'have a' thành /ˈhæv.ə/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l7",
+      "time": 20.22,
+      "phrase": "a turtle named Tiny",
+      "pronounced": "ə TƏR-dəl naymd TAY-nee",
+      "explain": "'turtle' giọng Mỹ đọc flap T /ˈtɜːr.t̬əl/; âm /d/ cuối 'named' hòa nhẹ vào /t/ đầu 'Tiny'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 29.33,
+      "phrase": "They don't need too much",
+      "pronounced": "ðay dohn need too mʌtʃ",
+      "explain": "Âm /t/ của 'don't' thường biến mất trước âm /n/ của 'need'; âm /d/ cuối 'need' chặn hơi nhẹ trước /t/ của 'too'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l10",
+      "time": 29.33,
+      "phrase": "still fun to watch",
+      "pronounced": "stɪl fʌn də wɑːtʃ",
+      "explain": "'to' không nhấn nên giảm âm rất nhẹ thành /tə/ hoặc /də/ khi nói nhanh giữa 'fun' và 'watch'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "v",
+      "meaning": "có, nuôi (thú cưng)",
+      "example": "Do you have any pets at home?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/hæv/"
+    },
+    {
+      "lineId": "l1",
+      "word": "any",
+      "ipa": "/ˈeni/",
+      "pos": "det",
+      "meaning": "bất kỳ, nào (dùng trong câu hỏi và phủ định)",
+      "example": "Do you have any pets at home?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈeni/"
+    },
+    {
+      "lineId": "l1",
+      "word": "pets",
+      "ipa": "/pets/",
+      "pos": "n",
+      "meaning": "thú cưng, vật nuôi (số nhiều của pet)",
+      "example": "Do you have any pets at home?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/pets/"
+    },
+    {
+      "lineId": "l1",
+      "word": "home",
+      "ipa": "/həʊm/",
+      "pos": "n",
+      "meaning": "nhà, mái ấm",
+      "example": "Do you have any pets at home?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/həʊm/"
+    },
+    {
+      "lineId": "l2",
+      "word": "dog",
+      "ipa": "/dɔːɡ/",
+      "pos": "n",
+      "meaning": "con chó",
+      "example": "Yes, I have a dog and a cat.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/dɒɡ/"
+    },
+    {
+      "lineId": "l2",
+      "word": "cat",
+      "ipa": "/kæt/",
+      "pos": "n",
+      "meaning": "con mèo",
+      "example": "Yes, I have a dog and a cat.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/kæt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "both",
+      "ipa": "/bəʊθ/",
+      "pos": "pron",
+      "meaning": "cả hai",
+      "example": "They're both really friendly.",
+      "time": 6.14,
+      "level": "A1",
+      "ipaUk": "/bəʊθ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "really",
+      "ipa": "/ˈriːəli/",
+      "pos": "adv",
+      "meaning": "thật sự, rất",
+      "example": "They're both really friendly.",
+      "time": 6.14,
+      "level": "A1",
+      "ipaUk": "/ˈriːəli/"
+    },
+    {
+      "lineId": "l3",
+      "word": "friendly",
+      "ipa": "/ˈfrendli/",
+      "pos": "adj",
+      "meaning": "thân thiện, dễ gần",
+      "example": "They're both really friendly.",
+      "time": 6.14,
+      "level": "A1",
+      "ipaUk": "/ˈfrendli/"
+    },
+    {
+      "lineId": "l4",
+      "word": "sounds",
+      "ipa": "/saʊndz/",
+      "pos": "v",
+      "meaning": "nghe có vẻ (ngôi thứ ba số ít của sound)",
+      "example": "That sounds nice! What are their names?",
+      "time": 9.16,
+      "level": "A1",
+      "ipaUk": "/saʊndz/"
+    },
+    {
+      "lineId": "l4",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "hay, dễ thương, tuyệt vời",
+      "example": "That sounds nice! What are their names?",
+      "time": 9.16,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l4",
+      "word": "names",
+      "ipa": "/neɪmz/",
+      "pos": "n",
+      "meaning": "những cái tên (số nhiều của name)",
+      "example": "That sounds nice! What are their names?",
+      "time": 9.16,
+      "level": "A1",
+      "ipaUk": "/neɪmz/"
+    },
+    {
+      "lineId": "l7",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adv",
+      "meaning": "ngay (trong cụm right now – ngay lúc này)",
+      "example": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l7",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "bây giờ, hiện tại",
+      "example": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "used",
+      "ipa": "/juːzd/",
+      "pos": "v",
+      "meaning": "đã từng (trong cấu trúc used to + V)",
+      "example": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "level": "A2",
+      "ipaUk": "/juːzd/"
+    },
+    {
+      "lineId": "l7",
+      "word": "turtle",
+      "ipa": "/ˈtɜːrtl/",
+      "pos": "n",
+      "meaning": "con rùa",
+      "example": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "level": "A2",
+      "ipaUk": "/ˈtɜːtl/"
+    },
+    {
+      "lineId": "l7",
+      "word": "named",
+      "ipa": "/neɪmd/",
+      "pos": "v",
+      "meaning": "được đặt tên là, tên là (quá khứ phân từ của name)",
+      "example": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "level": "A2",
+      "ipaUk": "/neɪmd/"
+    },
+    {
+      "lineId": "l8",
+      "word": "cute",
+      "ipa": "/kjuːt/",
+      "pos": "adj",
+      "meaning": "dễ thương, đáng yêu",
+      "example": "He was really cute.",
+      "time": 24.23,
+      "level": "A2",
+      "ipaUk": "/kjuːt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adj",
+      "meaning": "tuyệt vời, rất hay",
+      "example": "Turtles are great!",
+      "time": 26.65,
+      "level": "A1",
+      "ipaUk": "/ɡreɪt/"
+    },
+    {
+      "lineId": "l10",
+      "word": "need",
+      "ipa": "/niːd/",
+      "pos": "v",
+      "meaning": "cần, đòi hỏi",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A1",
+      "ipaUk": "/niːd/"
+    },
+    {
+      "lineId": "l10",
+      "word": "too",
+      "ipa": "/tuː/",
+      "pos": "adv",
+      "meaning": "quá (mức cần thiết)",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A1",
+      "ipaUk": "/tuː/"
+    },
+    {
+      "lineId": "l10",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "det",
+      "meaning": "nhiều (dùng với danh từ không đếm được)",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "attention",
+      "ipa": "/əˈtenʃn/",
+      "pos": "n",
+      "meaning": "sự chú ý, sự quan tâm chăm sóc",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A2",
+      "ipaUk": "/əˈtenʃn/"
+    },
+    {
+      "lineId": "l10",
+      "word": "still",
+      "ipa": "/stɪl/",
+      "pos": "adv",
+      "meaning": "vẫn, vẫn còn",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A1",
+      "ipaUk": "/stɪl/"
+    },
+    {
+      "lineId": "l10",
+      "word": "fun",
+      "ipa": "/fʌn/",
+      "pos": "adj",
+      "meaning": "vui vẻ, thú vị",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A1",
+      "ipaUk": "/fʌn/"
+    },
+    {
+      "lineId": "l10",
+      "word": "watch",
+      "ipa": "/wɑːtʃ/",
+      "pos": "v",
+      "meaning": "ngắm nhìn, xem",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A1",
+      "ipaUk": "/wɒtʃ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "at home",
+      "ipa": "/ət həʊm/",
+      "pos": "cụm giới từ",
+      "meaning": "ở nhà",
+      "example": "Do you have any pets at home?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ət həʊm/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "That sounds nice!",
+      "ipa": "/ðæt saʊndz naɪs/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Nghe hay quá! / Nghe dễ thương quá!",
+      "example": "That sounds nice! What are their names?",
+      "time": 9.16,
+      "level": "A1",
+      "ipaUk": "/ðæt saʊndz naɪs/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "right now",
+      "ipa": "/raɪt naʊ/",
+      "pos": "cụm trạng từ",
+      "meaning": "ngay lúc này, hiện tại",
+      "example": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "level": "A1",
+      "ipaUk": "/raɪt naʊ/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "used to",
+      "ipa": "/juːzd tuː/",
+      "pos": "cụm động từ",
+      "meaning": "đã từng (làm gì trong quá khứ, giờ không còn nữa)",
+      "example": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "level": "A2",
+      "ipaUk": "/juːzd tuː/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "too much",
+      "ipa": "/tuː mʌtʃ/",
+      "pos": "cụm từ chỉ lượng",
+      "meaning": "quá nhiều (đi với danh từ không đếm được)",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A1",
+      "ipaUk": "/tuː mʌtʃ/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "fun to watch",
+      "ipa": "/fʌn tə wɑːtʃ/",
+      "pos": "cụm tính từ",
+      "meaning": "rất vui khi ngắm nhìn / thú vị để xem",
+      "example": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "level": "A2",
+      "ipaUk": "/fʌn tə wɒtʃ/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Do you have any [plural noun] at home?",
+      "meaning": "Ở nhà bạn có [danh từ số nhiều] nào không?",
+      "nuance": "Mẫu câu hỏi gợi chuyện cực kỳ tự nhiên và lịch sự trong giao tiếp hàng ngày (pets, plants, board games, tools).",
+      "quote": "Do you have any pets at home?",
+      "time": 0.0,
+      "examples": [
+        "Do you have any indoor plants at home?",
+        "Do you have any spare batteries at home?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "They're both really [adj].",
+      "meaning": "Cả hai đều rất [tính từ].",
+      "nuance": "Dùng để nhận xét ngắn gọn về hai người, hai vật hoặc hai lựa chọn vừa nhắc đến ở câu trước.",
+      "quote": "They're both really friendly.",
+      "time": 6.14,
+      "examples": [
+        "I met the new designers today—they're both really helpful.",
+        "I tried both cafés on this street, and they're both really cozy."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l4",
+      "chunk": "That sounds [adj]! What are [plural noun]?",
+      "meaning": "Nghe [tính từ] quá! [Danh từ] là gì vậy?",
+      "nuance": "Kết hợp câu cảm thán khen ngợi rồi đặt câu hỏi nối tiếp giúp cuộc trò chuyện cởi mở và tự nhiên hơn.",
+      "quote": "That sounds nice! What are their names?",
+      "time": 9.16,
+      "examples": [
+        "That sounds exciting! What are your plans for the weekend?",
+        "That sounds delicious! What are the main ingredients?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "Not right now, but I used to [base verb].",
+      "meaning": "Hiện tại thì không, nhưng trước đây tôi từng [làm gì đó].",
+      "nuance": "Cách trả lời mềm mại khi phủ nhận ở hiện tại nhưng vẫn chia sẻ trải nghiệm cũ để duy trì câu chuyện.",
+      "quote": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "examples": [
+        "Not right now, but I used to play the guitar in college.",
+        "Not right now, but I used to live near the beach."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l7",
+      "chunk": "a [noun] named [Name]",
+      "meaning": "một [người / vật / địa điểm] tên là [Tên]",
+      "nuance": "Cấu trúc rút gọn mệnh đề quan hệ rất thông dụng trong tiếng Anh Mỹ để giới thiệu tên riêng.",
+      "quote": "Not right now, but I used to have a turtle named Tiny.",
+      "time": 20.22,
+      "examples": [
+        "We ate at a small bakery named Sweet Corner.",
+        "I have a coworker named David who speaks three languages."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "They don't need too much [uncountable noun] but are still [adj] to [base verb].",
+      "meaning": "Chúng không cần quá nhiều [thứ gì] nhưng vẫn rất [tính từ] để [làm gì].",
+      "nuance": "Rất hữu ích khi nêu ưu điểm thực tế của một sở thích, vật nuôi, công cụ hay dự án.",
+      "quote": "They don't need too much attention but are still fun to watch.",
+      "time": 29.33,
+      "examples": [
+        "Succulents don't need too much water but are still nice to look at.",
+        "Short daily lessons don't need too much time but are still easy to follow."
+      ],
+      "level": "A2"
+    }
+  ]
+}

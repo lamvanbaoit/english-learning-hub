@@ -1,0 +1,723 @@
+{
+  "id": "dd-95-using-public-transportation",
+  "order": 86,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/95-using-public-transportation.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/95-using-public-transportation.1399/listen-and-type",
+  "title": "95. Using public transportation — Đi phương tiện công cộng",
+  "subtitle": "DailyDictation • Hội thoại A2 (11 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Giao thông công cộng & Đi làm hằng ngày",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.15,
+  "context": "Đoạn hội thoại thường ngày giữa hai đồng nghiệp hoặc người bạn (trình độ A2) hỏi thăm nhau về việc đi làm bằng xe buýt và tàu điện ngầm hôm nay. Cả hai cùng so sánh ưu nhược điểm của từng phương tiện: tàu điện ngầm tuy hơi đông nhưng nhanh hơn, còn xe buýt thì có cảnh đẹp dọc đường.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.92,
+      "speaker": "A",
+      "text": "Did you take the bus to work today?",
+      "vi": "Hôm nay cậu đi xe buýt đến chỗ làm à?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "take the bus",
+          "detail": "Động từ 'take' kết hợp với các phương tiện công cộng ('take the bus / subway / train') nghĩa là đón/đi phương tiện đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "Did you",
+          "detail": "Âm /d/ cuối 'Did' hòa vào âm /j/ đầu 'you' tạo thành âm /dʒ/: /ˈdɪdʒ.ə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.47,
+      "end": 4.73,
+      "speaker": "B",
+      "text": "Yes, I did.",
+      "vi": "Ừ, đúng rồi.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Yes, I did.",
+          "detail": "Trong câu trả lời ngắn khẳng định, nhấn rõ vào trợ động từ 'did' ở cuối câu."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 5.28,
+      "end": 7.56,
+      "speaker": "B",
+      "text": "It was on time today.",
+      "vi": "Hôm nay xe chạy đúng giờ đấy.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "on time",
+          "detail": "Đúng giờ theo lịch trình (khác với 'in time' – kịp giờ trước khi quá muộn)."
+        },
+        {
+          "type": "speech",
+          "phrase": "was on",
+          "detail": "'was' giảm âm thành /wəz/ và nối âm /z/ sang 'on' thành /wəˈzɑːn/."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 8.11,
+      "end": 10.05,
+      "speaker": "B",
+      "text": "How about you?",
+      "vi": "Còn cậu thì sao?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "How about you?",
+          "detail": "Nối /w/ ở 'How about' và đồng hóa /t/ + /j/ ở 'about you' thành /ˌhaʊ.wəˈbaʊtʃuː/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 10.6,
+      "end": 12.47,
+      "speaker": "A",
+      "text": "I took the subway.",
+      "vi": "Tớ đi tàu điện ngầm.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "subway",
+          "detail": "Tàu điện ngầm (từ phổ biến trong tiếng Anh Mỹ; tiếng Anh Anh thường gọi là 'underground' hoặc 'tube')."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 13.02,
+      "end": 16.07,
+      "speaker": "A",
+      "text": "It was a bit crowded but faster than the bus.",
+      "vi": "Nó hơi đông một chút nhưng nhanh hơn xe buýt.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "a bit crowded",
+          "detail": "'a bit' đứng trước tính từ mang nghĩa 'hơi... một chút', giúp lời phàn nàn nghe nhẹ nhàng, khách quan hơn."
+        },
+        {
+          "type": "speech",
+          "phrase": "faster than",
+          "detail": "'than' không nhấn nên đọc lướt nhẹ thành /ðən/ để giữ trọng âm ở 'faster' và 'bus'."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 16.62,
+      "end": 20.75,
+      "speaker": "B",
+      "text": "Do you think you'll keep using the subway or try the bus sometime?",
+      "vi": "Cậu nghĩ mình sẽ tiếp tục đi tàu điện ngầm hay lúc nào đó thử đi xe buýt xem?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "keep using",
+          "detail": "Cấu trúc 'keep + V-ing' diễn tả hành động tiếp tục duy trì một thói quen hay việc đang làm."
+        },
+        {
+          "type": "vocab",
+          "phrase": "sometime",
+          "detail": "Trạng từ nghĩa là 'lúc nào đó / hôm nào đó' trong tương lai không xác định (khác với 'sometimes' – thỉnh thoảng)."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 21.3,
+      "end": 23.17,
+      "speaker": "A",
+      "text": "I'm not sure.",
+      "vi": "Tớ cũng không chắc nữa.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "not sure",
+          "detail": "Âm /t/ cuối 'not' đọc chặn hơi ngắn trước âm /ʃ/ của 'sure' (/nɑːt̚ ʃʊr/)."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 23.72,
+      "end": 27.34,
+      "speaker": "A",
+      "text": "The subway is faster, but the bus has nice views.",
+      "vi": "Tàu điện ngầm thì nhanh hơn, nhưng đi xe buýt lại có cảnh đẹp.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "nice views",
+          "detail": "Những khung cảnh đẹp (nhìn ngắm đường phố bên ngoài cửa sổ khi đi xe buýt)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 27.89,
+      "end": 29.89,
+      "speaker": "B",
+      "text": "I understand.",
+      "vi": "Tớ hiểu mà.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "I understand.",
+          "detail": "Cách bày tỏ sự đồng cảm, thấu hiểu lý do phân vân của đối phương."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 30.44,
+      "end": 33.15,
+      "speaker": "B",
+      "text": "Both have good and bad points.",
+      "vi": "Cả hai đều có mặt tốt và mặt chưa tốt.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "good and bad points",
+          "detail": "Các điểm mạnh và điểm yếu / ưu và nhược điểm (cách nói gần gũi tương đương 'pros and cons')."
+        },
+        {
+          "type": "speech",
+          "phrase": "good and bad",
+          "detail": "'and' giảm âm thành /ən/ và nối liền sau /d/ của 'good' thành /ˈɡʊd.ən bæd/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Did you take the bus",
+      "pronounced": "dɪ-jə tayk ðə bʌs",
+      "explain": "Đồng hóa /d/ + /j/ trong 'Did you' thành /ˈdɪdʒ.ə/ khi nói nhanh ở tốc độ tự nhiên.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "to work today",
+      "pronounced": "tə wərk tə-DAY",
+      "explain": "Giới từ 'to' và âm tiết đầu không nhấn của 'today' đều giảm thành âm schwa /tə/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l3",
+      "time": 5.28,
+      "phrase": "It was on time",
+      "pronounced": "ɪt wə-zɑːn taym",
+      "explain": "'was' giảm âm thành /wəz/ rồi nối âm /z/ sang 'on' thành /wəˈzɑːn/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 8.11,
+      "phrase": "How about you?",
+      "pronounced": "how-wə-bow-CHOO",
+      "explain": "Chèn âm nối /w/ giữa 'How' và 'about'; đồng hóa /t/ + /j/ ở 'about you' thành /tʃuː/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 13.02,
+      "phrase": "It was a bit crowded",
+      "pronounced": "ɪt wə-zə bɪt KROW-dɪd",
+      "explain": "Nối /z/ của 'was' sang 'a' (/wəz‿ə/); âm /t/ cuối 'bit' chặn hơi nhẹ trước /k/ của 'crowded'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l6",
+      "time": 13.02,
+      "phrase": "faster than the bus",
+      "pronounced": "FÆS-tər ðən ðə bʌs",
+      "explain": "'than' không mang trọng âm nên giảm thành /ðən/ thay vì /ðæn/ để nhấn nổi bật 'faster' và 'bus'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 16.62,
+      "phrase": "Do you think you'll",
+      "pronounced": "də-yə θɪŋk yool",
+      "explain": "'Do you' đọc lướt thành /də.jə/; dạng rút gọn 'you'll' đọc ngắn gọn /jʊl/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 16.62,
+      "phrase": "keep using the subway",
+      "pronounced": "kee-PYOO-zɪŋ ðə SʌB-way",
+      "explain": "Nối /p/ cuối 'keep' sang 'using'; chú ý 'using' đọc âm /z/ hữu thanh (/ˈjuː.zɪŋ/), không đọc /s/.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l8",
+      "time": 21.3,
+      "phrase": "I'm not sure.",
+      "pronounced": "aym nɑːt shʊr",
+      "explain": "Âm /t/ cuối 'not' đọc chặn hơi ngắn trước /ʃ/ của 'sure' thay vì bật mạnh.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l11",
+      "time": 30.44,
+      "phrase": "good and bad points",
+      "pronounced": "gʊ-dən bæd poynts",
+      "explain": "'and' giảm âm thành /ən/ nối sau /d/ của 'good'; âm /d/ cuối 'bad' chặn hơi trước /p/ của 'points'.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "v",
+      "meaning": "đi, đón (một phương tiện giao thông)",
+      "example": "Did you take the bus to work today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/teɪk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "bus",
+      "ipa": "/bʌs/",
+      "pos": "n",
+      "meaning": "xe buýt",
+      "example": "Did you take the bus to work today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/bʌs/"
+    },
+    {
+      "lineId": "l1",
+      "word": "work",
+      "ipa": "/wɜːrk/",
+      "pos": "n",
+      "meaning": "chỗ làm, công việc",
+      "example": "Did you take the bus to work today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/wɜːk/"
+    },
+    {
+      "lineId": "l1",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv",
+      "meaning": "hôm nay",
+      "example": "Did you take the bus to work today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/təˈdeɪ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian, giờ giấc (trong cụm on time – đúng giờ)",
+      "example": "It was on time today.",
+      "time": 5.28,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l5",
+      "word": "took",
+      "ipa": "/tʊk/",
+      "pos": "v",
+      "meaning": "đã đi, đã đón phương tiện (quá khứ của take)",
+      "example": "I took the subway.",
+      "time": 10.6,
+      "level": "A1",
+      "ipaUk": "/tʊk/"
+    },
+    {
+      "lineId": "l5",
+      "word": "subway",
+      "ipa": "/ˈsʌbweɪ/",
+      "pos": "n",
+      "meaning": "tàu điện ngầm (tiếng Anh Mỹ)",
+      "example": "I took the subway.",
+      "time": 10.6,
+      "level": "A2",
+      "ipaUk": "/ˈsʌbweɪ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "bit",
+      "ipa": "/bɪt/",
+      "pos": "n",
+      "meaning": "một chút, hơi (trong cụm a bit)",
+      "example": "It was a bit crowded but faster than the bus.",
+      "time": 13.02,
+      "level": "A2",
+      "ipaUk": "/bɪt/"
+    },
+    {
+      "lineId": "l6",
+      "word": "crowded",
+      "ipa": "/ˈkraʊdɪd/",
+      "pos": "adj",
+      "meaning": "đông đúc, chật chội",
+      "example": "It was a bit crowded but faster than the bus.",
+      "time": 13.02,
+      "level": "A2",
+      "ipaUk": "/ˈkraʊdɪd/"
+    },
+    {
+      "lineId": "l6",
+      "word": "faster",
+      "ipa": "/ˈfæstər/",
+      "pos": "adj",
+      "meaning": "nhanh hơn (so sánh hơn của fast)",
+      "example": "It was a bit crowded but faster than the bus.",
+      "time": 13.02,
+      "level": "A1",
+      "ipaUk": "/ˈfɑːstə(r)/"
+    },
+    {
+      "lineId": "l6",
+      "word": "than",
+      "ipa": "/ðæn/",
+      "pos": "conj",
+      "meaning": "hơn, so với (dùng trong câu so sánh hơn)",
+      "example": "It was a bit crowded but faster than the bus.",
+      "time": 13.02,
+      "level": "A1",
+      "ipaUk": "/ðæn/"
+    },
+    {
+      "lineId": "l7",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "v",
+      "meaning": "nghĩ, dự đoán",
+      "example": "Do you think you'll keep using the subway or try the bus sometime?",
+      "time": 16.62,
+      "level": "A1",
+      "ipaUk": "/θɪŋk/"
+    },
+    {
+      "lineId": "l7",
+      "word": "keep",
+      "ipa": "/kiːp/",
+      "pos": "v",
+      "meaning": "tiếp tục, duy trì (trong keep + V-ing)",
+      "example": "Do you think you'll keep using the subway or try the bus sometime?",
+      "time": 16.62,
+      "level": "A1",
+      "ipaUk": "/kiːp/"
+    },
+    {
+      "lineId": "l7",
+      "word": "using",
+      "ipa": "/ˈjuːzɪŋ/",
+      "pos": "v",
+      "meaning": "sử dụng, đi (V-ing của use)",
+      "example": "Do you think you'll keep using the subway or try the bus sometime?",
+      "time": 16.62,
+      "level": "A1",
+      "ipaUk": "/ˈjuːzɪŋ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "try",
+      "ipa": "/traɪ/",
+      "pos": "v",
+      "meaning": "thử, trải nghiệm thử",
+      "example": "Do you think you'll keep using the subway or try the bus sometime?",
+      "time": 16.62,
+      "level": "A1",
+      "ipaUk": "/traɪ/"
+    },
+    {
+      "lineId": "l7",
+      "word": "sometime",
+      "ipa": "/ˈsʌmtaɪm/",
+      "pos": "adv",
+      "meaning": "lúc nào đó, hôm nào đó (chưa xác định cụ thể)",
+      "example": "Do you think you'll keep using the subway or try the bus sometime?",
+      "time": 16.62,
+      "level": "A2",
+      "ipaUk": "/ˈsʌmtaɪm/"
+    },
+    {
+      "lineId": "l8",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adj",
+      "meaning": "chắc chắn",
+      "example": "I'm not sure.",
+      "time": 21.3,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "đẹp, dễ chịu",
+      "example": "The subway is faster, but the bus has nice views.",
+      "time": 23.72,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l9",
+      "word": "views",
+      "ipa": "/vjuːz/",
+      "pos": "n",
+      "meaning": "khung cảnh, tầm nhìn (số nhiều của view)",
+      "example": "The subway is faster, but the bus has nice views.",
+      "time": 23.72,
+      "level": "A2",
+      "ipaUk": "/vjuːz/"
+    },
+    {
+      "lineId": "l10",
+      "word": "understand",
+      "ipa": "/ˌʌndərˈstænd/",
+      "pos": "v",
+      "meaning": "hiểu, thông cảm",
+      "example": "I understand.",
+      "time": 27.89,
+      "level": "A1",
+      "ipaUk": "/ˌʌndəˈstænd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "Both",
+      "ipa": "/bəʊθ/",
+      "pos": "pron",
+      "meaning": "cả hai",
+      "example": "Both have good and bad points.",
+      "time": 30.44,
+      "level": "A1",
+      "ipaUk": "/bəʊθ/"
+    },
+    {
+      "lineId": "l11",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, ưu điểm",
+      "example": "Both have good and bad points.",
+      "time": 30.44,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "bad",
+      "ipa": "/bæd/",
+      "pos": "adj",
+      "meaning": "xấu, nhược điểm",
+      "example": "Both have good and bad points.",
+      "time": 30.44,
+      "level": "A1",
+      "ipaUk": "/bæd/"
+    },
+    {
+      "lineId": "l11",
+      "word": "points",
+      "ipa": "/pɔɪnts/",
+      "pos": "n",
+      "meaning": "điểm, khía cạnh, mặt (số nhiều của point)",
+      "example": "Both have good and bad points.",
+      "time": 30.44,
+      "level": "A2",
+      "ipaUk": "/pɔɪnts/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "take the bus",
+      "ipa": "/teɪk ðə bʌs/",
+      "pos": "cụm động từ",
+      "meaning": "đi xe buýt, đón xe buýt",
+      "example": "Did you take the bus to work today?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/teɪk ðə bʌs/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "on time",
+      "ipa": "/ɑːn taɪm/",
+      "pos": "cụm giới từ",
+      "meaning": "đúng giờ (theo đúng lịch trình)",
+      "example": "It was on time today.",
+      "time": 5.28,
+      "level": "A2",
+      "ipaUk": "/ɒn taɪm/"
+    },
+    {
+      "lineId": "l4",
+      "phrase": "How about you?",
+      "ipa": "/haʊ əˈbaʊt juː/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Còn bạn thì sao?",
+      "example": "How about you?",
+      "time": 8.11,
+      "level": "A1",
+      "ipaUk": "/haʊ əˈbaʊt juː/"
+    },
+    {
+      "lineId": "l6",
+      "phrase": "a bit",
+      "ipa": "/ə bɪt/",
+      "pos": "cụm trạng từ",
+      "meaning": "một chút, hơi (làm nhẹ sắc thái tính từ)",
+      "example": "It was a bit crowded but faster than the bus.",
+      "time": 13.02,
+      "level": "A2",
+      "ipaUk": "/ə bɪt/"
+    },
+    {
+      "lineId": "l7",
+      "phrase": "keep using",
+      "ipa": "/kiːp ˈjuːzɪŋ/",
+      "pos": "cụm động từ",
+      "meaning": "tiếp tục sử dụng",
+      "example": "Do you think you'll keep using the subway or try the bus sometime?",
+      "time": 16.62,
+      "level": "A2",
+      "ipaUk": "/kiːp ˈjuːzɪŋ/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "I'm not sure",
+      "ipa": "/aɪm nɑːt ʃʊr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Tôi không chắc lắm / Tôi vẫn chưa quyết định",
+      "example": "I'm not sure.",
+      "time": 21.3,
+      "level": "A1",
+      "ipaUk": "/aɪm nɒt ʃʊə(r)/"
+    },
+    {
+      "lineId": "l11",
+      "phrase": "good and bad points",
+      "ipa": "/ɡʊd ənd bæd pɔɪnts/",
+      "pos": "cụm danh từ",
+      "meaning": "điểm tốt và điểm chưa tốt, ưu và nhược điểm",
+      "example": "Both have good and bad points.",
+      "time": 30.44,
+      "level": "A2",
+      "ipaUk": "/ɡʊd ənd bæd pɔɪnts/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Did you take [the bus / train / subway] to [place] [time]?",
+      "meaning": "Hôm nay/vừa rồi bạn có đi [phương tiện] tới [nơi nào] không?",
+      "nuance": "Câu hỏi bắt chuyện rất quen thuộc nơi công sở vào buổi sáng về việc di chuyển.",
+      "quote": "Did you take the bus to work today?",
+      "time": 0.0,
+      "examples": [
+        "Did you take the train to the airport this morning?",
+        "Did you take the subway to the client office yesterday?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "[Transport / Event] was on time [time].",
+      "meaning": "[Phương tiện / Sự kiện] đã đúng giờ vào [thời điểm].",
+      "nuance": "Nhấn mạnh rằng chuyến xe, chuyến bay hay buổi họp diễn ra đúng lịch trình, không bị trễ.",
+      "quote": "It was on time today.",
+      "time": 5.28,
+      "examples": [
+        "Thankfully, our flight was on time despite the rain.",
+        "The shuttle bus was on time this morning."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l6",
+      "chunk": "It was a bit [adj] but [comparative adj] than [noun].",
+      "meaning": "Nó hơi [tính từ] một chút nhưng [so sánh hơn] so với [danh từ].",
+      "nuance": "Cách đánh giá cân bằng hai mặt: thừa nhận điểm trừ nhẹ bằng 'a bit' rồi nhấn mạnh ưu điểm bằng 'but'.",
+      "quote": "It was a bit crowded but faster than the bus.",
+      "time": 13.02,
+      "examples": [
+        "The hotel was a bit noisy but cheaper than the other one.",
+        "The new route was a bit longer but smoother than the highway."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "Do you think you'll keep [V-ing] or try [noun / V-ing] sometime?",
+      "meaning": "Bạn nghĩ mình sẽ tiếp tục [làm A] hay lúc nào đó thử [làm B]?",
+      "nuance": "Rất tự nhiên khi hỏi về dự định hay lựa chọn thói quen trong tương lai của đối phương.",
+      "quote": "Do you think you'll keep using the subway or try the bus sometime?",
+      "time": 16.62,
+      "examples": [
+        "Do you think you'll keep working from home or try going to the office sometime?",
+        "Do you think you'll keep using this app or try the new one sometime?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l9",
+      "chunk": "[Option A] is [comparative adj], but [Option B] has [noun phrase].",
+      "meaning": "[Lựa chọn A] thì [hơn về mặt này], nhưng [lựa chọn B] lại có [điểm cộng khác].",
+      "nuance": "Mẫu câu so sánh hai phương án rõ ràng, mạch lạc trong cả đời sống lẫn thảo luận công việc.",
+      "quote": "The subway is faster, but the bus has nice views.",
+      "time": 23.72,
+      "examples": [
+        "Email is faster, but a phone call has a more personal touch.",
+        "The apartment is smaller, but the location has great restaurants."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l11",
+      "chunk": "Both [options] have good and bad points.",
+      "meaning": "Cả hai [lựa chọn] đều có điểm mạnh và điểm yếu.",
+      "nuance": "Câu chốt trung lập, khách quan khi tổng kết so sánh giữa hai giải pháp.",
+      "quote": "Both have good and bad points.",
+      "time": 30.44,
+      "examples": [
+        "Both plans have good and bad points, so let's compare the costs.",
+        "Both remote work and office work have good and bad points."
+      ],
+      "level": "A2"
+    }
+  ]
+}

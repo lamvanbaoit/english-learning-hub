@@ -1,0 +1,1081 @@
+{
+  "id": "dd-26-at-the-customs",
+  "order": 24,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/26-at-the-customs.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/26-at-the-customs.424/listen-and-type",
+  "title": "26. At the Customs — Tại quầy hải quan",
+  "subtitle": "DailyDictation • Hội thoại A2 (16 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Du lịch & Thủ tục hải quan",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 56.44,
+  "context": "Đoạn hội thoại hài hước và thực tế tại cửa khẩu hải quan (trình độ A2, mang nét văn phong Anh-Anh như 'Have you got', 'litre', 'case', 'Pardon?'): nhân viên hải quan (A) kiểm tra hộ chiếu và hỏi hành khách (B) có hàng hóa cần khai báo không. B khai man số lượng rượu, thuốc lá và chối không mang nước hoa, nhưng bị phát hiện ngay khi phải mở va-li kiểm tra.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 2.74,
+      "speaker": "A",
+      "text": "Good morning. Can I see your passport?",
+      "vi": "Chào buổi sáng. Tôi có thể xem hộ chiếu của ông/bà được không?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Can I",
+          "detail": "'Can' đọc giảm âm /kən/ và nối /n/ sang 'I' thành /kən‿aɪ/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Can I see your passport?",
+          "detail": "Câu hỏi cửa miệng của nhân viên hải quan và nhập cảnh trên toàn thế giới."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 3.29,
+      "end": 6.81,
+      "speaker": "B",
+      "text": "Certainly. Here it is.",
+      "vi": "Dĩ nhiên rồi. Hộ chiếu đây ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Certainly",
+          "detail": "Cách đồng ý lịch sự, trang trọng hơn 'Sure' ('Chắc chắn rồi / Dĩ nhiên ạ')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Here it is",
+          "detail": "Nối âm /r/ sang 'it' và flap T từ 'it' sang 'is': /hɪr‿ɪt̬‿ɪz/."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 7.36,
+      "end": 11.04,
+      "speaker": "A",
+      "text": "Yes, that's all right. Have you got anything to declare?",
+      "vi": "Vâng, ổn rồi. Ông/bà có mang theo thứ gì cần khai báo hải quan không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "anything to declare",
+          "detail": "Cụm từ chuyên ngành hải quan: hàng hóa vượt định mức miễn thuế cần khai báo (rượu, thuốc lá, tiền mặt...)."
+        },
+        {
+          "type": "vocab",
+          "phrase": "Have you got ...?",
+          "detail": "Cấu trúc Anh-Anh rất phổ biến, nghĩa tương đương 'Do you have ...?' trong tiếng Anh-Mỹ."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 11.59,
+      "end": 16.94,
+      "speaker": "B",
+      "text": "Yes, I have. I've got some whisky and some cigarettes.",
+      "vi": "Vâng, tôi có. Tôi có mang một ít rượu whisky và một ít thuốc lá.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "whisky",
+          "detail": "Cách viết của Anh/Scotland là 'whisky', còn Mỹ/Ireland thường viết 'whiskey' (phát âm giống nhau /ˈwɪs.ki/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "cigarettes",
+          "detail": "Trong giọng Mỹ, trọng âm thường rơi vào âm cuối: /ˌsɪɡ.əˈrets/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 17.49,
+      "end": 19.36,
+      "speaker": "A",
+      "text": "How much whisky have you got?",
+      "vi": "Ông/bà mang theo bao nhiêu rượu whisky?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "How much",
+          "detail": "Dùng 'How much' với danh từ không đếm được như 'whisky', 'perfume', 'water', 'money'."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 19.91,
+      "end": 21.78,
+      "speaker": "B",
+      "text": "A litre.",
+      "vi": "Một lít ạ.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "litre",
+          "detail": "Đơn vị lít — cách viết Anh-Anh là 'litre', còn Anh-Mỹ viết 'liter' (đều đọc /ˈliː.t̬ər/)."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 22.33,
+      "end": 25.72,
+      "speaker": "A",
+      "text": "That's all right. And how many cigarettes have you got?",
+      "vi": "Thế thì được. Còn ông/bà mang bao nhiêu điếu thuốc lá?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "how many",
+          "detail": "Dùng 'How many' với danh từ đếm được số nhiều ('cigarettes', 'bottles')."
+        },
+        {
+          "type": "speech",
+          "phrase": "That's all right",
+          "detail": "Nối âm /s/ của 'That's' sang 'all' thành /ðæts‿ɔːl raɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 26.27,
+      "end": 28.14,
+      "speaker": "B",
+      "text": "200.",
+      "vi": "200 điếu ạ.",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "200",
+          "detail": "Đọc là 'two hundred' (/tuː ˈhʌn.drəd/), lưu ý không thêm '-s' sau 'hundred' khi có số đếm cụ thể."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 28.69,
+      "end": 31.02,
+      "speaker": "A",
+      "text": "Fine. What about perfume?",
+      "vi": "Ổn rồi. Thế còn nước hoa thì sao?",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "What about",
+          "detail": "Âm /t/ ở cuối 'What' nối sang 'about' đọc mềm kiểu flap T: /ˈwʌt̬‿əˌbaʊt/."
+        },
+        {
+          "type": "vocab",
+          "phrase": "perfume",
+          "detail": "Danh từ không đếm được nghĩa là nước hoa (Mỹ thường nhấn âm 2 /pərˈfjuːm/ hoặc âm 1 /ˈpɜːr.fjuːm/)."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 31.57,
+      "end": 35.33,
+      "speaker": "B",
+      "text": "Er... No, I haven't.",
+      "vi": "À ừm... Không, tôi không có.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Er...",
+          "detail": "Tiếng ngập ngừng ('ờm / à...') cho thấy hành khách đang chột dạ và nói dối."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 35.88,
+      "end": 38.84,
+      "speaker": "A",
+      "text": "Good. Open your case, please.",
+      "vi": "Tốt. Xin vui lòng mở va-li của ông/bà ra.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "case",
+          "detail": "Trong ngữ cảnh đi du lịch (nhất là ở Anh), 'case' là cách gọi ngắn gọn của 'suitcase' (va-li)."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 39.39,
+      "end": 41.26,
+      "speaker": "B",
+      "text": "Pardon?",
+      "vi": "Xin lỗi, ngài nói gì cơ ạ?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Pardon?",
+          "detail": "Cách hỏi lại lịch sự khi chưa nghe rõ hoặc bất ngờ (nhấn lên giọng cuối câu, rất phổ biến trong Anh-Anh)."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 41.81,
+      "end": 45.12,
+      "speaker": "A",
+      "text": "Open your case, please. Open it now!",
+      "vi": "Mở va-li ra, làm ơn. Mở ra ngay bây giờ!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "Open it now",
+          "detail": "Nối âm /n/ cuối 'Open' sang 'it' thành /ˈoʊ.pən‿ɪt/, âm /t/ chặn hơi trước 'now'."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 45.67,
+      "end": 48.14,
+      "speaker": "A",
+      "text": "Oh, dear! Look at this!",
+      "vi": "Ôi trời ơi! Nhìn cái này xem!",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Oh, dear!",
+          "detail": "Thán từ biểu lộ sự ngạc nhiên, lo lắng hoặc bất ngờ ('Ôi trời ơi! / Chết thật!')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Look at",
+          "detail": "Nối âm /k/ của 'Look' sang 'at' giảm âm: /ˈlʊk‿ət/."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 48.69,
+      "end": 53.49,
+      "speaker": "A",
+      "text": "You've got 3 bottles of whisky, 400 cigarettes and a lot of perfume!",
+      "vi": "Ông/bà mang tận 3 chai rượu whisky, 400 điếu thuốc lá và cả đống nước hoa thế này!",
+      "notes": [
+        {
+          "type": "speech",
+          "phrase": "a lot of",
+          "detail": "Trong văn nói tự nhiên, 'a lot of' rút gọn mượt thành 'a lotta' (/ə ˈlɑː.t̬ə/)."
+        },
+        {
+          "type": "speech",
+          "phrase": "bottles of",
+          "detail": "Flap T ở 'bottles' (/ˈbɑː.t̬əlz/) nối /z/ sang 'of' giảm âm (/əv/)."
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "start": 54.04,
+      "end": 56.44,
+      "speaker": "B",
+      "text": "Does that mean I can't go?",
+      "vi": "Thế có nghĩa là tôi không được đi qua sao?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Does that mean ...?",
+          "detail": "Mẫu câu hỏi xác nhận hệ quả cực kỳ hữu ích ('Điều đó có nghĩa là ... phải không?')."
+        },
+        {
+          "type": "speech",
+          "phrase": "mean I",
+          "detail": "Nối âm /n/ cuối 'mean' sang 'I' thành /miːn‿aɪ/."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Good morning. Can I see",
+      "pronounced": "gʊd MOR-nɪŋ kə-nay see",
+      "explain": "Âm /d/ cuối 'Good' chặn hơi nhẹ trước /m/; 'Can I' giảm âm và nối /n/ thành /kən‿aɪ/.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l2",
+      "time": 3.29,
+      "phrase": "Certainly. Here it is.",
+      "pronounced": "Sɜːr-ʔən-lee / heer-ɪ-dɪz",
+      "explain": "'Certainly' giọng Mỹ thường đọc glottal T (/ˈsɜːr.ʔən.li/); nối /r/ và flap T trong 'Here it is'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.36,
+      "phrase": "that's all right",
+      "pronounced": "ðæt-sɔːl rayt /ðæts‿ɔːl raɪt/",
+      "explain": "Nối âm /s/ của 'that's' sang 'all', còn âm /t/ cuối 'right' chặn hơi gọn.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 7.36,
+      "phrase": "Have you got anything to declare?",
+      "pronounced": "hæv-yə gɑː-DEN-ee-θɪŋ tə dɪ-KLER",
+      "explain": "Flap T nối 'got anything' thành /ɡɑːt̬‿ˈen.i.θɪŋ/; 'to' giảm âm /tə/, nhấn âm 2 từ 'declare'.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l4",
+      "time": 11.59,
+      "phrase": "some whisky and some cigarettes",
+      "pronounced": "səm WIS-kee-yən səm sɪ-gə-RETS",
+      "explain": "'some' giảm âm thành /səm/, nối /j/ sang 'and' (/ən/); 'cigarettes' nhấn âm cuối.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 17.49,
+      "phrase": "How much whisky have you got?",
+      "pronounced": "how mʌtʃ WIS-kee həv-yə gɑːt",
+      "explain": "'have you' đọc lướt rất nhẹ thành /həv.jə/ (thậm chí /əv.jə/), trọng âm nằm ở 'much' và 'whisky'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l7",
+      "time": 22.33,
+      "phrase": "how many cigarettes have you got",
+      "pronounced": "how MEN-ee sɪ-gə-RETS həv-yə gɑːt",
+      "explain": "Giữ nhịp giảm âm ở 'have you' (/həv.jə/) để câu hỏi dài vẫn trôi chảy tự nhiên.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 28.69,
+      "phrase": "What about perfume?",
+      "pronounced": "wʌ-də-bowt pər-FYOOM",
+      "explain": "Flap T nối 'What about' thành /ˈwʌt̬‿əˌbaʊt/; 'perfume' đọc rõ âm /juː/ ở âm tiết thứ hai.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l11",
+      "time": 35.88,
+      "phrase": "Open your case, please.",
+      "pronounced": "OH-pən yər kays pleez",
+      "explain": "'your' giảm âm thành /jər/ giúp câu mệnh lệnh gọn và rõ trọng âm vào 'Open' và 'case'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l13",
+      "time": 41.81,
+      "phrase": "Open it now!",
+      "pronounced": "OH-pə-nɪt now /ˈoʊ.pən‿ɪt naʊ/",
+      "explain": "Nối âm /n/ cuối 'Open' sang 'it'; âm /t/ cuối 'it' chặn hơi trước /n/ của 'now'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l14",
+      "time": 45.67,
+      "phrase": "Look at this!",
+      "pronounced": "Lʊ-kət ðɪs /ˈlʊk‿ət ðɪs/",
+      "explain": "Nối /k/ của 'Look' sang 'at' giảm âm (/ət/), nhấn mạnh vào 'this'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l15",
+      "time": 48.69,
+      "phrase": "3 bottles of whisky",
+      "pronounced": "three Bɑː-dəlz-əv WIS-kee",
+      "explain": "'bottles' có flap T (/ˈbɑː.t̬əlz/) rồi nối âm /z/ sang 'of' giảm âm thành /əv/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l15",
+      "time": 48.69,
+      "phrase": "a lot of perfume",
+      "pronounced": "ə Lɑː-də pər-FYOOM",
+      "explain": "'a lot of' đọc nối nhanh thành 'a lotta' (/ə ˈlɑː.t̬ə/), cực kỳ phổ biến trong giao tiếp.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l16",
+      "time": 54.04,
+      "phrase": "Does that mean I can't go?",
+      "pronounced": "dəz ðæt mee-nay kænt goh",
+      "explain": "Nối âm /n/ trong 'mean I' (/miːn‿aɪ/); âm /t/ cuối 'can't' đọc chặn hơi trước âm /ɡ/ của 'go'.",
+      "level": "B1"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt lành (trong lời chào Good morning)",
+      "example": "Good morning. Can I see your passport?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l1",
+      "word": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "pos": "n",
+      "meaning": "buổi sáng",
+      "example": "Good morning. Can I see your passport?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈmɔːnɪŋ/"
+    },
+    {
+      "lineId": "l1",
+      "word": "see",
+      "ipa": "/siː/",
+      "pos": "v",
+      "meaning": "xem, kiểm tra, nhìn thấy",
+      "example": "Good morning. Can I see your passport?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/siː/"
+    },
+    {
+      "lineId": "l1",
+      "word": "passport",
+      "ipa": "/ˈpæspɔːrt/",
+      "pos": "n",
+      "meaning": "hộ chiếu",
+      "example": "Good morning. Can I see your passport?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/ˈpɑːspɔːt/"
+    },
+    {
+      "lineId": "l2",
+      "word": "certainly",
+      "ipa": "/ˈsɜːrtnli/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, dĩ nhiên rồi",
+      "example": "Certainly. Here it is.",
+      "time": 3.29,
+      "level": "A2",
+      "ipaUk": "/ˈsɜːtnli/"
+    },
+    {
+      "lineId": "l3",
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "adv",
+      "meaning": "hoàn toàn (trong cụm all right – ổn rồi)",
+      "example": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "level": "A1",
+      "ipaUk": "/ɔːl/"
+    },
+    {
+      "lineId": "l3",
+      "word": "right",
+      "ipa": "/raɪt/",
+      "pos": "adj",
+      "meaning": "ổn, đúng (trong cụm all right)",
+      "example": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "level": "A1",
+      "ipaUk": "/raɪt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "pos": "v",
+      "meaning": "có (trong cấu trúc have got)",
+      "example": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "level": "A1",
+      "ipaUk": "/ɡɒt/"
+    },
+    {
+      "lineId": "l3",
+      "word": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pos": "pron",
+      "meaning": "bất cứ thứ gì",
+      "example": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "declare",
+      "ipa": "/dɪˈkler/",
+      "pos": "v",
+      "meaning": "khai báo (hải quan, thuế)",
+      "example": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "level": "B2",
+      "ipaUk": "/dɪˈkleə(r)/"
+    },
+    {
+      "lineId": "l4",
+      "word": "some",
+      "ipa": "/sʌm/",
+      "pos": "det",
+      "meaning": "một ít, một vài",
+      "example": "Yes, I have. I've got some whisky and some cigarettes.",
+      "time": 11.59,
+      "level": "A1",
+      "ipaUk": "/sʌm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "whisky",
+      "ipa": "/ˈwɪski/",
+      "pos": "n",
+      "meaning": "rượu whisky (cách viết Anh; Mỹ thường viết whiskey)",
+      "example": "Yes, I have. I've got some whisky and some cigarettes.",
+      "time": 11.59,
+      "level": "B1",
+      "ipaUk": "/ˈwɪski/"
+    },
+    {
+      "lineId": "l4",
+      "word": "cigarettes",
+      "ipa": "/ˈsɪɡərets/",
+      "pos": "n",
+      "meaning": "những điếu thuốc lá (số nhiều của cigarette)",
+      "example": "Yes, I have. I've got some whisky and some cigarettes.",
+      "time": 11.59,
+      "level": "A2",
+      "ipaUk": "/ˌsɪɡəˈrets/"
+    },
+    {
+      "lineId": "l5",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "det",
+      "meaning": "nhiều (dùng với danh từ không đếm được)",
+      "example": "How much whisky have you got?",
+      "time": 17.49,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l6",
+      "word": "litre",
+      "ipa": "/ˈliːtər/",
+      "pos": "n",
+      "meaning": "lít (đơn vị đo thể tích; Mỹ viết liter)",
+      "example": "A litre.",
+      "time": 19.91,
+      "level": "A2",
+      "ipaUk": "/ˈliːtə(r)/"
+    },
+    {
+      "lineId": "l7",
+      "word": "many",
+      "ipa": "/ˈmeni/",
+      "pos": "det",
+      "meaning": "nhiều (dùng với danh từ đếm được số nhiều)",
+      "example": "That's all right. And how many cigarettes have you got?",
+      "time": 22.33,
+      "level": "A1",
+      "ipaUk": "/ˈmeni/"
+    },
+    {
+      "lineId": "l9",
+      "word": "fine",
+      "ipa": "/faɪn/",
+      "pos": "adj",
+      "meaning": "ổn, được rồi",
+      "example": "Fine. What about perfume?",
+      "time": 28.69,
+      "level": "A1",
+      "ipaUk": "/faɪn/"
+    },
+    {
+      "lineId": "l9",
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "prep",
+      "meaning": "về, còn ... thì sao (trong cụm What about ...?)",
+      "example": "Fine. What about perfume?",
+      "time": 28.69,
+      "level": "A1",
+      "ipaUk": "/əˈbaʊt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "perfume",
+      "ipa": "/pərˈfjuːm/",
+      "pos": "n",
+      "meaning": "nước hoa",
+      "example": "Fine. What about perfume?",
+      "time": 28.69,
+      "level": "B1",
+      "ipaUk": "/ˈpɜːfjuːm/"
+    },
+    {
+      "lineId": "l11",
+      "word": "open",
+      "ipa": "/ˈəʊpən/",
+      "pos": "v",
+      "meaning": "mở ra",
+      "example": "Good. Open your case, please.",
+      "time": 35.88,
+      "level": "A1",
+      "ipaUk": "/ˈəʊpən/"
+    },
+    {
+      "lineId": "l11",
+      "word": "case",
+      "ipa": "/keɪs/",
+      "pos": "n",
+      "meaning": "va-li, cặp đựng đồ (cách gọi ngắn của suitcase)",
+      "example": "Good. Open your case, please.",
+      "time": 35.88,
+      "level": "A2",
+      "ipaUk": "/keɪs/"
+    },
+    {
+      "lineId": "l11",
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "adv",
+      "meaning": "làm ơn, vui lòng",
+      "example": "Good. Open your case, please.",
+      "time": 35.88,
+      "level": "A1",
+      "ipaUk": "/pliːz/"
+    },
+    {
+      "lineId": "l12",
+      "word": "pardon",
+      "ipa": "/ˈpɑːrdn/",
+      "pos": "interj",
+      "meaning": "xin lỗi, ngài nói gì cơ ạ? (khi chưa nghe rõ)",
+      "example": "Pardon?",
+      "time": 39.39,
+      "level": "A2",
+      "ipaUk": "/ˈpɑːdn/"
+    },
+    {
+      "lineId": "l13",
+      "word": "now",
+      "ipa": "/naʊ/",
+      "pos": "adv",
+      "meaning": "ngay bây giờ",
+      "example": "Open your case, please. Open it now!",
+      "time": 41.81,
+      "level": "A1",
+      "ipaUk": "/naʊ/"
+    },
+    {
+      "lineId": "l14",
+      "word": "dear",
+      "ipa": "/dɪr/",
+      "pos": "interj",
+      "meaning": "trời ơi (trong thán từ Oh, dear!)",
+      "example": "Oh, dear! Look at this!",
+      "time": 45.67,
+      "level": "A2",
+      "ipaUk": "/dɪə(r)/"
+    },
+    {
+      "lineId": "l14",
+      "word": "look",
+      "ipa": "/lʊk/",
+      "pos": "v",
+      "meaning": "nhìn, xem",
+      "example": "Oh, dear! Look at this!",
+      "time": 45.67,
+      "level": "A1",
+      "ipaUk": "/lʊk/"
+    },
+    {
+      "lineId": "l15",
+      "word": "bottles",
+      "ipa": "/ˈbɑːtlz/",
+      "pos": "n",
+      "meaning": "những cái chai (số nhiều của bottle)",
+      "example": "You've got 3 bottles of whisky, 400 cigarettes and a lot of perfume!",
+      "time": 48.69,
+      "level": "A1",
+      "ipaUk": "/ˈbɒtlz/"
+    },
+    {
+      "lineId": "l15",
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "pos": "n",
+      "meaning": "nhiều, số lượng lớn (trong cụm a lot of)",
+      "example": "You've got 3 bottles of whisky, 400 cigarettes and a lot of perfume!",
+      "time": 48.69,
+      "level": "A1",
+      "ipaUk": "/lɒt/"
+    },
+    {
+      "lineId": "l16",
+      "word": "mean",
+      "ipa": "/miːn/",
+      "pos": "v",
+      "meaning": "có nghĩa là",
+      "example": "Does that mean I can't go?",
+      "time": 54.04,
+      "level": "A1",
+      "ipaUk": "/miːn/"
+    },
+    {
+      "lineId": "l16",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "pos": "v",
+      "meaning": "đi, rời đi",
+      "example": "Does that mean I can't go?",
+      "time": 54.04,
+      "level": "A1",
+      "ipaUk": "/ɡəʊ/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l2",
+      "phrase": "Here it is",
+      "ipa": "/hɪr ɪt ɪz/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Nó đây ạ (khi đưa một món đồ cụ thể)",
+      "example": "Certainly. Here it is.",
+      "time": 3.29,
+      "level": "A1",
+      "ipaUk": "/hɪər ɪt ɪz/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "that's all right",
+      "ipa": "/ðæts ɔːl raɪt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "ổn rồi, được rồi, không sao đâu",
+      "example": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "level": "A2",
+      "ipaUk": "/ðæts ɔːl raɪt/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "have got",
+      "ipa": "/hæv ɡɑːt/",
+      "pos": "cụm động từ",
+      "meaning": "có (tương đương 'have', rất phổ biến trong Anh-Anh)",
+      "example": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "level": "A1",
+      "ipaUk": "/hæv ɡɒt/"
+    },
+    {
+      "lineId": "l3",
+      "phrase": "anything to declare",
+      "ipa": "/ˈeniθɪŋ tə dɪˈkler/",
+      "pos": "cụm danh từ",
+      "meaning": "đồ đạc cần khai báo hải quan",
+      "example": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "level": "B1",
+      "ipaUk": "/ˈeniθɪŋ tə dɪˈkleə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "What about ...?",
+      "ipa": "/wʌt əˈbaʊt/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Còn ... thì sao?",
+      "example": "Fine. What about perfume?",
+      "time": 28.69,
+      "level": "A1",
+      "ipaUk": "/wɒt əˈbaʊt/"
+    },
+    {
+      "lineId": "l14",
+      "phrase": "Oh, dear!",
+      "ipa": "/əʊ dɪr/",
+      "pos": "cụm giao tiếp",
+      "meaning": "Ôi trời ơi! / Chết thật!",
+      "example": "Oh, dear! Look at this!",
+      "time": 45.67,
+      "level": "B1",
+      "ipaUk": "/əʊ dɪə(r)/"
+    },
+    {
+      "lineId": "l14",
+      "phrase": "look at",
+      "ipa": "/lʊk ət/",
+      "pos": "cụm động từ",
+      "meaning": "nhìn vào, xem",
+      "example": "Oh, dear! Look at this!",
+      "time": 45.67,
+      "level": "A1",
+      "ipaUk": "/lʊk ət/"
+    },
+    {
+      "lineId": "l15",
+      "phrase": "a lot of",
+      "ipa": "/ə lɑːt əv/",
+      "pos": "cụm danh từ",
+      "meaning": "rất nhiều (dùng được cho cả danh từ đếm được và không đếm được)",
+      "example": "You've got 3 bottles of whisky, 400 cigarettes and a lot of perfume!",
+      "time": 48.69,
+      "level": "A1",
+      "ipaUk": "/ə lɒt əv/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Can I see your [document / ID]?",
+      "meaning": "Tôi có thể xem [giấy tờ / căn cước] của bạn được không?",
+      "nuance": "Câu yêu cầu lịch sự tiêu chuẩn tại sân bay, khách sạn, quầy vé hoặc cửa kiểm soát an ninh.",
+      "quote": "Good morning. Can I see your passport?",
+      "time": 0.0,
+      "examples": [
+        "Can I see your boarding pass and ID, please?",
+        "Can I see your driver's license?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l3",
+      "chunk": "Have you got anything to [declare / add / report]?",
+      "meaning": "Bạn có gì cần [khai báo / bổ sung / báo cáo] không?",
+      "nuance": "Ở Mỹ có thể đổi thành 'Do you have anything to ...?'; cả hai đều rất thông dụng.",
+      "quote": "Yes, that's all right. Have you got anything to declare?",
+      "time": 7.36,
+      "examples": [
+        "Have you got anything to add before we wrap up the meeting?",
+        "Do you have anything to declare at customs?"
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "c3",
+      "lineId": "l5",
+      "chunk": "How much [uncountable noun] have you got?",
+      "meaning": "Bạn có bao nhiêu [danh từ không đếm được]?",
+      "nuance": "Chú ý dùng 'How much' với chất lỏng, tiền bạc, thời gian, hành lý (whisky, cash, time, luggage).",
+      "quote": "How much whisky have you got?",
+      "time": 17.49,
+      "examples": [
+        "How much cash have you got on you?",
+        "How much time have we got before boarding?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c4",
+      "lineId": "l7",
+      "chunk": "How many [plural noun] have you got?",
+      "meaning": "Bạn có bao nhiêu [danh từ đếm được số nhiều]?",
+      "nuance": "Đối lập với 'How much', luôn dùng 'How many' kèm danh từ số nhiều (bags, bottles, cigarettes).",
+      "quote": "That's all right. And how many cigarettes have you got?",
+      "time": 22.33,
+      "examples": [
+        "How many checked bags have you got?",
+        "How many copies of the form have you got?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l9",
+      "chunk": "What about [noun / V-ing]?",
+      "meaning": "Thế còn [thứ gì / việc gì] thì sao?",
+      "nuance": "Câu hỏi nối tiếp ngắn gọn để chuyển sang hạng mục kiểm tra tiếp theo hoặc hỏi ý kiến đối phương.",
+      "quote": "Fine. What about perfume?",
+      "time": 28.69,
+      "examples": [
+        "What about food or fresh fruit? Are you carrying any?",
+        "What about the hotel booking—have we confirmed it yet?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c6",
+      "lineId": "l11",
+      "chunk": "Open your [case / bag], please.",
+      "meaning": "Vui lòng mở [va-li / túi] của bạn ra.",
+      "nuance": "Câu mệnh lệnh ngắn gọn kèm 'please' để giữ sự chuyên nghiệp tại khâu kiểm tra an ninh.",
+      "quote": "Good. Open your case, please.",
+      "time": 35.88,
+      "examples": [
+        "Open your backpack, please, so I can check your laptop.",
+        "Open your passport to the visa page, please."
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c7",
+      "lineId": "l15",
+      "chunk": "You've got [number] [units] of [noun].",
+      "meaning": "Bạn đang có tận [số lượng] [đơn vị] [thứ gì đó].",
+      "nuance": "Cấu trúc đếm định lượng chính xác cho danh từ không đếm được (3 bottles of whisky, 2 liters of oil).",
+      "quote": "You've got 3 bottles of whisky, 400 cigarettes and a lot of perfume!",
+      "time": 48.69,
+      "examples": [
+        "You've got two bottles of olive oil in your carry-on bag.",
+        "We've got three boxes of brochures ready for the event."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c8",
+      "lineId": "l16",
+      "chunk": "Does that mean [clause]?",
+      "meaning": "Điều đó có nghĩa là [mệnh đề] sao?",
+      "nuance": "Mẫu câu cực hay để xác nhận hệ quả trong mọi tình huống: du lịch, công việc, đàm phán hay hỏi luật lệ.",
+      "quote": "Does that mean I can't go?",
+      "time": 54.04,
+      "examples": [
+        "Does that mean our flight is delayed by two hours?",
+        "Does that mean we have to resubmit the application?"
+      ],
+      "level": "B1"
+    }
+  ],
+  "pimsleurDrills": [
+    {
+      "id": "p1",
+      "vi": "Chào buổi sáng. Tôi có thể xem hộ chiếu của bạn được không?",
+      "en": "Good morning. Can I see your passport?",
+      "tip": "Nối 'Can_I' (/kən‿aɪ/) và nhấn âm 1 của 'passport'.",
+      "backchain": [
+        "your passport?",
+        "Can I see your passport?",
+        "Good morning. Can I see your passport?"
+      ]
+    },
+    {
+      "id": "p2",
+      "vi": "Dĩ nhiên rồi. Nó đây ạ.",
+      "en": "Certainly. Here it is.",
+      "tip": "Nối mượt 'Here_it_is' (/hɪr‿ɪt̬‿ɪz/).",
+      "backchain": [
+        "Here it is.",
+        "Certainly. Here it is."
+      ]
+    },
+    {
+      "id": "p3",
+      "vi": "Vâng, ổn rồi. Bạn có gì cần khai báo hải quan không?",
+      "en": "Yes, that's all right. Have you got anything to declare?",
+      "tip": "Nối 'that's_all' (/ðæts‿ɔːl/) và flap T ở 'got_anything' (/ɡɑːt̬‿ˈen.i.θɪŋ/).",
+      "backchain": [
+        "anything to declare?",
+        "Have you got anything to declare?",
+        "Yes, that's all right. Have you got anything to declare?"
+      ]
+    },
+    {
+      "id": "p4",
+      "vi": "Vâng, tôi có. Tôi có một ít rượu whisky và một ít thuốc lá.",
+      "en": "Yes, I have. I've got some whisky and some cigarettes.",
+      "tip": "Giảm âm 'some' thành /səm/, nhấn âm cuối ở 'cigarettes' (/ˌsɪɡ.əˈrets/).",
+      "backchain": [
+        "and some cigarettes.",
+        "I've got some whisky and some cigarettes.",
+        "Yes, I have. I've got some whisky and some cigarettes."
+      ]
+    },
+    {
+      "id": "p5",
+      "vi": "Bạn có bao nhiêu rượu whisky và bao nhiêu điếu thuốc lá?",
+      "en": "How much whisky and how many cigarettes have you got?",
+      "tip": "Phân biệt rõ 'How much' (whisky không đếm được) và 'How many' (cigarettes đếm được).",
+      "backchain": [
+        "have you got?",
+        "how many cigarettes have you got?",
+        "How much whisky and how many cigarettes have you got?"
+      ]
+    },
+    {
+      "id": "p6",
+      "vi": "Ổn rồi. Thế còn nước hoa thì sao?",
+      "en": "Fine. What about perfume?",
+      "tip": "Dùng flap T nối 'What_about' (/ˈwʌt̬‿əˌbaʊt/).",
+      "backchain": [
+        "What about perfume?",
+        "Fine. What about perfume?"
+      ]
+    },
+    {
+      "id": "p7",
+      "vi": "Mở va-li của bạn ra, làm ơn. Mở nó ra ngay bây giờ!",
+      "en": "Open your case, please. Open it now!",
+      "tip": "Nối âm /n/ ở 'Open_it' (/ˈoʊ.pən‿ɪt/), giữ ngữ điệu dứt khoát.",
+      "backchain": [
+        "Open it now!",
+        "Open your case, please. Open it now!"
+      ]
+    },
+    {
+      "id": "p8",
+      "vi": "Điều đó có nghĩa là tôi không được đi sao?",
+      "en": "Does that mean I can't go?",
+      "tip": "Nối 'mean_I' (/miːn‿aɪ/), lên giọng ở cuối câu hỏi Yes/No.",
+      "backchain": [
+        "I can't go?",
+        "Does that mean I can't go?"
+      ]
+    }
+  ],
+  "roleplayQuestions": [
+    {
+      "id": "rp1",
+      "role": "Nhân viên hải quan sân bay (Customs Officer)",
+      "scenario": "Bạn vừa hạ cánh xuống sân bay quốc tế và đứng trước quầy hải quan; nhân viên hỏi bạn có mang theo hàng hóa gì cần khai báo không.",
+      "question": "Good morning. Can I see your passport? Have you got anything to declare—alcohol, cigarettes, or food?",
+      "targetChunks": [
+        "Have you got anything to [declare / add / report]?",
+        "You've got [number] [units] of [noun]."
+      ],
+      "sampleAnswer": "Certainly, here it is. Yes, I have—I've got one bottle of wine and two boxes of tea as gifts, nothing else."
+    },
+    {
+      "id": "rp2",
+      "role": "Kiểm tra hành lý tại cửa khẩu (Baggage Inspection)",
+      "scenario": "Nhân viên hải quan yêu cầu bạn mở va-li để kiểm tra món đồ mua ở cửa hàng miễn thuế và bạn muốn hỏi xem có bị tính thuế hay giữ lại không.",
+      "question": "Sir/Ma'am, you have three bottles of perfume here, which is over the duty-free allowance. Please step over to the inspection desk.",
+      "targetChunks": [
+        "Does that mean [clause]?",
+        "What about [noun / V-ing]?"
+      ],
+      "sampleAnswer": "Oh, I'm sorry—I didn't realize the limit was lower here. Does that mean I have to pay customs duty on the extra bottle? What about the chocolates I bought at the airport?"
+    },
+    {
+      "id": "rp3",
+      "role": "Hỏi thông tin nhập cảnh cùng bạn đồng hành (Travel Prep)",
+      "scenario": "Bạn và người bạn đi du lịch nước ngoài đang chuẩn bị điền tờ khai hải quan trên máy bay và rà soát lại số lượng đồ mang theo.",
+      "question": "I'm filling out our customs form now. Are we bringing any wine or snacks we need to list?",
+      "targetChunks": [
+        "How much [uncountable noun] have you got?",
+        "How many [plural noun] have you got?"
+      ],
+      "sampleAnswer": "Good idea to double-check! How much coffee have you got in your suitcase, and how many bottles of fish sauce did you pack? We should make sure we declare anything required."
+    }
+  ],
+  "step5Prompts": [
+    "Đặt 2 câu hỏi đối chiếu cách dùng 'How much ... have you got?' (với danh từ không đếm được) và 'How many ... have you got?' (với danh từ số nhiều) trong tình huống du lịch.",
+    "Tự đóng vai hành khách đi qua quầy hải quan trả lời thật trung thực bằng tiếng Anh: trình hộ chiếu ('Certainly. Here it is.') và khai báo 2 món đồ bạn mang theo.",
+    "Dùng mẫu 'Does that mean ...?' để đặt 2 câu hỏi xác nhận hệ quả trong công việc hoặc khi đi sân bay (ví dụ: trễ chuyến bay, phải trả thêm phí)."
+  ]
+}

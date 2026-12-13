@@ -1,0 +1,758 @@
+{
+  "id": "dd-77-will-you-get-some-bread-for-me",
+  "order": 70,
+  "mediaType": "audio",
+  "audioSrc": "audio/lessons/77-will-you-get-some-bread-for-me.mp3",
+  "sourceUrl": "https://dailydictation.com/exercises/english-conversations/77-will-you-get-some-bread-for-me.475/listen-and-type",
+  "title": "77. Will You Get Some Bread For Me? — Bạn mua giùm tôi ít bánh mì nhé?",
+  "subtitle": "DailyDictation • Hội thoại A2 (10 câu)",
+  "source": "DailyDictation — English Conversations",
+  "level": "A2",
+  "topic": "Mua sắm & Nhờ vả hàng ngày",
+  "accents": [
+    "US (Nam – Nữ)"
+  ],
+  "start": 0,
+  "end": 33.29,
+  "context": "Đoạn hội thoại đời thường giữa hai người quen (trình độ A2): người A đang vội nên hỏi thăm tiệm bánh gần đó để đi mua bánh sinh nhật cho con gái tròn 10 tuổi. Tiện đường, người B nhờ A mua giùm ít bánh mì và hẹn sẽ gửi tiền lại khi A quay về.",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "A",
+      "text": "Is there a bakery near here?",
+      "vi": "Có tiệm bánh nào ở gần đây không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "bakery",
+          "detail": "Tiệm bánh mì, hiệu bánh ngọt (nơi nướng và bán bánh mì, bánh kem)."
+        },
+        {
+          "type": "speech",
+          "phrase": "there a",
+          "detail": "Nối âm /r/ cuối 'there' sang mạo từ 'a' thành /ðer‿ə/."
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "start": 2.42,
+      "end": 5.85,
+      "speaker": "B",
+      "text": "Yes, you can get there in five minutes.",
+      "vi": "Có chứ, bạn có thể đến đó trong năm phút thôi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get there",
+          "detail": "'get' đi với nơi chốn mang nghĩa 'đến, tới nơi' (get there = đến đó)."
+        },
+        {
+          "type": "speech",
+          "phrase": "you can get there in",
+          "detail": "'you can' đọc lướt thành /jə kən/; chặn nhẹ /t/ ở 'get' trước /ð/ và nối /r/ trong 'there in'."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "start": 6.4,
+      "end": 9.09,
+      "speaker": "A",
+      "text": "That's good. I don't have much time.",
+      "vi": "Tốt quá. Tôi không có nhiều thời gian.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "much time",
+          "detail": "'much' đi với danh từ không đếm được ('time') trong câu phủ định và câu hỏi."
+        },
+        {
+          "type": "speech",
+          "phrase": "don't have",
+          "detail": "Khi nói nhanh, âm /t/ ở cuối 'don't' thường đọc nhẹ hoặc lược đi trước /h/ của 'have'."
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "start": 9.64,
+      "end": 12.23,
+      "speaker": "B",
+      "text": "Why are you going to the bakery?",
+      "vi": "Sao bạn lại định đến tiệm bánh thế?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "going to",
+          "detail": "Thì hiện tại tiếp diễn diễn tả dự định sắp làm ngay lập tức ('đi đến tiệm bánh')."
+        },
+        {
+          "type": "speech",
+          "phrase": "Why are you",
+          "detail": "Nối bán nguyên âm /j/ giữa 'Why' và 'are', giảm 'are you' thành /waɪ‿jər.jə/."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "start": 12.78,
+      "end": 14.66,
+      "speaker": "A",
+      "text": "To buy a birthday cake.",
+      "vi": "Để mua một chiếc bánh sinh nhật.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "To buy",
+          "detail": "Câu trả lời rút gọn bắt đầu bằng 'To + V' để nêu mục đích trả lời cho câu hỏi 'Why...?'"
+        },
+        {
+          "type": "speech",
+          "phrase": "buy a",
+          "detail": "Nối bán nguyên âm /j/ tự nhiên giữa 'buy' và 'a' nghe thành /baɪ‿jə/."
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "start": 15.21,
+      "end": 17.39,
+      "speaker": "B",
+      "text": "Whose birthday is it?",
+      "vi": "Sinh nhật của ai vậy?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "Whose",
+          "detail": "Từ để hỏi sở hữu ('của ai'), phát âm giống hệt 'who's' (/huːz/) nhưng viết và dùng hoàn toàn khác."
+        },
+        {
+          "type": "speech",
+          "phrase": "is it",
+          "detail": "Nối âm /z/ cuối 'is' sang 'it' thành /ɪz‿ɪt/."
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "start": 17.94,
+      "end": 20.32,
+      "speaker": "A",
+      "text": "My daughter's. She's ten.",
+      "vi": "Của con gái tôi. Con bé lên mười rồi.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "My daughter's",
+          "detail": "Sở hữu cách rút gọn của 'My daughter's birthday' — bỏ danh từ lặp lại để câu tự nhiên hơn."
+        },
+        {
+          "type": "speech",
+          "phrase": "daughter's",
+          "detail": "Trong giọng Mỹ, âm /t/ ở giữa 'daughter' đọc thành flap T nhẹ: /ˈdɔː.t̬ərz/."
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "start": 20.87,
+      "end": 25.16,
+      "speaker": "B",
+      "text": "That's nice. Will you get some bread for me?",
+      "vi": "Dễ thương quá. Bạn mua giùm tôi ít bánh mì được không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get some bread for me",
+          "detail": "Trong ngữ cảnh đi mua sắm, 'get something for someone' mang nghĩa mua giùm / lấy giúp ai đó."
+        },
+        {
+          "type": "speech",
+          "phrase": "Will you ... some ... for",
+          "detail": "'Will you' đọc nối nhanh thành /wɪl.jə/; 'some' giảm thành /səm/ và 'for' giảm thành /fər/."
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "start": 25.71,
+      "end": 28.06,
+      "speaker": "A",
+      "text": "Sure, do you want anything else?",
+      "vi": "Được thôi, bạn có muốn mua thêm gì nữa không?",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "anything else",
+          "detail": "Cụm rất thông dụng trong giao tiếp và bán hàng, nghĩa là 'còn thứ gì khác nữa không'."
+        },
+        {
+          "type": "speech",
+          "phrase": "do you want anything",
+          "detail": "'do you' giảm thành /dəjə/; âm /t/ sau /n/ trong 'want' thường đọc nhẹ gần như /wɑːn‿ˈen.i.θɪŋ/."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 28.61,
+      "end": 33.29,
+      "speaker": "B",
+      "text": "No, thanks. I'll pay you when you get back.",
+      "vi": "Không, cảm ơn nhé. Khi nào bạn về tôi sẽ gửi tiền.",
+      "notes": [
+        {
+          "type": "vocab",
+          "phrase": "get back",
+          "detail": "Cụm động từ nghĩa là quay về, trở lại (lưu ý sau 'when' dùng thì hiện tại đơn, không dùng 'will')."
+        },
+        {
+          "type": "speech",
+          "phrase": "when you get back",
+          "detail": "Giảm 'you' thành /jə/ (/wen.jə/); âm /t/ cuối 'get' chặn hơi nhẹ trước phụ âm /b/ của 'back'."
+        }
+      ]
+    }
+  ],
+  "troubleSpots": [
+    {
+      "lineId": "l1",
+      "time": 0.0,
+      "phrase": "Is there a bakery near here?",
+      "pronounced": "ɪz ðer-ə BAY-kər-ee nɪr hɪr",
+      "explain": "Nối âm /r/ giữa 'there' và 'a' (/ðer‿ə/); 'bakery' khi nói nhanh giọng Mỹ có thể nghe gọn thành /ˈbeɪ.kri/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l2",
+      "time": 2.42,
+      "phrase": "you can get there in five minutes",
+      "pronounced": "yə kən get ðer-ɪn fayv MIN-ɪts",
+      "explain": "'you can' đọc lướt rất nhẹ (/jə kən/), chặn âm /t/ của 'get' trước /ð/ của 'there', nối /r/ sang 'in'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l3",
+      "time": 6.4,
+      "phrase": "I don't have much time.",
+      "pronounced": "ay dohn hæv mʌtʃ taym",
+      "explain": "Nuốt nhẹ âm /t/ ở cuối 'don't' trước /h/ của 'have' để nói tự nhiên; nhấn trọng âm vào 'much' và 'time'.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l4",
+      "time": 9.64,
+      "phrase": "Why are you going to the bakery?",
+      "pronounced": "way-yər-yə GOH-ɪŋ tə ðə BAY-kər-ee",
+      "explain": "Nối /j/ giữa 'Why' và 'are', giảm 'are you' thành /ər.jə/, và giảm giới từ 'to' thành /tə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l5",
+      "time": 12.78,
+      "phrase": "To buy a birthday cake.",
+      "pronounced": "tə BAY-yə BƏRTH-day kayk",
+      "explain": "Giảm 'To' đầu câu thành /tə/, nối bán nguyên âm /j/ giữa 'buy' và 'a', phát âm rõ âm /θ/ của 'birthday'.",
+      "level": "A1"
+    },
+    {
+      "lineId": "l6",
+      "time": 15.21,
+      "phrase": "Whose birthday is it?",
+      "pronounced": "hooz BƏRTH-day-yɪ-zɪt",
+      "explain": "'Whose' đồng âm với 'who's' (/huːz/); nối liền 'is it' thành /ɪz‿ɪt/ ở cuối câu hỏi.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l8",
+      "time": 20.87,
+      "phrase": "Will you get some bread for me?",
+      "pronounced": "wɪl-yə get səm bred fər mee",
+      "explain": "'Will you' nối nhanh thành /wɪl.jə/; các từ chức năng 'some' và 'for' đều giảm thành nguyên âm yếu /ə/.",
+      "level": "A2"
+    },
+    {
+      "lineId": "l9",
+      "time": 25.71,
+      "phrase": "do you want anything else?",
+      "pronounced": "də-yə WAHN-EN-ee-θɪŋ els",
+      "explain": "'do you' giảm thành /dəjə/; trong giọng Mỹ nói nhanh, âm /t/ sau /n/ trong 'want' nối sang 'anything' gần như biến mất.",
+      "level": "B1"
+    },
+    {
+      "lineId": "l10",
+      "time": 28.61,
+      "phrase": "I'll pay you when you get back.",
+      "pronounced": "ayl PAY-yoo wen-yə get bæk",
+      "explain": "Rút gọn 'I'll' (/aɪl/), nối mềm 'pay you', giảm 'you' thứ hai thành /jə/ và chặn nhẹ /t/ của 'get' trước /b/.",
+      "level": "A2"
+    }
+  ],
+  "vocab": [
+    {
+      "lineId": "l1",
+      "word": "bakery",
+      "ipa": "/ˈbeɪkəri/",
+      "pos": "n",
+      "meaning": "tiệm bánh mì, hiệu bánh ngọt",
+      "example": "Is there a bakery near here?",
+      "time": 0.0,
+      "level": "A2",
+      "ipaUk": "/ˈbeɪkəri/"
+    },
+    {
+      "lineId": "l1",
+      "word": "near",
+      "ipa": "/nɪr/",
+      "pos": "prep",
+      "meaning": "gần",
+      "example": "Is there a bakery near here?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/nɪə(r)/"
+    },
+    {
+      "lineId": "l1",
+      "word": "here",
+      "ipa": "/hɪr/",
+      "pos": "adv",
+      "meaning": "ở đây",
+      "example": "Is there a bakery near here?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/hɪə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "v",
+      "meaning": "đến, tới (một địa điểm); mua, lấy",
+      "example": "Yes, you can get there in five minutes.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɡet/"
+    },
+    {
+      "lineId": "l2",
+      "word": "there",
+      "ipa": "/ðer/",
+      "pos": "adv",
+      "meaning": "ở đó, tới đó",
+      "example": "Yes, you can get there in five minutes.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ðeə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "word": "five",
+      "ipa": "/faɪv/",
+      "pos": "num",
+      "meaning": "năm, số 5",
+      "example": "Yes, you can get there in five minutes.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/faɪv/"
+    },
+    {
+      "lineId": "l2",
+      "word": "minutes",
+      "ipa": "/ˈmɪnɪts/",
+      "pos": "n",
+      "meaning": "phút (số nhiều của minute)",
+      "example": "Yes, you can get there in five minutes.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ˈmɪnɪts/"
+    },
+    {
+      "lineId": "l3",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "pos": "adj",
+      "meaning": "tốt, hay",
+      "example": "That's good. I don't have much time.",
+      "time": 6.4,
+      "level": "A1",
+      "ipaUk": "/ɡʊd/"
+    },
+    {
+      "lineId": "l3",
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "v",
+      "meaning": "có (thời gian, đồ vật)",
+      "example": "That's good. I don't have much time.",
+      "time": 6.4,
+      "level": "A1",
+      "ipaUk": "/hæv/"
+    },
+    {
+      "lineId": "l3",
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "det",
+      "meaning": "nhiều (dùng với danh từ không đếm được)",
+      "example": "That's good. I don't have much time.",
+      "time": 6.4,
+      "level": "A1",
+      "ipaUk": "/mʌtʃ/"
+    },
+    {
+      "lineId": "l3",
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "n",
+      "meaning": "thời gian",
+      "example": "That's good. I don't have much time.",
+      "time": 6.4,
+      "level": "A1",
+      "ipaUk": "/taɪm/"
+    },
+    {
+      "lineId": "l4",
+      "word": "going",
+      "ipa": "/ˈɡəʊɪŋ/",
+      "pos": "v",
+      "meaning": "đang đi, sắp đi (V-ing của go)",
+      "example": "Why are you going to the bakery?",
+      "time": 9.64,
+      "level": "A1",
+      "ipaUk": "/ˈɡəʊɪŋ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "buy",
+      "ipa": "/baɪ/",
+      "pos": "v",
+      "meaning": "mua",
+      "example": "To buy a birthday cake.",
+      "time": 12.78,
+      "level": "A1",
+      "ipaUk": "/baɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "birthday",
+      "ipa": "/ˈbɜːrθdeɪ/",
+      "pos": "n",
+      "meaning": "sinh nhật",
+      "example": "To buy a birthday cake.",
+      "time": 12.78,
+      "level": "A1",
+      "ipaUk": "/ˈbɜːθdeɪ/"
+    },
+    {
+      "lineId": "l5",
+      "word": "cake",
+      "ipa": "/keɪk/",
+      "pos": "n",
+      "meaning": "bánh ngọt, bánh kem",
+      "example": "To buy a birthday cake.",
+      "time": 12.78,
+      "level": "A1",
+      "ipaUk": "/keɪk/"
+    },
+    {
+      "lineId": "l6",
+      "word": "Whose",
+      "ipa": "/huːz/",
+      "pos": "det",
+      "meaning": "của ai (từ để hỏi sở hữu)",
+      "example": "Whose birthday is it?",
+      "time": 15.21,
+      "level": "A2",
+      "ipaUk": "/huːz/"
+    },
+    {
+      "lineId": "l7",
+      "word": "daughter's",
+      "ipa": "/ˈdɔːtərz/",
+      "pos": "n",
+      "meaning": "của con gái (sở hữu cách của daughter)",
+      "example": "My daughter's. She's ten.",
+      "time": 17.94,
+      "level": "A1",
+      "ipaUk": "/ˈdɔːtəz/"
+    },
+    {
+      "lineId": "l7",
+      "word": "ten",
+      "ipa": "/ten/",
+      "pos": "num",
+      "meaning": "mười, 10 tuổi",
+      "example": "My daughter's. She's ten.",
+      "time": 17.94,
+      "level": "A1",
+      "ipaUk": "/ten/"
+    },
+    {
+      "lineId": "l8",
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adj",
+      "meaning": "dễ thương, hay quá, tuyệt",
+      "example": "That's nice. Will you get some bread for me?",
+      "time": 20.87,
+      "level": "A1",
+      "ipaUk": "/naɪs/"
+    },
+    {
+      "lineId": "l8",
+      "word": "some",
+      "ipa": "/sʌm/",
+      "pos": "det",
+      "meaning": "một ít, một vài",
+      "example": "That's nice. Will you get some bread for me?",
+      "time": 20.87,
+      "level": "A1",
+      "ipaUk": "/sʌm/"
+    },
+    {
+      "lineId": "l8",
+      "word": "bread",
+      "ipa": "/bred/",
+      "pos": "n",
+      "meaning": "bánh mì",
+      "example": "That's nice. Will you get some bread for me?",
+      "time": 20.87,
+      "level": "A1",
+      "ipaUk": "/bred/"
+    },
+    {
+      "lineId": "l9",
+      "word": "Sure",
+      "ipa": "/ʃʊr/",
+      "pos": "adv",
+      "meaning": "chắc chắn rồi, được thôi",
+      "example": "Sure, do you want anything else?",
+      "time": 25.71,
+      "level": "A1",
+      "ipaUk": "/ʃʊə(r)/"
+    },
+    {
+      "lineId": "l9",
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "v",
+      "meaning": "muốn",
+      "example": "Sure, do you want anything else?",
+      "time": 25.71,
+      "level": "A1",
+      "ipaUk": "/wɒnt/"
+    },
+    {
+      "lineId": "l9",
+      "word": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pos": "pron",
+      "meaning": "bất cứ thứ gì",
+      "example": "Sure, do you want anything else?",
+      "time": 25.71,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ/"
+    },
+    {
+      "lineId": "l9",
+      "word": "else",
+      "ipa": "/els/",
+      "pos": "adv",
+      "meaning": "khác, nữa",
+      "example": "Sure, do you want anything else?",
+      "time": 25.71,
+      "level": "A1",
+      "ipaUk": "/els/"
+    },
+    {
+      "lineId": "l10",
+      "word": "thanks",
+      "ipa": "/θæŋks/",
+      "pos": "excl",
+      "meaning": "cảm ơn",
+      "example": "No, thanks. I'll pay you when you get back.",
+      "time": 28.61,
+      "level": "A1",
+      "ipaUk": "/θæŋks/"
+    },
+    {
+      "lineId": "l10",
+      "word": "pay",
+      "ipa": "/peɪ/",
+      "pos": "v",
+      "meaning": "trả tiền, thanh toán",
+      "example": "No, thanks. I'll pay you when you get back.",
+      "time": 28.61,
+      "level": "A1",
+      "ipaUk": "/peɪ/"
+    },
+    {
+      "lineId": "l10",
+      "word": "back",
+      "ipa": "/bæk/",
+      "pos": "adv",
+      "meaning": "trở lại, quay về (trong cụm get back)",
+      "example": "No, thanks. I'll pay you when you get back.",
+      "time": 28.61,
+      "level": "A1",
+      "ipaUk": "/bæk/"
+    }
+  ],
+  "phrases": [
+    {
+      "lineId": "l1",
+      "phrase": "near here",
+      "ipa": "/nɪr hɪr/",
+      "pos": "cụm giới từ",
+      "meaning": "ở gần đây",
+      "example": "Is there a bakery near here?",
+      "time": 0.0,
+      "level": "A1",
+      "ipaUk": "/nɪə hɪə(r)/"
+    },
+    {
+      "lineId": "l2",
+      "phrase": "get there",
+      "ipa": "/ɡet ðer/",
+      "pos": "cụm động từ",
+      "meaning": "đến đó, tới nơi đó",
+      "example": "Yes, you can get there in five minutes.",
+      "time": 2.42,
+      "level": "A1",
+      "ipaUk": "/ɡet ðeə(r)/"
+    },
+    {
+      "lineId": "l5",
+      "phrase": "birthday cake",
+      "ipa": "/ˈbɜːrθdeɪ keɪk/",
+      "pos": "cụm danh từ",
+      "meaning": "bánh sinh nhật",
+      "example": "To buy a birthday cake.",
+      "time": 12.78,
+      "level": "A1",
+      "ipaUk": "/ˈbɜːθdeɪ keɪk/"
+    },
+    {
+      "lineId": "l8",
+      "phrase": "get [something] for [someone]",
+      "ipa": "/ɡet ... fɔːr/",
+      "pos": "cụm động từ",
+      "meaning": "mua giùm / lấy giúp ai đó thứ gì",
+      "example": "That's nice. Will you get some bread for me?",
+      "time": 20.87,
+      "level": "A2",
+      "ipaUk": "/ɡet ... fɔː(r)/"
+    },
+    {
+      "lineId": "l9",
+      "phrase": "anything else",
+      "ipa": "/ˈeniθɪŋ els/",
+      "pos": "cụm đại từ",
+      "meaning": "còn gì nữa không, bất cứ thứ gì khác",
+      "example": "Sure, do you want anything else?",
+      "time": 25.71,
+      "level": "A1",
+      "ipaUk": "/ˈeniθɪŋ els/"
+    },
+    {
+      "lineId": "l10",
+      "phrase": "get back",
+      "ipa": "/ɡet bæk/",
+      "pos": "cụm động từ",
+      "meaning": "quay về, trở lại",
+      "example": "No, thanks. I'll pay you when you get back.",
+      "time": 28.61,
+      "level": "A2",
+      "ipaUk": "/ɡet bæk/"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "lineId": "l1",
+      "chunk": "Is there a [place] near here?",
+      "meaning": "Có [địa điểm] nào ở gần đây không?",
+      "nuance": "Mẫu câu cơ bản, lịch sự nhất để hỏi đường hoặc tìm cửa hàng, nhà thuốc, quán cà phê xung quanh.",
+      "quote": "Is there a bakery near here?",
+      "time": 0.0,
+      "examples": [
+        "Is there a pharmacy near here? I need some medicine.",
+        "Is there a coffee shop near here with good Wi-Fi?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c2",
+      "lineId": "l2",
+      "chunk": "You can get there in [duration].",
+      "meaning": "Bạn có thể đến đó trong vòng [khoảng thời gian].",
+      "nuance": "Dùng 'in + thời gian' để chỉ tổng thời gian cần thiết để tới nơi.",
+      "quote": "Yes, you can get there in five minutes.",
+      "time": 2.42,
+      "examples": [
+        "You can get there in ten minutes on foot.",
+        "You can get there in about twenty minutes if there's no traffic."
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c3",
+      "lineId": "l3",
+      "chunk": "I don't have much [uncountable noun].",
+      "meaning": "Tôi không có nhiều [danh từ không đếm được].",
+      "nuance": "Rất tự nhiên khi cần báo mình đang vội hoặc thiếu thứ gì đó (time, money, energy, patience).",
+      "quote": "That's good. I don't have much time.",
+      "time": 6.4,
+      "examples": [
+        "Sorry, I don't have much time before my next call.",
+        "I don't have much cash on me—do they take cards?"
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "c4",
+      "lineId": "l6",
+      "chunk": "Whose [noun] is it?",
+      "meaning": "Đó là [danh từ] của ai vậy?",
+      "nuance": "Dùng 'Whose + danh từ' để hỏi chủ nhân của đồ vật hoặc sự kiện (sinh nhật, ý tưởng, lượt của ai).",
+      "quote": "Whose birthday is it?",
+      "time": 15.21,
+      "examples": [
+        "Whose umbrella is it? Someone left it by the door.",
+        "Whose turn is it to make the coffee today?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c5",
+      "lineId": "l8",
+      "chunk": "Will you get some [item] for me?",
+      "meaning": "Bạn mua giùm tôi ít [món đồ] được không?",
+      "nuance": "Cách nhờ vả thân mật giữa bạn bè, đồng nghiệp hoặc người thân khi đối phương sắp ra ngoài.",
+      "quote": "That's nice. Will you get some bread for me?",
+      "time": 20.87,
+      "examples": [
+        "Will you get some milk for me if you stop by the store?",
+        "Will you get some iced coffee for me on your way back?"
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "c6",
+      "lineId": "l10",
+      "chunk": "I'll pay you when you get back.",
+      "meaning": "Khi nào bạn quay về tôi sẽ gửi tiền bạn.",
+      "nuance": "Lưu ý mệnh đề thời gian bắt đầu bằng 'when' luôn dùng thì hiện tại đơn ('when you get back', không dùng 'will get back').",
+      "quote": "No, thanks. I'll pay you when you get back.",
+      "time": 28.61,
+      "examples": [
+        "I'll pay you when you get back from lunch.",
+        "I'll send you the files when I get back to my desk."
+      ],
+      "level": "A2"
+    }
+  ]
+}
