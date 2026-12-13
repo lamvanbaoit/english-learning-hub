@@ -217,14 +217,28 @@
     ygWidget = new window.YG.Widget("ygWidgetContainer", {
       width: w,
       components: 8 + 64 + 16,
+      autoStart: 1,
+      videoQuality: "small",
       events: {
         onFetchDone: (e) => {
           if (e && e.totalResult === 0) {
-            const fbBtn = ygFallbackQuery && ygFallbackQuery !== ygPendingQuery
-              ? `<button class="btn sm primary" type="button" id="ygUseFallbackBtn">Thử khung: "${esc(ygFallbackQuery)}"</button>`
-              : "";
-            setYgStatus(`<span>Không có video khớp nguyên câu này trên YouGlish.</span>${fbBtn}`);
+            if (ygFallbackQuery && ygFallbackQuery !== ygPendingQuery) {
+              const fb = ygFallbackQuery;
+              ygFallbackQuery = "";
+              ygPendingQuery = fb;
+              const lbl = document.getElementById("ygQueryLbl");
+              const ext = document.getElementById("ygExtLink");
+              if (lbl) lbl.textContent = fb;
+              if (ext) ext.href = `https://youglish.com/pronounce/${encodeURIComponent(fb)}/english`;
+              setYgStatus(`<span>Không khớp nguyên câu → tự phát khung: <strong>${esc(fb)}</strong></span>`);
+              if (ygWidget && typeof ygWidget.fetch === "function") ygWidget.fetch(fb, "english");
+            } else {
+              setYgStatus(`<span>Không có video khớp câu này trên YouGlish — bấm <strong>Mở tab ↗</strong>.</span>`);
+            }
           } else {
+            if (ygWidget && typeof ygWidget.setDelayStart === "function") {
+              try { ygWidget.setDelayStart(0); } catch {}
+            }
             setYgStatus("");
           }
         },
@@ -233,6 +247,29 @@
         },
       },
     });
+  }
+
+  function preloadYouGlish() {
+    if (window.YG && typeof window.YG.Widget === "function") {
+      initYgWidget();
+      return;
+    }
+    if (ygScriptLoading) return;
+    ygScriptLoading = true;
+    window.onYouglishAPIReady = () => {
+      initYgWidget();
+      if (ygPendingQuery && ygWidget && typeof ygWidget.fetch === "function") {
+        ygWidget.fetch(ygPendingQuery, "english");
+      }
+    };
+    const sc = document.createElement("script");
+    sc.src = "https://youglish.com/public/emb/widget.js";
+    sc.async = true;
+    sc.onerror = () => {
+      ygScriptLoading = false;
+      if (ygPendingQuery) setYgStatus(`<span>Không kết nối được YouGlish — bấm <strong>Mở tab ↗</strong>.</span>`);
+    };
+    document.head.appendChild(sc);
   }
 
   function openYouGlish(query, fallback = "") {
@@ -251,26 +288,14 @@
     if (modal) modal.style.display = "block";
     setYgStatus("<span>Đang tải video YouGlish...</span>");
 
-    const runFetch = () => {
+    if (window.YG && typeof window.YG.Widget === "function") {
       initYgWidget();
       if (ygWidget && typeof ygWidget.fetch === "function") {
         ygWidget.fetch(ygPendingQuery, "english");
       }
-    };
-
-    if (window.YG && typeof window.YG.Widget === "function") {
-      runFetch();
       return;
     }
-    window.onYouglishAPIReady = runFetch;
-    if (!ygScriptLoading) {
-      ygScriptLoading = true;
-      const sc = document.createElement("script");
-      sc.src = "https://youglish.com/public/emb/widget.js";
-      sc.async = true;
-      sc.onerror = () => setYgStatus(`<span>Không kết nối được YouGlish — bấm <strong>Mở tab ↗</strong>.</span>`);
-      document.head.appendChild(sc);
-    }
+    preloadYouGlish();
   }
 
   function closeYouGlish() {
@@ -1127,6 +1152,7 @@
 
   // ---------- Tab 5: Mẫu câu áp dụng (kèm nhãn & lọc CEFR) ----------
   function renderPatternsTab(body, lesson) {
+    preloadYouGlish();
     const activeLvl = cefrFilterByTab.patterns || "all";
     const activeScope = scopeByTab.patterns || "lesson";
     const sourceLessons = activeScope === "all" ? LESSONS : [lesson];
