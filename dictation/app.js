@@ -884,8 +884,8 @@
             ${activeScope === "all" && cnt > 1 ? `<span class="freq-badge" title="Xuất hiện trong ${cnt} bài">×${cnt} bài</span>` : ""}
           </div>
           <div class="ipa-pair">
-            ${v.ipaUk ? `<span class="ipa-pill ipa-uk" title="Phiên âm Anh–Anh (Oxford UK)"><span class="acc">UK</span><span class="ipa">${esc(v.ipaUk)}</span></span>` : ""}
-            ${v.ipa ? `<span class="ipa-pill ipa-us" title="Phiên âm Anh–Mỹ (Oxford US)"><span class="acc">US</span><span class="ipa">${esc(v.ipa)}</span></span>` : ""}
+            ${v.ipaUk ? `<a class="ipa-pill ipa-uk" href="${oxUrl}" target="_blank" rel="noopener" title="Mở trên Oxford để nghe giọng Anh–Anh (UK)"><span class="acc">UK</span><span class="ipa">${esc(v.ipaUk)}</span></a>` : ""}
+            ${v.ipa ? `<a class="ipa-pill ipa-us" href="${oxUrl}" target="_blank" rel="noopener" title="Mở trên Oxford để nghe giọng Anh–Mỹ (US)"><span class="acc">US</span><span class="ipa">${esc(v.ipa)}</span></a>` : ""}
           </div>
         </td>
         <td>${esc(v.meaning)}</td>
