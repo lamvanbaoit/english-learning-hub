@@ -432,7 +432,7 @@ a { color: inherit; }
 }
 .dd-textarea:focus {
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.18);
 }
 .dd-textarea.ok { border-color: var(--success); background: var(--success-soft); }
 .dd-mic-float {
@@ -746,9 +746,9 @@ html[data-theme="dark"] {
 }
 
 [data-theme="dark"] .btn.primary,
-[data-theme="dark"] .btn.success,
 [data-theme="dark"] .chip.active,
-[data-theme="dark"] .dd-play-circle { color: #0f172a; }
+[data-theme="dark"] .dd-play-circle { color: #ffffff; }
+[data-theme="dark"] .btn.success { color: #0f172a; }
 
 /* Responsive */
 .sidebar-backdrop { display: none; }
@@ -895,9 +895,32 @@ html[data-theme="dark"] {
 
   /* Tab 1: Dictation */
   .dd-nav-bar { flex-wrap: wrap; gap: 6px; }
+  .dd-audio-strip {
+    border-radius: 14px;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .dd-prog-track { flex: 1 1 120px; }
+  .dd-textarea { resize: none; min-height: 84px; padding: 12px 46px 12px 12px; }
+  .dd-mic-float { right: 8px; bottom: 8px; }
   .dd-controls-row { flex-direction: column; align-items: stretch; gap: 8px; }
   .dd-actions { flex-wrap: wrap; gap: 6px; }
   .dd-actions .btn { flex: 1 1 auto; }
+
+  /* Avoid giant stacked floating pills covering text/buttons on mobile */
+  .rec-dock { display: none !important; }
+  .nb-btn {
+    right: 10px !important;
+    bottom: 12px !important;
+    padding: 7px 11px !important;
+    font-size: 12px !important;
+    opacity: 0.94;
+  }
+  .nb-panel {
+    right: 10px !important;
+    bottom: 58px !important;
+    width: calc(100vw - 20px) !important;
+  }
 
   /* Tab 2: Full Transcript — natural page scroll + sticky toolbar */
   .ft-toolbar {

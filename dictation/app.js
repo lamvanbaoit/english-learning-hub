@@ -1211,7 +1211,7 @@
                     </div>
                     <label class="pick-label">
                       <input type="checkbox" data-master-chunk="${esc(c.id)}" data-master-lesson="${esc(c._lessonId)}" ${mastered ? "checked" : ""} />
-                      ${mastered ? "✅ Đã dùng được" : "⬜ Đánh dấu dùng được"}
+                      ${mastered ? "Đã dùng được" : "Đánh dấu dùng được"}
                     </label>
                   </div>
                   ${c.nuance ? `<div class="pat-nuance">📌 ${esc(c.nuance)}</div>` : ""}
