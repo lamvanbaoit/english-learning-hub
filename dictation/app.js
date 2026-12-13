@@ -123,6 +123,7 @@
   localAudio.preload = "auto";
   let loadedAudioSrc = null;
   let isPlaying = false;
+  let audioPlaySeq = 0;
   let currentRate = 1;
   let playMode = "sentence"; // sentence | full
   let lastScrollId = null;
@@ -259,8 +260,10 @@
 
   function ensureAudioLoaded(lesson, autoPlay, sec) {
     if (!lesson || !lesson.audioSrc) return;
+    const seq = ++audioPlaySeq;
     if (ytPlayer && ytReady && typeof ytPlayer.pauseVideo === "function") ytPlayer.pauseVideo();
     const seekAndPlay = () => {
+      if (seq !== audioPlaySeq) return;
       try { localAudio.currentTime = Math.max(0, sec); } catch {}
       localAudio.playbackRate = currentRate;
       if (autoPlay) localAudio.play().catch(() => {});
@@ -338,6 +341,7 @@
   }
 
   function pauseClip() {
+    audioPlaySeq++;
     if (!localAudio.paused) localAudio.pause();
     if (ytPlayer && ytReady && typeof ytPlayer.pauseVideo === "function") ytPlayer.pauseVideo();
     isPlaying = false;
@@ -367,7 +371,7 @@
     const b2 = document.getElementById("ftPlayBtn");
     if (b2) b2.textContent = isPlaying ? "⏸ Tạm dừng" : (ftRepeat ? "▶ Lặp câu đang chọn" : "▶ Nghe từ câu đang chọn");
     const b3 = document.getElementById("refStopBtn");
-    if (b3) b3.hidden = !isPlaying;
+    if (b3) b3.style.display = isPlaying ? "" : "none";
   }
 
   function startTick() {
@@ -849,7 +853,7 @@
             </button>
           ` : ""}
           <button class="btn sm ${refRepeat ? "active" : ""}" type="button" id="refRepeatBtn" title="Khi BẬT, bấm ▶ hoặc 🔁 sẽ chỉ nghe lặp đúng 1 câu chứa từ đó trong file .mp3">🔁 Lặp 1 câu: ${refRepeat ? "BẬT" : "TẮT"}</button>
-          <button class="btn sm" type="button" id="refStopBtn" ${isPlaying ? "" : "hidden"} title="Dừng phát audio">⏸ Dừng</button>
+          <button class="btn sm" type="button" id="refStopBtn" style="display:${isPlaying ? "" : "none"}" title="Dừng phát audio">⏸ Dừng</button>
           ${!isAudioLesson(lesson) && activeScope === "lesson" ? `<button class="btn sm ${showVideoBox ? "active" : ""}" type="button" id="ddToggleVideo">${showVideoBox ? "🙈 Ẩn video" : "📺 Hiện video"}</button>` : ""}
         </div>
       </div>`;
@@ -1328,8 +1332,14 @@
     }
     const loopSec = e.target.closest("[data-loop-sec]");
     if (loopSec) {
-      const targetLessonId = loopSec.dataset.loopLesson;
+      const targetLessonId = loopSec.dataset.loopLesson || currentLessonId;
       const sec = Number(loopSec.dataset.loopSec);
+      const sameLooping = isPlaying && refRepeat && refLoopRange && refLoopRange.lessonId === targetLessonId
+        && sec >= refLoopRange.start - 0.2 && sec <= refLoopRange.end + 0.2;
+      if (sameLooping) {
+        pauseClip();
+        return;
+      }
       if (targetLessonId && targetLessonId !== currentLessonId) {
         selectLesson(targetLessonId);
       }
@@ -1447,6 +1457,11 @@
         e.preventDefault();
         moveToLine(lineIdx - 1, false);
         playSentence(lineIdx, ftRepeat ? "sentence" : "full");
+      }
+    } else if (currentTab === "vocab" || currentTab === "linking" || currentTab === "patterns") {
+      if (e.code === "Space" && isPlaying) {
+        e.preventDefault();
+        pauseClip();
       }
     }
   });
