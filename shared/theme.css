@@ -158,3 +158,13 @@
   --c-vocab: #60a5fa;
   --c-doc: #94a3b8;
 }
+
+/* iOS & Android touch ergonomics */
+button, a, select, input, textarea, [role="button"], .chip, .ft-row, .ipa-pill {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
