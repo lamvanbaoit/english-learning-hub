@@ -4,6 +4,8 @@
  */
 (function () {
   const LESSONS = Array.isArray(window.VIDEO_LESSONS) ? window.VIDEO_LESSONS : [];
+  const OXFORD_AUDIO = (window.OXFORD_AUDIO && typeof window.OXFORD_AUDIO === "object") ? window.OXFORD_AUDIO : {};
+  const wordAudio = new Audio();
   const STATE_KEY = "video_int_state";
   const DAYLOG_KEY = "video_int_daylog";
   const LAST_KEY = "video_int_last";
@@ -173,6 +175,26 @@
     if (lineIdx < 0) lineIdx = 0;
     if (lineIdx >= lesson.lines.length) lineIdx = lesson.lines.length - 1;
     return lesson.lines[lineIdx];
+  }
+
+  function playOxfordWord(term, acc, fallbackSec, fallbackLessonId) {
+    const key = String(term || "").trim().toLowerCase();
+    const entry = OXFORD_AUDIO[key];
+    const url = entry && (entry[acc] || entry.us || entry.uk);
+    if (url) {
+      pauseClip();
+      wordAudio.pause();
+      wordAudio.src = url;
+      wordAudio.playbackRate = 1;
+      wordAudio.play().catch(() => showToast("Không phát được audio Oxford cho từ này."));
+      return;
+    }
+    if (fallbackSec !== undefined && fallbackSec !== null && !Number.isNaN(Number(fallbackSec))) {
+      if (fallbackLessonId && fallbackLessonId !== currentLessonId) selectLesson(fallbackLessonId);
+      playAtSecond(Number(fallbackSec), false);
+      return;
+    }
+    showToast("Từ/cụm này chưa có file audio lẻ Oxford — bấm Ox ↗ để mở từ điển.");
   }
 
   // ---------- Audio / Chime ----------
@@ -884,8 +906,8 @@
             ${activeScope === "all" && cnt > 1 ? `<span class="freq-badge" title="Xuất hiện trong ${cnt} bài">×${cnt} bài</span>` : ""}
           </div>
           <div class="ipa-pair">
-            ${v.ipaUk ? `<a class="ipa-pill ipa-uk" href="${oxUrl}" target="_blank" rel="noopener" title="Mở trên Oxford để nghe giọng Anh–Anh (UK)"><span class="acc">UK</span><span class="ipa">${esc(v.ipaUk)}</span></a>` : ""}
-            ${v.ipa ? `<a class="ipa-pill ipa-us" href="${oxUrl}" target="_blank" rel="noopener" title="Mở trên Oxford để nghe giọng Anh–Mỹ (US)"><span class="acc">US</span><span class="ipa">${esc(v.ipa)}</span></a>` : ""}
+            ${v.ipaUk ? `<button class="ipa-pill ipa-uk" type="button" data-ox-word="${esc(v[textKey])}" data-ox-acc="uk" ${v.time !== undefined ? `data-ox-sec="${v.time}"` : ""} ${activeScope === "all" && v._lessonId !== lesson.id ? `data-ox-lesson="${esc(v._lessonId)}"` : ""} title="Bấm để nghe ngay giọng Anh–Anh (Oxford UK)"><span class="acc">UK</span><span class="ipa">${esc(v.ipaUk)}</span></button>` : ""}
+            ${v.ipa ? `<button class="ipa-pill ipa-us" type="button" data-ox-word="${esc(v[textKey])}" data-ox-acc="us" ${v.time !== undefined ? `data-ox-sec="${v.time}"` : ""} ${activeScope === "all" && v._lessonId !== lesson.id ? `data-ox-lesson="${esc(v._lessonId)}"` : ""} title="Bấm để nghe ngay giọng Anh–Mỹ (Oxford US)"><span class="acc">US</span><span class="ipa">${esc(v.ipa)}</span></button>` : ""}
           </div>
         </td>
         <td>${esc(v.meaning)}</td>
@@ -1300,6 +1322,11 @@
     }
     if (e.target.closest("#refStopBtn")) {
       pauseClip();
+      return;
+    }
+    const oxBtn = e.target.closest("[data-ox-word]");
+    if (oxBtn) {
+      playOxfordWord(oxBtn.dataset.oxWord, oxBtn.dataset.oxAcc || "us", oxBtn.dataset.oxSec, oxBtn.dataset.oxLesson);
       return;
     }
     const loopSec = e.target.closest("[data-loop-sec]");
