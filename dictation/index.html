@@ -78,12 +78,29 @@
     </main>
   </div>
 
+  <div class="yg-modal" id="ygModal" style="display:none">
+    <div class="yg-head">
+      <div class="yg-title-wrap">
+        <strong>🎬 YouGlish (giọng người thật)</strong>
+        <span class="yg-query" id="ygQueryLbl"></span>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <a class="btn sm" id="ygExtLink" href="#" target="_blank" rel="noopener">Mở tab ↗</a>
+        <button class="btn sm" type="button" id="ygCloseBtn" title="Đóng">✕</button>
+      </div>
+    </div>
+    <div class="yg-status" id="ygStatus"></div>
+    <div class="yg-body">
+      <div id="ygWidgetContainer"></div>
+    </div>
+  </div>
+
   <div class="toast" id="toast"></div>
 
   <script src="lessons_data.js"></script>
   <script src="oxford_audio.js?v=20261213-4"></script>
   <script src="../shared/recorder.js"></script>
   <script src="../shared/notebook.js"></script>
-  <script src="app.js?v=20261213-4"></script>
+  <script src="app.js?v=20261213-5"></script>
 </body>
 </html>

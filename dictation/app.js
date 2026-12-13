@@ -197,6 +197,90 @@
     showToast("Từ/cụm này chưa có file audio lẻ Oxford — bấm Ox ↗ để mở từ điển.");
   }
 
+  // ---------- Embedded YouGlish Mini-Player ----------
+  let ygWidget = null;
+  let ygPendingQuery = null;
+  let ygFallbackQuery = "";
+  let ygScriptLoading = false;
+
+  function setYgStatus(html) {
+    const stEl = document.getElementById("ygStatus");
+    if (!stEl) return;
+    if (!html) { stEl.style.display = "none"; stEl.innerHTML = ""; return; }
+    stEl.style.display = "flex";
+    stEl.innerHTML = html;
+  }
+
+  function initYgWidget() {
+    if (ygWidget || !window.YG || typeof window.YG.Widget !== "function") return;
+    const w = Math.min(440, Math.max(280, window.innerWidth - 48));
+    ygWidget = new window.YG.Widget("ygWidgetContainer", {
+      width: w,
+      components: 8 + 64 + 16,
+      events: {
+        onFetchDone: (e) => {
+          if (e && e.totalResult === 0) {
+            const fbBtn = ygFallbackQuery && ygFallbackQuery !== ygPendingQuery
+              ? `<button class="btn sm primary" type="button" id="ygUseFallbackBtn">Thử khung: "${esc(ygFallbackQuery)}"</button>`
+              : "";
+            setYgStatus(`<span>Không có video khớp nguyên câu này trên YouGlish.</span>${fbBtn}`);
+          } else {
+            setYgStatus("");
+          }
+        },
+        onError: () => {
+          setYgStatus(`<span>Không tải được trình phát YouGlish nhúng — hãy bấm <strong>Mở tab ↗</strong>.</span>`);
+        },
+      },
+    });
+  }
+
+  function openYouGlish(query, fallback = "") {
+    const q = String(query || "").trim();
+    if (!q) return;
+    pauseClip();
+    wordAudio.pause();
+    ygPendingQuery = q;
+    ygFallbackQuery = String(fallback || "").trim();
+
+    const modal = document.getElementById("ygModal");
+    const lbl = document.getElementById("ygQueryLbl");
+    const ext = document.getElementById("ygExtLink");
+    if (lbl) lbl.textContent = q;
+    if (ext) ext.href = `https://youglish.com/pronounce/${encodeURIComponent(q)}/english`;
+    if (modal) modal.style.display = "block";
+    setYgStatus("<span>Đang tải video YouGlish...</span>");
+
+    const runFetch = () => {
+      initYgWidget();
+      if (ygWidget && typeof ygWidget.fetch === "function") {
+        ygWidget.fetch(ygPendingQuery, "english");
+      }
+    };
+
+    if (window.YG && typeof window.YG.Widget === "function") {
+      runFetch();
+      return;
+    }
+    window.onYouglishAPIReady = runFetch;
+    if (!ygScriptLoading) {
+      ygScriptLoading = true;
+      const sc = document.createElement("script");
+      sc.src = "https://youglish.com/public/emb/widget.js";
+      sc.async = true;
+      sc.onerror = () => setYgStatus(`<span>Không kết nối được YouGlish — bấm <strong>Mở tab ↗</strong>.</span>`);
+      document.head.appendChild(sc);
+    }
+  }
+
+  function closeYouGlish() {
+    const modal = document.getElementById("ygModal");
+    if (modal) modal.style.display = "none";
+    if (ygWidget && typeof ygWidget.pause === "function") {
+      try { ygWidget.pause(); } catch {}
+    }
+  }
+
   // ---------- Audio / Chime ----------
   function clearAudioTimers() {}
 
@@ -1099,13 +1183,17 @@
                       </div>
                     ` : ""}
                   </div>` : ""}
-                  ${(c.examples || []).map((ex) => `
+                  ${(c.examples || []).map((ex) => {
+                    const formulaClean = c.chunk.replace(/\[.*?\]/g, "").trim();
+                    return `
                     <div class="pat-ex-row">
                       <span>💼 ${esc(ex)}</span>
-                    </div>
-                  `).join("")}
+                      <button class="btn sm" type="button" data-yg-query="${esc(ex)}" data-yg-fallback="${esc(formulaClean)}" title="Nghe người thật nói câu này ngay tại chỗ (YouGlish)">🎬 Nghe thật</button>
+                    </div>`;
+                  }).join("")}
                   <div style="display:flex;gap:8px;flex-wrap:wrap">
-                    <a class="btn sm" href="${ygUrl}" target="_blank" rel="noopener">🔍 YouGlish ↗</a>
+                    <button class="btn sm" type="button" data-yg-query="${esc(c.chunk.replace(/\[.*?\]/g, "").trim())}" title="Nghe nhiều người thật nói khung câu này ngay tại chỗ">🔍 YouGlish tại chỗ</button>
+                    <a class="btn sm" href="${ygUrl}" target="_blank" rel="noopener">↗ Tab mới</a>
                   </div>
                 </div>`;
               }).join("")}
@@ -1205,6 +1293,12 @@
   });
   document.getElementById("tipBar").addEventListener("click", (e) => {
     if (e.target.closest("#nextTipBtn")) { tipIdx++; renderTipBar(); }
+  });
+  document.getElementById("ygCloseBtn")?.addEventListener("click", closeYouGlish);
+  document.getElementById("ygStatus")?.addEventListener("click", (e) => {
+    if (e.target.closest("#ygUseFallbackBtn") && ygFallbackQuery) {
+      openYouGlish(ygFallbackQuery);
+    }
   });
 
   document.getElementById("tabBody").addEventListener("click", (e) => {
@@ -1327,6 +1421,11 @@
     const oxBtn = e.target.closest("[data-ox-word]");
     if (oxBtn) {
       playOxfordWord(oxBtn.dataset.oxWord, oxBtn.dataset.oxAcc || "us", oxBtn.dataset.oxSec, oxBtn.dataset.oxLesson);
+      return;
+    }
+    const ygBtn = e.target.closest("[data-yg-query]");
+    if (ygBtn) {
+      openYouGlish(ygBtn.dataset.ygQuery, ygBtn.dataset.ygFallback || "");
       return;
     }
     const loopSec = e.target.closest("[data-loop-sec]");

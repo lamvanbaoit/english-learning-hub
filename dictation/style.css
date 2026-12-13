@@ -774,3 +774,56 @@ html[data-theme="dark"] {
   }
   .dd-card { padding: 14px; }
 }
+
+.yg-modal {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: min(460px, calc(100vw - 24px));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
+  z-index: 1200;
+  overflow: hidden;
+}
+.yg-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+.yg-title-wrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  font-size: 13px;
+}
+.yg-query {
+  font-size: 12px;
+  color: var(--primary);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.yg-status {
+  padding: 6px 12px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.yg-body {
+  padding: 8px;
+  background: var(--surface);
+  max-height: 70vh;
+  overflow: auto;
+}
+.yg-body iframe { width: 100% !important; max-width: 100%; border-radius: 8px; }
