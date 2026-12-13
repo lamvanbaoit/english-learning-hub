@@ -7,30 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/theme.css?v=20261213-9">
 <style>
-:root {
-  --bg: #f8fafc; --surface: #ffffff; --surface-2: #f1f5f9; --border: #e2e8f0;
-  --text: #0f172a; --muted: #475569; --accent: #4f46e5; --accent-soft: #eef2ff;
-  --shadow: 0 10px 30px -12px rgba(15,23,42,.18);
-  --c-listen: #0d9488; --c-speak: #9333ea; --c-pattern: #ea580c; --c-vocab: #2563eb; --c-doc: #ca8a04;
-  --ok: #16a34a; --warn: #d97706;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0b1120; --surface: #131c2f; --surface-2: #0f172a; --border: #26324a;
-    --text: #f1f5f9; --muted: #94a3b8; --accent: #818cf8; --accent-soft: rgba(129,140,248,.14);
-    --shadow: 0 16px 36px -14px rgba(0,0,0,.6);
-    --c-listen: #2dd4bf; --c-speak: #c084fc; --c-pattern: #fb923c; --c-vocab: #60a5fa; --c-doc: #facc15;
-    --ok: #4ade80; --warn: #fbbf24;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #0b1120; --surface: #131c2f; --surface-2: #0f172a; --border: #26324a;
-  --text: #f1f5f9; --muted: #94a3b8; --accent: #818cf8; --accent-soft: rgba(129,140,248,.14);
-  --shadow: 0 16px 36px -14px rgba(0,0,0,.6);
-  --c-listen: #2dd4bf; --c-speak: #c084fc; --c-pattern: #fb923c; --c-vocab: #60a5fa; --c-doc: #facc15;
-  --ok: #4ade80; --warn: #fbbf24;
-}
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
 a { color: inherit; }
