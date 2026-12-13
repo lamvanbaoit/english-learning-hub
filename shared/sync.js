@@ -5,7 +5,7 @@
  */
 (function () {
   if (window.Sync) return;
-  const GOOGLE_CLIENT_ID = ""; // Dán Google OAuth Client ID vào đây để dùng trên mọi máy không cần nhập tay
+  const GOOGLE_CLIENT_ID = "903706781466-gt4lco8s3kcm69tiktnj162nqdfnf28j.apps.googleusercontent.com";
   const DRIVE_FILE = "english_hub_progress.json";
   const DRIVE_SCOPE = "https://www.googleapis.com/auth/drive.appdata https://www.googleapis.com/auth/userinfo.email";
   const PREFIXES = ["hub:", "mau_cau_", "btfl_", "dtfl_", "etfl_", "speak_now_", "video_int_"];
