@@ -3,7 +3,11 @@
  * Lưu tiến độ ở localStorage (prefix "video_int_"), đồng bộ qua shared/sync.js. Không cần API key.
  */
 (function () {
-  const LESSONS = Array.isArray(window.VIDEO_LESSONS) ? window.VIDEO_LESSONS : [];
+  const LESSONS = [
+    ...(Array.isArray(window.VIDEO_LESSONS) ? window.VIDEO_LESSONS : []),
+    ...(Array.isArray(window.SHORT_STORIES) ? window.SHORT_STORIES : []),
+  ];
+  const lessonCat = (l) => (l && l.category) || "conversations";
   const OXFORD_AUDIO = (window.OXFORD_AUDIO && typeof window.OXFORD_AUDIO === "object") ? window.OXFORD_AUDIO : {};
   const wordAudio = new Audio();
   const STATE_KEY = "video_int_state";
@@ -74,9 +78,11 @@
   const VALID_TABS = new Set(["dictation", "transcript", "vocab", "linking", "patterns"]);
   let currentLessonId = (LESSONS.find((l) => l.id === lastSaved.lessonId) || LESSONS[0] || {}).id || "";
   let currentTab = VALID_TABS.has(lastSaved.tab) ? lastSaved.tab : "dictation";
+  let courseMode = lessonCat(LESSONS.find((l) => l.id === currentLessonId) || LESSONS[0]);
   let searchQuery = "";
   let filterMode = "all";
   let levelMode = "all";
+  const activeCourseLessons = () => LESSONS.filter((l) => lessonCat(l) === courseMode);
 
   // Pre-build normalized search index per lesson (title, topic, lines, vocab+meaning, phrases+meaning, chunks+meaning)
   const SEARCH_INDEX = new Map(LESSONS.map((l) => [
@@ -647,11 +653,22 @@
   // ---------- Render UI ----------
   function renderSidebar() {
     const q = norm(searchQuery.trim());
-    const doneLessons = LESSONS.filter((l) => getLessonState(l).completed).length;
-    document.getElementById("lessonBadge").textContent = `${LESSONS.length} bài`;
-    document.getElementById("overallFill").style.width = LESSONS.length ? `${(doneLessons / LESSONS.length) * 100}%` : "0%";
+    const convCount = LESSONS.filter((l) => lessonCat(l) === "conversations").length;
+    const storyCount = LESSONS.filter((l) => lessonCat(l) === "short-stories").length;
+    const cConv = document.getElementById("cntConv");
+    const cSt = document.getElementById("cntStories");
+    if (cConv) cConv.textContent = String(convCount);
+    if (cSt) cSt.textContent = String(storyCount);
+    document.querySelectorAll("#courseSwitch .cs-btn").forEach((b) => {
+      b.classList.toggle("active", b.dataset.course === courseMode);
+    });
 
-    const visible = LESSONS.filter((l) => {
+    const pool = activeCourseLessons();
+    const doneLessons = pool.filter((l) => getLessonState(l).completed).length;
+    document.getElementById("lessonBadge").textContent = `${LESSONS.length} bài`;
+    document.getElementById("overallFill").style.width = pool.length ? `${(doneLessons / pool.length) * 100}%` : "0%";
+
+    const visible = pool.filter((l) => {
       const st = getLessonState(l);
       if (filterMode === "done" && !st.completed) return false;
       if (filterMode === "todo" && st.completed) return false;
@@ -661,8 +678,8 @@
     });
 
     document.getElementById("overallText").textContent = (q || filterMode !== "all" || levelMode !== "all")
-      ? `${visible.length}/${LESSONS.length} khớp`
-      : `${doneLessons}/${LESSONS.length} xong`;
+      ? `${visible.length}/${pool.length} khớp`
+      : `${doneLessons}/${pool.length} xong`;
 
     const listEl = document.getElementById("lessonList");
     listEl.innerHTML = visible.length ? visible.map((l) => {
@@ -689,9 +706,10 @@
   function renderHeader() {
     const lesson = currentLesson();
     if (!lesson) return;
-    const idx = LESSONS.findIndex((l) => l.id === lesson.id);
-    const prevL = idx > 0 ? LESSONS[idx - 1] : null;
-    const nextL = idx >= 0 && idx < LESSONS.length - 1 ? LESSONS[idx + 1] : null;
+    const pool = activeCourseLessons();
+    const idx = pool.findIndex((l) => l.id === lesson.id);
+    const prevL = idx > 0 ? pool[idx - 1] : null;
+    const nextL = idx >= 0 && idx < pool.length - 1 ? pool[idx + 1] : null;
     document.getElementById("topbar-breadcrumb").textContent = lesson.title;
     document.getElementById("lessonHeader").innerHTML = `
       <div>
@@ -964,7 +982,7 @@
         </div>
         <div class="filters">
           <button class="chip ${activeScope === "lesson" ? "active" : ""}" type="button" data-ref-scope="lesson">Bài này</button>
-          <button class="chip ${activeScope === "all" ? "active" : ""}" type="button" data-ref-scope="all">📚 Tất cả ${LESSONS.length} bài</button>
+          <button class="chip ${activeScope === "all" ? "active" : ""}" type="button" data-ref-scope="all">📚 Tất cả ${activeCourseLessons().length} bài</button>
           ${activeScope === "all" && activeSort !== undefined ? `
             <button class="chip ${activeSort === "freq" ? "active" : ""}" type="button" data-ref-sort="${activeSort === "freq" ? "order" : "freq"}" title="Sắp xếp theo số bài xuất hiện">
               ${activeSort === "freq" ? "🔥 Gặp nhiều nhất" : "↕️ Xếp theo tần suất"}
@@ -995,7 +1013,7 @@
     const activeLvl = cefrFilterByTab.vocab || "all";
     const activeScope = scopeByTab.vocab || "lesson";
     const activeSort = sortByTab.vocab || "order";
-    const sourceLessons = activeScope === "all" ? LESSONS : [lesson];
+    const sourceLessons = activeScope === "all" ? activeCourseLessons() : [lesson];
 
     const rawVocab = [];
     const rawPhrases = [];
@@ -1108,7 +1126,7 @@
     const activeLvl = cefrFilterByTab.linking || "all";
     const activeScope = scopeByTab.linking || "lesson";
     const activeSort = sortByTab.linking || "order";
-    const sourceLessons = activeScope === "all" ? LESSONS : [lesson];
+    const sourceLessons = activeScope === "all" ? activeCourseLessons() : [lesson];
 
     const rawLinking = [];
     sourceLessons.forEach((l) => {
@@ -1170,7 +1188,7 @@
     preloadYouGlish();
     const activeLvl = cefrFilterByTab.patterns || "all";
     const activeScope = scopeByTab.patterns || "lesson";
-    const sourceLessons = activeScope === "all" ? LESSONS : [lesson];
+    const sourceLessons = activeScope === "all" ? activeCourseLessons() : [lesson];
 
     const allChunks = [];
     sourceLessons.forEach((l) => {
@@ -1297,6 +1315,17 @@
     document.getElementById("sidebarBackdrop").classList.toggle("show");
   });
   document.getElementById("sidebarBackdrop").addEventListener("click", closeMobileSidebar);
+  document.getElementById("courseSwitch")?.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-course]");
+    if (!btn || btn.dataset.course === courseMode) return;
+    courseMode = btn.dataset.course;
+    const pool = activeCourseLessons();
+    if (pool.length && lessonCat(currentLesson()) !== courseMode) {
+      selectLesson(pool[0].id);
+    } else {
+      renderAll();
+    }
+  });
   document.getElementById("searchInput").addEventListener("input", (e) => { searchQuery = e.target.value; renderSidebar(); });
   document.getElementById("filterChips").addEventListener("click", (e) => {
     const btn = e.target.closest("[data-filter]");

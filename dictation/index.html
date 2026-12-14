@@ -28,6 +28,10 @@
   <div class="layout">
     <aside class="sidebar" id="sidebar">
       <div class="side-head">
+        <div class="course-switch" id="courseSwitch" role="tablist">
+          <button class="cs-btn active" type="button" data-course="conversations">💬 Conversations <span class="cs-cnt" id="cntConv">0</span></button>
+          <button class="cs-btn" type="button" data-course="short-stories">📖 Short Stories <span class="cs-cnt" id="cntStories">0</span></button>
+        </div>
         <input id="searchInput" type="search" placeholder="🔍 Tìm số bài, tên, từ vựng, câu thoại... (phím /)" autocomplete="off" />
         <div class="filters" id="filterChips">
           <button class="chip active" type="button" data-filter="all">Tất cả</button>
@@ -100,9 +104,10 @@
   <div class="toast" id="toast"></div>
 
   <script src="lessons_data.js"></script>
-  <script src="oxford_audio.js?v=20261213-4"></script>
+  <script src="short_stories_data.js?v=20261214-2"></script>
+  <script src="oxford_audio.js?v=20261214-2"></script>
   <script src="../shared/recorder.js"></script>
   <script src="../shared/notebook.js"></script>
-  <script src="app.js?v=20261213-10"></script>
+  <script src="app.js?v=20261214-2"></script>
 </body>
 </html>

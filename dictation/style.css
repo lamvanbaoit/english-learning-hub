@@ -128,6 +128,47 @@ a { color: inherit; }
   display: grid;
   gap: 9px;
 }
+.course-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  padding: 3px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.cs-btn {
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 6px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+  transition: background 0.14s, color 0.14s;
+}
+.cs-btn:hover { color: var(--text); }
+.cs-btn.active {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.25);
+}
+.cs-cnt {
+  font-size: 10.5px;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-muted);
+}
+.cs-btn.active .cs-cnt {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+}
 .side-head input {
   width: 100%;
   padding: 8px 10px;
