@@ -130,7 +130,25 @@
 
   localAudio.addEventListener("play", () => { isPlaying = true; syncPlayButtons(); });
   localAudio.addEventListener("pause", () => { isPlaying = false; syncPlayButtons(); });
-  localAudio.addEventListener("ended", () => { isPlaying = false; syncPlayButtons(); });
+  localAudio.addEventListener("ended", () => {
+    const lesson = currentLesson();
+    const isRefTab = currentTab === "vocab" || currentTab === "linking" || currentTab === "patterns";
+    if (lesson && playMode === "sentence") {
+      if (isRefTab && refRepeat && refLoopRange && refLoopRange.lessonId === lesson.id) {
+        try { localAudio.currentTime = Math.max(0, refLoopRange.start); } catch {}
+        localAudio.play().catch(() => {});
+        return;
+      }
+      const line = currentLine(lesson);
+      if (line && ((currentTab === "dictation" && repeatLine) || (currentTab === "transcript" && ftRepeat))) {
+        try { localAudio.currentTime = Math.max(0, line.start); } catch {}
+        localAudio.play().catch(() => {});
+        return;
+      }
+    }
+    isPlaying = false;
+    syncPlayButtons();
+  });
 
   // Beep Audio Helper
   let beepAudioCtx = null;
@@ -512,14 +530,19 @@
 
       // Single-sentence boundary (Dictation, Full Transcript with Repeat ON, or Ref tabs with Repeat ON)
       const isRefTab = currentTab === "vocab" || currentTab === "linking" || currentTab === "patterns";
+      const clipDur = (isAudioLesson(lesson) && Number.isFinite(localAudio.duration) && localAudio.duration > 0)
+        ? Math.min(lesson.end, localAudio.duration)
+        : lesson.end;
       if (isRefTab && refRepeat && playMode === "sentence" && refLoopRange && refLoopRange.lessonId === lesson.id) {
-        if (t >= refLoopRange.end + 0.12) {
+        const refStopAt = refLoopRange.end >= clipDur - 0.15 ? Math.max(refLoopRange.start + 0.1, clipDur - 0.05) : refLoopRange.end + 0.12;
+        if (t >= refStopAt) {
           seekMedia(lesson, refLoopRange.start);
         }
         return;
       }
       if ((currentTab === "dictation" || (currentTab === "transcript" && ftRepeat)) && playMode === "sentence" && line) {
-        if (t >= line.end + 0.12) {
+        const lineStopAt = line.end >= clipDur - 0.15 ? Math.max(line.start + 0.1, clipDur - 0.05) : line.end + 0.12;
+        if (t >= lineStopAt) {
           if ((currentTab === "dictation" && repeatLine) || (currentTab === "transcript" && ftRepeat)) {
             seekMedia(lesson, line.start);
           } else {
