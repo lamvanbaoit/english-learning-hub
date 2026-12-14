@@ -14,13 +14,6 @@
   const DAYLOG_KEY = "video_int_daylog";
   const LAST_KEY = "video_int_last";
 
-  const TIPS = [
-    "💡 Nếu có thể, hãy đọc to câu tiếng Anh vừa hoàn thành để luyện luôn cơ miệng!",
-    "⌨️ Mẹo nhanh: Bấm phím Tab (hoặc nút ▶) để nghe lại câu đang gõ, bấm Enter để Check và sang câu tiếp theo.",
-    "🔗 Gặp câu nghe dính chữ không ra? Mở tab Nối âm để xem chỗ nối/nuốt âm trong bài.",
-    "⚡ Học xong 1 bài, mở tab Mẫu câu để áp dụng khung câu mới bằng cách thay phần chữ vàng.",
-  ];
-
   // ---------- Helpers ----------
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const norm = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").toLowerCase();
@@ -110,7 +103,6 @@
   let repeatLine = false;
   let showVideoBox = false; // default compact audio-first like DailyDictation; user can toggle Video ON anytime!
   let maskVideo = true;
-  let tipIdx = 0;
 
   // Transcript / Ref (Vocab, Linking, Patterns) state
   let ftShowVi = false;
@@ -763,12 +755,6 @@
     document.getElementById("blindMask").hidden = !(visibleVideo && currentTab === "dictation" && maskVideo);
   }
 
-  function renderTipBar() {
-    document.getElementById("tipBar").innerHTML = `
-      <span>${TIPS[tipIdx % TIPS.length]}</span>
-      <button class="btn sm" type="button" id="nextTipBtn" title="Mẹo khác">↻</button>`;
-  }
-
   function renderTabBody() {
     const lesson = currentLesson();
     const body = document.getElementById("tabBody");
@@ -1267,7 +1253,6 @@
     renderHeader();
     renderTabs();
     renderTabBody();
-    renderTipBar();
   }
 
   // ---------- Navigation & Events ----------
@@ -1360,9 +1345,6 @@
   document.getElementById("ddTabs").addEventListener("click", (e) => {
     const btn = e.target.closest("[data-tab]");
     if (btn) selectTab(btn.dataset.tab);
-  });
-  document.getElementById("tipBar").addEventListener("click", (e) => {
-    if (e.target.closest("#nextTipBtn")) { tipIdx++; renderTipBar(); }
   });
   document.getElementById("ygCloseBtn")?.addEventListener("click", closeYouGlish);
   document.getElementById("ygStatus")?.addEventListener("click", (e) => {
