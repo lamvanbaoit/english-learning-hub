@@ -108,7 +108,7 @@ a { color: inherit; }
 /* ---------- Layout ---------- */
 .layout {
   display: grid;
-  grid-template-columns: 290px minmax(0, 1fr);
+  grid-template-columns: 300px minmax(0, 1fr);
   min-height: calc(100vh - 54px);
 }
 
@@ -120,36 +120,43 @@ a { color: inherit; }
   height: calc(100vh - 54px);
   position: sticky;
   top: 54px;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .side-head {
-  padding: 13px;
+  padding: 12px;
   border-bottom: 1px solid var(--border);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 9px;
 }
 .course-switch {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 5px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 4px;
   padding: 3px;
   background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: 10px;
+  width: 100%;
+  min-width: 0;
 }
 .cs-btn {
   border: 0;
   background: transparent;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 700;
-  padding: 7px 6px;
+  padding: 7px 4px;
   border-radius: 7px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 4px;
+  min-width: 0;
   white-space: nowrap;
+  overflow: hidden;
   transition: background 0.14s, color 0.14s;
 }
 .cs-btn:hover { color: var(--text); }
