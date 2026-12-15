@@ -319,7 +319,18 @@
     timer = setTimeout(() => push(false), 1500);
   }
   addEventListener("pagehide", () => push(true));
-  document.addEventListener("visibilitychange", () => document.visibilityState === "hidden" && push(true));
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") {
+      push(true);
+    } else if (document.visibilityState === "visible" && auth && status.state !== "syncing") {
+      if (!status.last || Date.now() - status.last >= 30_000) fullSync(false);
+    }
+  });
+  setInterval(() => {
+    if (auth && document.visibilityState === "visible" && status.state !== "syncing") {
+      fullSync(false);
+    }
+  }, 120_000);
 
   // ---------- Đăng nhập / đăng xuất ----------
   async function login(user, password, register) {
