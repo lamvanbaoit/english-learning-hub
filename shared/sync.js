@@ -64,6 +64,7 @@
 
   function apply(keys) {
     let changed = 0;
+    const changedKeys = [];
     applying = true;
     try {
       for (const [k, e] of Object.entries(keys || {})) {
@@ -72,11 +73,15 @@
         else ls.setItem(k, e.v);
         meta[k] = e.t;
         changed++;
+        changedKeys.push(k);
       }
     } finally {
       applying = false;
     }
     put("sync:meta", JSON.stringify(meta));
+    if (changed > 0) {
+      try { window.dispatchEvent(new CustomEvent("sync:applied", { detail: { keys: changedKeys } })); } catch {}
+    }
     return changed;
   }
 

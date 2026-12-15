@@ -174,9 +174,13 @@
     return st;
   }
 
+  function persistLast() {
+    saveJSON(LAST_KEY, { lessonId: currentLessonId, tab: currentTab });
+  }
+
   function persistState() {
     saveJSON(STATE_KEY, allState);
-    saveJSON(LAST_KEY, { lessonId: currentLessonId, tab: currentTab });
+    persistLast();
   }
 
   function markTodayActive() {
@@ -624,6 +628,7 @@
     const st = getLessonState(lesson);
     checkStatus = "skipped";
     st.dictationDone[line.id] = true;
+    if (lesson.lines.every((l) => st.dictationDone[l.id])) st.completed = true;
     markTodayActive();
     persistState();
     renderSidebar();
@@ -1301,7 +1306,7 @@
     ["vocab", "linking", "patterns"].forEach((k) => {
       if (scopeByTab[k] === "lesson") cefrFilterByTab[k] = "all";
     });
-    persistState();
+    persistLast();
     ensureLoaded(lesson, false, lesson.start);
     closeMobileSidebar();
     renderAll();
@@ -1312,7 +1317,7 @@
     clearAudioTimers();
     currentTab = tabId;
     showJumpMenu = false;
-    persistState();
+    persistLast();
     renderTabs();
     renderTabBody();
   }
@@ -1641,6 +1646,22 @@
 
   window.addEventListener("recorder:change", () => {
     if (currentTab === "dictation" || currentTab === "transcript") renderTabBody();
+  });
+
+  window.addEventListener("sync:applied", (e) => {
+    const keys = e?.detail?.keys || [];
+    if (!keys.includes(STATE_KEY) && !keys.includes(LAST_KEY)) return;
+    allState = loadJSON(STATE_KEY, {});
+    const lesson = currentLesson();
+    if (lesson) {
+      const st = getLessonState(lesson);
+      const ln = currentLine(lesson);
+      if (ln) {
+        typedVal = st.dictationDrafts[ln.id] || "";
+        checkStatus = st.dictationDone[ln.id] && cleanToken(typedVal) ? "correct" : "idle";
+      }
+    }
+    renderAll();
   });
 
   // ---------- Boot ----------
