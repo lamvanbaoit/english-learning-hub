@@ -27,7 +27,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 ### 1.1 Nhận được, có được, đạt được (12 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `get` |
-| :-: | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- |
 | 1 | **receive** | nhận được | *I **got** your email.* (Tôi nhận được email của bạn rồi.) |
 | 2 | **obtain** | có được, lấy được | *Where did you **get** this permit?* (Bạn xin giấy phép này ở đâu?) |
 | 3 | **acquire** | đạt được, tích lũy | *She **got** a lot of experience there.* (Cô ấy có nhiều kinh nghiệm ở đó.) |
@@ -44,7 +44,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 ### 1.2 Mua, lấy, mang, gọi món (9 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `get` |
-| :-: | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- |
 | 13 | **buy** | mua | *Where did you **get** those shoes?* (Bạn mua đôi giày đó ở đâu?) |
 | 14 | **purchase** | mua sắm | *We **got** it online.* (Bọn mình mua online.) |
 | 15 | **fetch** | đi lấy mang về | *Wait, I'll **get** my jacket.* (Chờ tí, tôi đi lấy áo khoác.) |
@@ -58,7 +58,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 ### 1.3 Trở nên, thay đổi trạng thái (7 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `get` |
-| :-: | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- |
 | 22 | **become** | trở nên | *It's **getting** dark.* (Trời đang tối dần.) |
 | 23 | **grow** | dần trở nên, lớn lên | *She's **getting** more confident.* (Cô ấy đang tự tin hơn.) |
 | 24 | **turn** | chuyển màu/trạng thái | *The leaves **got** yellow.* (Lá chuyển sang vàng.) |
@@ -70,7 +70,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 ### 1.4 Đến nơi, di chuyển, bắt xe (7 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `get` |
-| :-: | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- |
 | 29 | **arrive** | đến nơi | *What time did you **get** here?* (Mấy giờ bạn tới đây?) |
 | 30 | **reach** | tới đích | *Text me when you **get** home.* (Về tới nhà nhắn tôi nhé.) |
 | 31 | **take** (xe) | đi (taxi/buýt/tàu) | *Let's **get** a taxi.* (Bắt taxi đi.) |
@@ -82,7 +82,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 ### 1.5 Hiểu, nghe thấy, nhận ra (6 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `get` |
-| :-: | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- |
 | 36 | **understand** | hiểu | *Do you **get** what I mean?* (Bạn hiểu ý tôi chứ?) |
 | 37 | **comprehend** | hiểu sâu | *I just don't **get** calculus.* (Tôi không thể nào hiểu nổi giải tích.) |
 | 38 | **grasp** | nắm bắt ý chính | *He **got** the concept quickly.* (Anh ấy nắm khái niệm nhanh lắm.) |
@@ -93,7 +93,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 ### 1.6 Bị, mắc phải, bắt giữ, bị động (7 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `get` |
-| :-: | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- |
 | 42 | **catch** (bệnh) | bị mắc bệnh | *I **got** a cold.* (Tôi bị cảm rồi.) |
 | 43 | **contract** | nhiễm bệnh | *He **got** the flu at school.* (Cậu ấy bị lây cúm ở trường.) |
 | 44 | **suffer** | chịu đựng, bị thương | *She **got** hurt in the fall.* (Cô ấy bị thương khi ngã.) |
@@ -105,7 +105,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 ### 1.7 Khiến, nhờ, thuyết phục, chuẩn bị (7 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `get` |
-| :-: | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- |
 | 49 | **persuade** | thuyết phục | *I **got** him to join the team.* (Tôi thuyết phục được anh ấy vào đội.) |
 | 50 | **convince** | làm ai tin/đồng ý | *She **got** me to try sushi.* (Cô ấy dụ được tôi ăn thử sushi.) |
 | 51 | **make** | khiến cho | *You **got** me laughing.* (Bạn làm tôi bật cười rồi.) |
@@ -117,7 +117,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 ### 1.8 Cảm xúc, tác động, giao tiếp & đời thường khác (10 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `get` |
-| :-: | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- |
 | 56 | **annoy / irritate** | làm bực mình | *That noise really **gets** me.* (Tiếng ồn đó làm tôi phát bực.) |
 | 57 | **bother / upset** | làm phiền / buồn | *Don't let it **get** to you.* (Đừng để nó ảnh hưởng tới bạn.) |
 | 58 | **scare / startle** | làm giật mình | *You **got** me!* (Làm tôi hết hồn!) |
