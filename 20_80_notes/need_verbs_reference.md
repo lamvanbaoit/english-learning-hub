@@ -1,10 +1,10 @@
-# Động Từ `need` — Bản Đồ 52+ Động Từ Thay Thế (24 Đơn + 28+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `need` — Bản Đồ 52+ Động Từ Thay Thế (24 Đơn + 28 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `need` / needed / needed *(phát âm quá khứ `/ˈniːdɪd/`)*
 > - **Nghĩa cốt lõi:** cần, đòi hỏi, bắt buộc phải, thiếu vắng
 > - **Dùng 1 mình (`need` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **28+ động từ / cách diễn đạt** khác nhau.
+> - **Giới từ & cụm cố định:** **28 cụm** (0 phrasal verb đổi nghĩa; tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `need` dùng gọn cả khi nói lẫn viết. Trong văn bản trang trọng, báo cáo hoặc IELTS Writing, nên nâng cấp sang *require, necessitate, demand, call for, warrant, rely on*. Mẹo ngữ pháp cực tiện: cấu trúc bị động gọn **`need + V-ing`** = `need to be + V3` (*My phone needs charging*).
 
 ---
@@ -47,10 +47,10 @@ Nhìn **từ đứng ngay sau `need`** là nắm ngay nghĩa:
 | 10 | **have to** | bắt buộc phải làm | *We **need** to leave by 6.* (Chúng ta phải xuất phát trước 6 giờ.) |
 | 11 | **ought to** | nên làm | *You **need** to drink more water.* (Bạn nên uống nhiều nước hơn.) |
 | 12 | **should** | nên (khuyên bảo) | *We **need** to back up the database daily.* (Ta nên sao lưu dữ liệu mỗi ngày.) |
-| 13 | **oblige** | bắt buộc | *The rules **need** us to wear helmets.* (Quy định bắt buộc chúng ta đội mũ bảo hiểm.) |
+| 13 | **oblige** | bắt buộc | *We **need** to wear helmets under the rules.* (Theo quy định, chúng ta bắt buộc phải đội mũ bảo hiểm.) |
 | 14 | **urge** | thôi thúc phải làm | *I **need** to check that alert right away.* (Tôi thấy phải kiểm tra cảnh báo đó ngay.) |
 | 15 | **expect** | yêu cầu từ người khác | *I **need** everyone on the call at 9.* (Tôi cần mọi người có mặt trong cuộc gọi lúc 9 giờ.) |
-| 16 | **compel** | buộc phải | *Low battery **needed** me to stop.* (Pin yếu buộc tôi phải dừng lại.) |
+| 16 | **compel** | buộc phải | *I **needed** to stop because my battery was low.* (Tôi buộc phải dừng lại vì pin yếu.) |
 
 ### 1.3 Thiếu hụt, xứng đáng & bảo trì (8 động từ)
 
@@ -67,9 +67,9 @@ Nhìn **từ đứng ngay sau `need`** là nắm ngay nghĩa:
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (28+ Động Từ Thay Thế)
+## Phần 2 — Giới Từ & Cụm Cố Định Với `need` (28 Cụm)
 
-### 2.1 Cấu trúc ngữ pháp & cụm trợ giúp hằng ngày
+### 2.1 Cấu trúc ngữ pháp & cụm trợ giúp hằng ngày (10 cụm)
 
 | Cụm `need` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Nhìn **từ đứng ngay sau `need`** là nắm ngay nghĩa:
 | **need space** | want privacy/distance | cần không gian riêng | *Give him a day, he **needs space**.* |
 | **need to talk** | must discuss | cần nói chuyện nghiêm túc | *Hey, we **need to talk**.* |
 
-### 2.2 Cụm công việc, khẩn cấp & quản lý
+### 2.2 Cụm công việc, khẩn cấp & quản lý (9 cụm)
 
 | Cụm `need` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -98,7 +98,7 @@ Nhìn **từ đứng ngay sau `need`** là nắm ngay nghĩa:
 | **be badly / urgently needed** | be critical | đang rất cấp thiết | *A clear owner is **badly needed**.* |
 | **need approval / sign-off** | require consent | cần được phê duyệt | *Budget changes **need sign-off**.* |
 
-### 2.3 Thành ngữ & cách diễn đạt sắc thái tự nhiên
+### 2.3 Thành ngữ & cách diễn đạt sắc thái tự nhiên (9 cụm)
 
 | Cụm `need` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

@@ -1,10 +1,10 @@
-# Động Từ `use` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `use` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `use` / used / used *(phát âm động từ **`/juːz/`** — đuôi `/z/`, quá khứ `/juːzd/`)*
 > - **Nghĩa cốt lõi:** sử dụng, áp dụng, tiêu thụ, tận dụng, lợi dụng
 > - **Dùng 1 mình (`use` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **30+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `use` ngắn gọn, rõ ràng nhất khi nói chuyện. Trong báo cáo kỹ thuật, email trang trọng hoặc IELTS Writing, nên nâng cấp sang *utilize, employ, apply, operate, consume, leverage, adopt*. Đặc biệt tách bạch: **`used to + V`** (đã từng) vs **`be/get used to + V-ing`** (quen với).
 
 ---
@@ -45,7 +45,7 @@ Nhìn **dạng từ và từ đứng ngay sau `use`** là tránh ngay lỗi ng�
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `use` |
 | :---: | :--- | :--- | :--- |
 | 10 | **consume** | tiêu thụ (điện/nước/xăng) | *Older ACs **use** way more power.* (Điều hòa cũ tiêu thụ nhiều điện hơn hẳn.) |
-| 11 | **spend** | dùng đến (thời gian/năng lượng) | *She **used** two hours fixing that chart.* (Cô ấy mất hai tiếng sửa biểu đồ đó.) |
+| 11 | **spend (up) / take** | dùng hết (thời gian/năng lượng) (*use up*) | *She **used up** two hours fixing that chart.* (Cô ấy ngốn hết hai tiếng sửa biểu đồ đó.) |
 | 12 | **absorb / require** | ngốn, chiếm (RAM/tài nguyên) | *That tab **uses** 2 GB of memory.* (Thẻ trình duyệt đó ngốn 2 GB bộ nhớ.) |
 | 13 | **drain / exhaust** | dùng cạn | *He **used** all his vacation days.* (Anh ấy đã dùng hết số ngày phép.) |
 | 14 | **exploit / manipulate** | lợi dụng (người khác) | *I feel like he just **used** me.* (Tôi có cảm giác anh ta chỉ lợi dụng tôi thôi.) |
@@ -69,7 +69,7 @@ Nhìn **dạng từ và từ đứng ngay sau `use`** là tránh ngay lỗi ng�
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (30+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs & cấu trúc ngữ pháp cốt lõi
+### 2.1 Phrasal verbs & cấu trúc ngữ pháp cốt lõi (10 cụm)
 
 | Cụm `use` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Nhìn **dạng từ và từ đứng ngay sau `use`** là tránh ngay lỗi ng�
 | **put to good use** | apply wisely | dùng vào việc có ích | *He **put** his skills **to good use**.* |
 | **come into use** | become adopted | bắt đầu được đưa vào sử dụng | *Electric bikes **came into use** rapidly.* |
 
-### 2.2 Cụm danh từ `use`, đánh giá & công nghệ
+### 2.2 Cụm danh từ `use`, đánh giá & công nghệ (10 cụm)
 
 | Cụm `use` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -99,7 +99,7 @@ Nhìn **dạng từ và từ đứng ngay sau `use`** là tránh ngay lỗi ng�
 | **fair use** | legal excerpting | sử dụng hợp lý (bản quyền) | *Short clips fall under **fair use**.* |
 | **user-friendly / easy to use** | intuitive | thân thiện, dễ dùng | *The new dashboard is **easy to use**.* |
 
-### 2.3 Thành ngữ, lời khuyên & sắc thái giao tiếp
+### 2.3 Thành ngữ, lời khuyên & sắc thái giao tiếp (10 cụm)
 
 | Cụm `use` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

@@ -1,10 +1,10 @@
-# Động Từ `look` — Bản Đồ 92+ Động Từ Thay Thế (34 Đơn + 58+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `look` — Bản Đồ 92+ Động Từ Thay Thế (34 Đơn + 58 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** `look / looked / looked` (động từ có quy tắc; đuôi `-ed` phát âm `/t/` → `/lʊkt/`)
+> - **Dạng động từ:** `look` / **looked / looked** (động từ có quy tắc; đuôi `-ed` phát âm `/t/` → `/lʊkt/`)
 > - **Nghĩa cốt lõi:** **chủ ý hướng mắt** về phía ai/cái gì, hoặc biểu lộ **diện mạo/cảm giác bề ngoài** khi người khác nhìn vào.
 > - **Dùng 1 mình (`look` đơn):** thay thế khoảng **34 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **58+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **58 cụm** (tổng **92+** cách diễn đạt).
 > - **Lưu ý văn phong:** `look` đứng trong top động từ sinh ra nhiều *phrasal verbs* nhất tiếng Anh (*look for, look up, look after, look into, look forward to...*). Trong văn viết trang trọng, đổi ngược về động từ gốc (*search, investigate, care for, anticipate, resemble, appear, inspect...*).
 
 ---
@@ -39,7 +39,7 @@ Nhìn **loại từ ngay sau `look`** là đoán đúng ngay nghĩa đen hay ngh
 | 7 | **view / admire** | ngắm nhìn | *Come **look** at the sunset!* (Ra ngắm hoàng hôn đi!) |
 | 8 | **turn (one's eyes)** | ngoảnh lại nhìn | *Everyone **looked** when the door slammed.* (Mọi người đều ngoảnh nhìn khi cửa sập mạnh.) |
 | 9 | **notice** | để ý thấy (lời nhắc) | ***Look**, there's a typo right there.* (Nhìn kìa, có lỗi đánh máy ngay chỗ đó.) |
-| 10 | **express** (bằng ánh mắt) | lộ vẻ qua ánh mắt | *She **looked** him straight in the eye.* (Cô ấy nhìn thẳng vào mắt anh ta.) |
+| 10 | **stare / face / confront** | nhìn thẳng, đối diện | *She **looked** him straight in the eye.* (Cô ấy nhìn thẳng vào mắt anh ta.) |
 
 ### 1.2 Kiểm tra, xem xét & tìm kiếm (8 động từ)
 
@@ -82,7 +82,7 @@ Nhìn **loại từ ngay sau `look`** là đoán đúng ngay nghĩa đen hay ngh
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (58+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (58 Cụm)
 
 ### 2.1 Tìm kiếm, tra cứu, kiểm tra & chăm sóc (15 cụm)
 
@@ -117,7 +117,7 @@ Nhìn **loại từ ngay sau `look`** là đoán đúng ngay nghĩa đen hay ngh
 | **look away** | avert eyes, ignore | quay mặt đi chỗ khác | *She **looked away** nervously.* |
 | **look out** | beware, watch out | cẩn thận! coi chừng! | ***Look out!** A bike is coming!* |
 | **look out (of)** | gaze outside | nhìn ra ngoài (cửa sổ) | *He **looked out** the train window.* |
-| **look down** | lower gaze | cúi xuống nhìn | *Don't **look down** on the ladder.* |
+| **look down** | lower gaze | cúi xuống nhìn | *Don't **look down** while you're on the ladder.* |
 | **look round** (Anh–Anh) | turn around | ngoảnh lại | *She **looked round** when I called.* |
 | **look down one's nose at** | scorn, sneer at | nhìn bằng nửa con mắt, khinh khỉnh | *He **looks down his nose at** pop music.* |
 | **look over one's shoulder** | worry, fear, watch | luôn nơm nớp lo bị soi/lừa | *Stop **looking over your shoulder**.* |
@@ -168,7 +168,7 @@ Nhìn **loại từ ngay sau `look`** là đoán đúng ngay nghĩa đen hay ngh
 
 - **`look at` → `lookit` (/ˈlʊkɪt/) hoặc `look-at` nối âm:** khi nói nhanh, âm `/k/` nối thẳng vào `/æ/` → ***Look at** (/ˈlʊkət/) this!*
 - **`looked` phát âm là `/lʊkt/` (không phải `/lʊkɪd/`):** âm cuối `-ed` bật nhẹ `/t/`, và khi đứng trước phụ âm như *looked back* thường nuốt `/t/` thành `/lʊk bæk/`.
-- **`looking forward to` → `lookin' forward to` (/ˌlʊkɪn ˈfɔːrwərd tə/):** nuốt `/g/` cuối `-ing` trong hội thoại thân mật; nhớ sau `to` bắt buộc là **V-ing hoặc danh từ** (*look forward to **meeting** you*).
+- **`looking forward to` → `lookin' forward to` (/ˌlʊkɪn ˈfɔːrwərd tə/):** biến âm đuôi `-ing` từ `/ŋ/` → `/n/` trong hội thoại thân mật *(không phải "nuốt /g/")*; nhớ sau `to` bắt buộc là **V-ing hoặc danh từ** (*look forward to **meeting** you*).
 - **`Look!` (đầu câu):** không chỉ là *"Nhìn kìa!"* mà cực hay mang nghĩa *"Nghe này / Nói thật nhé"* → ***Look**, I don't have time for drama.*
 - **`Look who it is!`:** *Ô kìa, xem ai đến này!* (giọng vui vẻ khi gặp lại bạn/người quen).
 - **`Take a look.` / `Have a look.`:** tự nhiên hơn *Look carefully* trong văn nói → ***Take a look** at slide 4.*

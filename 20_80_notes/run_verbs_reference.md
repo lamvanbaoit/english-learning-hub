@@ -1,10 +1,10 @@
-# Động Từ `run` — Bản Đồ 82+ Động Từ Thay Thế (36 Đơn + 46+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `run` — Bản Đồ 81+ Động Từ Thay Thế (36 Đơn + 45 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `run` / **ran / run** (chú ý V3 quay về **run**, không phải *ran*!)
 > - **Nghĩa cốt lõi:** chạy, vận hành, thực thi, quản lý, chảy, diễn ra, kéo dài
 > - **Dùng 1 mình (`run` đơn):** thay thế khoảng **36 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **46+ động từ / cách diễn đạt** khác nhau (tổng **82+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **45 cụm** (tổng **81+** cách diễn đạt).
 > - **Lưu ý văn phong:** `run` cực gọn trong **văn nói, email nhanh & môi trường IT**. Trong văn viết trang trọng hoặc IELTS/TOEIC Writing, nên đổi ngược về động từ gốc (*manage, operate, execute, conduct, publish, campaign, deplete, encounter...*).
 
 ---
@@ -37,7 +37,7 @@ Nhìn **tân ngữ / từ đứng ngay sau `run`** là đoán ra ngay nghĩa:
 | 5 | **race** | chạy đua, phóng nhanh | *The kids **ran** across the yard.* (Lũ trẻ chạy băng qua sân.) |
 | 6 | **flee** | tháo chạy | *They **ran** as soon as the alarm rang.* (Họ bỏ chạy ngay khi chuông reo.) |
 | 7 | **commute / travel** | chạy tuyến (xe/tàu) | *The bus **runs** every 15 minutes.* (Xe buýt chạy 15 phút một chuyến.) |
-| 8 | **errand / fetch** | chạy đi làm việc vặt | *I need to **run** to the store.* (Tôi chạy ra cửa hàng mua đồ.) |
+| 8 | **do / complete** (an errand) | chạy đi làm việc vặt | *I need to **run** to the store.* (Tôi chạy ra cửa hàng mua đồ.) |
 | 9 | **scan / skim** | lướt mắt qua nhanh | *She **ran** her eyes over the diff.* (Cô ấy lướt mắt qua phần code thay đổi.) |
 
 ### 1.2 Quản lý, điều hành, vận hành & IT/thực thi (11 động từ)
@@ -84,7 +84,7 @@ Nhìn **tân ngữ / từ đứng ngay sau `run`** là đoán ra ngay nghĩa:
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (46+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (45 Cụm)
 
 ### 2.1 Phrasal verbs cốt lõi với `run` (16 cụm)
 
@@ -92,7 +92,7 @@ Nhìn **tân ngữ / từ đứng ngay sau `run`** là đoán ra ngay nghĩa:
 | :--- | :--- | :--- | :--- |
 | **run out (of)** | exhaust, deplete | hết sạch, cạn kiệt | *We're **running out of** memory.* |
 | **run into** | encounter, meet, hit | tình cờ gặp; vướng lỗi; đâm phải | *I **ran into** a weird bug.* |
-| **run over** | exceed, hit, review | lố giờ; cán qua; duyệt nhanh | *The meeting **ran over** by 15 min.* |
+| **run over** | exceed, hit, skim, rehearse | lố giờ; cán qua; xem lướt nhanh | *The meeting **ran over** by 15 min.* / ***Run over** your slides.* |
 | **run through** | rehearse, review, skim | điểm nhanh qua nội dung | *Let's **run through** the checklist.* |
 | **run away** | flee, escape | bỏ chạy, trốn tránh | *Don't **run away** from hard bugs.* |
 | **run after** | chase, pursue | đuổi theo | *He **ran after** the bus.* |
@@ -120,14 +120,14 @@ Nhìn **tân ngữ / từ đứng ngay sau `run`** là đoán ra ngay nghĩa:
 | **run hot / cold** | overheat / cool | nóng bất thường / nguội | *The CPU is **running hot**.* |
 | **run a check / test** | inspect, verify | chạy kiểm tra | *Let's **run a quick test**.* |
 | **run a script / build** | execute, compile | chạy script / bản build | ***Run the build** locally first.* |
-| **run an error / exception** | fail, crash | gặp lỗi (hay kèm *into*) | *We **ran into** a 500 error.* |
+| **run locally / run a migration** | execute, apply (IT) | chạy ở máy cá nhân / chạy chuyển đổi dữ liệu | ***Run the migration** locally before pushing.* |
 | **run errands** | shop, handle chores | đi làm việc vặt | *I'm **running errands** today.* |
 | **run a fever** | suffer fever | bị sốt | *He's **running a fever**.* |
 | **run a tab** | owe, record bill | ghi sổ thanh toán sau | *Can we **run a tab**?* |
 | **run interference** | shield, unblock | đứng ra chắn bớt phiền phức giúp | *My PM **ran interference** for us.* |
 | **run concurrently / in parallel** | execute together | chạy song song cùng lúc | *Both jobs **run in parallel**.* |
 
-### 2.3 Quan hệ, cảm xúc & thành ngữ sắc nét (15 cụm)
+### 2.3 Quan hệ, cảm xúc & thành ngữ sắc nét (14 cụm)
 
 | Cụm `run` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -144,7 +144,6 @@ Nhìn **tân ngữ / từ đứng ngay sau `run`** là đoán ra ngay nghĩa:
 | **run the numbers** | calculate, analyze | tính toán, kiểm tra số liệu | *Let's **run the numbers** first.* |
 | **run wild** | lose control | phát triển mất kiểm soát | *Rumors **ran wild** on Slack.* |
 | **run its course** | conclude naturally | diễn ra tự nhiên đến khi hết | *Let the cold **run its course**.* |
-| **run over** (sách vở/giáo án) | skim, rehearse | xem lại lướt nhanh | ***Run over** your slides once more.* |
 | **run a mile** | flee, avoid | chạy mất dép, tránh xa | *He'd **run a mile** from legacy code.* |
 
 ---

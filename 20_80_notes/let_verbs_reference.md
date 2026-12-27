@@ -1,10 +1,10 @@
-# Động Từ `let` — Bản Đồ 70+ Động Từ Thay Thế (28 Đơn + 42+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `let` — Bản Đồ 70+ Động Từ Thay Thế (28 Đơn + 42 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `let` / **let / let** (3 dạng giống hệt nhau — không bao giờ viết *letted*!)
 > - **Nghĩa cốt lõi:** cho phép, để yên, đề nghị cùng làm, thả ra, buông bỏ, cho thuê
 > - **Dùng 1 mình (`let` đơn):** thay thế khoảng **28 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **42+ động từ / cách diễn đạt** khác nhau (tổng **70+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **42 cụm** (tổng **70+** cách diễn đạt).
 > - **Lưu ý văn phong:** `let` cực tự nhiên trong **giao tiếp hằng ngày, họp nhóm & Slack/chat công sở**. Trong email trang trọng, hợp đồng hoặc bài viết học thuật (IELTS/TOEIC Writing), nên đổi sang động từ cụ thể (*allow, permit, enable, lease, release, overlook, inform...*).
 
 ---
@@ -17,7 +17,7 @@ Nhìn **cấu trúc đứng ngay sau `let`** là đoán ra nghĩa gần như l�
 | :--- | :--- | :--- |
 | `let` + **Người + V (không `to`)** | Cho phép / để ai làm gì | *Let me check.*, *My boss let me work from home.* |
 | `let's` + **V (nguyên mẫu)** | Rủ / đề nghị cùng làm gì | *Let's wrap up this sprint.*, *Let's grab coffee.* |
-| `let` + **Vật + Tính từ / trạng thái** | Để mặc, giữ nguyên, không can thiệp | *let the paint dry*, *let it be*, *let the door open* |
+| `let` + **sb/sth + V (nguyên mẫu không `to`)** | Để mặc, giữ nguyên, không can thiệp | *let the paint dry*, *let it be*, *let the door stay open* |
 | `let` + **it + V** (cụm cố định) | Bỏ qua / buông / cho trôi | *let it go*, *let it slide*, *let it pass* |
 | `let` + **Động vật / người + ra/vào** | Thả ra, mở cửa cho vào | *let the dog out*, *let them in* |
 | `let` + **Tài sản** (Anh–Anh) | Cho thuê | *They let a studio flat.* |
@@ -77,7 +77,7 @@ Nhìn **cấu trúc đứng ngay sau `let`** là đoán ra nghĩa gần như l�
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (42+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (42 Cụm)
 
 Khi ghép `let` với giới từ, trạng từ hoặc danh từ/mệnh đề cố định, nghĩa chuyển đổi rất rõ ràng từ giao tiếp thân mật đến công sở.
 
@@ -156,6 +156,6 @@ Khi ghép `let` với giới từ, trạng từ hoặc danh từ/mệnh đề c�
 
 ## Cách Học Nhanh Tài Liệu Này (Quy Tắc 20/80)
 
-1. **Nắm cấu trúc vàng:** `let + người + V nguyên mẫu (KHÔNG có "to")` — tránh lỗi cực phổ biến *\*let me to do it*.
+1. **Nắm cấu trúc vàng:** `let + người + V nguyên mẫu (KHÔNG có "to")` — tránh lỗi cực phổ biến `*let me to do it` (sai!).
 2. **Thuộc 12 cụm `let` tần suất cao nhất:** *let down, let in, let in on, let out, let off, let on, let up, let go (of), let someone go, let slide, let alone, let me know*.
 3. **Luyện nghe & phản xạ:** mỗi khi nghe */ˈlɛmi/* (*lemme*), */ˈlɛtʃə/* (*letcha*) hay *let's*, nhận diện ngay người nói đang **đề nghị giúp, xin phép, rủ rê hay nhắc báo tin** thay vì phải dịch từng chữ.

@@ -1,10 +1,10 @@
-# Động Từ `hear` — Bản Đồ 50+ Động Từ Thay Thế (22 Đơn + 28+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `hear` — Bản Đồ 50+ Động Từ Thay Thế (22 Đơn + 28 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** hear / **heard / heard** (bất quy tắc — V2 và V3 đọc là /hɜːrd/).
+> - **Dạng động từ:** `hear` / **`heard`** / **`heard`** (bất quy tắc — V2 và V3 đọc là `/hɜːrd/`).
 > - **Nghĩa cốt lõi:** tiếp nhận âm thanh hoặc thông tin một cách **tự nhiên / bị động** (khác với `listen` = chủ động tập trung nghe).
 > - **Dùng 1 mình (`hear` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **28+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `hear` dùng được ở cả văn nói lẫn văn viết. Trong email/báo cáo trang trọng hoặc IELTS Writing, nên thay bằng các động từ cụ thể hơn như *receive, learn, perceive, acknowledge, adjudicate*.
 
 ---
@@ -50,14 +50,14 @@ Nhìn **từ đứng ngay sau `hear`** (và phân biệt rõ với `listen`):
 | 12 | **understand** | hiểu được ý / thông điệp | *I **hear** what you're saying.* (Tôi hiểu điều bạn đang nói.) |
 | 13 | **gather** | suy ra, nắm được qua lời kể | *From what I **hear**, the client is happy.* (Theo tôi nắm được thì khách hàng khá hài lòng.) |
 | 14 | **notice** | để ý, chú ý đến (qua lời nói) | *Did you **hear** how nervous he sounded?* (Bạn có để ý giọng anh ấy run thế nào không?) |
-| 15 | **follow** | theo dõi kịp mạch lời nói | *Wait, can you still **hear** me clearly?* (Khoan đã, bạn vẫn nghe rõ tôi chứ?) |
+| 15 | **follow** | theo dõi kịp mạch lời nói / lập luận | *I **hear** what you mean, so what happened next?* (Tôi theo kịp mạch ý bạn rồi, vậy tiếp theo sao?) |
 | 16 | **acknowledge** | ghi nhận, đồng cảm | *I **hear** your concern about the deadline.* (Tôi ghi nhận lo ngại của bạn về hạn chót.) |
 
 ### 1.3 Xem xét, xử lý, đồng ý & pháp lý / công việc (6 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `hear` |
 | :---: | :--- | :--- | :--- |
-| 17 | **attend** | nghe trực tiếp (bài giảng/tâm sự) | *Thanks for **hearing** my presentation.* (Cảm ơn mọi người đã nghe bài thuyết trình của tôi.) |
+| 17 | **hear out / attend to** | chịu khó lắng nghe hết lời ai trình bày | *Thanks for **hearing** me **out** today.* (Cảm ơn mọi người đã lắng nghe hết ý kiến của tôi hôm nay.) |
 | 18 | **consider** | lắng nghe để cân nhắc | *Please **hear** both sides of the story.* (Hãy nghe cả hai phía của câu chuyện.) |
 | 19 | **try / adjudicate** | xét xử (tòa án) | *The judge will **hear** the case next week.* (Thẩm phán sẽ xét xử vụ này tuần sau.) |
 | 20 | **grant / accept** | chấp nhận, đáp lời (lời thỉnh cầu) | *Hope they **hear** our request.* (Hy vọng họ chấp nhận yêu cầu của chúng ta.) |
@@ -115,10 +115,10 @@ Nhìn **từ đứng ngay sau `hear`** (và phân biệt rõ với `listen`):
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `hear`
 
-- **`heard` (/hɜːrd/):** không đọc như *hear + d* (/hɪərd/ ❌) — đây là lỗi cực phổ biến! Đọc âm /ɜː/ dài như *bird* → *word* → ***heard***.
-- **`hear me?` → `ya hear me?` (/jə ˈhɪər mi/):** rút gọn *Do you hear me?* khi hỏi nhanh qua mic/điện thoại.
-- **`Did you hear?` → `D'ya hear?` (/dʒə ˈhɪər/):** *Bạn nghe tin chưa?* (mở đầu câu chuyện phím).
-- **`I hear ya.` (/aɪ ˈhɪər jə/):** *Tôi hiểu mà / Chuẩn đấy!* (thân mật hơn *I hear you*).
+- **`heard` (`/hɜːrd/`):** không đọc như *hear + d* (`/hɪərd/` ❌) — đây là lỗi cực phổ biến! Đọc âm `/ɜː/` dài như *bird* → *word* → ***heard***.
+- **`hear me?` → `ya hear me?` (`/jə ˈhɪər mi/`):** rút gọn *Do you hear me?* khi hỏi nhanh qua mic/điện thoại.
+- **`Did you hear?` → `D'ya hear?` (`/dʒə ˈhɪər/`):** *Bạn nghe tin chưa?* (mở đầu câu chuyện phím).
+- **`I hear ya.` (`/aɪ ˈhɪər jə/`):** *Tôi hiểu mà / Chuẩn đấy!* (thân mật hơn *I hear you*).
 - **`Hear me out.`:** *Nghe tôi nói hết đã!* (xin 10 giây giải thích khi bị ngắt lời).
 - **`Glad to hear it!` / `Sorry to hear that.`:** 2 câu phản hồi chuẩn mực nhất khi nhận tin vui/buồn.
 - **`Let me hear it.`:** *Kể nghe xem nào / Bật lên cho tôi nghe xem.*

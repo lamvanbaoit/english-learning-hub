@@ -1,10 +1,10 @@
-# Động Từ `hold` — Bản Đồ 75+ Động Từ Thay Thế (30 Đơn + 45+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `hold` — Bản Đồ 75+ Động Từ Thay Thế (30 Đơn + 45 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `hold` / **`held`** / **`held`** (động từ bất quy tắc; phát âm `/held/`)
 > - **Nghĩa cốt lõi:** **giữ chặt ở nguyên vị trí / trạng thái** — dù là cầm trên tay, giữ sức chứa, giữ ý kiến hay kìm lại cảm xúc.
 > - **Dùng 1 mình (`hold` đơn):** thay thế khoảng **30 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **45+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **45 cụm** (tổng **75+** cách diễn đạt).
 > - **Lưu ý văn phong:** `hold` rất chuẩn mực cả trong văn nói lẫn báo cáo công việc (*hold a meeting, hold responsible, hold a position*). Khi cần sắc thái học thuật sắc hơn, đổi sang *conduct, contain, detain, restrain, maintain, deem, possess*.
 
 ---
@@ -36,7 +36,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `hold`** là đoán ra ngay ngh
 | 3 | **embrace / hug** | ôm vào lòng | *She **held** her daughter closely.* (Cô ấy ôm chặt con gái.) |
 | 4 | **support / bear** | nâng đỡ, chịu lực | *Will that shelf **hold** all these books?* (Cái kệ đó chịu nổi chỗ sách này không?) |
 | 5 | **keep open / steady** | giữ nguyên vị trí | ***Hold** the door, please!* (Giữ cửa giúp tôi với!) |
-| 6 | **press / trap** | giữ đè, kẹp chặt | ***Hold** Ctrl+S to save quickly.* (Bấm giữ Ctrl+S để lưu nhanh.) |
+| 6 | **press / trap** | giữ đè, kẹp chặt | ***Hold** the power button for 3 seconds.* (Bấm giữ nút nguồn trong 3 giây.) |
 
 ### 1.2 Tổ chức, tiến hành, nắm giữ chức vụ/quyền lực (6 động từ)
 
@@ -69,7 +69,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `hold`** là đoán ra ngay ngh
 | 21 | **occupy / engage** | giữ chân, thu hút (sự chú ý) | *The demo **held** everyone's attention.* (Buổi demo giữ trọn sự chú ý của mọi người.) |
 | 22 | **defend / protect** | giữ vững (vị trí/trận địa) | *The team **held** their lead in the second half.* (Đội giữ vững lợi thế ở hiệp hai.) |
 | 23 | **withhold / pause** | giữ lại chưa chi trả/cấp | *The bank **held** the transfer for review.* (Ngân hàng tạm giữ giao dịch để duyệt.) |
-| 24 | **save / spare** | bỏ bớt ra (*hold the ice/sugar*) | *One iced latte, **hold** the sugar.* (Cho một latte đá, không đường nhé.) |
+| 24 | **omit / leave out / withhold** | bỏ bớt ra (*hold the ice/sugar*) | *One iced latte, **hold** the sugar.* (Cho một latte đá, không đường nhé.) |
 
 ### 1.5 Cho rằng, tin tưởng, coi như, chịu trách nhiệm (6 động từ)
 
@@ -86,7 +86,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `hold`** là đoán ra ngay ngh
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (45+ Động Từ Thay Thế)
 
-### 2.1 Chờ đợi, trì hoãn, kìm nén & trụ vững
+### 2.1 Chờ đợi, trì hoãn, kìm nén & trụ vững (15 cụm)
 
 | Cụm `hold` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -106,7 +106,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `hold`** là đoán ra ngay ngh
 | **hold out** (đưa ra/hy vọng) | extend, offer; expect | giơ ra; nuôi hy vọng | *Don't **hold out** too much hope.* |
 | **hold down** (giữ việc/mức) | keep, maintain; suppress | giữ vững (công việc/chi phí) | *She **held down** two jobs in college.* |
 
-### 2.2 Gắn kết, dời lịch, chịu trách nhiệm & điều hành
+### 2.2 Gắn kết, dời lịch, chịu trách nhiệm & điều hành (15 cụm)
 
 | Cụm `hold` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -126,7 +126,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `hold`** là đoán ra ngay ngh
 | **hold still** | stay motionless | đứng/ngồi yên không nhúc nhích | ***Hold still** for two seconds!* |
 | **hold tight** | wait patiently, cling | ráng chờ chút / bám chắc | ***Hold tight**—help is on the way.* |
 
-### 2.3 Thành ngữ nâng cao cực đắt giá
+### 2.3 Thành ngữ nâng cao cực đắt giá (15 cụm)
 
 | Cụm `hold` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -151,8 +151,8 @@ Nhìn **từ hoặc giới từ đứng ngay sau `hold`** là đoán ra ngay ngh
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `hold`
 
 - **`hold` (`/hoʊld/`) vs. `old` (`/oʊld/`):** chú ý bật hơi `/h/` rõ; **`held`** đọc `/held/` gọn.
-- **`hold on` → `/ˈhoʊldɑːn/` (nghe gần *hol-don*):** âm `d` nối thẳng vào `on`, trọng âm rơi vào **on**.
-- **`hold up` → `/ˈhoʊldʌp/`:** tương tự, nghe liền như 1 từ (*hol-dup*).
+- **`hold on` → `/ˌhoʊldˈɑːn/` (nghe gần *hol-don*):** âm `d` nối thẳng vào `on`, trọng âm rơi vào **on**.
+- **`hold up` → `/ˌhoʊldˈʌp/`:** tương tự, nghe liền như 1 từ (*hol-dup*).
 - **`Hold on a sec.`**: *Chờ tí nhé.* (câu nói phổ biến nhất khi họp online).
 - **`Hold your horses!`**: *Khoan đã, bình tĩnh nào!*
 - **`Don't hold your breath.`**: *Đừng hy vọng hão / chờ dài cổ đấy.*

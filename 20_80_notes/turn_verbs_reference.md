@@ -1,10 +1,10 @@
-# Động Từ `turn` — Bản Đồ 72+ Động Từ Thay Thế (26 Đơn + 46+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `turn` — Bản Đồ 72+ Động Từ Thay Thế (26 Đơn + 46 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `turn / turned / turned` (động từ có quy tắc)
 > - **Nghĩa cốt lõi:** xoay, quay chuyển, đổi hướng hoặc chuyển đổi trạng thái (từ A sang B).
 > - **Dùng 1 mình (`turn` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **46+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **46 cụm** (tổng **72+** cách diễn đạt).
 > - **Lưu ý văn phong:** `turn` rất gọn và giàu hình ảnh trong văn nói. Khi viết email công việc, báo cáo kỹ thuật hoặc IELTS Writing, nên ưu tiên động từ gốc cụ thể (*convert, reject, appear, activate, submit, rotate...*).
 
 ---
@@ -69,7 +69,7 @@ Nhìn **từ đứng ngay sau `turn`** là đoán ra ngay nghĩa:
 | 21 | **shape / carve** | tiện, tạo hình (gỗ/kim loại) | *He **turned** a wooden bowl by hand.* (Anh ấy tự tiện một cái bát gỗ bằng tay.) |
 | 22 | **dig / loosen** | xới, đảo đất | *Let's **turn** the soil before planting.* (Hãy xới đất trước khi trồng cây.) |
 | 23 | **operate / run** | vận hành (chuyển động bánh xe/cơ khí) | *The engine won't **turn** this morning.* (Sáng nay động cơ không quay nổi.) |
-| 24 | **exceed / pass** | vượt qua, chạm ngưỡng | *Sales **turned** \$100K in Q2.* (Doanh số vượt mốc \$100K trong quý 2.) |
+| 24 | **sprain / twist** | trẹo, lật (cổ chân/khớp) | *He **turned** his ankle while jogging.* (Anh ấy bị trẹo cổ chân khi chạy bộ.) |
 | 25 | **deflect / blunt** | làm cùn, lệch hướng | *The heavy shield **turned** the blow.* (Tấm khiên nặng đã làm chệch cú đánh.) |
 | 26 | **exchange / flip** | đảo vòng (hàng tồn/bàn ăn) | *The cafe **turns** tables quickly at lunch.* (Quán cà phê xoay vòng bàn rất nhanh buổi trưa.) |
 
@@ -77,7 +77,7 @@ Nhìn **từ đứng ngay sau `turn`** là đoán ra ngay nghĩa:
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (46+ Động Từ Thay Thế)
 
-### 2.1 Bật/tắt, tăng/giảm, kích hoạt & từ chối
+### 2.1 Bật/tắt, tăng/giảm, kích hoạt & từ chối (15 cụm)
 
 | Cụm `turn` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -97,7 +97,7 @@ Nhìn **từ đứng ngay sau `turn`** là đoán ra ngay nghĩa:
 | **turn away** | refuse entry, dismiss, reject | từ chối cho vào, quay đi | *They **turned** latecomers **away**.* |
 | **turn away from** | avoid, abandon | ngoảnh mặt, từ bỏ | *Don't **turn away from** tough feedback.* |
 
-### 2.2 Biến đổi, kết quả, nộp bài & xuất hiện
+### 2.2 Biến đổi, kết quả, nộp bài & xuất hiện (16 cụm)
 
 | Cụm `turn` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -118,7 +118,7 @@ Nhìn **từ đứng ngay sau `turn`** là đoán ra ngay nghĩa:
 | **turn upside down** | disrupt, search thoroughly | đảo lộn hoàn toàn; lục tung | *I **turned** the room **upside down** looking for it.* |
 | **turn inside out** | invert, search thoroughly | lộn trái; kiểm tra kỹ | *She **turned** her bag **inside out**.* |
 
-### 2.3 Cụm cố định & thành ngữ hay gặp trong giao tiếp và công việc
+### 2.3 Cụm cố định & thành ngữ hay gặp trong giao tiếp và công việc (15 cụm)
 
 | Cụm `turn` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -142,8 +142,8 @@ Nhìn **từ đứng ngay sau `turn`** là đoán ra ngay nghĩa:
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `turn`
 
-- **`turn it off` → nối âm `/ˈtɜːrnɪtɔːf/` (nghe gần *ter-ni-toff*):** chữ `n` nối thẳng sang `it`, `t` thành âm flap nhẹ `/ɾ/` kiểu Mỹ.
-- **`turn on / turn off` → nối phụ âm:** `/ˈtɜːrnɑːn/` và `/ˈtɜːrnɔːf/` — nói liền như 1 từ, trọng âm rơi vào **on / off**.
+- **`turn it off` → nối âm `/ˈtɜːrnɪɾɔːf/` (nghe gần *ter-ni-toff*):** chữ `n` nối thẳng sang `it`, `t` thành âm flap nhẹ `/ɾ/` kiểu Mỹ.
+- **`turn on / turn off` → nối phụ âm:** `/ˌtɜːrnˈɑːn/` và `/ˌtɜːrnˈɔːf/` — nói liền như 1 từ, trọng âm rơi vào **on / off**.
 - **`turn around` → `/ˈtɜːrnəraʊnd/`:** lướt nhanh `a` thành `/ə/`, thường nghe rất gọn khi chỉ đường hoặc nói về deadline.
 - **`turned out` → `/ˈtɜːrnd ˈaʊt/`:** `d` nối liền sang `out` → nghe gần *turn-dout*.
 - **`It turned out fine.`**: *Rốt cuộc mọi chuyện ổn cả.* (câu chốt cực hay sau khi xong việc).

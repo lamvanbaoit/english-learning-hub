@@ -1,10 +1,10 @@
-# Động Từ `become` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `become` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** become / **became / become** (bất quy tắc — V1 và V3 **giống hệt nhau**, V2 đổi `o → a`!).
+> - **Dạng động từ:** `become` / **`became`** / `become` (bất quy tắc — V1 và V3 **giống hệt nhau**, V2 đổi `o → a`!).
 > - **Nghĩa cốt lõi:** **trở thành, chuyển biến** sang một trạng thái, vai trò hoặc tính chất mới (**trung tính & trang trọng hơn** `get`).
 > - **Dùng 1 mình (`become` đơn):** thay thế khoảng **24 động từ thông dụng** về biến đổi, nghề nghiệp và sự phù hợp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **30+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** văn nói thường ưu tiên `get` (*get tired, get angry*); email, báo cáo & IELTS Writing rất chuộng `become` (*become evident, become obsolete, become a priority*) hoặc *evolve, emerge, transform, turn into*.
 
 ---
@@ -74,7 +74,7 @@ Nhìn **từ sau `become`** và nhớ bảng phân biệt 5 động từ "trở 
 | Cụm `become` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
 | **become of** | happen to, end up as | xảy ra với / số phận ra sao | *I wonder what **became of** him.* |
-| **what will become of...** | what's the fate of | rồi sẽ ra sao với... | ***What will become of** the old team?* |
+| **become tired of** | grow weary/bored of | đâm ra chán ngấy với | *I **became tired of** manual deploys.* |
 | **become accustomed to** | get used to, adapt to | trở nên quen với | *I **became accustomed to** early calls.* |
 | **become attached to** | grow fond of, bond with | gắn bó, quyến luyến với | *I **became attached to** this laptop.* |
 | **become dependent on** | rely on | trở nên phụ thuộc vào | *Don't **become dependent on** shortcuts.* |
@@ -118,8 +118,8 @@ Nhìn **từ sau `become`** và nhớ bảng phân biệt 5 động từ "trở 
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `become`
 
-- **Phân biệt nguyên âm `become` (/bɪˈkʌm/) vs `became` (/bɪˈkeɪm/):** `become` là /ʌ/ (như *come*), `became` là /eɪ/ (như *came*); V3 quay lại /bɪˈkʌm/ (*has **become***, không phải *has became* ❌!).
-- **Âm tiết đầu yếu:** `be-` đọc lướt rất nhẹ /bɪ/ hoặc /bə/, trọng âm luôn rơi vào âm **thứ hai** (`be-COME`, `be-CAME`).
+- **Phân biệt nguyên âm `become` (`/bɪˈkʌm/`) vs `became` (`/bɪˈkeɪm/`):** `become` là `/ʌ/` (như *come*), `became` là `/eɪ/` (như *came*); V3 quay lại `/bɪˈkʌm/` (*has **become***, không phải *has became* ❌!).
+- **Âm tiết đầu yếu:** `be-` đọc lướt rất nhẹ `/bɪ/` hoặc `/bə/`, trọng âm luôn rơi vào âm **thứ hai** (`be-COME`, `be-CAME`).
 - **`What became of him?`:** *Giờ anh ấy ra sao rồi / đi đâu mất rồi?* (nghe tinh tế hơn *What happened to him?*).
 - **`It became a thing.`:** *Nó bỗng thành trào lưu luôn.* (văn nói trẻ cực phổ biến).
 - **`Don't become that person.`:** *Đừng biến thành kiểu người như thế nhé.*

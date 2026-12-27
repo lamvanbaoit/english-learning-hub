@@ -72,10 +72,27 @@
     },
   };
 
+  const safeDecode = (s) => {
+    try {
+      return decodeURIComponent(s);
+    } catch {
+      return String(s || "");
+    }
+  };
+
   function loadPersisted() {
+    // Dọn 2 khóa cũ từ trước khi bỏ tab Tổng hợp / 10 nhóm
+    try {
+      if (localStorage.getItem("hub:notes_cat") !== null) localStorage.removeItem("hub:notes_cat");
+      if (localStorage.getItem("hub:notes_group") !== null) localStorage.removeItem("hub:notes_group");
+    } catch {}
+    const rawDone = LS.get("notes_done", []);
+    const rawFavs = LS.get("notes_favs", []);
+    const doneArr = Array.isArray(rawDone) ? rawDone.filter((id) => byId.has(id)) : [];
+    const favsArr = Array.isArray(rawFavs) ? rawFavs.filter((id) => byId.has(id)) : [];
     return {
-      done: new Set(LS.get("notes_done", [])),
-      favs: new Set(LS.get("notes_favs", [])),
+      done: new Set(doneArr),
+      favs: new Set(favsArr),
       tier: LS.get("notes_tier", "all"),
       cur: LS.get("notes_cur", ROADMAP_ID),
     };
@@ -91,30 +108,36 @@
     favs: init.favs,
   };
 
-  function applyHash() {
-    const raw = decodeURIComponent(location.hash.replace(/^#/, "")).replace(/^doc:/, "");
+  function setCurrentSaved(val) {
+    if (LS.get("notes_cur", null) !== val) LS.set("notes_cur", val);
+  }
+
+  function applyHash(isInit = false) {
+    const raw = safeDecode(location.hash.replace(/^#/, "")).replace(/^doc:/i, "");
     if (!raw) return false;
-    if (raw === "roadmap" || raw === ROADMAP_ID) {
+    const low = raw.toLowerCase();
+    if (low === "roadmap" || raw === ROADMAP_ID || low === "100_dong_tu_thong_dung_20_80") {
       state.current = ROADMAP_ID;
       return true;
     }
-    if (["t1", "t2", "t3"].includes(raw)) {
-      state.tier = raw;
-      LS.set("notes_tier", raw);
+    if (["t1", "t2", "t3"].includes(low)) {
+      state.tier = low;
+      LS.set("notes_tier", low);
       state.current = ROADMAP_ID;
       return true;
     }
-    if (byId.has(raw)) {
-      state.current = raw;
-      return true;
-    }
-    if (verbToDoc.has(raw.toLowerCase())) {
-      state.current = verbToDoc.get(raw.toLowerCase()).id;
+    const target = byId.get(raw) || verbToDoc.get(low);
+    if (target) {
+      state.current = target.id;
+      if (isInit && state.tier !== "all" && target.tierId !== state.tier) {
+        state.tier = "all";
+        LS.set("notes_tier", "all");
+      }
       return true;
     }
     return false;
   }
-  applyHash();
+  applyHash(true);
 
   const saveDone = () => LS.set("notes_done", [...state.done]);
   const saveFavs = () => LS.set("notes_favs", [...state.favs]);
@@ -144,11 +167,15 @@
       codes.push(c);
       return `\u0000${codes.length - 1}\u0000`;
     });
+    // Xử lý ký tự escape \$ và \* trước khi áp bold/italic
+    s = s.replace(/\\\$/g, "\u0003");
+    s = s.replace(/\\\*/g, "\u0004");
     // ***bold+italic*** trước, rồi **bold** (hỗ trợ cả *italic* lồng trong **bold** và tránh ăn nhầm ***Click** ...*), rồi *italic*
     s = s.replace(/\*\*\*([^*\n]+?)\*\*\*/g, "<strong><em>$1</em></strong>");
     s = s.replace(/\*\*(?!\*)((?:(?!\*\*).)+?)\*\*/g, "<strong>$1</strong>");
     s = s.replace(/~~(.+?)~~/g, "<del>$1</del>");
     s = s.replace(/(^|[^*\w])\*(?!\s)([^*\n]+?)\*(?!\w)/g, "$1<em>$2</em>");
+    s = s.replace(/\u0003/g, "$").replace(/\u0004/g, "*");
     s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
     return s;
   }
@@ -526,17 +553,19 @@
   }
 
   // ---------- Render Document ----------
-  function renderDoc() {
+  function renderDoc(opts = {}) {
+    const keepScroll = !!opts.keepScroll;
+    const prevScroll = keepScroll ? content.scrollTop : 0;
     const stripHtml = renderTierStrip();
 
     if (state.current === ROADMAP_ID) {
-      LS.set("notes_cur", ROADMAP_ID);
-      if (decodeURIComponent(location.hash.replace(/^#/, "")) !== "roadmap") {
+      setCurrentSaved(ROADMAP_ID);
+      if (safeDecode(location.hash.replace(/^#/, "")) !== "roadmap") {
         history.replaceState(null, "", "#roadmap");
       }
-      document.title = "Lộ trình 3 Tầng — 118 Động Từ 20/80";
+      document.title = `Lộ trình 3 Tầng — ${DATA.length} Động Từ 20/80`;
       content.innerHTML = stripHtml + renderRoadmap();
-      content.scrollTop = 0;
+      content.scrollTop = keepScroll ? prevScroll : 0;
 
       $("tocSelect").hidden = true;
       $("tocSelect").innerHTML = "";
@@ -544,13 +573,17 @@
       $("doneBtn").hidden = true;
       $("favBtn").hidden = true;
       $("roadmapBtn").classList.add("active");
+      if (opts.scrollTier) {
+        const sec = content.querySelector(`.rm-section.${opts.scrollTier}`);
+        if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
       return;
     }
 
     const doc = byId.get(state.current) || DATA[0];
     state.current = doc.id;
-    LS.set("notes_cur", doc.id);
-    if (decodeURIComponent(location.hash.replace(/^#/, "")) !== doc.id) {
+    setCurrentSaved(doc.id);
+    if (safeDecode(location.hash.replace(/^#/, "")) !== doc.id) {
       history.replaceState(null, "", "#" + encodeURIComponent(doc.id));
     }
     document.title = `${doc.shortTitle} — Động Từ 20/80`;
@@ -583,7 +616,7 @@
     </div>`;
 
     // Footer Prev / Next
-    const navList = filtered().length ? filtered() : DATA;
+    const navList = filtered();
     const idx = navList.findIndex((x) => x.id === doc.id);
     const prevDoc = idx > 0 ? navList[idx - 1] : null;
     const nextDoc = idx >= 0 && idx < navList.length - 1 ? navList[idx + 1] : null;
@@ -605,7 +638,7 @@
         : "";
 
     content.innerHTML = `${stripHtml}<article class="doc">${metaBar}<div id="docBody">${bodyHtml}</div>${footHtml}</article>`;
-    content.scrollTop = 0;
+    content.scrollTop = keepScroll ? prevScroll : 0;
 
     const docBody = $("docBody");
 
@@ -616,14 +649,16 @@
       if (hits > 0) {
         const bar = document.createElement("div");
         bar.className = "match-bar";
-        bar.innerHTML = `<span>🔎 Tìm thấy <strong>${hits}</strong> vị trí khớp với "<strong>${esc(q)}</strong>" trong tài liệu này.</span>
+        bar.innerHTML = `<span>🔎 Tìm thấy <strong>${hits}</strong> vị trí khớp với "<strong>${esc(q)}</strong>" trong bài động từ này.</span>
           <button class="btn" type="button" id="jumpMatchBtn">↓ Tới kết quả đầu tiên</button>`;
         docBody.prepend(bar);
         let curMark = -1;
         $("jumpMatchBtn").onclick = () => {
           const marks = docBody.querySelectorAll("mark");
           if (!marks.length) return;
+          if (curMark >= 0 && marks[curMark]) marks[curMark].classList.remove("cur");
           curMark = (curMark + 1) % marks.length;
+          marks[curMark].classList.add("cur");
           marks[curMark].scrollIntoView({ behavior: "smooth", block: "center" });
           $("jumpMatchBtn").textContent = `↓ Kết quả ${curMark + 1}/${marks.length}`;
         };
@@ -692,14 +727,20 @@
   }
 
   function go(step) {
-    const list = filtered().length ? filtered() : DATA;
+    const list = filtered();
+    if (!list.length) {
+      toast("Không có động từ nào trong bộ lọc hiện tại.");
+      return;
+    }
     if (state.current === ROADMAP_ID) {
       const target = step > 0 ? list[0] : list[list.length - 1];
       if (target) openDoc(target.id);
       return;
     }
+    if (list.length === 1 && list[0].id === state.current) return;
     let idx = list.findIndex((d) => d.id === state.current);
-    idx = idx === -1 ? 0 : (idx + step + list.length) % list.length;
+    if (idx === -1) idx = step > 0 ? 0 : list.length - 1;
+    else idx = (idx + step + list.length) % list.length;
     openDoc(list[idx].id);
   }
 
@@ -736,25 +777,15 @@
   });
 
   content.addEventListener("click", (e) => {
-    const sayBtn = e.target.closest("[data-say]");
-    if (sayBtn) {
-      say(sayBtn.dataset.say);
-      return;
-    }
     const rmBtn = e.target.closest("[data-open-roadmap]");
     if (rmBtn) {
+      e.preventDefault();
       openDoc(ROADMAP_ID);
       return;
     }
-    const filterTierBtn = e.target.closest("[data-filter-tier]");
-    if (filterTierBtn) {
-      const tid = filterTierBtn.dataset.filterTier;
-      setTier(state.tier === tid ? "all" : tid);
-      return;
-    }
-    const pickTierBtn = e.target.closest("[data-pick-tier]");
-    if (pickTierBtn) {
-      const tid = pickTierBtn.dataset.pickTier;
+    const tierBtn = e.target.closest("[data-filter-tier],[data-pick-tier]");
+    if (tierBtn) {
+      const tid = tierBtn.dataset.filterTier || tierBtn.dataset.pickTier;
       setTier(state.tier === tid ? "all" : tid);
       return;
     }
@@ -780,6 +811,7 @@
     state.filter = chip.dataset.filter;
     document.querySelectorAll("#statusFilters .chip").forEach((c) => c.classList.toggle("active", c === chip));
     renderList();
+    if (state.current !== ROADMAP_ID) renderDoc({ keepScroll: true });
   });
 
   let searchTimer;
@@ -787,7 +819,9 @@
     state.query = e.target.value;
     renderList();
     clearTimeout(searchTimer);
-    searchTimer = setTimeout(() => renderDoc(), 180);
+    searchTimer = setTimeout(() => {
+      if (state.current !== ROADMAP_ID) renderDoc({ keepScroll: true });
+    }, 180);
   });
 
   $("tocSelect").addEventListener("change", (e) => {
@@ -821,9 +855,7 @@
     }
     saveDone();
     updateToolbar(doc);
-    const prevScroll = content.scrollTop;
-    renderDoc();
-    content.scrollTop = prevScroll;
+    renderDoc({ keepScroll: true });
     renderList();
   });
 
@@ -841,6 +873,7 @@
     }
     saveFavs();
     updateToolbar(doc);
+    renderDoc({ keepScroll: true });
     renderList();
   });
 
@@ -873,16 +906,17 @@
     state.done = fresh.done;
     state.favs = fresh.favs;
     if (["all", "t1", "t2", "t3"].includes(fresh.tier)) state.tier = fresh.tier;
+    if (fresh.cur === ROADMAP_ID || byId.has(fresh.cur)) state.current = fresh.cur;
     const t = LS.get("theme", null);
     if (t) root.dataset.theme = t;
+    else delete root.dataset.theme;
     syncThemeBtn();
-    const prevScroll = content.scrollTop;
-    renderDoc();
-    content.scrollTop = prevScroll;
+    renderDoc({ keepScroll: true });
     renderList();
   });
 
   // ---------- Init ----------
-  renderDoc();
+  const initHash = safeDecode(location.hash.replace(/^#/, "")).toLowerCase();
+  renderDoc({ scrollTier: ["t1", "t2", "t3"].includes(initHash) ? initHash : null });
   renderList();
 })();

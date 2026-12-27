@@ -1,10 +1,10 @@
-# Động Từ `check` — Bản Đồ 68+ Động Từ Thay Thế (26 Đơn + 42+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `check` — Bản Đồ 68+ Động Từ Thay Thế (26 Đơn + 42 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `check / checked / checked` (động từ có quy tắc; `-ed` phát âm `/t/` → `/tʃekt/`)
 > - **Nghĩa cốt lõi:** rà soát để xác nhận **đúng/an toàn/còn hoạt động**, hoặc hãm/kiềm chế lại.
 > - **Dùng 1 mình (`check` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **42+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **42 cụm** (tổng **68+** cách diễn đạt).
 > - **Lưu ý văn phong:** `check` cực kỳ phổ biến trong văn nói và công sở/IT. Trong báo cáo kiểm toán, pháp lý hoặc IELTS Writing, nên đổi sang *verify, inspect, examine, confirm, validate, restrain, monitor*.
 
 ---
@@ -68,7 +68,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `check`** là đoán ra ngay n
 | :---: | :--- | :--- | :--- |
 | 21 | **tick / mark** | tích dấu chọn (ô vuông) | ***Check** the box if you agree.* (Tích vào ô nếu bạn đồng ý.) |
 | 22 | **deposit / store** | gửi giữ đồ (áo khoác/hành lý) | *I **checked** two suitcases at the counter.* (Tôi ký gửi hai vali ở quầy.) |
-| 23 | **register / log** | ghi nhận, đăng ký | *Please **check** your bag at reception.* (Vui lòng gửi túi ở quầy lễ tân.) |
+| 23 | **register / log** | ghi nhận, đăng ký tên vào sổ | *Please **check** your name on the sign-in sheet.* (Vui lòng đăng ký tên bạn vào danh sách điểm danh.) |
 | 24 | **match / align** | khớp nhau, trùng khớp | *His story **checks** with the access logs.* (Lời anh ấy kể khớp với nhật ký truy cập.) |
 | 25 | **deduct / note** | ghi sổ, trừ ra | *He **checked** each delivery against the list.* (Anh ấy đối chiếu từng đơn theo danh sách.) |
 | 26 | **defer / pass** (poker) | không tố, chờ lượt | *I'll **check** this round.* (Vòng này tôi không tố, qua lượt.) |
@@ -77,7 +77,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `check`** là đoán ra ngay n
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (42+ Động Từ Thay Thế)
 
-### 2.1 Thủ tục đi lại, giao tiếp & xem thử
+### 2.1 Thủ tục đi lại, giao tiếp & xem thử (14 cụm)
 
 | Cụm `check` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -96,7 +96,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `check`** là đoán ra ngay n
 | **check with** | consult, confirm with | hỏi xin ý kiến / xác nhận với | *Let me **check with** my lead first.* |
 | **check on** | monitor, visit briefly | ghé xem, kiểm tra tình hình | *I'll **check on** the deployment.* |
 
-### 2.2 Rà soát kỹ, đánh dấu, điều tra & động từ ghép
+### 2.2 Rà soát kỹ, đánh dấu, điều tra & động từ ghép (14 cụm)
 
 | Cụm `check` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -107,7 +107,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `check`** là đoán ra ngay n
 | **check into** (khách sạn/bệnh viện) | register, admit | nhận phòng / nhập viện | *We **checked into** a quiet Airbnb.* |
 | **check into** (điều tra) | investigate, look into | tìm hiểu, điều tra kỹ | *Support is **checking into** the error.* |
 | **check against** | compare, reconcile | đối chiếu với | ***Check** the draft **against** the spec.* |
-| **check out someone** | look closely at, admire | liếc ngắm ai; xem hồ sơ ai | *They're **checking out** the new venue.* |
+| **check out someone** | look closely at, admire | liếc ngắm ai; xem hồ sơ/đánh giá ai | *People were **checking out** the new speaker before the talk.* |
 | **double-check** | recheck, reverify | kiểm tra lại lần hai cho chắc | ***Double-check** the recipient before sending.* |
 | **triple-check** | verify obsessively | kiểm tra ba lần siêu kỹ | ***Triple-check** production env vars!* |
 | **fact-check** | verify accuracy | kiểm chứng thông tin/số liệu | *Always **fact-check** AI outputs.* |
@@ -115,7 +115,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `check`** là đoán ra ngay n
 | **spot-check** | sample, inspect randomly | kiểm tra ngẫu nhiên từng mẫu | *QA **spot-checks** ten orders a day.* |
 | **spell-check** | proofread spelling | soát lỗi chính tả | *Run **spell-check** before exporting.* |
 
-### 2.3 Cụm danh từ & thành ngữ công sở / đời sống
+### 2.3 Cụm danh từ & thành ngữ công sở / đời sống (14 cụm)
 
 | Cụm `check` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -130,7 +130,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `check`** là đoán ra ngay n
 | **rain check** | postpone, reschedule | hẹn dịp khác | *Can I take a **rain check** on lunch?* |
 | **mic check** | test audio | thử micro trước khi nói | *Quick **mic check**—can you hear me?* |
 | **gut check** | assess intuitively | kiểm tra bằng trực giác | *Pause for a **gut check**.* |
-| **check and balance** | regulate, oversee | cơ chế kiểm soát & đối trọng | *Code reviews act as **checks and balances**.* |
+| **checks and balances** | regulate, oversee | cơ chế kiểm soát & đối trọng | *Code reviews act as **checks and balances**.* |
 | **check up** (khám sức khỏe) | examine medically | đi khám tổng quát | *Book your yearly **check-up**.* |
 | **blank check** | authorize freely | toàn quyền quyết định/chi tiêu | *They gave her a **blank check** on hiring.* |
 

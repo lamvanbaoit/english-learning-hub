@@ -1,10 +1,10 @@
-# Động Từ `listen` — Bản Đồ 46+ Động Từ Thay Thế (20 Đơn + 26+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `listen` — Bản Đồ 46+ Động Từ Thay Thế (20 Đơn + 26 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** listen / listened / listened (có quy tắc — chữ **`t`** hoàn toàn câm, đọc là /ˈlɪs.ən/!).
+> - **Dạng động từ:** `listen / listened / listened` (có quy tắc — chữ **`t`** hoàn toàn câm, đọc là `/ˈlɪs.ən/`!).
 > - **Nghĩa cốt lõi:** **chủ động** hướng sự chú ý vào âm thanh hoặc lời nói (khác với `hear` = bị động tự nghe thấy).
 > - **Dùng 1 mình (`listen` đơn):** thay thế khoảng **20 động từ thông dụng** khi cần nói về lắng nghe, nghe lời, tiếp nhận.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **26+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **46+** cách diễn đạt).
 > - **Lưu ý văn phong:** `listen` tự nhiên trong mọi ngữ cảnh. Trong email/báo cáo trang trọng hoặc IELTS Writing, có thể nâng cấp thành *attend to, heed, comply with, take into account, monitor*.
 
 ---
@@ -71,7 +71,7 @@ Nhìn **giới từ đứng ngay sau `listen`** (luôn nhớ: có tân ngữ th�
 | Cụm `listen` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
 | **listen to** | hear attentively, follow | lắng nghe / nghe theo ai, cái gì | ***Listen to** this podcast!* |
-| **listen in** | eavesdrop, monitor passively | nghe lén / nghe dự thính | *Don't **listen in** on private chats.* |
+| **listen along** | follow audio simultaneously | nghe theo cùng (lời nhạc/sách nói) | *Open the lyrics and **listen along**.* |
 | **listen in on** | join passively, eavesdrop on | nghe lén hoặc dự họp chỉ để nghe | *May I **listen in on** the client call?* |
 | **listen for** | wait to hear, detect | lắng tai chờ một âm thanh cụ thể | ***Listen for** the timer to beep.* |
 | **listen out for** | stay alert for | dỏng tai chú ý đợi tín hiệu | ***Listen out for** your flight number.* |
@@ -111,8 +111,8 @@ Nhìn **giới từ đứng ngay sau `listen`** (luôn nhớ: có tân ngữ th�
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `listen`
 
-- **Chữ `t` hoàn toàn câm:** `listen` = `/ˈlɪs.ən/`, `listened` = `/ˈlɪs.ənd/` (không bao giờ đọc thành /ˈlɪstən/ ❌).
-- **`listen to` → `lissen-ta` (/ˈlɪs.ən tə/):** *to* được giảm âm yếu thành /tə/ → *I love **listening to** podcasts.*
+- **Chữ `t` hoàn toàn câm:** `listen` = `/ˈlɪs.ən/`, `listened` = `/ˈlɪs.ənd/` (không bao giờ đọc thành `/ˈlɪstən/` ❌).
+- **`listen to` → `lissen-ta` (`/ˈlɪs.ən tə/`):** *to* được giảm âm yếu thành `/tə/` → *I love **listening to** podcasts.*
 - **`Listen!` / `Listen up!`:** *Nghe này! / Này mọi người tập trung đi!* (dùng mở đầu ý quan trọng).
 - **`Listen, ...` (đầu câu):** mang nghĩa *Này, thật ra thì... / Nói thẳng nhé...* để dẫn dắt lời khuyên nhẹ nhàng.
 - **`Stop and listen.`:** *Dừng lại mà nghe đi.*

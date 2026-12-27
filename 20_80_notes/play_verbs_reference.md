@@ -1,10 +1,10 @@
-# Động Từ `play` — Bản Đồ 72+ Động Từ Thay Thế (28 Đơn + 44+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `play` — Bản Đồ 72+ Động Từ Thay Thế (28 Đơn + 44 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `play / played / played` (động từ có quy tắc; `-ed` phát âm `/d/` → `/pleɪd/`)
 > - **Nghĩa cốt lõi:** tham gia hoạt động giải trí/thi đấu, **vận hành/phát (nhạc/video)**, hoặc **đóng một vai trò / thao túng cách ứng xử**.
 > - **Dùng 1 mình (`play` đơn):** thay thế khoảng **28 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **44+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **44 cụm** (tổng **72+** cách diễn đạt).
 > - **Lưu ý văn phong:** `play` cực linh hoạt khi nói chuyện và viết bài blog/kinh doanh. Trong báo cáo trang trọng hoặc IELTS Writing, hãy chọn động từ chính xác hơn như *perform, participate, fulfill, portray, minimize, exploit, unfold*.
 
 ---
@@ -59,7 +59,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `play`** là đoán ra ng
 | 16 | **pretend / feign** | giả vờ (trạng thái) | *He tried to **play** innocent.* (Anh ta cố giả bộ ngây thơ.) |
 | 17 | **fulfill / serve** | đóng vai trò, giữ nhiệm vụ | *Caching **plays** a huge part in speed.* (Caching đóng vai trò lớn trong tốc độ.) |
 | 18 | **handle / manage** | xử lý (tình huống khéo léo) | *You **played** that interview really well.* (Bạn xử lý buổi phỏng vấn đó quá khéo.) |
-| 19 | **use / leverage** | tận dụng (lợi thế/điểm mạnh) | *We need to **play** our strengths.* (Bọn mình cần tận dụng thế mạnh.) |
+| 19 | **use / leverage** | tận dụng (lợi thế/điểm mạnh) | *We need to **play to** our strengths.* (Bọn mình cần tận dụng thế mạnh.) |
 | 20 | **function / behave** | hoạt động, vận hành ăn khớp | *This plugin doesn't **play** nicely with v3.* (Plugin này không hợp với v3.) |
 | 21 | **stage / present** | diễn, trình diễn (một vở kịch) | *The group **played** a short comedy.* (Nhóm diễn một vở hài ngắn.) |
 
@@ -69,7 +69,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `play`** là đoán ra ng
 | :---: | :--- | :--- | :--- |
 | 22 | **deceive / manipulate** | lừa gạt, lợi dụng tình cảm | *Don't let him **play** you like that.* (Đừng để anh ta dắt mũi bạn thế.) |
 | 23 | **exploit / take advantage** | lợi dụng (kẽ hở/hệ thống) | *Scammers **play** the system daily.* (Kẻ gian lách hệ thống mỗi ngày.) |
-| 24 | **risk / gamble** | liều, mạo hiểm | *We're **playing** huge stakes here.* (Bọn mình đang đánh cược lớn đấy.) |
+| 24 | **risk / gamble** | liều, mạo hiểm | *We're **playing for** huge stakes here.* (Bọn mình đang đánh cược lớn đấy.) |
 | 25 | **cooperate / comply** | chịu hợp tác | *The vendor refused to **play**.* (Nhà cung cấp từ chối hợp tác.) |
 | 26 | **spend / waste** | tiêu khiển giết thời gian | *Stop **playing** and finish the ticket.* (Đừng nghịch nữa, làm xong ticket đi.) |
 | 27 | **move loosely** | có độ rơ, rung lắc nhẹ | *The steering wheel **plays** slightly.* (Vô-lăng hơi có độ rơ nhẹ.) |
@@ -79,7 +79,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `play`** là đoán ra ng
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (44+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi hay nghe nhất
+### 2.1 Phrasal verbs cốt lõi hay nghe nhất (14 cụm)
 
 | Cụm `play` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -98,7 +98,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `play`** là đoán ra ng
 | **play through** | complete, push through | chơi hết; vượt qua (cơn đau) | *She **played through** the injury.* |
 | **play one's heart out** | give maximum effort | chơi hết mình, dốc toàn lực | *She **played her heart out** in the final.* |
 
-### 2.2 Cụm chiến thuật, công sở & ứng xử
+### 2.2 Cụm chiến thuật, công sở & ứng xử (14 cụm)
 
 | Cụm `play` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -117,7 +117,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `play`** là đoán ra ng
 | **play second fiddle** | be subordinate | làm vai phụ, lép vế hơn | *I'm tired of **playing second fiddle**.* |
 | **play the long game** | strategize long-term | tính đường dài, kiên nhẫn đầu tư | *SEO is about **playing the long game**.* |
 
-### 2.3 Thành ngữ & cụm đời thường thú vị
+### 2.3 Thành ngữ & cụm đời thường thú vị (16 cụm)
 
 | Cụm `play` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -135,7 +135,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `play`** là đoán ra ng
 | **play it straight** | act honestly, be serious | làm thật, không đùa cợt/lừa lọc | *Just **play it straight** with the client.* |
 | **play along with** | humor, follow | thuận theo (câu chuyện/kế hoạch) | *Thanks for **playing along with** the demo.* |
 | **play a hunch** | guess intuitively | làm theo linh cảm | *She **played a hunch** and found the bug.* |
-| **play fair** (danh ngữ **fair play**) | act honestly, respect fairness | chơi đẹp, công bằng sòng phẳng | *Give credit where due—that's **fair play**.* |
+| **fair play** (danh ngữ) | respect fairness, act honestly | tinh thần chơi đẹp, công bằng sòng phẳng | *Give credit where due—that's **fair play**.* |
 | **all work and no play** | overwork | làm miết không nghỉ | *All work and no **play** burns you out.* |
 
 ---

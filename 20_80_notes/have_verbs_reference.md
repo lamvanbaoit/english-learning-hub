@@ -1,10 +1,10 @@
-# Động Từ `have` — Bản Đồ 100+ Động Từ Thay Thế (44 Đơn + 56+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `have` — Bản Đồ 100+ Động Từ Thay Thế (44 Đơn + 56 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `have` / **had / had** (ngôi thứ ba số ít hiện tại: `has`)
 > - **Nghĩa cốt lõi:** nắm giữ, trải qua hoặc thực hiện một trạng thái/hành động liên quan đến danh từ đi kèm.
 > - **Dùng 1 mình (`have` đơn):** thay thế khoảng **44 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **56+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **56 cụm** (tổng **100+** cách diễn đạt).
 > - **Lưu ý văn phong:** `have` cực tự nhiên trong cả văn nói lẫn văn viết thường ngày (nhất là *have coffee, have a meeting, have a problem*). Trong báo cáo, email trang trọng hoặc IELTS Writing, thay bằng động từ chính xác hơn (*consume, possess, experience, host, contain, require, instruct...*).
 
 ---
@@ -65,7 +65,7 @@ Nhìn **cụm từ ngay sau `have`** là tách được ngay nghĩa sở hữu h
 | 22 | **face / encounter** | gặp phải (khó khăn/lỗi) | *Users **are having** trouble logging in.* (Người dùng đang gặp khó khi đăng nhập.) |
 | 23 | **endure** | gánh chịu, trải qua thời kỳ | *She **has had** a rough week.* (Tuần rồi cô ấy phải trải qua nhiều chuyện mệt mỏi.) |
 | 24 | **catch** (bệnh) | mắc bệnh | *I think I **have** the flu.* (Tôi nghĩ tôi mắc cúm rồi.) |
-| 25 | **remember** | nhớ (ý nghĩ/giấc mơ) | *I **had** the weirdest dream.* (Tôi mơ một giấc mơ kỳ lạ nhất đời.) |
+| 25 | **dream** | mơ (*have a dream*) | *I **had** the weirdest dream.* (Tôi mơ một giấc mơ kỳ lạ nhất đời.) |
 | 26 | **argue / fight** | cãi vã (*have an argument*) | *They **had** a fight over money.* (Họ cãi nhau vì tiền.) |
 | 27 | **undergo** | trải qua (phẫu thuật/kiểm tra) | *He **had** knee surgery last year.* (Năm ngoái anh ấy phẫu thuật đầu gối.) |
 
@@ -78,7 +78,7 @@ Nhìn **cụm từ ngay sau `have`** là tách được ngay nghĩa sở hữu h
 | 30 | **invite** | mời đến nhà (*have guests*) | *We'**re having** my parents over.* (Bọn mình mời bố mẹ qua nhà chơi.) |
 | 31 | **give birth to** | sinh con | *She **had** a baby girl in April.* (Cô ấy sinh bé gái hồi tháng Tư.) |
 | 32 | **conceive / form** | nảy ra (ý tưởng) | *I just **had** a great idea!* (Tôi vừa nảy ra một ý tưởng hay lắm!) |
-| 33 | **deliver / give** | phát biểu (*have a word*) | *Can I **have** a quick word with you?* (Tôi nói chuyện riêng với bạn chút được không?) |
+| 33 | **speak / talk** | nói chuyện nhanh (*have a word*) | *Can I **have** a quick word with you?* (Tôi nói chuyện riêng với bạn chút được không?) |
 | 34 | **schedule / plan** | có lịch, hẹn | *I **have** a dentist appointment at 2.* (Tôi có hẹn nha sĩ lúc 2 giờ.) |
 | 35 | **gain / earn** | có được (kết quả/lợi thế) | *They **have** a clear advantage.* (Họ đang nắm lợi thế rõ rệt.) |
 | 36 | **accept / take** | nhận lấy, chấp nhận | *I'll **have** the spicy noodles, please.* (Cho tôi phần mì cay nhé.) |
@@ -98,7 +98,7 @@ Nhìn **cụm từ ngay sau `have`** là tách được ngay nghĩa sở hữu h
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (56+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (56 Cụm)
 
 ### 2.1 Nghĩa vụ, lời khuyên & cấu trúc nhờ vả (12 cụm)
 
@@ -185,7 +185,7 @@ Nhìn **cụm từ ngay sau `have`** là tách được ngay nghĩa sở hữu h
 - **`have got to` → `gotta` (/ˈɡɑːtə/):** *You **gotta** see this!* (= You have got to see this.)
 - **`should have / could have / would have` → `shoulda / coulda / woulda` (/ˈʃʊdə/, /ˈkʊdə/, /ˈwʊdə/):** *lẽ ra đã nên/có thể* → *I **shoulda** checked first.*
 - **`I've` (/aɪv/), `you've` (/juːv/), `we've` (/wiːv/):** trong văn nói Mỹ, đôi khi bỏ hẳn `have` trước `got` → *I **got** no time.* (= I've got no time.)
-- **`had` dạng yếu (/həd/ hoặc /əd/):** *We **had** (/həd/) a great time.* Chỉ đọc mạnh (/hæd/) khi nhấn nghĩa sở hữu thật sự hoặc phủ định/câu ngắn.
+- **`had` dạng yếu (/həd/ hoặc /əd/):** chỉ rút gọn khi làm **trợ động từ** (quá khứ hoàn thành) → *We **had** (/həd/) finished before noon.* Khi làm **động từ chính** mang nghĩa sở hữu/trải qua thì luôn đọc mạnh **/hæd/** → *We **had** (/hæd/) a great time.*
 - **`Have a good one!`:** *Chúc bạn một ngày/buổi vui nhé!* (câu chào tạm biệt siêu tự nhiên).
 - **`Have at it!`:** *Cứ tự nhiên làm tới đi!*
 - **`You had me at...`:** *Mới nói đến... là tôi thích/chốt rồi.*

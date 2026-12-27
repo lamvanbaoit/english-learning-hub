@@ -39,8 +39,9 @@
     schedule();
   }
   Storage.prototype.setItem = function (k, v) {
+    const prev = this === ls ? get(k) : null;
     origSet.call(this, k, v);
-    if (this === ls && !applying && isSynced(k)) touched(k);
+    if (this === ls && !applying && isSynced(k) && prev !== String(v)) touched(k);
   };
   Storage.prototype.removeItem = function (k) {
     origRemove.call(this, k);
@@ -152,7 +153,7 @@
     return auth.fileId;
   }
 
-  async function driveSync(isFull = true) {
+  async function driveSync(isFull = true, retried = false) {
     if (!auth || auth.type !== "gdrive") return 0;
     if (auth.exp && Date.now() > auth.exp - 60_000) {
       try {
@@ -174,16 +175,18 @@
       const remoteRes = await fetch(`https://www.googleapis.com/drive/v3/files/${fileId}?alt=media`, {
         headers: { Authorization: "Bearer " + auth.token },
       });
-      if (remoteRes.status === 404) {
+      if (remoteRes.status === 404 && !retried) {
         auth.fileId = null;
-        return await driveSync(isFull);
+        put("sync:auth", JSON.stringify(auth));
+        return await driveSync(isFull, true);
       }
       if (remoteRes.status === 401) throw Object.assign(new Error("Phiên Google hết hạn"), { status: 401 });
-      const remoteData = remoteRes.ok ? await remoteRes.json().catch(() => ({ keys: {} })) : { keys: {} };
-      const remoteKeys = remoteData.keys || {};
+      if (!remoteRes.ok) throw new Error(`Không đọc được dữ liệu Google Drive (${remoteRes.status})`);
+      const remoteData = await remoteRes.json().catch(() => ({ keys: {} }));
+      const remoteKeys = (remoteData && typeof remoteData.keys === "object" && remoteData.keys) || {};
       const localKeys = collect();
       const merged = { ...remoteKeys };
-      let needUpload = false;
+      let needUpload = !remoteData.updated;
       for (const [k, le] of Object.entries(localKeys)) {
         const re = remoteKeys[k];
         if (!re || (le.t || 0) > (re.t || 0)) {
@@ -192,7 +195,7 @@
         }
       }
       const changed = apply(remoteKeys);
-      if (needUpload || isFull) {
+      if (needUpload) {
         await gapiJson(`https://www.googleapis.com/upload/drive/v3/files/${fileId}?uploadType=media`, {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
@@ -382,8 +385,8 @@
       .sync-row { display: flex; gap: 8px; flex-wrap: wrap; }
       .sync-row button { flex: 1; font: inherit; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 10px; cursor: pointer;
         border: 1px solid var(--border, #e2e8f0); background: var(--surface-2, #f1f5f9); color: inherit; }
-      .sync-row button.pri { background: var(--accent, #4f46e5); border-color: var(--accent, #4f46e5); color: #fff; }
-      .sync-err { color: #dc2626; font-size: 13px; font-weight: 600; min-height: 1em; }
+      .sync-row button.pri { background: var(--accent, #4f46e5); border-color: var(--accent, #4f46e5); color: var(--on-primary, #fff); }
+      .sync-err { color: var(--danger, #dc2626); font-size: 13px; font-weight: 600; min-height: 1em; }
     `;
     document.head.appendChild(style);
 

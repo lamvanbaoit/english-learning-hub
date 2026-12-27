@@ -1,10 +1,10 @@
-# Động Từ `bring` — Bản Đồ 70+ Động Từ Thay Thế (26 Đơn + 44+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `bring` — Bản Đồ 70+ Động Từ Thay Thế (26 Đơn + 44 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `bring` / **`brought`** / **`brought`** (động từ bất quy tắc; phát âm `/brɔːt/`)
 > - **Nghĩa cốt lõi:** mang, dẫn, kéo thứ gì hoặc ai đó **tiến về phía người nói / đích đến** (ngược hướng với `take`).
 > - **Dùng 1 mình (`bring` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **44+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **44 cụm** (tổng **70+** cách diễn đạt).
 > - **Lưu ý văn phong:** `bring` dùng tốt cả nói lẫn viết. Tuy nhiên trong báo cáo hoặc email trang trọng, nên thay các cụm như *bring up, bring about, bring in* bằng *raise, cause, introduce/generate*.
 
 ---
@@ -70,14 +70,14 @@ Nhìn **hướng chuyển động và giới từ đứng sau `bring`**:
 | 22 | **return / restore** | đưa trở lại (trạng thái) | *Deep breathing **brought** focus.* (Hít thở sâu giúp lấy lại sự tập trung.) |
 | 23 | **invite / entail** | đi kèm, kéo theo (trách nhiệm) | *Promotion **brings** bigger responsibilities.* (Thăng chức đi kèm trách nhiệm lớn hơn.) |
 | 24 | **impose / enforce** | áp đặt, mang đến (luật/hình phạt) | *The audit **brought** stricter security checks.* (Đợt kiểm toán kéo theo bước kiểm tra bảo mật chặt hơn.) |
-| 25 | **shift / move** | dịch chuyển, đẩy tới (mức/thời điểm) | *Can we **bring** the deadline to Monday?* (Mình đẩy deadline lên thứ Hai được không?) |
+| 25 | **advance / move earlier** | đẩy sớm lên (mốc thời gian — dùng *bring ... forward*) | *Can we **bring** the deadline **forward** to Monday?* (Mình đẩy deadline sớm lên thứ Hai được không?) |
 | 26 | **earn / win** | giành về (danh tiếng/giải thưởng) | *The project **brought** our team wide praise.* (Dự án mang về nhiều lời khen cho cả nhóm.) |
 
 ---
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (44+ Động Từ Thay Thế)
 
-### 2.1 Nuôi dạy, nêu ý kiến, khôi phục & phát hành
+### 2.1 Nuôi dạy, nêu ý kiến, khôi phục & phát hành (14 cụm)
 
 | Cụm `bring` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -96,7 +96,7 @@ Nhìn **hướng chuyển động và giới từ đứng sau `bring`**:
 | **bring together** | unite, gather, connect | kết nối, quy tụ lại | *The hackathon **brought** teams **together**.* |
 | **bring to** (hồi tỉnh) | revive, resuscitate | làm tỉnh lại | *Cold water **brought** him **to**.* |
 
-### 2.2 Gây ra, thu hút, hạ bệ, thành công & thuyết phục
+### 2.2 Gây ra, thu hút, hạ bệ, thành công & thuyết phục (14 cụm)
 
 | Cụm `bring` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -115,7 +115,7 @@ Nhìn **hướng chuyển động và giới từ đứng sau `bring`**:
 | **bring through** | rescue, guide safely | giúp vượt qua (khó khăn/bệnh) | *Teamwork **brought** us **through** the crunch.* |
 | **bring to an end** | conclude, finish, terminate | kết thúc, khép lại | *Let's **bring** this meeting **to an end**.* |
 
-### 2.3 Cụm cố định & thành ngữ công sở / đời sống
+### 2.3 Cụm cố định & thành ngữ công sở / đời sống (16 cụm)
 
 | Cụm `bring` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -142,7 +142,7 @@ Nhìn **hướng chuyển động và giới từ đứng sau `bring`**:
 
 - **`brought` phát âm là `/brɔːt/`** (Anh-Mỹ có thể nghe gần `/brɑːt/`): **không** đọc âm `gh` — phát âm vần y như *bought / thought / caught*.
 - **`bring it` → nối âm `/ˈbrɪŋɪt/`:** âm `/ŋ/` nối mượt sang `it`, tránh đọc thêm âm `/ɡ/` giữa chừng.
-- **`bring up` → `/ˈbrɪŋʌp/`:** lướt nhanh, trọng âm rơi mạnh vào **up**.
+- **`bring up` → `/ˌbrɪŋˈʌp/`:** lướt nhanh, trọng âm rơi mạnh vào **up**.
 - **`Bring it on!`**: *Tới luôn đi! / Không sợ đâu!*
 - **`Glad you brought that up.`**: *May mà bạn nhắc tới chuyện đó.* (câu nối cực chuyên nghiệp trong họp).
 - **`I'll bring you up to speed.`**: *Để tôi cập nhật nhanh cho bạn nắm tình hình.*

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Gom thống kê cho trang chủ (index.html ở thư mục gốc) vào dashboard_data.js.
-Nội dung 106 tài liệu 20/80 được đóng gói riêng trong 20_80_notes/data.js
+Nội dung 160 bản đồ động từ 20/80 được đóng gói riêng trong 20_80_notes/data.js
 bởi lệnh:  python3 20_80_notes/build.py
 Chạy lại khi thêm / sửa file:  python3 build_dashboard.py
 """

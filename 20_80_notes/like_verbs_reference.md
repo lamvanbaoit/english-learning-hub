@@ -1,10 +1,10 @@
-# Động Từ `like` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `like` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `like` / liked / liked *(phát âm quá khứ `/laɪkt/` — đuôi `/t/`)*
 > - **Nghĩa cốt lõi:** thích, ưa chuộng, đánh giá cao, muốn (lịch sự với `would like`)
 > - **Dùng 1 mình (`like` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **30+ động từ / cách diễn đạt** khác nhau.
+> - **Giới từ & cụm cố định:** **30 cụm** (0 phrasal verb đổi nghĩa; tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `like` cực phổ biến nhưng rất dễ bị lặp trong bài viết. Khi viết IELTS, báo cáo hoặc email chuyên nghiệp, nên nâng cấp sang *enjoy, prefer, appreciate, favor, approve of, admire, relish*. Ngoài ra, đừng nhầm động từ `like` (*thích*) với giới từ `like` (*giống như*, *ví dụ như*) hay từ đệm `like` trong văn nói Mỹ.
 
 ---
@@ -67,9 +67,9 @@ Nhìn **từ đứng ngay trước và sau `like`** là bắt ngay đúng chức
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (30+ Động Từ Thay Thế)
+## Phần 2 — Giới Từ & Cụm Cố Định Với `like` (30 Cụm)
 
-### 2.1 Cấu trúc mong muốn & sở thích thông dụng
+### 2.1 Cấu trúc mong muốn & sở thích thông dụng (10 cụm)
 
 | Cụm `like` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Nhìn **từ đứng ngay trước và sau `like`** là bắt ngay đúng chức
 | **not like (sb) to V** | be unusual for | không giống tính ai thường ngày | *It's **not like** him to be late.* |
 | **if you like** | if you prefer | nếu bạn thích / muốn | *We can walk, **if you like**.* |
 
-### 2.2 Cụm động từ ghép với `like` (giác quan & so sánh)
+### 2.2 Cụm động từ ghép với `like` (giác quan & so sánh) (10 cụm)
 
 | Cụm `like` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -99,7 +99,7 @@ Nhìn **từ đứng ngay trước và sau `like`** là bắt ngay đúng chức
 | **nothing like** | not comparable to | chẳng giống / không gì bằng | *There's **nothing like** home-cooked pho.* |
 | **more like** | rather, closer to | đúng hơn là, gần với | *It took **more like** three hours.* |
 
-### 2.3 Thành ngữ & sắc thái giao tiếp đời thường
+### 2.3 Thành ngữ & sắc thái giao tiếp đời thường (10 cụm)
 
 | Cụm `like` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -118,7 +118,7 @@ Nhìn **từ đứng ngay trước và sau `like`** là bắt ngay đúng chức
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `like`
 
-- **`would like` → `'d like` (/d laɪk/) & `'d like to` → /aɪd laɪk tə/:** *Tôi muốn...* (gọi món/nhờ vả lịch sự) → *I'**d like** an iced coffee.*
+- **`would like` → `'d like` (/d laɪk/) & `I'd like to` → /aɪd laɪk tə/:** *Tôi muốn...* (gọi món/nhờ vả lịch sự) → *I'**d like** an iced coffee.*
 - **`Do you like it?` → `D'ya like it?` (/djə laɪk ɪt/):** *Bạn có thích không?*
 - **Từ đệm `like` (*filler*) trong văn nói Mỹ:** người bản xứ chèn `like` để (1) **ước lượng**: *It was **like** 50 bucks* (= khoảng 50 đô), (2) **ngập ngừng / nghĩ từ**: *It's, **like**, super messy*, hoặc (3) **kể lại lời nói/phản ứng** (`be like`): *And he was **like**, "Seriously?"* (= Rồi anh ta bảo: "Thật á?"). *(Chỉ dùng trong văn nói thân mật, KHÔNG dùng trong viết/phỏng vấn trang trọng!)*
 - **`I like that!`:** *Tôi thích ý đó đấy! / Hay đấy!*

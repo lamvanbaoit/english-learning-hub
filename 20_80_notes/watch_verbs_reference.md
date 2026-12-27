@@ -1,10 +1,10 @@
-# Động Từ `watch` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `watch` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** watch / watched / watched (có quy tắc — V2/V3 tận cùng bằng âm /t/: /wɑːtʃt/).
+> - **Dạng động từ:** `watch / watched / watched` (có quy tắc — V2/V3 tận cùng bằng âm `/t/`: `/wɑːtʃt/`).
 > - **Nghĩa cốt lõi:** **chủ động** nhìn và theo dõi thứ gì đó đang **chuyển động, thay đổi hoặc diễn ra** theo thời gian (khác `look at` = nhìn vật tĩnh, `see` = thấy tự nhiên).
 > - **Dùng 1 mình (`watch` đơn):** thay thế khoảng **24 động từ thông dụng** về xem, trông chừng, giám sát và cẩn trọng.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **32+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **56+** cách diễn đạt).
 > - **Lưu ý văn phong:** `watch` rất đa năng khi nói. Trong báo cáo công việc, email trang trọng hoặc IELTS Writing, nên đổi sang *observe, monitor, supervise, oversee, guard, exercise caution*.
 
 ---
@@ -121,8 +121,8 @@ Nhìn **cấu trúc sau `watch`** để bắt đúng nghĩa ngay:
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `watch`
 
-- **`watched` (/wɑːtʃt/):** tận cùng bằng âm **/t/** bật nhẹ — tuyệt đối không đọc thành *watch-ed* (/ˈwɑːtʃɪd/ ❌).
-- **`watch out` → `wa-chout` (/ˌwɑːˈtʃaʊt/):** nối âm liền mạch giữa /tʃ/ và /aʊ/ (*Watch out!*).
+- **`watched` (`/wɑːtʃt/`):** tận cùng bằng âm **`/t/`** bật nhẹ — tuyệt đối không đọc thành *watch-ed* (`/ˈwɑːtʃɪd/` ❌).
+- **`watch out` → `wa-chout` (`/ˌwɑːˈtʃaʊt/`):** nối âm liền mạch giữa `/tʃ/` và `/aʊ/` (*Watch out!*).
 - **`Watch it!`:** *Coi chừng đấy! / Dừng lại đi!* (cảnh báo ngắn gọn, hơi gắt).
 - **`Watch me.`:** *Cứ nhìn tôi làm đây này!* (tự tin hoặc thách thức vui).
 - **`Watch and learn.`:** *Nhìn mà học hỏi này.* (nói đùa khi khoe kỹ năng).

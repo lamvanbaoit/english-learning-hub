@@ -1,10 +1,10 @@
-# Động Từ `leave` — Bản Đồ 66+ Động Từ Thay Thế (26 Đơn + 40+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `leave` — Bản Đồ 66+ Động Từ Thay Thế (26 Đơn + 40 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `leave` / **`left`** / **`left`** (động từ bất quy tắc; quá khứ/V3 đọc `/left/`)
 > - **Nghĩa cốt lõi:** rời khỏi một nơi/người, hoặc **bỏ lại / giữ nguyên** thứ gì ở phía sau.
 > - **Dùng 1 mình (`leave` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **40+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **40 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `leave` rõ ràng và dùng được cả trong văn nói lẫn email công việc. Khi viết trang trọng hoặc học thuật, hãy cân nhắc đổi sang *depart, omit, retain, entrust, abandon, resign* cho chính xác sắc thái.
 
 ---
@@ -60,7 +60,7 @@ Nhìn **từ đứng ngay sau `leave`** là đoán ra ngay nghĩa:
 | 17 | **entrust / delegate** | giao phó, phó mặc | *I'll **leave** the final deploy to you.* (Tôi giao bản deploy cuối cho bạn nhé.) |
 | 18 | **postpone / defer** | để dành, dời lại sau | *Let's **leave** that question for later.* (Để câu hỏi đó bàn sau đi.) |
 | 19 | **reserve / spare** | chừa lại, để dành | ***Leave** some pizza for Ben!* (Chừa ít pizza cho Ben với!) |
-| 20 | **allow / permit** | cho phép, để yên | ***Leave** it alone for five minutes.* (Để yên nó 5 phút đi.) |
+| 20 | **stop touching / ignore** | để yên, đừng đụng tới | ***Leave** it alone for five minutes.* (Để yên nó 5 phút đi.) |
 
 ### 1.4 Còn thừa, khiến ai ở tình trạng, bỏ trống (6 động từ)
 
@@ -77,7 +77,7 @@ Nhìn **từ đứng ngay sau `leave`** là đoán ra ngay nghĩa:
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (40+ Động Từ Thay Thế)
 
-### 2.1 Bỏ sót, bỏ lại, dừng, bật/để nguyên & khởi hành
+### 2.1 Bỏ sót, bỏ lại, dừng, bật/để nguyên & khởi hành (14 cụm)
 
 | Cụm `leave` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -93,10 +93,10 @@ Nhìn **từ đứng ngay sau `leave`** là đoán ra ngay nghĩa:
 | **leave over** | remain, spare | còn dư, thừa lại | *Is there any budget **left over**?* |
 | **leave out in the cold** | exclude, neglect, ignore | bỏ rơi, cho ra rìa | *Freelancers often feel **left out in the cold**.* |
 | **leave to chance** | gamble, neglect planning | phó mặc cho may rủi | *Don't **leave** backups **to chance**.* |
-| **leave standing** | preserve, spare | giữ nguyên vẹn | *Only one test **left** the app **standing**.* |
+| **leave standing** | preserve, spare | giữ nguyên vẹn (không phá bỏ/đánh sập) | *The storm **left** only the old stone wall **standing**.* |
 | **leave hanging** | suspend, keep waiting | để lơ lửng, bắt chờ câu trả lời | *Don't **leave** the client **hanging**.* |
 
-### 2.2 Giao tiếp, công sở & cụm danh từ cực hay gặp
+### 2.2 Giao tiếp, công sở & cụm danh từ cực hay gặp (14 cụm)
 
 | Cụm `leave` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -115,7 +115,7 @@ Nhìn **từ đứng ngay sau `leave`** là đoán ra ngay nghĩa:
 | **leave untouched** | preserve, skip | để nguyên không đụng tới | *We **left** the core API **untouched**.* |
 | **leave in peace** | stop bothering, let rest | để cho yên thân | *Just **leave** me **in peace** for an hour.* |
 
-### 2.3 Thành ngữ nâng cao & câu chốt tự nhiên
+### 2.3 Thành ngữ nâng cao & câu chốt tự nhiên (12 cụm)
 
 | Cụm `leave` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -139,7 +139,7 @@ Nhìn **từ đứng ngay sau `leave`** là đoán ra ngay nghĩa:
 - **`leave` (`/liːv/` — âm `i` dài) vs. `live` (`/lɪv/` — âm `i` ngắn):** cực dễ nhầm! *Leave it here* (để lại đây) ≠ *Live here* (sống ở đây).
 - **`left` (`/left/`):** phát âm rõ âm `/t/` nhẹ cuối câu khi đứng một mình; nói nhanh trước phụ âm thì ngậm hơi (`left me` → `/ˈlef(t)mi/`).
 - **`leave it` → `/ˈliːvɪt/`:** nối thẳng `v` sang `it` (*Leave it alone!* → nghe như *lee-vi-tə-lone*).
-- **`leave out` → `/ˈliːvaʊt/`:** `v` nối liền sang `out`, trọng âm rơi vào **out**.
+- **`leave out` → `/ˌliːvˈaʊt/`:** `v` nối liền sang `out`, trọng âm rơi vào **out**.
 - **`Where did we leave off?`**: *Hôm trước mình dừng ở đâu rồi nhỉ?*
 - **`Leave it to me.`**: *Cứ để tôi lo.* (siêu tự nhiên khi nhận task).
 - **`I'll leave it up to you.`**: *Tùy bạn quyết đấy.*

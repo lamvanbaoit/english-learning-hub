@@ -1,10 +1,10 @@
-# Động Từ `do` — Bản Đồ 95+ Động Từ Thay Thế (40 Đơn + 55+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `do` — Bản Đồ 95+ Động Từ Thay Thế (40 Đơn + 55 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `do` / **did / done** (ngôi thứ ba số ít hiện tại: `does`)
 > - **Nghĩa cốt lõi:** thực hiện một hành động, nhiệm vụ, công việc hoặc quá trình (thiên về **hành động**, khác với `make` thiên về **tạo ra sản phẩm**).
 > - **Dùng 1 mình (`do` đơn):** thay thế khoảng **40 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **55+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **55 cụm** (tổng **95+** cách diễn đạt).
 > - **Lưu ý văn phong:** `do` rất tự nhiên khi nói chuyện hằng ngày (*do the dishes, do lunch, do well*). Khi viết báo cáo, email công việc hoặc bài thi IELTS/TOEIC Writing, hãy thay bằng động từ chính xác hơn (*perform, complete, conduct, resolve, clean, suffice, achieve...*).
 
 ---
@@ -50,7 +50,7 @@ Nhìn **thành phần ngay sau `do`** để phân biệt trợ động từ hay 
 | 12 | **cook** | nấu nướng | *Who's **doing** dinner tonight?* (Tối nay ai nấu cơm thế?) |
 | 13 | **iron** | là / ủi quần áo | *I hate **doing** the ironing.* (Tôi ghét nhất việc ủi đồ.) |
 | 14 | **shop** | đi chợ, mua sắm | *I'm **doing** the groceries at 5.* (5 giờ tôi đi mua thực phẩm.) |
-| 15 | **style / groom** | cắt, tạo kiểu (tóc/móng) | *Where did you **do** your hair?* (Bạn làm tóc ở đâu thế?) |
+| 15 | **style / groom** | cắt, tạo kiểu (tóc/móng) | *She always **does** her own hair.* (Cô ấy luôn tự làm tóc cho mình.) |
 | 16 | **apply (makeup)** | trang điểm | *Give me five minutes to **do** my makeup.* (Cho tôi năm phút trang điểm nhé.) |
 | 17 | **decorate** | trang trí, sơn sửa | *They **did** the bedroom in light gray.* (Họ sơn trang trí phòng ngủ màu xám nhạt.) |
 
@@ -86,15 +86,15 @@ Nhìn **thành phần ngay sau `do`** để phân biệt trợ động từ hay 
 | :---: | :--- | :--- | :--- |
 | 34 | **behave / act** | cư xử, hành động | ***Do** as I say, not as I do.* (Hãy làm theo lời tôi nói, đừng bắt chước.) |
 | 35 | **treat** | đối xử (*do right/wrong by sb*) | *He always **did** right by his team.* (Anh ấy luôn đối xử công bằng với nhóm.) |
-| 36 | **cheat / swindle** | lừa gạt, chặt chém (bị động) | *Wait, they **did** us out of \$20!* (Khoan đã, họ lừa mất của bọn mình \$20!) |
+| 36 | **cheat / swindle** | lừa gạt, chặt chém | *Wait, they **did** us out of \$20!* (Khoan đã, họ lừa mất của bọn mình \$20!) |
 | 37 | **cause** | gây ra (thiệt hại/tác dụng) | *The update **did** a lot of damage.* (Bản cập nhật gây nhiều thiệt hại.) |
-| 38 | **meet / greet** (*do lunch*) | ăn cùng (*hẹn xã giao*) | *Let's **do** lunch sometime next week.* (Tuần sau lúc nào rảnh đi ăn trưa nhé.) |
+| 38 | **dine / have a meal** (*do lunch*) | ăn cùng nhau (*hẹn xã giao*) | *Let's **do** lunch sometime next week.* (Tuần sau lúc nào rảnh đi ăn trưa nhé.) |
 | 39 | **manage / fit** | lo được, xếp lịch được | *I can't **do** Tuesday — how about Wednesday?* (Thứ Ba tôi bận rồi — thứ Tư được không?) |
 | 40 | **substitute** (thay V trước) | thay thế động từ đã nêu | *She works faster than I **do**.* (Cô ấy làm nhanh hơn tôi làm.) |
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (55+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (55 Cụm)
 
 ### 2.1 Phrasal verbs cốt lõi với `do` (10 cụm)
 
@@ -181,7 +181,8 @@ Nhìn **thành phần ngay sau `do`** để phân biệt trợ động từ hay 
 - **`do not` → `don't` (/doʊnt/) / `did not` → `didn't` (/ˈdɪdənt/):** âm `/t/` cuối thường bị chặn giọng (glottal stop) trước phụ âm → *I **don't** know*, *He **didn't** say.*
 - **`does he` → `does 'e` (/ˈdʌzi/):** người bản xứ nuốt luôn âm `/h/` của *he/him/her* khi nói nhanh.
 - **`Will do!`:** *OK, làm ngay!* (câu xác nhận cực gọn trong chat công việc/Slack).
-- **`How do you do?` / `You do you.`:** *Cứ sống/làm theo cách của bạn đi.* (`You do you` siêu phổ biến trong giới trẻ Mỹ).
+- **`How do you do?`:** *Rất hân hạnh được gặp bạn.* (câu chào trang trọng kiểu Anh–Anh; đáp lại cũng bằng *How do you do?*).
+- **`You do you.`:** *Cứ sống/làm theo cách của bạn đi.* (siêu phổ biến trong giới trẻ Mỹ).
 - **`It'll do.` / `That does it!`:** *Thế là tạm ổn rồi* (`It'll do`) vs *Thế là quá đủ rồi / Xong phim rồi!* (`That does it!`).
 - **`Do tell!`:** *Kể tiếp nghe xem nào!* (giọng tò mò, vui vẻ).
 - **`Done deal.` / `Done and done.`:** *Chốt kèo! / Xong gọn rồi đấy!*

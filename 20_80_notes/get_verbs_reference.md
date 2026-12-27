@@ -1,8 +1,10 @@
-# Động Từ `get` — Bản Đồ 200+ Động Từ Thay Thế (65 Đơn + 145+ Phrasal Verbs)
+# Động Từ `get` — Bản Đồ 178+ Động Từ Thay Thế (65 Đơn + 113 Cụm)
 
 > **Tóm tắt nhanh:**
+> - **Dạng động từ:** `get` / **got / got (gotten)** (Anh–Mỹ hay dùng `gotten` ở V3 khi mang nghĩa *đạt được/trở nên*; `have got` mang nghĩa *có*)
+> - **Nghĩa cốt lõi:** tiếp nhận, mua/lấy, trở nên, đến nơi, hiểu ra, bị/được hoặc khiến ai làm gì.
 > - **Dùng 1 mình (`get` đơn):** thay thế khoảng **65 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **210+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **113 cụm** (tổng **178+** cách diễn đạt).
 > - **Lưu ý văn phong:** `get` cực tự nhiên trong **văn nói & giao tiếp thân mật**. Khi viết email công việc, báo cáo hoặc bài thi viết (IELTS/TOEIC Writing), nên đổi ngược về động từ gốc cụ thể.
 
 ---
@@ -31,7 +33,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 | 1 | **receive** | nhận được | *I **got** your email.* (Tôi nhận được email của bạn rồi.) |
 | 2 | **obtain** | có được, lấy được | *Where did you **get** this permit?* (Bạn xin giấy phép này ở đâu?) |
 | 3 | **acquire** | đạt được, tích lũy | *She **got** a lot of experience there.* (Cô ấy có nhiều kinh nghiệm ở đó.) |
-| 4 | **gain** | tăng thêm, thu được | *He **got** weight over the holidays.* (Anh ấy tăng cân sau kỳ nghỉ.) |
+| 4 | **gain** | tăng thêm, thu được | *He **got** a lot of attention after the demo.* (Anh ấy thu được nhiều sự chú ý sau buổi demo.) |
 | 5 | **earn** | kiếm được (tiền/lương) | *How much do you **get** an hour?* (Bạn kiếm được bao nhiêu một giờ?) |
 | 6 | **win** | thắng, giành được | *She **got** first place.* (Cô ấy giành giải nhất.) |
 | 7 | **achieve** | đạt được (mục tiêu/kết quả) | *He **got** a high score on the test.* (Anh ấy đạt điểm cao.) |
@@ -39,7 +41,7 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 | 9 | **score** | săn được, kiếm được | *I **got** front-row tickets.* (Tôi săn được vé hàng đầu.) |
 | 10 | **inherit** | thừa hưởng | *He **got** the house from his uncle.* (Anh ấy thừa hưởng căn nhà từ chú.) |
 | 11 | **collect** | lĩnh, thu thập | *Did you **get** your refund?* (Bạn nhận được tiền hoàn lại chưa?) |
-| 12 | **accept** | chấp nhận (lời mời/đề nghị) | *I **got** the offer.* (Tôi nhận được/chấp nhận lời mời làm việc.) |
+| 12 | **accept / win** | nhận lời, trúng tuyển | *She **got** the job after two interviews.* (Cô ấy trúng tuyển công việc sau hai vòng phỏng vấn.) |
 
 ### 1.2 Mua, lấy, mang, gọi món (9 động từ)
 
@@ -131,11 +133,11 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (145+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (113 Cụm)
 
-Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố định, mỗi cụm thường thay thế được **1–3 động từ cụ thể** trong tiếng Anh. Danh sách dưới đây liệt kê **hơn 145 động từ** được thay thế trực tiếp (cộng với 65 ở Phần 1 = **210+ động từ**).
+Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố định, mỗi cụm thường thay thế được **1–3 động từ cụ thể** trong tiếng Anh. Bảng dưới đây gom **113 cụm** hay dùng nhất (tương đương **~200+ động từ đồng nghĩa** khi tính cả các cách diễn đạt được thay thế).
 
-### 2.1 Thức dậy, đi lại & di chuyển
+### 2.1 Thức dậy, đi lại & di chuyển (20 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -152,7 +154,7 @@ Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố đ�
 | **get over (to)** | visit, drop by, come over | ghé qua | ***Get over** here when you can.* |
 | **get across** | cross | băng qua | *Wait for the light to **get across**.* |
 | **get past** | pass, bypass | đi vượt qua | *Excuse me, can I **get past**?* |
-| **get ahead (of)** | overtake, surpass, advance | vượt lên trước, thăng tiến | *She worked hard to **get ahead**.* |
+| **get ahead (of)** | overtake, surpass, advance, succeed | vượt lên trước, thăng tiến, thành công | *He worked hard to **get ahead of** the competition.* |
 | **get behind** | lag, fall behind | tụt lại phía sau | *Don't **get behind** on your work.* |
 | **get through** (traffic/crowd) | navigate, squeeze through | luồn qua, đi xuyên qua | *It took an hour to **get through** traffic.* |
 | **get out of town** | depart, relocate, travel | rời thành phố | *Let's **get out of town** for a bit.* |
@@ -160,7 +162,7 @@ Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố đ�
 | **get going** | depart, leave, start | khởi hành, bắt đầu đi | *We should **get going** soon.* |
 | **get moving** | hurry, proceed, depart | nhanh chân lên, bắt đầu đi | *Let's **get moving**!* |
 
-### 2.2 Giao tiếp, mối quan hệ & xã giao
+### 2.2 Giao tiếp, mối quan hệ & xã giao (20 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -185,7 +187,7 @@ Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố đ�
 | **get into an argument** | argue, fight, dispute | cãi nhau | *Don't **get into an argument**.* |
 | **get it out** | express, confess, vent | nói ra cho nhẹ lòng | *Just **get it out**.* |
 
-### 2.3 Công việc, xử lý vấn đề & vượt khó
+### 2.3 Công việc, xử lý vấn đề & vượt khó (24 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -195,8 +197,7 @@ Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố đ�
 | **get on with** | continue, resume, proceed | tiếp tục làm việc | *Let's **get on with** the task.* |
 | **get down to** | focus on, start, tackle | bắt tay vào làm nghiêm túc | *Let's **get down to** business.* |
 | **get around to** | manage, find time | có thời gian bắt tay làm | *I finally **got around to** reading it.* |
-| **get ahead** | advance, succeed, prosper | tiến bộ, thành công | *Keep learning to **get ahead**.* |
-| **get rid of** | remove, discard, eliminate | vứt bỏ, loại bỏ | ***Get rid of** those old files.* |
+| **get rid of** | remove, discard, eliminate, clean | vứt bỏ, loại bỏ, tẩy sạch (vết bẩn/mùi) | ***Get rid of** those old files.* / *How do I **get rid of** this stain?* |
 | **get out of** | avoid, evade, dodge, escape | né tránh trách nhiệm | *He tried to **get out of** cleaning.* |
 | **get away with** | escape punishment, cheat | làm sai mà thoát tội | *He **got away with** being late.* |
 | **get back** (sth) | recover, reclaim, retrieve | lấy lại, đòi lại | *Did you **get your money back**?* |
@@ -215,7 +216,7 @@ Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố đ�
 | **get out of hand** | escalate, spiral | vượt tầm kiểm soát | *Things **got out of hand**.* |
 | **get straight** | clarify, confirm, straighten | làm rõ, xác nhận lại | *Let me **get this straight**.* |
 
-### 2.4 Học tập, thói quen, sở thích & cảm xúc
+### 2.4 Học tập, thói quen, sở thích & cảm xúc (20 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -238,9 +239,9 @@ Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố đ�
 | **get along** (progress) | progress, develop, fare | tiến triển | *How are you **getting along**?* |
 | **get caught up (in)** | involve, absorb, entangle | bị cuốn vào | *I **got caught up** in a meeting.* |
 | **get caught up (on)** | update, review, catch up | cập nhật, làm bù | *I need to **get caught up** on emails.* |
-| **get a hang of** | master, learn, understand | nắm được mẹo/cách làm | *You'll **get the hang of** it soon.* |
+| **get the hang of** | master, learn, understand | nắm được mẹo/cách làm | *You'll **get the hang of** it soon.* |
 
-### 2.5 Sinh hoạt hằng ngày & thành ngữ cực thông dụng
+### 2.5 Sinh hoạt hằng ngày & thành ngữ cực thông dụng (29 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -264,7 +265,6 @@ Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố đ�
 | **get banned / blocked** | ban, prohibit, restrict | bị cấm / bị chặn | *His account **got banned**.* |
 | **get kicked out** | expel, eject, evict | bị đuổi ra | *They **got kicked out** of the bar.* |
 | **get out of the way** | step aside, yield | tránh đường | ***Get out of the way**!* |
-| **get rid of** (stain/smell) | clean, erase, neutralize | tẩy sạch, khử mùi | *How do I **get rid of** this stain?* |
 | **get down** (write) | record, jot, note | ghi chép lại | *Did you **get that down**?* |
 | **get down** (swallow) | swallow, consume | nuốt xuống | *I couldn't **get the pill down**.* |
 | **get in** (harvest/submit) | submit, file, deliver | nộp vào (hồ sơ/bài) | ***Get your application in** by Friday.* |

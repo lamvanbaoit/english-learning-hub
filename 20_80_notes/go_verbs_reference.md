@@ -1,8 +1,10 @@
-# Động Từ `go` — Bản Đồ 180+ Động Từ Thay Thế (50 Đơn + 130+ Phrasal Verbs)
+# Động Từ `go` — Bản Đồ 132+ Động Từ Thay Thế (50 Đơn + 82 Cụm)
 
 > **Tóm tắt nhanh:**
+> - **Dạng động từ:** `go` / **went / gone**
+> - **Nghĩa cốt lõi:** di chuyển ra xa người nói, trở nên (thường theo chiều hướng xấu đi hoặc đột ngột), diễn ra hoặc biến mất.
 > - **Dùng 1 mình (`go` đơn):** thay thế khoảng **50 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **180+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **82 cụm** (tổng **132+** cách diễn đạt).
 > - **Lưu ý văn phong:** `go` rất gọn và tự nhiên khi nói chuyện. Trong email công việc hoặc bài thi viết trang trọng, nên đổi ngược về động từ gốc cụ thể (*attend, proceed, deteriorate, review, continue...*).
 
 ---
@@ -106,9 +108,11 @@ Nhìn **từ đứng ngay sau `go`** là đoán ra ngay nghĩa:
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (130+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (82 Cụm)
 
-### 2.1 Đi lại, ra vào, lên xuống & hoạt động
+Khi kết hợp với giới từ, trạng từ hoặc danh từ cố định, **82 cụm `go`** dưới đây thay thế được **160+ động từ đồng nghĩa** cụ thể trong tiếng Anh (mỗi cụm thường ứng với 1–3 động từ gốc).
+
+### 2.1 Đi lại, ra vào, lên xuống & hoạt động (20 cụm)
 
 | Cụm `go` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -133,7 +137,7 @@ Nhìn **từ đứng ngay sau `go`** là đoán ra ngay nghĩa:
 | **go to bed** | sleep, retire | đi ngủ | *I **go to bed** at 11.* |
 | **go abroad** | travel overseas, emigrate | đi nước ngoài | *She wants to **go abroad**.* |
 
-### 2.2 Tiếp tục, diễn ra, hoàn thành & xem xét kỹ
+### 2.2 Tiếp tục, diễn ra, hoàn thành & xem xét kỹ (20 cụm)
 
 | Cụm `go` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -158,7 +162,7 @@ Nhìn **từ đứng ngay sau `go`** là đoán ra ngay nghĩa:
 | **go wrong** | fail, malfunction, err | trục trặc, hỏng chuyện | *Something **went wrong**.* |
 | **go right** | succeed, work out | suôn sẻ, đúng kế hoạch | *Hope everything **goes right**.* |
 
-### 2.3 Bùng nổ, hỏng, dừng, tắt & đối lập
+### 2.3 Bùng nổ, hỏng, dừng, tắt & đối lập (18 cụm)
 
 | Cụm `go` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -181,7 +185,7 @@ Nhìn **từ đứng ngay sau `go`** là đoán ra ngay nghĩa:
 | **go cold** | cool, lose warmth | nguội lạnh | *Your soup is **going cold**.* |
 | **go haywire** | malfunction, glitch | rối loạn, hỏng lung tung | *The printer **went haywire**.* |
 
-### 2.4 Cụm giao tiếp & thành ngữ cực hay dùng hằng ngày
+### 2.4 Cụm giao tiếp & thành ngữ cực hay dùng hằng ngày (24 cụm)
 
 | Cụm `go` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -194,7 +198,7 @@ Nhìn **từ đứng ngay sau `go`** là đoán ra ngay nghĩa:
 | **go solo** | separate, work independently | làm riêng, tách nhóm | *The singer **went solo**.* |
 | **go steady** | date, commit | hẹn hò nghiêm túc | *They've been **going steady**.* |
 | **go Dutch** | split (the bill) | chia đôi tiền | *Let's **go Dutch** tonight.* |
-| **go half** | share, divide, split | chia đôi | *We can **go half** on the pizza.* |
+| **go halves** | share, divide, split | chia đôi | *We can **go halves** on the pizza.* |
 | **go too far** | exceed, exaggerate, cross the line | đi quá giới hạn | *Okay, you've **gone too far**.* |
 | **go overboard** | exaggerate, overdo | làm quá lên | *Don't **go overboard** with salt.* |
 | **go smoothly** | succeed, flow, work out | suôn sẻ | *The event **went smoothly**.* |

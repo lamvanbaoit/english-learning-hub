@@ -1,10 +1,10 @@
-# Động Từ `understand` — Bản Đồ 52+ Động Từ Thay Thế (24 Đơn + 28+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `understand` — Bản Đồ 52+ Động Từ Thay Thế (24 Đơn + 28 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `understand` / **understood / understood** *(`/ˌʌndərˈstænd/` – `/ˌʌndərˈstʊd/`)*
 > - **Nghĩa cốt lõi:** hiểu, nắm bắt, cảm thông, nghe rõ, nắm thông tin rằng
 > - **Dùng 1 mình (`understand` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **28+ động từ / cách diễn đạt** khác nhau.
+> - **Giới từ & cụm cố định:** **28 cụm** (0 phrasal verb đổi nghĩa; tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `understand` rõ ràng và chuẩn mực cho cả văn nói lẫn văn viết trang trọng. Trong giao tiếp thân mật, người bản xứ thường thay ngược bằng **`get`** (*I get it!*), **`see`** (*Oh, I see*), hoặc **`follow`** (*Are you following me?*). Trong bài viết học thuật/IELTS, nên đa dạng bằng *comprehend, grasp, interpret, perceive, appreciate, deduce*. Lưu ý: là động từ trạng thái, **không** chia thì tiếp diễn (`*I am understanding` → sai).
 
 ---
@@ -67,9 +67,9 @@ Nhìn **từ đứng ngay sau `understand`** là nắm đúng nghĩa — và bi�
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (28+ Động Từ Thay Thế)
+## Phần 2 — Giới Từ & Cụm Cố Định Với `understand` (28 Cụm)
 
-### 2.1 Cụm thông hiểu, diễn đạt & nhận thức
+### 2.1 Cụm thông hiểu, diễn đạt & nhận thức (10 cụm)
 
 | Cụm `understand` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Nhìn **từ đứng ngay sau `understand`** là nắm đúng nghĩa — và bi�
 | **understand the risk** | recognize danger | nhận thức rõ rủi ro | *Make sure you **understand the risk**.* |
 | **understand each other** | be on the same page | hiểu ý nhau, đồng điệu | *We **understand each other** well.* |
 
-### 2.2 Cụm công việc, xác nhận & bị động
+### 2.2 Cụm công việc, xác nhận & bị động (9 cụm)
 
 | Cụm `understand` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -98,7 +98,7 @@ Nhìn **từ đứng ngay sau `understand`** là nắm đúng nghĩa — và bi�
 | **understand the context** | know the background | nắm bối cảnh | *Check the thread to **understand the context**.* |
 | **misunderstand** *(trái nghĩa)* | misinterpret | hiểu nhầm | *Sorry, I **misunderstood** the date.* |
 
-### 2.3 Danh từ/tính từ phái sinh & phân biệt sắc thái thực chiến
+### 2.3 Danh từ/tính từ phái sinh & phân biệt sắc thái thực chiến (9 cụm)
 
 | Cụm `understand` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

@@ -1,10 +1,10 @@
-# Động Từ `stay` — Bản Đồ 54+ Động Từ Thay Thế (22 Đơn + 32+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `stay` — Bản Đồ 54+ Động Từ Thay Thế (22 Đơn + 32 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** stay / stayed / stayed (có quy tắc — V2/V3 đọc là /steɪd/).
+> - **Dạng động từ:** `stay / stayed / stayed` (có quy tắc — V2/V3 đọc là `/steɪd/`).
 > - **Nghĩa cốt lõi:** **giữ nguyên** ở một vị trí, địa điểm hoặc trạng thái nhất định (không rời đi, không thay đổi).
 > - **Dùng 1 mình (`stay` đơn):** thay thế khoảng **22 động từ thông dụng** về ở lại, lưu trú và duy trì trạng thái.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **32+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `stay` rất thân thiện trong giao tiếp. Trong email công việc, báo cáo hoặc IELTS Writing, nên nâng cấp thành *remain, reside, maintain, persevere, refrain from*.
 
 ---
@@ -36,7 +36,7 @@ Nhìn **loại từ đứng ngay sau `stay`**:
 | 4 | **wait** | chờ lại thêm một chút | *Could you **stay** for five more minutes?* (Bạn ở lại thêm năm phút được không?) |
 | 5 | **linger** | nán lại | *He **stayed** after the party to help clean up.* (Anh ấy nán lại sau tiệc để phụ dọn.) |
 | 6 | **stop / visit** | ghé ở chơi | *Come **stay** with us next holiday!* (Kỳ nghỉ tới qua nhà tôi ở chơi nhé!) |
-| 7 | **stand / park** | đứng yên / dừng lại ở đâu | *The app **stays** open in the background.* (Ứng dụng vẫn mở chạy ngầm.) |
+| 7 | **stand / park** | đứng yên / dừng đỗ tại chỗ | *The delivery van **stayed** outside the gate for an hour.* (Xe giao hàng đỗ nguyên ngoài cổng suốt một tiếng.) |
 | 8 | **camp / bunk** | ở qua đêm (chỗ đơn giản) | *We **stayed** at a cabin near the lake.* (Bọn tôi ngủ lại ở căn chòi cạnh hồ.) |
 
 ### 1.2 Duy trì trạng thái, thái độ & cảm xúc (8 động từ)
@@ -75,7 +75,7 @@ Nhìn **loại từ đứng ngay sau `stay`**:
 | **stay in** | remain home | ở nhà (không ra ngoài chơi) | *Let's **stay in** and order pho.* |
 | **stay out** | stay outside / away home | đi chơi chưa về / ở ngoài | *Don't **stay out** too late.* |
 | **stay over** | sleep over, spend the night | ngủ lại qua đêm nhà ai | *Can I **stay over** tonight?* |
-| **stay away** | keep distance | tránh xa, không lại gần | ***Stay away** from that corner.* |
+| **stay late** | work overtime, remain late | ở lại muộn (tăng ca / xong việc) | *I had to **stay late** to finish the report.* |
 | **stay away from** | avoid | né tránh người/vật/thói quen | *I'm **staying away from** soda.* |
 | **stay on** | remain employed / continue | ở lại làm tiếp / tiếp tục | *He **stayed on** for another year.* |
 | **stay behind** | remain after others leave | ở lại sau khi mọi người về | *Two devs **stayed behind** to patch.* |
@@ -118,8 +118,8 @@ Nhìn **loại từ đứng ngay sau `stay`**:
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `stay`
 
-- **`stay` (/steɪ/):** nguyên âm đôi rõ, không đọc ngắn thành *stây* cụt; **`stayed`** đọc là `/steɪd/` (âm /d/ nhẹ, không đọc *stay-ed* ❌).
-- **`stay up` → `stay-yup` (/ˈsteɪ.jʌp/):** tự động thêm âm nối nhẹ /j/ giữa /eɪ/ và /ʌ/.
+- **`stay` (`/steɪ/`):** nguyên âm đôi rõ, không đọc ngắn thành *stây* cụt; **`stayed`** đọc là `/steɪd/` (âm `/d/` nhẹ, không đọc *stay-ed* ❌).
+- **`stay up` → `stay-yup` (`/ˈsteɪ.jʌp/`):** tự động thêm âm nối nhẹ `/j/` giữa `/eɪ/` và `/ʌ/`.
 - **`Stay put!`:** *Yên đấy nhé / Đừng đi đâu cả!* (rất hay dùng khi quay lại lấy đồ).
 - **`Stay in touch!`:** *Giữ liên lạc nhé!* (câu tạm biệt ấm áp chuẩn bản xứ).
 - **`Stay safe!`:** *Đi đường/giữ gìn an toàn nhé!* (câu chúc cực phổ biến hằng ngày).

@@ -1,10 +1,10 @@
-# Động Từ `set` — Bản Đồ 80+ Động Từ Thay Thế (36 Đơn + 44+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `set` — Bản Đồ 79+ Động Từ Thay Thế (36 Đơn + 43 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `set` / **set / set** (3 dạng giống hệt nhau — không bao giờ viết *setted*!)
 > - **Nghĩa cốt lõi:** đặt, thiết lập, cài đặt, cấu hình, ấn định, làm mẫu, đông cứng, mặt trời lặn
 > - **Dùng 1 mình (`set` đơn):** thay thế khoảng **36 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **44+ động từ / cách diễn đạt** khác nhau (tổng **80+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **43 cụm** (tổng **79+** cách diễn đạt).
 > - **Lưu ý văn phong:** `set` cực phổ biến trong **công việc, kỹ thuật/IT & đời sống**. Trong văn viết trang trọng, có thể đổi sang động từ cụ thể (*configure, establish, schedule, determine, define, trigger, delay, reserve, distinguish...*).
 
 ---
@@ -79,7 +79,7 @@
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (44+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (43 Cụm)
 
 ### 2.1 `set up`, `set off`, `set out` — 3 cụm đa nghĩa nhất (16 cụm)
 
@@ -111,7 +111,7 @@
 | **set down** | write, record, place | ghi thành văn bản; đặt xuống | *Please **set** it **down** here.* |
 | **set apart** | distinguish, differentiate | làm nổi bật, tạo khác biệt | *UX **sets** this product **apart**.* |
 | **set free** | release, liberate | thả tự do | *They **set** the prisoners **free**.* |
-| **set straight** | correct, clarify | nói cho rõ, chỉnh lại cho đúng | *Let me **set** the record **straight**.* |
+| **set straight** | correct, clarify, resolve | nói cho rõ, chỉnh lại hiểu lầm | *Let me **set** the record **straight**.* / *Thanks for **setting** me **straight**.* |
 | **set loose** | release, unleash | thả rông, bung ra | *They **set** the dogs **loose**.* |
 | **set on** | attack / determined | tấn công / quyết tâm làm | *She's **set on** changing teams.* |
 | **set upon** | attack suddenly | lao vào tấn công | *They were **set upon** by critics.* |
@@ -121,7 +121,7 @@
 | **set in motion** | trigger, initiate | khởi động cho chạy | *This **sets** the pipeline **in motion**.* |
 | **set fire to** | ignite, burn | châm lửa đốt | *A spark **set fire to** the brush.* |
 
-### 2.3 Công sở, tiêu chuẩn & thành ngữ cố định (14 cụm)
+### 2.3 Công sở, tiêu chuẩn & thành ngữ cố định (13 cụm)
 
 | Cụm `set` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -136,8 +136,7 @@
 | **set one's sights on** | aim for, target | nhắm tới mục tiêu | *He **set his sights on** staff engineer.* |
 | **set one's mind to** | commit, focus | quyết tâm dồn sức làm | *If you **set your mind to** it...* |
 | **set a precedent** | establish rule | tạo tiền lệ | *That ruling **sets a precedent**.* |
-| **settle / set straight** | resolve | làm rõ mọi hiểu lầm | *Thanks for **setting** me **straight**.* |
-| **set off on the right foot** | begin well | khởi đầu suôn sẻ | *Let's **set off on the right foot**.* |
+| **set the scene** | frame, introduce | dựng bối cảnh, mở đầu *(lưu ý: cụm "khởi đầu suôn sẻ" chuẩn là **start/get off on the right foot**)* | *The intro **sets the scene** well.* |
 | **be all set** | be ready, finish | sẵn sàng hết rồi / xong rồi | *You're **all set** to deploy!* |
 
 ---

@@ -1,10 +1,10 @@
-# Động Từ `want` — Bản Đồ 52+ Động Từ Thay Thế (24 Đơn + 28+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `want` — Bản Đồ 52+ Động Từ Thay Thế (24 Đơn + 28 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `want` / wanted / wanted *(phát âm quá khứ `/ˈwɑːntɪd/` hoặc nói nhanh kiểu Mỹ `/ˈwɑːnɪd/`)*
 > - **Nghĩa cốt lõi:** muốn, khao khát, cần đến, đòi hỏi, tìm kiếm
 > - **Dùng 1 mình (`want` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **28+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `want` thẳng thắn và tự nhiên khi nói thân mật. Khi nhờ vả, gọi món hoặc gửi email công việc, nên làm mềm bằng **`would like`** (*I'd like a coffee*), **`could I`**, hoặc động từ trang trọng hơn (*wish, desire, require, request, seek*).
 
 ---
@@ -69,7 +69,7 @@ Nhìn **cấu trúc đứng ngay sau `want`** là biết ngay sắc thái:
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (28+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs & cấu trúc cốt lõi
+### 2.1 Phrasal verbs & cấu trúc cốt lõi (10 cụm)
 
 | Cụm `want` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,21 +84,21 @@ Nhìn **cấu trúc đứng ngay sau `want`** là biết ngay sắc thái:
 | **want more** | desire more | muốn thêm nữa, chưa đã | *That demo left us **wanting more**.* |
 | **be wanted** | be sought/hunted | được tuyển / bị truy nã | *He's **wanted** by the police.* |
 
-### 2.2 Cụm giao tiếp, thương lượng & công việc
+### 2.2 Cụm giao tiếp, thương lượng & công việc (9 cụm)
 
 | Cụm `want` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
 | **want a word with** | need to talk privately | muốn nói chuyện riêng | *The manager **wants a word with** you.* |
 | **want nothing to do with** | avoid, reject | không muốn dính dáng gì tới | *I **want nothing to do with** that drama.* |
-| **want it both ways** | be contradictory | muốn cả hai (không chịu đánh đổi) | *You can't **want it both ways**.* |
+| **want it both ways** | be contradictory | muốn cả hai (không chịu đánh đổi) | *You **want it both ways** — high pay and zero pressure.* |
 | **want to make sure** | verify, confirm | muốn kiểm tra cho chắc | *I **want to make sure** the backup ran.* |
 | **want a piece of (sth)** | crave share/action | muốn có phần / muốn nhảy vào | *Everyone **wants a piece of** the AI market.* |
-| **want one's cake and eat it** | want both conflicting things | vừa muốn giữ vừa muốn hưởng | *You can't **have what you want** without trade-offs.* |
+| **know what one wants** | be decisive | biết rõ mình muốn gì | *She really **knows what she wants**.* |
 | **not want to impose / bother** | avoid troubling | không muốn làm phiền | *I **don't want to bother** you, but...* |
 | **if you want** | if you wish | nếu bạn thích / muốn | *We can swap seats, **if you want**.* |
 | **whether you want to or not** | regardless of preference | dù bạn có muốn hay không | *Do it **whether you want to or not**.* |
 
-### 2.3 Thành ngữ, sắc thái & tính từ phái sinh
+### 2.3 Thành ngữ, sắc thái & tính từ phái sinh (9 cụm)
 
 | Cụm `want` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -124,7 +124,7 @@ Nhìn **cấu trúc đứng ngay sau `want`** là biết ngay sắc thái:
 - **`Want some?`**: *Làm tí không? / Ăn thử không?* (lược `Do you`).
 - **`Whenever you want.`**: *Lúc nào bạn muốn cũng được.*
 - **`Whatever you want.`**: *Tùy bạn chọn đấy / Sao cũng được.*
-- **`Be careful what you wish for / want.`**: *Cẩn thận với điều bạn ao ước đấy.*
+- **`Be careful what you wish for.`**: *Cẩn thận với điều bạn ao ước đấy.* *(thành ngữ gốc dùng `wish for`, không dùng `want`)*
 
 ---
 

@@ -1,10 +1,10 @@
-# Động Từ `find` — Bản Đồ 58+ Động Từ Thay Thế (26 Đơn + 32+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `find` — Bản Đồ 58+ Động Từ Thay Thế (26 Đơn + 32 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `find` / **found / found** *(đừng nhầm V2/V3 `found` với động từ nguyên mẫu `found` = thành lập, quá khứ là `founded`)*
 > - **Nghĩa cốt lõi:** tìm thấy, phát hiện ra, nhận thấy, cảm thấy/cho rằng, tình cờ rơi vào
 > - **Dùng 1 mình (`find` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **32+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `find` cực linh hoạt ở cả văn nói lẫn văn viết. Trong báo cáo kỹ thuật, email trang trọng hoặc IELTS Writing, nên nâng cấp sang *locate, discover, identify, determine, consider, observe, uncover, conclude*.
 
 ---
@@ -63,7 +63,7 @@ Nhìn **cấu trúc đi ngay sau `find`** để tách rõ "tìm đồ", "nhận 
 | 21 | **regard / view** | nhìn nhận như là | *Many users **find** the menu confusing.* (Nhiều người dùng thấy thực đơn khó hiểu.) |
 | 22 | **feel** | cảm thấy | *I **find** cold mornings refreshing.* (Tôi thấy buổi sáng se lạnh thật sảng khoái.) |
 | 23 | **experience** | trải qua, tìm thấy cảm giác | *I **find** peace when walking alone.* (Tôi cảm thấy bình yên khi đi dạo một mình.) |
-| 24 | **learn** | biết ra | *We **found** the hard way.* (Chúng tôi đã học được qua bài học nhớ đời.) |
+| 24 | **learn** | biết ra, rút ra (*find out*) | *We **found out** the hard way.* (Chúng tôi đã học được qua bài học nhớ đời.) |
 | 25 | **spare** *(thời gian/tiền)* | thu xếp, xoay ra được | *Can you **find** ten minutes to chat?* (Bạn thu xếp mười phút trò chuyện được không?) |
 | 26 | **supply / provide** | chu cấp, lo liệu | *He couldn't **find** enough funds.* (Anh ấy không xoay đủ kinh phí.) |
 
@@ -71,7 +71,7 @@ Nhìn **cấu trúc đi ngay sau `find`** để tách rõ "tìm đồ", "nhận 
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (32+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs & cấu trúc ngữ pháp vàng
+### 2.1 Phrasal verbs & cấu trúc ngữ pháp vàng (11 cụm)
 
 | Cụm `find` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -87,7 +87,7 @@ Nhìn **cấu trúc đi ngay sau `find`** để tách rõ "tìm đồ", "nhận 
 | **find the words** | articulate | tìm được lời lẽ để diễn đạt | *I couldn't **find the words** to thank him.* |
 | **find the courage / strength** | muster courage | lấy đủ dũng khí / sức lực | *He finally **found the courage** to speak.* |
 
-### 2.2 Đánh giá, công việc & giao tiếp chuyên nghiệp
+### 2.2 Đánh giá, công việc & giao tiếp chuyên nghiệp (11 cụm)
 
 | Cụm `find` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ Nhìn **cấu trúc đi ngay sau `find`** để tách rõ "tìm đồ", "nhận 
 | **find use for** | utilize, repurpose | tìm được công dụng cho | *We **found a use for** the old server.* |
 | **hard to find** | rare, scarce | hiếm có, khó kiếm | *Good mentors are **hard to find**.* |
 
-### 2.3 Thành ngữ & cách nói giàu hình ảnh
+### 2.3 Thành ngữ & cách nói giàu hình ảnh (10 cụm)
 
 | Cụm `find` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -122,14 +122,14 @@ Nhìn **cấu trúc đi ngay sau `find`** để tách rõ "tìm đồ", "nhận 
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `find`
 
-- **`find out` → /faɪnˈdaʊt/ (nối âm `/d/` sang `/aʊ/`, bỏ nhẹ `/d/` khi nói nhanh):** *We'll **find out** soon.* (Chúng ta sẽ biết sớm thôi.)
+- **`find out` → nối âm `/faɪnˈdaʊt/`** *(nói bình thường nối `/d/` sang `/aʊ/`)* **hoặc nuốt `/d/` thành `/faɪnˈaʊt/`** *(khi nói rất nhanh)*: *We'll **find out** soon.* (Chúng ta sẽ biết sớm thôi.)
 - **`I find it` → /aɪ ˈfaɪndɪt/ (nối âm `/d/` sang `/ɪ/`):** *I **find it** really helpful.*
 - **`Finders, keepers.`**: *Ai nhặt được thì người đó giữ.* (câu nói vui đời thường).
 - **`How did you find it?`**: *Bạn thấy nó thế nào?* (hỏi cảm nhận về bộ phim, quán ăn, buổi phỏng vấn hoặc công cụ mới).
 - **`Wait and find out.` / `You'll find out.`**: *Cứ chờ rồi sẽ biết.*
 - **`Let's find out!`**: *Cùng tìm hiểu / kiểm tra xem nào!*
 - **`I'm trying to find out.`**: *Tôi đang tìm hiểu đây.*
-- **`Funny you should find that...` / `I find that hard to believe.`**: *Tôi thấy chuyện đó khó tin quá.*
+- **`I find that hard to believe.`**: *Tôi thấy chuyện đó khó tin quá.*
 - **`I can't seem to find it.`**: *Tôi kiếm hoài mà chẳng thấy đâu.*
 
 ---

@@ -1,10 +1,10 @@
-# Động Từ `work` — Bản Đồ 64+ Động Từ Thay Thế (26 Đơn + 38+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `work` — Bản Đồ 64+ Động Từ Thay Thế (26 Đơn + 38 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `work` / worked / worked *(động từ có quy tắc, V2/V3 đọc `/wɜːrkt/` — có âm `/r/`, khác với `walked` `/wɔːkt/`)*
 > - **Nghĩa cốt lõi:** làm việc, vận hành/chạy ổn, có hiệu quả, phù hợp lịch trình, xoay xở xử lý
 > - **Dùng 1 mình (`work` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **38+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **64+** cách diễn đạt).
 > - **Lưu ý văn phong:** `work` là động từ trụ cột trong giao tiếp công sở & IT. Trong báo cáo, email trang trọng hoặc IELTS Writing, nên đổi sang *operate, function, collaborate, resolve, succeed, accommodate, manufacture...*.
 
 ---
@@ -38,7 +38,7 @@ Nhìn **chủ ngữ hoặc giới từ đứng sau `work`** để đoán ngay ng
 | 6 | **manage / supervise** | phụ trách, quản lý ca/đội | *He **works** the night shift.* (Anh ấy phụ trách ca đêm.) |
 | 7 | **craft / shape** | tạo tác, nhào nặn | *He **worked** the clay into a bowl.* (Anh ấy nặn đất sét thành cái bát.) |
 | 8 | **cultivate / farm** | canh tác (đất đai) | *His family has **worked** that farm.* (Gia đình anh ấy làm nông trại đó lâu rồi.) |
-| 9 | **study / practice** | ôn luyện, rèn giũa | *I'm **working** my pronunciation daily.* (Tôi luyện phát âm mỗi ngày.) |
+| 9 | **study / practice** | ôn luyện, rèn giũa (*work on*) | *I'm **working on** my pronunciation daily.* (Tôi luyện phát âm mỗi ngày.) |
 | 10 | **push / manipulate** | xoay xở, tác động nhẹ | *He **worked** the door open slowly.* (Anh ấy xoay nhẹ cho cánh cửa mở ra.) |
 
 ### 1.2 Vận hành, hiệu quả & thích ứng (9 động từ)
@@ -71,7 +71,7 @@ Nhìn **chủ ngữ hoặc giới từ đứng sau `work`** để đoán ngay ng
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (38+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi của `work`
+### 2.1 Phrasal verbs cốt lõi của `work` (13 cụm)
 
 | Cụm `work` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -89,7 +89,7 @@ Nhìn **chủ ngữ hoặc giới từ đứng sau `work`** để đoán ngay ng
 | **work over** | examine; beat up | kiểm tra kỹ; đánh đập (slang) | *The editor **worked over** the draft.* |
 | **work with** | collaborate, adapt to | hợp tác; chấp nhận xoay xở với | *Let's **work with** what we have.* |
 
-### 2.2 Collocations công sở, IT & sinh hoạt hằng ngày
+### 2.2 Collocations công sở, IT & sinh hoạt hằng ngày (13 cụm)
 
 | Cụm `work` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -107,7 +107,7 @@ Nhìn **chủ ngữ hoặc giới từ đứng sau `work`** để đoán ngay ng
 | **work on a budget** | economize | làm trong phạm vi ngân sách | *We're **working on a tight budget**.* |
 | **a workaround** (N) | temporary fix | cách khắc phục tạm thời | *We shipped a quick **workaround**.* |
 
-### 2.3 Thành ngữ & câu hay nghe trong giao tiếp
+### 2.3 Thành ngữ & câu hay nghe trong giao tiếp (12 cụm)
 
 | Cụm `work` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -120,7 +120,7 @@ Nhìn **chủ ngữ hoặc giới từ đứng sau `work`** để đoán ngay ng
 | **get worked up** | get angry/anxious | nổi nóng, kích động quá mức | *Don't **get worked up** over comments.* |
 | **have one's work cut out** | face a tough task | đối mặt việc rất nặng nhọc | *We **have our work cut out** for us.* |
 | **make short work of** | finish quickly | xử lý gọn lẹ | *The script **made short work of** it.* |
-| **dirty work** | unpleasant tasks | việc khó chịu, ít ai muốn làm | *Automation does the **dirty work**.* |
+| **work both ways** | apply equally | có tác dụng hai chiều | *Trust **works both ways**.* |
 | **all in a day's work** | routine, expected | chuyện thường ngày thôi | *Bugs? **All in a day's work**.* |
 | **do the dirty work** | handle tough part | đứng ra làm phần việc khó | *He never avoids the **dirty work**.* |
 

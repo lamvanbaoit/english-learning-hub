@@ -1,10 +1,10 @@
-# Động Từ `keep` — Bản Đồ 80+ Động Từ Thay Thế (36 Đơn + 44+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `keep` — Bản Đồ 80+ Động Từ Thay Thế (36 Đơn + 44 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `keep` / **kept / kept**
 > - **Nghĩa cốt lõi:** giữ lại, duy trì trạng thái, tiếp tục làm mãi, cất giữ, bảo quản, tuân thủ
 > - **Dùng 1 mình (`keep` đơn):** thay thế khoảng **36 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **44+ động từ / cách diễn đạt** khác nhau (tổng **80+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **44 cụm** (tổng **80+** cách diễn đạt).
 > - **Lưu ý văn phong:** `keep` cực tự nhiên trong **văn nói, email ngắn & chat công sở**. Trong báo cáo, hợp đồng hoặc bài viết IELTS Writing, nên đổi sang động từ cụ thể (*retain, maintain, preserve, continue, persist, monitor, comply with, prevent, withhold...*).
 
 ---
@@ -75,11 +75,11 @@
 | 33 | **sync / align** (IT) | giữ đồng bộ | ***Keep** staging in sync with prod.* (Giữ staging đồng bộ với prod.) |
 | 34 | **block / exclude** | giữ bên ngoài | *Rules **keep** spam out.* (Bộ lọc giữ thư rác ở bên ngoài.) |
 | 35 | **watch / guard** | để mắt trông chừng | ***Keep** an eye on the metrics.* (Để mắt tới các chỉ số nhé.) |
-| 36 | **save / spare** | tránh phải làm/chịu | ***Keep** the team awake with coffee.* (Giữ cả đội tỉnh táo bằng cà phê.) |
+| 36 | **save / spare** | giúp đỡ tốn, tránh khỏi | *That script **kept** us from doing it manually.* (Script đó giúp ta khỏi phải làm tay.) |
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (44+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (44 Cụm)
 
 ### 2.1 Phrasal verbs cốt lõi với `keep` (15 cụm)
 

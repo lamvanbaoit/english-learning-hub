@@ -1,5 +1,5 @@
 /*
- * Bảng màu thống nhất toàn bộ English Learning Hub (Trang chủ · Nghe chép · 500 Mẫu câu).
+ * Bảng màu thống nhất toàn bộ English Learning Hub (Trang chủ · Nghe chép · 500 Mẫu câu · 160 Động từ 20/80).
  * Nạp file này SAU stylesheet riêng của từng app.
  * Tông chủ đạo: Indigo (#4f46e5) + Slate. Trạng thái: Emerald / Amber / Rose.
  */
@@ -29,18 +29,18 @@
 
   --accent: var(--primary);
   --accent-soft: var(--primary-soft);
-  --success: #16a34a;
+  --success: #15803d;
   --success-soft: #f0fdf4;
   --success-border: #86efac;
   --ok: var(--success);
   --danger: #dc2626;
   --danger-soft: #fef2f2;
   --danger-border: #fca5a5;
-  --warning: #d97706;
+  --warning: #b45309;
   --warning-soft: #fffbeb;
   --warn: var(--warning);
 
-  /* ---- Alias dùng chung cho Mẫu Câu & Sổ tay ---- */
+  /* ---- Alias dùng chung cho Mẫu Câu & Động từ 20/80 ---- */
   --subtle: var(--surface-alt);
   --hover: var(--primary-soft);
   --text2: var(--text-muted);
@@ -63,11 +63,11 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --primary: #6366f1;
-    --primary-hover: #818cf8;
-    --primary-soft: rgba(99, 102, 241, 0.16);
-    --primary-border: rgba(129, 140, 248, 0.38);
-    --on-primary: #ffffff;
+    --primary: #818cf8;
+    --primary-hover: #a5b4fc;
+    --primary-soft: rgba(129, 140, 248, 0.16);
+    --primary-border: rgba(129, 140, 248, 0.42);
+    --on-primary: #0b1120;
 
     --bg: #0b1120;
     --surface: #131c2f;
@@ -112,11 +112,11 @@
 }
 
 :root[data-theme="dark"] {
-  --primary: #6366f1;
-  --primary-hover: #818cf8;
-  --primary-soft: rgba(99, 102, 241, 0.16);
-  --primary-border: rgba(129, 140, 248, 0.38);
-  --on-primary: #ffffff;
+  --primary: #818cf8;
+  --primary-hover: #a5b4fc;
+  --primary-soft: rgba(129, 140, 248, 0.16);
+  --primary-border: rgba(129, 140, 248, 0.42);
+  --on-primary: #0b1120;
 
   --bg: #0b1120;
   --surface: #131c2f;

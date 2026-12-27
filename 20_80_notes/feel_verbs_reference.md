@@ -1,10 +1,10 @@
-# Động Từ `feel` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `feel` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `feel` / **felt / felt** *(âm nguyên âm ngắn `/felt/`, không đọc dài)*
 > - **Nghĩa cốt lõi:** cảm thấy, cảm nhận bằng giác quan, sờ/chạm, linh cảm, cho rằng
 > - **Dùng 1 mình (`feel` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **30+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `feel` rất tự nhiên khi nói chuyện và nhắn tin. Trong báo cáo, email trang trọng hoặc IELTS Writing, nên đổi sang *experience, perceive, sense, sympathize, believe, consider*. Mẹo ngữ pháp: sau `feel` dùng **tính từ** (`feel good/nervous`), **không** dùng trạng từ (ngoại trừ `feel well` = *khỏe mạnh về thể chất*).
 
 ---
@@ -69,7 +69,7 @@ Nhìn **từ đứng ngay sau `feel`** là phân biệt ngay nghĩa:
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (30+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs & cụm giới từ thông dụng
+### 2.1 Phrasal verbs & cụm giới từ thông dụng (10 cụm)
 
 | Cụm `feel` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,12 +84,12 @@ Nhìn **từ đứng ngay sau `feel`** là phân biệt ngay nghĩa:
 | **feel off / weird** | feel unusual, awkward | thấy không ổn / kỳ kỳ | *Something **feels off** with this chart.* |
 | **feel free (to V)** | welcome, invite | cứ tự nhiên làm gì | ***Feel free** to ping me anytime.* |
 
-### 2.2 Cảm xúc nơi làm việc & sức khỏe đời thường
+### 2.2 Cảm xúc nơi làm việc & sức khỏe đời thường (10 cụm)
 
 | Cụm `feel` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
 | **feel at home** | relax, be comfortable | thấy thoải mái như ở nhà | *Please make yourself **feel at home**.* |
-| **feel at ease** | relax, calm down | thấy yên tâm, thoải mái | *Her smile put everyone **at ease**.* |
+| **feel at ease** | relax, calm down | thấy yên tâm, thoải mái | *Everyone **felt at ease** around her.* |
 | **feel sorry for** | pity, sympathize | thương hại / tội nghiệp cho | *I **feel sorry for** the lost dog.* |
 | **feel strongly about** | care deeply, advocate | có quan điểm mạnh mẽ về | *She **feels strongly about** accessibility.* |
 | **feel the need to** | feel obliged, want | thấy cần thiết phải làm | *He **felt the need to** explain.* |
@@ -99,7 +99,7 @@ Nhìn **từ đứng ngay sau `feel`** là phân biệt ngay nghĩa:
 | **feel left out** | feel excluded | thấy bị ra rìa | *Nobody should **feel left out**.* |
 | **feel burned out** | be exhausted | kiệt sức vì công việc | *He's **feeling burned out** after the sprint.* |
 
-### 2.3 Thành ngữ & cảm nhận trực giác sắc nét
+### 2.3 Thành ngữ & cảm nhận trực giác sắc nét (10 cụm)
 
 | Cụm `feel` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

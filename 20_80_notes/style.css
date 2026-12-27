@@ -181,7 +181,7 @@ select, .btn, .icon-btn, .chip {
 
 .filters { display: flex; gap: 5px; flex-wrap: wrap; }
 .chip { font-size: 0.77rem; padding: 4px 10px; border-radius: 999px; }
-.chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.chip.active { background: var(--primary); color: var(--on-primary); border-color: var(--primary); font-weight: 700; }
 
 .progress { display: flex; align-items: center; gap: 8px; font-size: 0.77rem; color: var(--muted); }
 .progress-bar { flex: 1; height: 6px; background: var(--subtle); border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
@@ -240,7 +240,6 @@ select, .btn, .icon-btn, .chip {
 .tier-tag.t1 { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in srgb, var(--amber) 35%, var(--border)); }
 .tier-tag.t2 { background: var(--primary-soft); color: var(--primary); border-color: var(--primary-border); }
 .tier-tag.t3 { background: var(--green-soft); color: var(--green); border-color: color-mix(in srgb, var(--green) 35%, var(--border)); }
-.doc .verb-jump + .tier-tag { margin-left: 5px; vertical-align: middle; }
 
 .item {
   display: flex;
@@ -275,9 +274,7 @@ select, .btn, .icon-btn, .chip {
   border: 1px solid var(--border);
   color: var(--muted);
 }
-.item.kind-core .num { font-size: 0.92rem; background: var(--primary-soft); border-color: transparent; }
-.item.active .num { background: var(--primary); color: #fff; border-color: var(--primary); }
-.item.active.kind-core .num { background: var(--primary); color: #fff; }
+.item.active .num { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
 
 .item .meta { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
 .item .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); }
@@ -294,7 +291,6 @@ select, .btn, .icon-btn, .chip {
   background: rgba(2, 6, 23, 0.45);
   z-index: 25;
 }
-.sidebar-backdrop.show { display: block; }
 
 /* ---------- Main content ---------- */
 .main { flex: 1; display: flex; flex-direction: column; overflow: hidden; min-width: 0; }
@@ -441,7 +437,6 @@ select, .btn, .icon-btn, .chip {
   border: 1px solid var(--border);
   color: var(--text2);
 }
-.meta-pill.pri { background: var(--primary-soft); border-color: var(--primary-border); color: var(--primary); }
 .meta-pill.tier-pill.t1 { background: var(--amber-soft); border-color: color-mix(in srgb, var(--amber) 45%, var(--border)); color: var(--amber); cursor: pointer; font-weight: 700; }
 .meta-pill.tier-pill.t2 { background: var(--primary-soft); border-color: var(--primary-border); color: var(--primary); cursor: pointer; font-weight: 700; }
 .meta-pill.tier-pill.t3 { background: var(--green-soft); border-color: color-mix(in srgb, var(--green) 45%, var(--border)); color: var(--green); cursor: pointer; font-weight: 700; }
@@ -529,23 +524,8 @@ select, .btn, .icon-btn, .chip {
 }
 .doc a.doc-link:hover {
   background: var(--primary);
-  color: #fff;
+  color: var(--on-primary);
   opacity: 1;
-}
-.doc .verb-jump {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  color: var(--primary);
-  font-weight: 700;
-  text-decoration: none;
-  border-bottom: 1.5px dashed var(--primary-border);
-  cursor: pointer;
-}
-.doc .verb-jump:hover {
-  background: var(--primary-soft);
-  border-bottom-color: var(--primary);
-  border-radius: 4px;
 }
 .doc .muted-ref {
   color: var(--muted);
@@ -738,7 +718,12 @@ select, .btn, .icon-btn, .chip {
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 /* ---------- Responsive ---------- */
+.doc mark.cur {
+  background: var(--amber);
+  color: var(--on-primary);
+}
 @media (max-width: 860px) {
+  .sidebar-backdrop.show { display: block; }
   .mobile-only { display: inline-flex; }
   .sidebar {
     position: fixed;
@@ -765,9 +750,12 @@ select, .btn, .icon-btn, .chip {
 }
 
 @media (max-width: 520px) {
-  .topbar { padding: 0 10px; }
+  .topbar { padding: 0 10px; padding-left: max(10px, env(safe-area-inset-left)); padding-right: max(10px, env(safe-area-inset-right)); }
+  .top-actions { flex-shrink: 1; min-width: 0; }
+  .sync-chip { max-width: 155px; overflow: hidden; text-overflow: ellipsis; }
   .badge { display: none; }
   #search { font-size: 16px; }
+  .content { padding-bottom: max(64px, env(safe-area-inset-bottom)); }
   .toolbar-left, .toolbar-right { width: 100%; justify-content: space-between; }
   .roadmap-btn { flex: 1 1 100%; }
   .toc-select { flex: 1 1 100%; width: 100%; max-width: 100%; min-width: 0; }

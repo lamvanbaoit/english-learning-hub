@@ -1,10 +1,10 @@
-# Động Từ `be` — Bản Đồ 102+ Động Từ Thay Thế (42 Đơn + 60+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `be` — Bản Đồ 102+ Động Từ Thay Thế (42 Đơn + 60 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `be` / **was, were / been** (hiện tại: `am / is / are`)
 > - **Nghĩa cốt lõi:** tồn tại, ở trạng thái, mang tính chất, hoặc định danh một người/vật/sự việc.
 > - **Dùng 1 mình (`be` đơn):** thay thế khoảng **42 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **60+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **60 cụm** (tổng **102+** cách diễn đạt).
 > - **Lưu ý văn phong:** `be` là xương sống của cả văn nói lẫn văn viết, nhưng khi viết email công việc, báo cáo hoặc IELTS/TOEIC Writing, hãy thay các câu dùng `be` quá chung chung (*is at, is about, is for, is like*) bằng động từ cụ thể (*locate, cost, represent, attend, consist of, equal...*) để câu văn sắc nét và học thuật hơn.
 
 ---
@@ -35,8 +35,8 @@
 | 2 | **live / reside** | sống, cư trú | *My sister **is** in Tokyo now.* (Chị tôi giờ đang sống ở Tokyo.) |
 | 3 | **stay** | ở lại, lưu trú | *We'**ll be** at this hotel for two nights.* (Bọn mình sẽ ở khách sạn này hai đêm.) |
 | 4 | **remain** | vẫn còn lại, giữ nguyên | *Three seats **are** still left.* (Vẫn còn lại ba ghế.) |
-| 5 | **lie / sit / stand** | nằm ở, tọa lạc | *The office **is** next to the river.* (Văn phòng nằm cạnh bờ sông.) |
-| 6 | **be located** | tọa lạc tại | *The data center **is** in Singapore.* (Trung tâm dữ liệu đặt tại Singapore.) |
+| 5 | **lie / rest** | nằm cạnh, tọa lạc | *The office **is** next to the river.* (Văn phòng nằm cạnh bờ sông.) |
+| 6 | **sit / stand** | đặt tại, tọa lạc tại | *The data center **is** in Singapore.* (Trung tâm dữ liệu đặt tại Singapore.) |
 | 7 | **belong** | thuộc về (*be with/in*) | *This folder **is** in the wrong drive.* (Thư mục này đang nằm nhầm ổ.) |
 | 8 | **appear / show up** | xuất hiện, có mặt | *Your name **isn't** on the list.* (Tên bạn không có mặt trên danh sách.) |
 | 9 | **last** | kéo dài (thời gian còn lại) | *The warranty **is** for two years.* (Bảo hành kéo dài hai năm.) |
@@ -65,7 +65,7 @@
 | 22 | **weigh** | nặng | *This monitor **is** around five kilos.* (Màn hình này nặng khoảng năm ký.) |
 | 23 | **reach** | đạt tới (tuổi/mức/nhiệt độ) | *It **was** 38 degrees yesterday.* (Hôm qua trời đạt tới 38 độ.) |
 | 24 | **read** (đồng hồ/ngày giờ) | chỉ giờ, ghi ngày | *It'**s** already midnight.* (Đồng hồ đã chỉ nửa đêm rồi.) |
-| 25 | **worth** | đáng giá | *The upgrade **is** really \$20 a month?* (Gói nâng cấp thật sự đáng giá \$20 một tháng sao?) |
+| 25 | **sell for / fetch** | bán với giá, có giá trị | *That vintage camera **is** \$500 now.* (Chiếc máy ảnh cổ đó giờ có giá \$500.) |
 
 ### 1.4 Trạng thái, cảm xúc, hành xử & diễn ra (9 động từ)
 
@@ -76,7 +76,7 @@
 | 28 | **behave / act** | cư xử, tỏ ra | *Stop **being** so stubborn!* (Đừng có cư xử bướng bỉnh như thế nữa!) |
 | 29 | **occur / happen** | xảy ra, diễn ra | *The outage **was** around 2 AM.* (Sự cố mất kết nối xảy ra khoảng 2 giờ sáng.) |
 | 30 | **take place** | diễn ra (sự kiện) | *The workshop **is** on Thursday.* (Buổi hội thảo diễn ra vào thứ Năm.) |
-| 31 | **function / work** | hoạt động | *The printer **isn't** right today.* (Máy in hôm nay hoạt động không ổn.) |
+| 31 | **function / feel normal** | hoạt động / thấy bình thường | *I'**m not** myself today.* (Hôm nay tôi thấy không được như mọi khi.) |
 | 32 | **suffer (from)** | bị, mắc (*be sick/ill*) | *She'**s** down with a bad flu.* (Cô ấy đang bị cúm nặng.) |
 | 33 | **become** | trở thành (tương lai/mệnh lệnh) | ***Be** careful on the road.* (Đi đường cẩn thận nhé.) |
 | 34 | **continue / persist** | tiếp diễn | *The noise **was** nonstop all night.* (Tiếng ồn tiếp diễn suốt cả đêm.) |
@@ -92,11 +92,11 @@
 | 39 | **say / state** | nói, viết (*be like*) | *And he **was** like, "No way!"* (Và anh ấy bảo kiểu: "Không đời nào!") |
 | 40 | **deal with / concern** | nói về, bàn về | *This chapter **is** about caching.* (Chương này nói về bộ nhớ đệm.) |
 | 41 | **agree / side with** | đồng tình | *I'**m** with you on that point.* (Tôi đồng tình với bạn ở điểm đó.) |
-| 42 | **wait** | đợi (*be a second*) | ***Be** just a minute, please.* (Vui lòng đợi một phút nhé.) |
+| 42 | **wait** | đợi (*be a minute*) | *I'**ll be** just a minute.* (Chờ tôi một phút nhé.) |
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (60+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (60 Cụm)
 
 ### 2.1 Thời gian, lịch trình & trạng thái hoạt động (15 cụm)
 
@@ -191,7 +191,8 @@
 - **`I'm down!` / `I'm in!`:** *Tôi tham gia liền! / Chốt đi!*
 - **`Be right there.`:** *Tới ngay đây.* (nói khi ai gọi mà bạn đang đi ra).
 - **`I'm out.`:** *Tôi về đây / Tôi rút lui khỏi kèo này đây.*
-- **`No way is that...` / `That's it.`:** *Xong rồi đấy / Chỉ có thế thôi.*
+- **`No way is that...`:** *Không đời nào chuyện đó lại...!* (đảo ngữ nhấn mạnh khi không tin → ***No way is that** my bug.*)
+- **`That's it.`:** *Xong rồi đấy / Chỉ có thế thôi.*
 
 ---
 

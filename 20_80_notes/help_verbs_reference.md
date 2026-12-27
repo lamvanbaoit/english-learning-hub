@@ -1,10 +1,10 @@
-# Động Từ `help` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `help` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `help` / helped / helped *(động từ có quy tắc, V2/V3 đọc `/helpt/`)*
 > - **Nghĩa cốt lõi:** giúp đỡ, hỗ trợ, góp phần xây dựng, cải thiện, làm dịu bớt, không nhịn được (`can't help`)
 > - **Dùng 1 mình (`help` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **30+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `help` rất tự nhiên và lịch sự trong giao tiếp lẫn Slack/Teams. Khi viết email công việc trang trọng, báo cáo hoặc IELTS Writing, nên đổi sang *assist, aid, support, facilitate, alleviate, contribute, mitigate...*.
 
 ---
@@ -69,7 +69,7 @@ Nhìn **cấu trúc đứng ngay sau `help`** để đoán ngay nghĩa:
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (30+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi của `help`
+### 2.1 Phrasal verbs cốt lõi của `help` (10 cụm)
 
 | Cụm `help` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -78,13 +78,13 @@ Nhìn **cấu trúc đứng ngay sau `help`** để đoán ngay nghĩa:
 | **help sb up** | lift, raise | đỡ ai đứng dậy | *He **helped** me **up** after I tripped.* |
 | **help sb down** | lower, steady | đỡ ai bước xuống | ***Help** Grandma **down** the steps.* |
 | **help sb on with** | assist wearing | giúp ai mặc/đeo vào | *Let me **help** you **on** with your coat.* |
-| **help sb off with** | assist removing | giúp ai cởi ra / xuống xe | *He **helped** her **off** with the bag.* |
+| **help sb off with** | assist removing | giúp ai cởi áo / gỡ đồ đang mang *(còn `help sb off` = đỡ xuống xe)* | *He **helped** her **off** with the bag.* |
 | **help sb into / out of** | escort, assist | đỡ ai vào / ra (xe, phòng) | *She **helped** the kid **out of** the car.* |
 | **help sb through** | support through crisis | giúp ai vượt qua giai đoạn khó | *Friends **helped** me **through** burnout.* |
 | **help sb over** | assist crossing | dìu ai qua chướng ngại | *He **helped** her **over** the puddle.* |
 | **help around** | pitch in nearby | phụ giúp việc vặt quanh nhà/văn phòng | *Interns **help around** the office.* |
 
-### 2.2 Collocations công việc, học tập & đời sống
+### 2.2 Collocations công việc, học tập & đời sống (10 cụm)
 
 | Cụm `help` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -99,7 +99,7 @@ Nhìn **cấu trúc đứng ngay sau `help`** để đoán ngay nghĩa:
 | **cry for help** | plea, signal distress | tiếng kêu cứu / tín hiệu cầu cứu | *That spike is a **cry for help**.* |
 | **get help** | seek assistance | tìm sự hỗ trợ | *Don't wait too long to **get help**.* |
 
-### 2.3 Cấu trúc `can't help` & thành ngữ hay gặp
+### 2.3 Cấu trúc `can't help` & thành ngữ hay gặp (10 cụm)
 
 | Cụm `help` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

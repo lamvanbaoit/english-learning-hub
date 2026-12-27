@@ -1,10 +1,10 @@
-# Động Từ `spend` — Bản Đồ 50+ Động Từ Thay Thế (22 Đơn + 28+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `spend` — Bản Đồ 50+ Động Từ Thay Thế (22 Đơn + 28 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** spend / **spent / spent** (bất quy tắc — đổi **`d` → `t`**).
+> - **Dạng động từ:** `spend` / **`spent`** / **`spent`** (bất quy tắc — đổi **`d` → `t`**).
 > - **Nghĩa cốt lõi:** **dành ra / tiêu tốn** một nguồn lực hữu hạn (**tiền bạc, thời gian, năng lượng, công sức**) — chủ ngữ thường là **người**.
 > - **Dùng 1 mình (`spend` đơn):** thay thế khoảng **22 động từ thông dụng** về chi tiêu, dùng thời gian và tiêu hao.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **28+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `spend` dùng tự nhiên mọi nơi. Trong báo cáo tài chính/IELTS Writing, có thể đổi sang *allocate, invest, expend, devote, dedicate, exhaust*.
 
 ---
@@ -77,7 +77,7 @@ Nhìn **tài nguyên đứng sau `spend`** (và tránh nhầm với `take` / `co
 | **spend in** | stay in, pass time at | trải qua thời gian ở đâu | *He **spent** two years **in** Tokyo.* |
 | **spend the night** | stay overnight, sleep over | ở lại qua đêm | *We **spent the night** at a camp.* |
 | **spend the day/weekend** | pass the day/weekend | trải qua cả ngày/cuối tuần | *We **spent the weekend** hiking.* |
-| **spend out** | exhaust, run dry (khẩu ngữ) | tiêu sạch / kiệt quệ (ít dùng hơn *be spent*) | *By Friday, I'm totally **spent out**.* |
+| **spend out of pocket** | pay personally | tự bỏ tiền túi ra chi trả | *She **spent out of pocket** for team snacks.* |
 | **be spent** | be exhausted, depleted | kiệt sức, hết năng lượng | *I'm **spent** — going straight to bed.* |
 | **overspend** (phái sinh) | exceed budget | chi tiêu vượt mức | *We **overspent** on dining this month.* |
 
@@ -114,8 +114,8 @@ Nhìn **tài nguyên đứng sau `spend`** (và tránh nhầm với `take` / `co
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `spend`
 
-- **Phân biệt `spend` (/spend/) vs `spent` (/spent/):** luyện rõ âm cuối **/d/** vs **/t/** để người nghe phân biệt hiện tại và quá khứ!
-- **`spent` + phụ âm đầu (`spent money`):** chữ **/t/** thường bị chặn hơi (glottal stop), nghe gọn như *spen' money*.
+- **Phân biệt `spend` (`/spend/`) vs `spent` (`/spent/`):** luyện rõ âm cuối **`/d/`** vs **`/t/`** để người nghe phân biệt hiện tại và quá khứ!
+- **`spent` + phụ âm đầu (`spent money`):** chữ **`/t/`** thường bị chặn hơi (glottal stop), nghe gọn như *spen' money*.
 - **`I'm completely spent.`:** *Tôi kiệt sức rồi / hết pin rồi.* (dùng cho cả thể xác lẫn tinh thần).
 - **`How much did you spend?`:** *Bạn tốn bao nhiêu rồi?* (câu hỏi mua sắm cực quen thuộc).
 - **`Money well spent!` / `Time well spent!`:** *Tiền/thời gian bỏ ra quá đáng đồng tiền bát gạo!*

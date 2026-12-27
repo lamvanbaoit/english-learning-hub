@@ -1,10 +1,10 @@
-# Động Từ `know` — Bản Đồ 58+ Động Từ Thay Thế (26 Đơn + 32+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `know` — Bản Đồ 58+ Động Từ Thay Thế (26 Đơn + 32 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `know` / **knew / known** *(âm `k` câm: `/noʊ/` – `/nuː/` – `/noʊn/`)*
 > - **Nghĩa cốt lõi:** biết, nắm rõ, nhận ra, quen thuộc, từng trải qua
 > - **Dùng 1 mình (`know` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **32+ động từ / cách diễn đạt** khác nhau.
+> - **Giới từ & cụm cố định:** **32 cụm** (0 phrasal verb đổi nghĩa; tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `know` cực tự nhiên khi nói chuyện và nhắn tin. Trong báo cáo, email công việc hoặc bài viết học thuật (IELTS/TOEIC Writing), nên đổi sang động từ cụ thể hơn (*recognize, realize, comprehend, master, distinguish, recall, acknowledge...*). Lưu ý: `know` là động từ trạng thái (*stative verb*), **không** chia thì tiếp diễn (`*I am knowing` → sai).
 
 ---
@@ -69,9 +69,9 @@ Nhìn **từ đứng ngay sau `know`** là đoán ra ngay sắc thái nghĩa:
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (32+ Động Từ Thay Thế)
+## Phần 2 — Giới Từ & Cụm Cố Định Với `know` (32 Cụm)
 
-### 2.1 Giới từ & cụm động từ cơ bản hay gặp hằng ngày
+### 2.1 Giới từ & cụm cơ bản hay gặp hằng ngày (11 cụm)
 
 | Cụm `know` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -87,13 +87,13 @@ Nhìn **từ đứng ngay sau `know`** là đoán ra ngay sắc thái nghĩa:
 | **let (sb) know** | inform, notify | báo cho ai biết | ***Let me know** if the server lags.* |
 | **make (sth) known** | announce, publicize | công bố, cho mọi người biết | *Please **make** your concerns **known**.* |
 
-### 2.2 Bị động, đánh giá & bối cảnh công việc
+### 2.2 Bị động, đánh giá & bối cảnh công việc (11 cụm)
 
 | Cụm `know` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
 | **be known for** | be famous for | nổi tiếng vì | *Da Nang is **known for** its beaches.* |
 | **be known as** | be called, go by | được biết đến với tên gọi | *He's **known as** the "coffee guy".* |
-| **be known to V** | reportedly do | được biết là từng/hay làm gì | *This API is **known to** timeout at peak hours.* |
+| **be known to V** | reportedly do | được biết là từng/hay làm gì | *This API is **known to** time out at peak hours.* |
 | **know one's stuff** | be highly competent | rất giỏi chuyên môn | *Ask Linh — she **knows her stuff**.* |
 | **know one's way around** | navigate, be familiar | rành đường / rành công cụ | *She **knows her way around** Excel.* |
 | **know the ropes** | understand procedures | rành quy trình, thạo việc | *It takes a week to **know the ropes**.* |
@@ -103,7 +103,7 @@ Nhìn **từ đứng ngay sau `know`** là đoán ra ngay sắc thái nghĩa:
 | **know a thing or two (about)** | be knowledgeable | hiểu biết kha khá về | *He **knows a thing or two about** SEO.* |
 | **know right from wrong** | judge morally | phân biệt đúng sai | *She raised them to **know right from wrong**.* |
 
-### 2.3 Thành ngữ & cách nói sâu sắc đời thường
+### 2.3 Thành ngữ & cách nói sâu sắc đời thường (10 cụm)
 
 | Cụm `know` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -112,7 +112,7 @@ Nhìn **từ đứng ngay sau `know`** là đoán ra ngay sắc thái nghĩa:
 | **not know what hit sb** | be stunned/shocked | bị bất ngờ không kịp trở tay | *They **didn't know what hit them**.* |
 | **know no bounds** | be limitless | không có giới hạn | *His patience **knows no bounds**.* |
 | **in the know** | well-informed | người trong cuộc, nắm tin mật | *Only a few managers are **in the know**.* |
-| **for all I know** | maybe, possibly | theo tôi biết thì (hoặc chẳng biết được) | *He might have quit, **for all I know**.* |
+| **for all I know** | maybe, possibly | biết đâu đấy / tôi cũng chẳng chắc | *He might have quit, **for all I know**.* |
 | **not that I know of** | as far as I know, no | theo tôi biết thì không | *Any outage today? — **Not that I know of**.* |
 | **the next thing you know** | suddenly, quickly | ngoảnh đi ngoảnh lại đã | ***Next thing you know**, it's 11 PM.* |
 | **never know** | be uncertain | chẳng thể nói trước | *Apply anyway — you **never know**!* |

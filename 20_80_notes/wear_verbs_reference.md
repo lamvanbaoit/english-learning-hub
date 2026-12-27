@@ -1,10 +1,10 @@
-# Động Từ `wear` — Bản Đồ 62+ Động Từ Thay Thế (24 Đơn + 38+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `wear` — Bản Đồ 62+ Động Từ Thay Thế (24 Đơn + 38 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `wear` / **`wore`** / **`worn`** (động từ bất quy tắc; `/wer/ – /wɔːr/ – /wɔːrn/`)
 > - **Nghĩa cốt lõi:** **mang/phủ trên người** (quần áo, nét mặt, kiểu tóc) hoặc **bị bào mòn dần theo thời gian**.
 > - **Dùng 1 mình (`wear` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **38+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `wear` rất tự nhiên và giàu sắc thái cả trong văn nói lẫn văn viết. Trong bối cảnh kỹ thuật/báo cáo, có thể thay bằng *erode, deteriorate, exhaust, fade, subside, sport, display, withstand*.
 
 ---
@@ -57,7 +57,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `wear`** là đoán ra ng
 | 14 | **erode / abrade** | bào mòn (đất, đá, bề mặt) | *Rain **wore** grooves into the steps.* (Mưa bào thành rãnh trên bậc đá.) |
 | 15 | **fray / thin** | làm mòn, sờn vải | *Daily typing **wore** the keycaps shiny.* (Gõ mỗi ngày làm phím bóng loáng.) |
 | 16 | **carve / create** | tạo vết/lối mòn do lặp lại | *Foot traffic **wore** a path in the grass.* (Người đi lại mòn cả lối trên bãi cỏ.) |
-| 17 | **exhaust / drain** | làm mệt lử, kiệt sức | *Long calls really **wear** me.* (Họp dài làm tôi mệt rã rời.) |
+| 17 | **exhaust / drain** | làm mệt lử, kiệt sức (thường dùng *wear ... out / down*) | *Long calls really **wear** me **out**.* (Họp dài làm tôi mệt rã rời.) |
 | 18 | **tire / test** | thử thách (sự kiên nhẫn) | *Constant pings **wear** my patience.* (Tin nhắn ping liên tục bào mòn kiên nhẫn.) |
 | 19 | **damage / degrade** | làm hao mòn, xuống cấp | *Heat **wears** laptop batteries faster.* (Nhiệt nóng làm chai pin laptop nhanh hơn.) |
 
@@ -67,7 +67,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `wear`** là đoán ra ng
 | :---: | :--- | :--- | :--- |
 | 20 | **last / endure** | bền, dùng lâu không cũ | *Leather jackets **wear** for decades.* (Áo khoác da bền cả chục năm.) |
 | 21 | **age / hold up** | giữ dáng/phong độ qua thời gian | *That design **wears** really well.* (Thiết kế đó để lâu vẫn rất ổn.) |
-| 22 | **pass / drag** | trôi qua chậm rãi (*wear on*) | *Winter **wore** heavily on everyone.* (Mùa đông đè nặng lên mọi người.) |
+| 22 | **pass / drag** | trôi qua chậm rãi (*wear on*) | *The long winter **wore on** slowly.* (Mùa đông dài trôi qua thật chậm chạp.) |
 | 23 | **handle / carry** | mặc hợp, tôn dáng (*wear it well*) | *You **wear** your age well!* (Bạn trông trẻ so với tuổi quá!) |
 | 24 | **accept / tolerate** | chấp nhận, chịu trách nhiệm (*wear the blame*, Anh-Úc) | *Someone has to **wear** the mistake.* (Ai đó phải đứng ra nhận lỗi này.) |
 
@@ -75,7 +75,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `wear`** là đoán ra ng
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (38+ Động Từ Thay Thế)
 
-### 2.1 Hao mòn, phai tác dụng, mệt mỏi & thời gian
+### 2.1 Hao mòn, phai tác dụng, mệt mỏi & thời gian (14 cụm)
 
 | Cụm `wear` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -94,7 +94,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `wear`** là đoán ra ng
 | **wear thin** (lý do/chuyện) | lose credibility, bore | nhàm chán, nghe không còn lọt tai | *That excuse is **wearing thin**.* |
 | **wear down to** | reduce, strip | mòn chỉ còn lại | *The pencil **wore down to** a stub.* |
 
-### 2.2 Đánh giá độ bền, trạng thái & cách mặc
+### 2.2 Đánh giá độ bền, trạng thái & cách mặc (10 cụm)
 
 | Cụm `wear` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -109,7 +109,7 @@ Nhìn **tân ngữ hoặc giới từ đứng ngay sau `wear`** là đoán ra ng
 | **wear to shreds** | ruin, destroy completely | dùng đến rách nát tả tơi | *The dog **wore** that toy **to shreds**.* |
 | **wear a hole in** | puncture, damage | mòn thủng một lỗ | *He **wore a hole in** his jeans.* |
 
-### 2.3 Thành ngữ & cụm cố định cực hay trong công sở / đời sống
+### 2.3 Thành ngữ & cụm cố định cực hay trong công sở / đời sống (14 cụm)
 
 | Cụm `wear` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

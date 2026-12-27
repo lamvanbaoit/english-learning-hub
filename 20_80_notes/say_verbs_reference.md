@@ -1,10 +1,10 @@
-# Động Từ `say` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `say` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `say` / **said / said** *(phát âm V2/V3: `/sed/`, không đọc `/seɪd/`)*
 > - **Nghĩa cốt lõi:** nói (nhấn mạnh **nội dung** lời nói, câu chữ, thông tin hiển thị trên biển báo/tài liệu/màn hình)
 > - **Dùng 1 mình (`say` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **32+ động từ / cách diễn đạt** khác nhau.
+> - **Giới từ & cụm cố định:** **32 cụm** (0 phrasal verb đổi nghĩa; tổng **56+** cách diễn đạt).
 > - **Lưu ý văn phong:** `say` rất gọn khi kể lại lời người khác hoặc trích dẫn thông tin. Trong email công việc, báo cáo hoặc bài thi viết IELTS Writing, nên đổi sang động từ cụ thể (*state, declare, report, indicate, assert, respond, estimate...*).
 
 ---
@@ -72,13 +72,13 @@ Nhìn **thành phần đứng ngay sau `say`** để hiểu ngay sắc thái câ
 | 21 | **suppose / assume** | giả sử | ***Say** we leave at 7 — is that okay?* (Giả sử mình đi lúc 7 giờ — ổn không?) |
 | 22 | **estimate / guess** | ước chừng, đoán | *I'd **say** it takes about two hours.* (Tôi đoán mất tầm hai tiếng.) |
 | 23 | **predict / suggest** | dự báo, gợi ý | *The forecast **says** rain all afternoon.* (Dự báo thời tiết bảo mưa cả chiều.) |
-| 24 | **decide (giả định/chốt)** | quyết định, chọn | *How about, **say**, Thursday at 3?* (Hay là chốt tầm thứ Năm lúc 3 giờ nhé?) |
+| 24 | **suggest (as an example)** | gợi ý ví dụ, chẳng hạn | *How about, **say**, Thursday at 3?* (Hay là tầm thứ Năm lúc 3 giờ chẳng hạn?) |
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (32+ Động Từ Thay Thế)
+## Phần 2 — Giới Từ & Cụm Cố Định Với `say` (32 Cụm)
 
-### 2.1 Cụm lời nói, từ chối, đồng ý & giao tiếp hằng ngày
+### 2.1 Cụm lời nói, từ chối, đồng ý & giao tiếp hằng ngày (11 cụm)
 
 | Cụm `say` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -94,7 +94,7 @@ Nhìn **thành phần đứng ngay sau `say`** để hiểu ngay sắc thái câ
 | **say the word** | command, request | chỉ cần nói một tiếng | *Need backup? Just **say the word**.* |
 | **say so** | confirm, instruct | nói vậy, bảo thế | *If you **say so**, let's try it.* |
 
-### 2.2 Xác nhận, bày tỏ quan điểm & dẫn chứng
+### 2.2 Xác nhận, bày tỏ quan điểm & dẫn chứng (11 cụm)
 
 | Cụm `say` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -102,15 +102,15 @@ Nhìn **thành phần đứng ngay sau `say`** để hiểu ngay sắc thái câ
 | **say a lot (about)** | reveal, reflect | phản ánh rất nhiều về | *That **says a lot** about leadership.* |
 | **say it to one's face** | confront | nói thẳng vào mặt | *I'd rather **say it to his face**.* |
 | **say what you mean** | be direct, clarify | nói thẳng đúng ý mình | *Just **say what you mean**.* |
-| **say the least (to ~)** | understate | nói giảm nói tránh | *It was chaotic, **to say the least**.* |
+| **to say the least** | understate | nói nhẹ nhàng nhất thì cũng là... | *It was chaotic, **to say the least**.* |
 | **say no more** | understand, stop | hiểu rồi, khỏi nói thêm | ***Say no more** — I'm in.* |
 | **say out loud** | voice, vocalize | nói thành tiếng | *It feels weird to **say out loud**.* |
-| **say in advance** | warn, inform early | báo trước | *Thanks for **saying in advance**.* |
+| **say (so) in advance** | warn, inform early | báo trước | *Thanks for **saying so** in advance.* |
 | **say something for** | defend, justify | nói một lời bào chữa/ưu điểm | *There's something to be **said for** simplicity.* |
 | **it says here...** | state, report | ở đây có ghi là... | ***It says here** the store closes at 9.* |
 | **have a say (in)** | participate, influence | có tiếng nói, quyền góp ý | *Devs should **have a say** in scope.* |
 
-### 2.3 Thành ngữ & cấu trúc câu hay gặp trong công việc/đời sống
+### 2.3 Thành ngữ & cấu trúc câu hay gặp trong công việc/đời sống (10 cụm)
 
 | Cụm `say` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

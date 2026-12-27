@@ -1,10 +1,10 @@
-# Động Từ `happen` — Bản Đồ 50+ Động Từ Thay Thế (22 Đơn + 28+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `happen` — Bản Đồ 50+ Động Từ Thay Thế (22 Đơn + 28 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** happen / happened / happened (có quy tắc — V2/V3 đọc là /ˈhæp.ənd/).
+> - **Dạng động từ:** `happen / happened / happened` (có quy tắc — V2/V3 đọc là `/ˈhæp.ənd/`).
 > - **Nghĩa cốt lõi:** sự việc **xảy ra, diễn ra** (thường mang sắc thái **ngẫu nhiên, bất ngờ**), và đặc biệt có nghĩa **"tình cờ"** khi đi với `to V`.
 > - **Dùng 1 mình (`happen` đơn):** thay thế khoảng **22 động từ thông dụng** về diễn ra, phát sinh, tình cờ và kết quả.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **28+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `happen` là nội động từ (**không bao giờ chia bị động** *was happened* ❌!). Trong văn viết học thuật/báo cáo trang trọng, nên thay bằng *occur, take place, arise, transpire, unfold, coincide*.
 
 ---
@@ -94,7 +94,7 @@ Nhìn **từ đứng sau `happen`** (đặc biệt phân biệt `to V` vs `to sb
 | **make it happen** | execute, achieve, realize | biến nó thành hiện thực | *Let's **make it happen** this quarter!* |
 | **let it happen** | allow, fail to prevent | để mặc cho nó xảy ra | *We can't just **let it happen**.* |
 | **see what happens** | wait and observe | chờ xem chuyện gì sẽ xảy ra | *Let's ship it and **see what happens**.* |
-| **wait and see what happens** | monitor outcome patiently | chờ đợi xem kết quả thế nào | *Let's **wait and see what happens**.* |
+| **whatever happens** | no matter what occurs | dù có chuyện gì xảy ra đi nữa | ***Whatever happens**, we'll back you up.* |
 
 ### 2.3 Thành ngữ & cụm diễn đạt cố định (9 cụm)
 
@@ -114,9 +114,9 @@ Nhìn **từ đứng sau `happen`** (đặc biệt phân biệt `to V` vs `to sb
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `happen`
 
-- **`What happened?` → `Wha' happn'd?` (/wʌʔ ˈhæp.ənd/):** âm `/t/` cuối *what* thường chặn hơi (glottal stop), đọc nhanh rất gọn.
-- **`What's happening?` → `Wha's appnin?` (/wʌts ˈæp.nɪn/):** cách chào cực tự nhiên ở Anh & Mỹ (gần nghĩa *What's up?*).
-- **`Do you happen to...?` → `D'ya happen ta...?` (/dʒə ˈhæp.ən tə/):** mở đầu câu hỏi cực lịch sự khi nhờ ai hoặc hỏi thăm!
+- **`What happened?` → `Wha' happn'd?` (`/wʌʔ ˈhæp.ənd/`):** âm `/t/` cuối *what* thường chặn hơi (glottal stop), đọc nhanh rất gọn.
+- **`What's happening?` → `Wha's appnin?` (`/wʌts ˈæp.nɪn/`):** cách chào cực tự nhiên ở Anh & Mỹ (gần nghĩa *What's up?*).
+- **`Do you happen to...?` → `D'ya happen ta...?` (`/dʒə ˈhæp.ən tə/`):** mở đầu câu hỏi cực lịch sự khi nhờ ai hoặc hỏi thăm!
 - **`It happens to the best of us.`:** *Chuyện đó ai giỏi mấy cũng dính thôi mà.* (an ủi khi ai mắc lỗi).
 - **`Make it happen!`:** *Làm tới đi / Biến nó thành thật đi!* (câu động viên kinh điển).
 - **`Wait — what just happened?!`:** *Khoan — chuyện gì vừa xảy ra vậy?!* (bất ngờ tột độ).

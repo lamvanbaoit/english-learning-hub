@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Gom toàn bộ bản đồ động từ (*_verbs_reference.md) trong 20_80_notes/ theo đúng
-3 Tầng học trọng tâm 20/80 (118 động từ: T1 35 · T2 65 · T3 18) thành data.js.
+3 Tầng học trọng tâm 20/80 (160 động từ: T1 40 · T2 90 · T3 30) thành data.js.
 Chạy lại khi thêm / sửa file .md:  python3 20_80_notes/build.py
 """
 import json
@@ -13,6 +13,7 @@ OUT = BASE / "data.js"
 META_PATH = BASE / "verbs_meta.json"
 
 VERB_FILE_RE = re.compile(r"^([a-z]+)_verbs_reference\.md$")
+SEP_ROW_RE = re.compile(r"^\|\s*:?-{2,}")
 
 TIERS = [
     {
@@ -22,7 +23,7 @@ TIERS = [
         "label": "Tầng 1: Siêu lõi",
         "short": "T1 · Siêu lõi",
         "coverage": "~60–70% hội thoại",
-        "desc": "35 động từ xương sống (be, have, do + 10 động từ vạn năng + lõi giác quan, tư duy & giao tiếp). Học kỹ tầng này trước tiên.",
+        "desc": "40 động từ xương sống (be, have, do + 10 động từ vạn năng + lõi giác quan, tư duy & giao tiếp). Học kỹ tầng này trước tiên.",
     },
     {
         "id": "t2",
@@ -31,7 +32,7 @@ TIERS = [
         "label": "Tầng 2: Hội thoại 20/80",
         "short": "T2 · Hội thoại",
         "coverage": "~80–85% hội thoại",
-        "desc": "65 động từ đời sống, di chuyển, sinh hoạt & phrasal verbs giao tiếp tự nhiên hằng ngày.",
+        "desc": "90 động từ đời sống, di chuyển, sinh hoạt, tương tác & phrasal verbs giao tiếp tự nhiên hằng ngày.",
     },
     {
         "id": "t3",
@@ -40,7 +41,7 @@ TIERS = [
         "label": "Tầng 3: Công sở & IT",
         "short": "T3 · Công sở & IT",
         "coverage": "~90–95% công việc",
-        "desc": "18 động từ dự án, quan điểm công việc & thao tác công nghệ số.",
+        "desc": "30 động từ xử lý công việc, cộng tác dự án & thao tác kỹ thuật/IT thực chiến.",
     },
 ]
 
@@ -59,16 +60,6 @@ def extract_title(md: str, fallback: str) -> str:
     return fallback
 
 
-def extract_summary(md: str) -> str:
-    for raw in md.splitlines():
-        line = re.sub(r"^>\s*", "", raw).strip()
-        if not line or line.startswith("#") or line.startswith("|") or line == "---" or re.match(r"^[-*]\s", line):
-            continue
-        clean = re.sub(r"[*_`~]", "", line)
-        return (clean[:137] + "…") if len(clean) > 140 else clean
-    return ""
-
-
 def count_part1_rows(md: str) -> int:
     """Đếm số dòng động từ đơn trong Phần 1 (| 1 | ...)."""
     part1 = re.split(r"^##\s+Phần\s+2\b", md, maxsplit=1, flags=re.M)[0]
@@ -79,21 +70,21 @@ def count_part1_rows(md: str) -> int:
 
 
 def count_part2_rows(md: str) -> int:
-    """Đếm số dòng phrasal verb / cụm cố định trong Phần 2."""
+    """Đếm số dòng dữ liệu bảng trong Phần 2 (bỏ qua dòng header đứng ngay trước |---)."""
     m2 = re.search(r"^##\s+Phần\s+2\b", md, flags=re.M)
     if not m2:
         return 0
     rest = md[m2.end():]
     rest = re.split(r"^##\s+Phần\s+3\b|^##\s+Cách Học\b", rest, maxsplit=1, flags=re.M)[0]
+    lines = [ln.strip() for ln in rest.splitlines()]
     rows = 0
-    for line in rest.splitlines():
-        s = line.strip()
+    for i, s in enumerate(lines):
         if not s.startswith("|"):
             continue
-        if re.match(r"^\|\s*:?-{2,}", s):
+        if SEP_ROW_RE.match(s):
             continue
-        if re.match(r"^\|\s*Cụm\b", s, flags=re.I):
-            continue
+        if i + 1 < len(lines) and SEP_ROW_RE.match(lines[i + 1]):
+            continue  # dòng tiêu đề bảng
         rows += 1
     return rows
 
@@ -122,7 +113,6 @@ def main():
         order = int(meta["order"])
         single_cnt = count_part1_rows(md)
         phrase_cnt = count_part2_rows(md)
-        phrasal_label = meta.get("phrasal") or (f"{phrase_cnt} cụm" if phrase_cnt else "")
         items.append({
             "id": p.stem,
             "file": p.name,
@@ -133,12 +123,11 @@ def main():
             "verb": verb,
             "forms": meta.get("forms", ""),
             "vi": meta.get("vi", ""),
-            "phrasal": phrasal_label,
+            "phrasal": f"{phrase_cnt} cụm" if phrase_cnt else "",
             "singleCount": single_cnt,
             "phraseCount": phrase_cnt,
             "title": extract_title(md, p.stem),
             "shortTitle": verb,
-            "summary": extract_summary(md),
             "md": md,
         })
 
@@ -147,8 +136,8 @@ def main():
         item["stt"] = idx
 
     counts = {t["id"]: sum(1 for x in items if x["tierId"] == t["id"]) for t in TIERS}
-    assert counts["t1"] == 35 and counts["t2"] == 65 and counts["t3"] == 18, (
-        f"Số lượng 3 tầng không khớp kỳ vọng (35/65/18): {counts}"
+    assert counts["t1"] == 40 and counts["t2"] == 90 and counts["t3"] == 30, (
+        f"Số lượng 3 tầng không khớp kỳ vọng (40/90/30): {counts}"
     )
 
     OUT.write_text(

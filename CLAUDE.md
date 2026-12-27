@@ -24,7 +24,7 @@ Content is authored as files, then compiled into JS globals that the pages load 
 | Source | Command | Output |
 |---|---|---|
 | Folder & content stats | `python3 build_dashboard.py` | `dashboard_data.js` (`window.DASH_STATS`) |
-| `20_80_notes/*.md` (un-numbered docs & 98 verb maps) | `python3 20_80_notes/build.py` | `20_80_notes/data.js` (`window.NOTES_GROUPS`, `window.NOTES_DATA`) |
+| `20_80_notes/*_verbs_reference.md` + `verbs_meta.json` | `python3 20_80_notes/build.py` | `20_80_notes/data.js` (`window.NOTES_TIERS`, `window.NOTES_DATA`) |
 | `20_80_notes/<N> - <slug>_20_80.md` (numbered) | `python3 patterns/build.py` | `patterns/data.js` (`window.PATTERNS`) |
 | `dictation/lessons/*.json` | `python3 dictation/build_lessons.py` | `dictation/lessons_data.js` |
 
@@ -33,7 +33,7 @@ Never hand-edit the generated `*_data.js` files. `build_lessons.py` validates re
 ## Architecture
 
 - `index.html` (root): dashboard/hub. Links to the sub-apps (`dictation/`, `patterns/`, `20_80_notes/`) and provides unified search across `patterns/data.js` and `20_80_notes/data.js`.
-- `20_80_notes/`: single-page viewer (`index.html`, `style.css`, `app.js`, `build.py`, `data.js`) for the un-numbered 20/80 reference docs (8 summary guides + 98 `*_verbs_reference.md` verb maps grouped into 10 topics).
+- `20_80_notes/`: single-page viewer (`index.html`, `style.css`, `app.js`, `build.py`, `data.js`, `verbs_meta.json`) for 160 detailed `*_verbs_reference.md` verb guides organized into 3 Pareto tiers (T1: 40, T2: 90, T3: 30).
 - `patterns/`: viewer for the ~500 numbered pattern notes (`N - name_20_80.md`). The numbered-filename regex `^\d+\s*-\s*.+\.md$` is what distinguishes "patterns" (`patterns/build.py`) from "docs" (`20_80_notes/build.py`), so naming matters. `build.py` also parses `→` drill lines out of each note.
 - `dictation/`: 90 dictation lessons driven by `lessons/*.json` + mp3 audio (or a YouTube `videoId`).
 - `shared/`: code used by every page.

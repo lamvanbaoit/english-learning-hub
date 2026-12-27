@@ -1,10 +1,10 @@
-# Động Từ `think` — Bản Đồ 60+ Động Từ Thay Thế (26 Đơn + 34+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `think` — Bản Đồ 60+ Động Từ Thay Thế (26 Đơn + 34 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `think` / **thought / thought** *(chú ý âm `/θ/` và `ought` đọc `/ɔːt/`)*
 > - **Nghĩa cốt lõi:** nghĩ, cho rằng, tin, cân nhắc, tưởng tượng, dự định
 > - **Dùng 1 mình (`think` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **34+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **60+** cách diễn đạt).
 > - **Lưu ý văn phong:** `think` cực tự nhiên khi nói. Trong email công việc, báo cáo hoặc IELTS Writing, nên nâng cấp sang *believe, consider, assume, evaluate, ponder, anticipate, contend*. Mẹo ngữ pháp: chỉ **ý kiến/quan điểm** không dùng tiếp diễn (*I think so*), còn chỉ **hoạt động đang suy nghĩ** thì dùng được (*I'm thinking about switching jobs*).
 
 ---
@@ -71,7 +71,7 @@ Nhìn **từ đứng ngay sau `think`** là bắt ngay đúng nghĩa:
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (34+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi
+### 2.1 Phrasal verbs cốt lõi (12 cụm)
 
 | Cụm `think` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -88,7 +88,7 @@ Nhìn **từ đứng ngay sau `think`** là bắt ngay đúng nghĩa:
 | **think twice (about)** | hesitate, reconsider | suy nghĩ kỹ lại, chớ vội | ***Think twice** before signing that.* |
 | **think better of** | reconsider, decide against | đổi ý (không làm nữa) | *I almost sent the rant, then **thought better of** it.* |
 
-### 2.2 Cụm đánh giá, quan điểm & giao tiếp công việc
+### 2.2 Cụm đánh giá, quan điểm & giao tiếp công việc (11 cụm)
 
 | Cụm `think` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -104,7 +104,7 @@ Nhìn **từ đứng ngay sau `think`** là bắt ngay đúng nghĩa:
 | **think ahead of time** | prepare early | chuẩn bị trước | *We need to **think ahead of time**.* |
 | **think straight** | reason clearly | suy nghĩ tỉnh táo, mạch lạc | *I'm too tired to **think straight**.* |
 
-### 2.3 Thành ngữ cực hay dùng khi nói & viết
+### 2.3 Thành ngữ cực hay dùng khi nói & viết (11 cụm)
 
 | Cụm `think` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

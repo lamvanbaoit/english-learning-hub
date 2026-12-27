@@ -1,11 +1,11 @@
-# Động Từ `eat` — Bản Đồ Động Từ Thay Thế (Đơn + Phrasal Verbs & Cụm Cố Định)
+# Động Từ `eat` — Bản Đồ 50+ Động Từ Thay Thế (22 Đơn + 28 Cụm)
 
-> **Tóm tắt nhanh (Nhóm 5: Sinh hoạt hằng ngày):**
-> - **Dạng động từ:** `eat` / **ate / eaten**
-> - **Nghĩa cốt lõi:** ăn; tiêu thụ, bào mòn
-> - **Dùng 1 mình (`eat` đơn):** thay thế **16 động từ thông dụng** trong giao tiếp.
-> - **Phrasal verbs & cụm cố định:** **14 cụm** hay gặp nhất.
-> - **Lưu ý văn phong:** `eat` rất tự nhiên trong giao tiếp hằng ngày. Trong văn viết trang trọng, ẩm thực hoặc báo cáo sức khỏe, nên dùng động từ gốc cụ thể hơn (*consume, dine, devour, erode...*).
+> **Tóm tắt nhanh:**
+> - **Dạng động từ:** `eat` / **ate / eaten** (Mỹ đọc `ate` là `/eɪt/` giống *eight* — đây là phát âm chuẩn Anh–Mỹ; Anh–Anh hay đọc `/et/`.)
+> - **Nghĩa cốt lõi:** ăn, dùng bữa; tiêu thụ, bào mòn, ngốn dần và chịu đựng thiệt hại.
+> - **Dùng 1 mình (`eat` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
+> - **Lưu ý văn phong:** `eat` rất tự nhiên trong giao tiếp hằng ngày và văn nói thân mật. Khi viết báo cáo sức khỏe, ẩm thực, tài chính hoặc IELTS Writing, nên đổi sang động từ cụ thể hơn (*consume, dine, devour, erode, deplete, absorb...*).
 
 ---
 
@@ -15,77 +15,120 @@ Nhìn **từ đứng ngay sau `eat`** là đoán ra ngay nghĩa:
 
 | Cấu trúc | Nghĩa chính | Ví dụ |
 | :--- | :--- | :--- |
-| `eat` + **Món ăn / Bữa ăn** | Ăn, dùng bữa | *eat lunch*, *eat noodles* |
-| `eat` + **Tính từ / Trạng từ** | Ăn theo cách cụ thể (nhanh, sạch, lành mạnh) | *eat healthy*, *eat well*, *eat light* |
+| `eat` + **Món ăn / Bữa ăn** | Ăn, dùng bữa | *eat lunch*, *eat noodles*, *eat pizza* |
+| `eat` + **Tính từ / Trạng từ** | Ăn theo kiểu/chế độ cụ thể | *eat healthy*, *eat light*, *eat fast* |
 | `eat` + **out / in / up** | Ăn ngoài / ăn ở nhà / ăn hết sạch | *eat out tonight*, *eat up* |
-| `eat` + **into / away at** | Bào mòn, ngốn dần (tiền, thời gian, tinh thần) | *eat into savings*, *eat away at me* |
+| `eat` + **into / away at** | Ngốn dần, bào mòn (tiền, thời gian, tinh thần) | *eat into savings*, *eat away at me* |
+| `eat` + **Nhiên liệu / Tài nguyên** | Ngốn, tiêu hao nhiều năng lượng | *This app eats battery.* |
+| `eat` + **the cost / one's words** | Chịu lỗ / rút lại lời đã nói | *eat the shipping cost*, *eat his words* |
 
 ---
 
-## Phần 1 — `eat` Dùng Một Mình (16 Động Từ Thay Thế)
+## Phần 1 — `eat` Dùng Một Mình (22 Động Từ Thay Thế)
 
-### 1.1 Hành động ăn uống & thưởng thức (9 động từ)
-
-| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `eat` |
-| :---: | :--- | :--- | :--- |
-| 1 | **consume** | tiêu thụ, ăn vào | *We **eat** too much sugar every day.* (Chúng ta tiêu thụ quá nhiều đường mỗi ngày.) |
-| 2 | **dine** | dùng bữa (trang trọng/ngoài hàng) | *Let's **eat** at that new place tonight.* (Tối nay bọn mình dùng bữa ở quán mới nhé.) |
-| 3 | **snack** | ăn vặt, ăn nhẹ | *She likes to **eat** between meals.* (Cô ấy thích ăn vặt giữa các bữa.) |
-| 4 | **devour** | ăn ngấu nghiến, chén sạch | *The kids **ate** the pizza in five minutes.* (Lũ trẻ chén sạch cái pizza trong năm phút.) |
-| 5 | **grab a bite** | ăn tạm, lót dạ nhanh | *I don't know what to **eat** for lunch.* (Tôi chưa biết trưa nay ăn gì.) |
-| 6 | **chew** | nhai | *You should **eat** slowly to digest better.* (Bạn nên ăn nhai chậm để tiêu hóa tốt hơn.) |
-| 7 | **nibble** | nhấm nháp, gặm nhấm từng chút | *The rabbit **ate** the carrot quietly.* (Con thỏ lặng lẽ gặm củ cà rốt.) |
-| 8 | **feast** | ăn tiệc linh đình, ăn no nê | *We **ate** like kings during Tet.* (Tết bọn mình ăn uống linh đình lắm.) |
-| 9 | **breakfast / lunch / sup** | ăn sáng / trưa / tối | *I usually **eat** at 7 a.m.* (Tôi thường ăn sáng lúc 7 giờ.) |
-
-### 1.2 Nghĩa bóng: bào mòn, tiêu hao, gặm nhấm (7 động từ)
+### 1.1 Hành động ăn uống & thưởng thức (8 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `eat` |
 | :---: | :--- | :--- | :--- |
-| 10 | **absorb / use up** | ngốn sạch (nhiên liệu, pin, tài nguyên) | *This old car **eats** gas.* (Chiếc xe cũ này ngốn xăng lắm.) |
-| 11 | **erode / corrode** | ăn mòn (gỉ sét, axit, thời tiết) | *Salt water **eats** metal quickly.* (Nước muối ăn mòn kim loại rất nhanh.) |
-| 12 | **bother / torment** | giày vò, làm khó chịu âm ỉ | *What's **eating** you today?* (Hôm nay có chuyện gì làm bạn khó chịu thế?) |
-| 13 | **retract / admit** | rút lại lời nói (dạng *eat one's words*) | *He had to **eat** his words after the match.* (Anh ta phải rút lại lời nói sau trận đấu.) |
-| 14 | **endure / suffer** | chịu lỗ, gánh thiệt (dạng *eat the cost*) | *The shop **ate** the shipping fee.* (Cửa hàng tự chịu phí vận chuyển.) |
-| 15 | **feed (on)** | nuôi sống bằng, ăn (động vật) | *Pandas mostly **eat** bamboo.* (Gấu trúc chủ yếu ăn tre.) |
-| 16 | **digest / swallow** | nuốt chửng, tiếp nhận (dữ liệu, cảm xúc) | *Don't just **eat** every rumor online.* (Đừng có tin hết mọi tin đồn trên mạng.) |
+| 1 | **consume** | tiêu thụ, nạp vào cơ thể | *We **eat** too much sugar every day.* (Chúng ta tiêu thụ quá nhiều đường mỗi ngày.) |
+| 2 | **dine** | dùng bữa (trang trọng/ngoài hàng) | *Let's **eat** at that new bistro tonight.* (Tối nay bọn mình dùng bữa ở quán mới nhé.) |
+| 3 | **snack** | ăn vặt, ăn nhẹ giữa bữa | *She often **eats** between meals.* (Cô ấy hay ăn vặt giữa các bữa.) |
+| 4 | **devour** | ăn ngấu nghiến, chén sạch | *The kids **ate** the whole pizza in five minutes.* (Lũ trẻ chén sạch cái pizza trong năm phút.) |
+| 5 | **chew** | nhai kỹ | *Try to **eat** slowly so you digest better.* (Cố ăn nhai chậm để tiêu hóa tốt hơn.) |
+| 6 | **nibble** | nhấm nháp, gặm từng chút | *The rabbit **ate** the carrot quietly.* (Con thỏ lặng lẽ gặm củ cà rốt.) |
+| 7 | **feast** | ăn uống linh đình, no nê | *We **ate** like kings during Tet.* (Tết bọn mình ăn uống linh đình lắm.) |
+| 8 | **breakfast / lunch / sup** | ăn sáng / ăn trưa / ăn tối | *I usually **eat** at 7 a.m. before work.* (Tôi thường ăn sáng lúc 7 giờ trước khi đi làm.) |
+
+### 1.2 Thói quen, sinh học & tiếp nhận (7 động từ)
+
+| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `eat` |
+| :---: | :--- | :--- | :--- |
+| 9 | **feed (on)** | nuôi sống bằng, ăn (động vật) | *Pandas mostly **eat** bamboo.* (Gấu trúc chủ yếu ăn tre.) |
+| 10 | **bite / gnaw** | cắn, gặm | *Mosquitoes **ate** my legs all evening.* (Muỗi cắn đầy chân tôi suốt buổi tối.) |
+| 11 | **swallow / believe** | nuốt chửng, tin răm rắp | *Don't **eat** every rumor you see online.* (Đừng tin hết mọi tin đồn trên mạng.) |
+| 12 | **sample / try** | ăn thử, nếm thử | *Have you ever **eaten** durian before?* (Bạn đã bao giờ ăn thử sầu riêng chưa?) |
+| 13 | **skip** (phủ định) | không ăn, bỏ bữa | *I haven't **eaten** a thing since noon.* (Từ trưa tới giờ tôi chưa ăn gì cả.) |
+| 14 | **overeat / binge** | ăn quá đà | *I **ate** way too much at the buffet.* (Tôi ăn quá nhiều ở tiệc buffet rồi.) |
+| 15 | **share (a meal)** | cùng dùng bữa với ai | *Can we **eat** together after the stand-up?* (Sau buổi họp đứng mình ăn cùng nhau nhé?) |
+
+### 1.3 Nghĩa bóng: tiêu hao, bào mòn & gánh thiệt (7 động từ)
+
+| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `eat` |
+| :---: | :--- | :--- | :--- |
+| 16 | **drain / use up** | ngốn sạch (pin, xăng, RAM) | *That heavy app really **eats** RAM.* (Ứng dụng nặng đó ngốn RAM kinh khủng.) |
+| 17 | **erode / corrode** | ăn mòn (gỉ sét, axit, nước biển) | *Salt water **eats** metal quickly.* (Nước muối ăn mòn kim loại rất nhanh.) |
+| 18 | **bother / torment** | giày vò, làm khó chịu âm ỉ | *What's **eating** you today?* (Hôm nay có chuyện gì làm bạn bứt rứt thế?) |
+| 19 | **absorb / bear** | gánh chịu (chi phí, lỗ) | *The shop **ate** the \$15 shipping fee.* (Cửa hàng tự chịu khoản phí ship \$15.) |
+| 20 | **take / occupy** | chiếm dụng, ngốn (thời gian) | *Long meetings **eat** half my morning.* (Các cuộc họp dài ngốn mất nửa buổi sáng của tôi.) |
+| 21 | **retract** | rút lại lời (trong cụm cố định) | *He had to **eat** his harsh prediction.* (Anh ta phải nuốt lại lời dự đoán gay gắt của mình.) |
+| 22 | **defeat / beat** | hạ gục, áp đảo hoàn toàn | *The cold wind **ate** right through my jacket.* (Gió lạnh thổi xuyên buốt qua áo khoác tôi.) |
 
 ---
 
-## Phần 2 — Phrasal Verbs & Cụm Cố Định Với `eat` (14 cụm)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (28 Cụm)
+
+Khi kết hợp `eat` với giới từ, trạng từ hoặc danh từ cố định, **28 cụm `eat`** dưới đây mở rộng nghĩa từ chuyện ăn uống sang tài chính, công việc và cảm xúc.
+
+### 2.1 Phrasal verbs đời sống & ăn uống (10 cụm)
 
 | Cụm `eat` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
 | **eat out** | dine out | đi ăn ngoài hàng | *Let's **eat out** tonight.* |
-| **eat in** | dine at home | ăn tại nhà | *Let's **eat in** instead.* |
-| **eat up** | finish, consume | ăn hết sạch; ngốn hết | ***Eat up** while it's hot.* |
-| **eat into** | consume, deplete | ngốn dần thời gian/ngân sách | *Fees **eat into** profit.* |
-| **eat away (at)** | erode, torment | ăn mòn dần; gặm nhấm tinh thần | *Stress **ate away at** his health.* |
-| **eat off** | feed from | ăn trên (đĩa/mặt bàn) | *We **ate off** paper plates.* |
+| **eat in** | dine at home | ăn tại nhà (tự nấu/đặt ship) | *Let's **eat in** instead.* |
+| **eat up** | finish, devour | ăn hết sạch; ngốn sạch | ***Eat up** while it's hot.* |
+| **eat off** | feed from | ăn trên (đĩa, bề mặt) | *We **ate off** paper plates.* |
+| **eat on the go** | grab quickly | ăn vội trên đường đi | *I often **eat on the go**.* |
+| **eat on the run** | rush a meal | ăn tranh thủ khi đang bận | *Doctors often **eat on the run**.* |
 | **eat healthy / clean** | diet, nourish | ăn uống lành mạnh | *I'm trying to **eat clean**.* |
 | **eat light** | snack lightly | ăn nhẹ, ăn ít | *I usually **eat light** at night.* |
+| **eat well** | dine well, nourish | ăn ngon, ăn đầy đủ | *Make sure you **eat well**.* |
+| **eat together** | share a meal | ăn chung với nhau | *Let's **eat together** at 12.* |
+
+### 2.2 Phrasal verbs nghĩa bóng: tiêu hao, bào mòn & tâm lý (9 cụm)
+
+| Cụm `eat` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
+| :--- | :--- | :--- | :--- |
+| **eat into** | consume, deplete | ngốn dần (tiền tiết kiệm, thời gian, lãi) | *Cloud bills **eat into** profit.* |
+| **eat away (at)** | erode, torment | bào mòn dần; gặm nhấm tinh thần | *Stress **ate away at** his health.* |
+| **eat up** (tài nguyên) | drain, exhaust | ngốn hết (bộ nhớ, thời gian, ngân sách) | *Bugs **ate up** our whole sprint.* |
+| **eat through** | burn through, spend | tiêu hết veo, ăn thủng qua | *Rust **ate through** the pipe.* |
+| **eat someone up** | obsess, haunt | ám ảnh, dằn vặt ai không thôi | *Guilt is **eating her up**.* |
+| **eat someone alive** | overwhelm, crush | áp đảo, "ăn tươi nuốt sống" | *Critics will **eat him alive**.* |
+| **eat out of (one's hand)** | obey, submit | răm rắp nghe lời ai | *The team **ate out of her hand**.* |
+| **eat the loss / cost** | absorb, bear | chịu lỗ, gánh chi phí | *We **ate the cost** of the delay.* |
+| **eat dust** | trail behind | hít khói, bị bỏ lại phía sau | *Our old server made them **eat dust**.* |
+
+### 2.3 Thành ngữ & cách diễn đạt cửa miệng với `eat` (9 cụm)
+
+| Cụm `eat` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
+| :--- | :--- | :--- | :--- |
 | **eat like a horse** | binge, devour | ăn khỏe, ăn rất nhiều | *Teenagers **eat like a horse**.* |
 | **eat like a bird** | nibble, undereat | ăn ít như chim | *She **eats like a bird**.* |
-| **eat someone alive** | overwhelm, defeat | áp đảo, "ăn tươi nuốt sống" | *The critics will **eat him alive**.* |
-| **eat one's words** | retract, apologize | rút lại lời đã nói | *I had to **eat my words**.* |
-| **eat the cost / loss** | absorb, bear | chịu lỗ, gánh chi phí | *We **ate the cost** of the delay.* |
-| **eat humble pie** | apologize, submit | ngậm bồ hòn, chịu nhún nhường | *He had to **eat humble pie**.* |
+| **eat like a pig** | gorge, gobble | ăn thô lỗ, ăn ngấu nghiến | *Stop **eating like a pig**.* |
+| **eat one's words** | retract, admit | rút lại lời đã nói | *He had to **eat his words**.* |
+| **eat humble pie** | apologize, submit | ngậm bồ hòn, chịu nhún nhường | *They had to **eat humble pie**.* |
+| **eat one's heart out** | envy, grieve | ghen tị, buồn bã; "thèm chưa!" | ***Eat your heart out**, everyone!* |
+| **eat drink and be merry** | celebrate, enjoy | ăn uống vui vẻ thoải mái đi | *Just **eat, drink, and be merry**!* |
+| **have a bite to eat** | snack, dine | ăn nhẹ chút gì đó | *Let's grab **a bite to eat**.* |
+| **eat someone out of house and home** | consume excessively | ăn sạch sành sanh nhà ai | *My nephews **ate us out of house and home**.* |
 
 ---
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `eat`
 
-- **`What did you eat?` → `/ˈwʌdʒu iːt/`:** nói nhanh nghe như *"Whadja eat?"* (Bạn ăn gì thế?)
-- **`Did you eat yet?` → `/dʒiːt jɛt/`:** câu chào thân mật kiểu Mỹ (*"D'jeet yet?"* = Ăn chưa?).
+- **`ate` → `/eɪt/` (chuẩn Anh–Mỹ) vs `/et/` (Anh–Anh):** trong tiếng Anh–Mỹ, `/eɪt/` **chính là** cách phát âm chuẩn của `ate` (đồng âm với số `eight`); ở Anh, nhiều người vẫn đọc là `/et/`.
+- **`What did you eat?` → `/ˈwʌdʒu iːt/`:** nói nhanh nghe như *"Whadja eat?"* (Bạn ăn gì thế?).
+- **`Did you eat yet?` → `/dʒiːt jɛt/`:** câu chào thân mật kinh điển kiểu Mỹ (*"D'jeet yet?"* = Ăn chưa?).
+- **`Let's eat!` → `/lɛts iːt/`:** *Ăn thôi nào!* (câu mở màn bữa ăn).
 - **`What's eating you?`**: *Có chuyện gì làm bạn bực bội/khó chịu thế?*
 - **`I could eat a horse!`**: *Tôi đói muốn xỉu luôn rồi!*
-- **`Eat your heart out!`**: *Thèm chưa / Ghen tị chưa!* (nói đùa khi khoe thành tích hoặc đồ ngon).
+- **`It's eating into my budget.`**: *Cái đó đang ngốn mất ngân sách của tôi rồi.* (cực hay dùng khi họp).
+- **`Eat your heart out!`**: *Thèm chưa / Ghen tị chưa!* (nói đùa khi khoe thành tích hoặc món ngon).
 
 ---
 
-## Cách Học Nhanh (Quy Tắc 20/80)
+## Cách Học Nhanh Tài Liệu Này (Quy Tắc 20/80)
 
-1. **Nắm chắc V2/V3:** `eat` → **ate / eaten** (hay nhầm `ate` phát âm giống `eight` /eɪt/ trong tiếng Anh–Mỹ).
-2. **Học 4 cụm vàng trước:** *eat out, eat in, eat up, eat into* — xuất hiện cực dày trong hội thoại và email công việc.
-3. **Phân biệt nhanh:** *eat into* (ngốn dần ngân sách/thời gian) ≠ *eat away at* (bào mòn tinh thần/vật chất lâu dài).
-4. Quay lại danh sách tổng: [100_dong_tu_thong_dung_20_80.md](file:///Users/lap14947/Desktop/English/20_80_notes/100_dong_tu_thong_dung_20_80.md).
+1. **Nắm chắc V2/V3 & cấu trúc cốt lõi:** `eat` → **ate / eaten** (nhớ Mỹ đọc `ate` là `/eɪt/` giống *eight*). Phân biệt nhanh `eat` + đồ ăn (ăn uống) với `eat` + tiền/thời gian/pin (ngốn, tiêu hao).
+2. **Thuộc 10 cụm vàng dùng nhiều nhất:** *eat out, eat in, eat up, eat into, eat away at, eat clean, eat light, eat the cost, eat one's words, have a bite to eat*.
+3. **Mẹo luyện nói/nghe:** Khi nói về công việc hoặc công nghệ, thử thay *consume/use a lot of* bằng *eat* hoặc *eat into* (ví dụ: *These bugs eat into our deadline*) — nghe sẽ tự nhiên và đời thường hơn hẳn.

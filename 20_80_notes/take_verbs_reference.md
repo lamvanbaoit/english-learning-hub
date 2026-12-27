@@ -1,10 +1,10 @@
-# Động Từ `take` — Bản Đồ 102+ Động Từ Thay Thế (50 Đơn + 52+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `take` — Bản Đồ 102+ Động Từ Thay Thế (50 Đơn + 52 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `take` / **took / taken**
 > - **Nghĩa cốt lõi:** cầm lấy, mang đi, tốn thời gian/công sức, đi phương tiện, chấp nhận, tiếp nhận
 > - **Dùng 1 mình (`take` đơn):** thay thế khoảng **50 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **52+ động từ / cách diễn đạt** khác nhau (tổng **102+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **52 cụm** (tổng **102+** cách diễn đạt).
 > - **Lưu ý văn phong:** `take` cực linh hoạt trong **văn nói & giao tiếp công sở**. Trong báo cáo, email trang trọng hoặc IELTS/TOEIC Writing, hãy cân nhắc đổi sang động từ gốc chính xác (*require, assume, absorb, interpret, accept, occupy, conduct...*).
 
 ---
@@ -103,7 +103,7 @@ Nhớ đối lập cốt lõi: `give` = đưa **ra**; `take` = lấy **vào / ma
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (52+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (52 Cụm)
 
 ### 2.1 Công việc, trách nhiệm, tiếp quản & bắt đầu (18 cụm)
 
@@ -138,7 +138,7 @@ Nhớ đối lập cốt lõi: `give` = đưa **ra**; `take` = lấy **vào / ma
 | **take off** (bắt chước) | imitate, mimic | nhại lại | *He **took off** the manager's voice.* |
 | **take out** | remove, extract, throw away | lấy ra; đổ rác; mời ai đi ăn | ***Take out** the trash, please.* |
 | **take out on** | vent, blame, punish | trút giận lên ai | *Don't **take it out on** the team.* |
-| **take away** | remove, subtract, learn | mang đi; trừ đi; rút ra bài học | *What's your main **takeaway**?* |
+| **take away** | remove, subtract, learn | mang đi; trừ đi; rút ra bài học | *What did you **take away** from the talk?* |
 | **take back** | return, retract | trả hàng lại; rút lại lời nói | *I **take back** what I said.* |
 | **take apart** | disassemble, dismantle, analyze | tháo rời từng phần; mổ xẻ kỹ | *We **took** the query **apart** to debug.* |
 | **take in** | absorb, understand, deceive | tiếp thu hiểu; lừa; cho ở nhờ | *It's a lot of info to **take in**.* |
@@ -178,7 +178,7 @@ Nhớ đối lập cốt lõi: `give` = đưa **ra**; `take` = lấy **vào / ma
 
 - **`take it` → `take it` (/ˈteɪkɪt/ nối âm mượt):** *take-it easy*, *take-it from me* — nghe dính như một từ.
 - **`take a` → `taka` (/ˈteɪkə/):** *a* giảm thành âm /ə/ → ***Take a** look.* / ***Take a** sec.*
-- **`took you` → `took ya` (/ˈtʊkjə/):** *How long'd it **take ya**?* (Mất bao lâu thế?)
+- **`took you` → `took ya` (/ˈtʊkjə/):** *That **took ya** five minutes!* (Việc đó tốn của bạn có năm phút thôi! — tương tự *take you* → *take ya*).
 - **`Take it easy.`**: *Thư giãn đi / Tạm biệt nhé.*
 - **`Take your time.`**: *Cứ thong thả nhé, không vội đâu.*
 - **`Take care!`**: *Giữ gìn sức khỏe nhé / Tạm biệt!*

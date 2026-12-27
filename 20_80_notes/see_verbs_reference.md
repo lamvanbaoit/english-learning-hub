@@ -1,10 +1,10 @@
-# Động Từ `see` — Bản Đồ 84+ Động Từ Thay Thế (36 Đơn + 48+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `see` — Bản Đồ 84+ Động Từ Thay Thế (36 Đơn + 48 Cụm)
 
 > **Tóm tắt nhanh:**
-> - **Dạng động từ:** `see` / **saw / seen** (quá khứ phân từ dễ nhầm với `saw` — động từ "cưa")
+> - **Dạng động từ:** `see` / **saw / seen** (dạng quá khứ đơn V2 dễ nhầm với `saw` — động từ "cưa"; quá khứ phân từ V3 là `seen`)
 > - **Nghĩa cốt lõi:** tiếp nhận bằng **mắt** (thấy tự nhiên, không chủ ý) hoặc bằng **trí óc** (hiểu ra, nhận thức, gặp gỡ, trải qua).
 > - **Dùng 1 mình (`see` đơn):** thay thế khoảng **36 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **48+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **48 cụm** (tổng **84+** cách diễn đạt).
 > - **Lưu ý văn phong:** `see` rất gọn gàng khi giao tiếp và viết thường ngày. Trong email công việc hoặc IELTS/TOEIC Writing, hãy chọn động từ sắc nét hơn tùy nghĩa (*observe, recognize, comprehend, consult, ensure, witness, foresee...*).
 
 ---
@@ -85,11 +85,11 @@ Nhớ điểm khác biệt vàng: **`see` = thấy lọt vào mắt / hiểu ra*
 | 33 | **refer to** | tra cứu, tham khảo | ***See** page 12 for setup steps.* (Xem trang 12 để biết các bước cài đặt.) |
 | 34 | **allow / approve** | chấp thuận gặp, để ý (*see fit*) | *Do whatever you **see** fit.* (Bạn thấy sao hợp lý thì cứ làm.) |
 | 35 | **decide** | cân nhắc quyết định | *Let's **see** what the client says first.* (Cứ xem khách hàng nói gì rồi tính.) |
-| 36 | **last / survive** | trụ qua (*see through*) | *Will these shoes **see** another winter?* (Đôi giày này có trụ nổi thêm một mùa đông không?) |
+| 36 | **last / survive** | trụ qua (*see sb through*) | *Will these shoes **see** me through another winter?* (Đôi giày này có giúp tôi trụ nổi thêm một mùa đông không?) |
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (48+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (48 Cụm)
 
 ### 2.1 Phrasal verbs với `see` (12 cụm)
 
@@ -104,7 +104,7 @@ Nhớ điểm khác biệt vàng: **`see` = thấy lọt vào mắt / hiểu ra*
 | **see to** | handle, arrange, fix | lo liệu, xử lý việc gì | *I'll **see to** the invoice right away.* |
 | **see about** | arrange, inquire, handle | lo hỏi / sắp xếp xem sao | *I'll **see about** booking a room.* |
 | **see over** | inspect, tour | đi xem qua (nhà/nơi ở) | *We're **seeing over** a flat today.* |
-| **see around** | tour, show around | đi thăm / dẫn đi xem quanh | *Thanks for letting us **see around**.* |
+| **see sb home** | escort, accompany | đưa ai về tới nhà | *He offered to **see** me **home**.* |
 | **see beyond** | overlook, envision | nhìn xa hơn bề nổi | *Try to **see beyond** short-term costs.* |
 | **see past** | ignore, forgive | bỏ qua khuyết điểm để nhìn mặt tốt | *Can you **see past** one bad sprint?* |
 

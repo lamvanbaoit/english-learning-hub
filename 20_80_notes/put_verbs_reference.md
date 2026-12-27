@@ -1,10 +1,10 @@
-# Động Từ `put` — Bản Đồ 88+ Động Từ Thay Thế (40 Đơn + 48+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `put` — Bản Đồ 88+ Động Từ Thay Thế (40 Đơn + 48 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `put` / **put / put** (3 dạng giống hệt nhau — không bao giờ viết *putted*!)
 > - **Nghĩa cốt lõi:** đặt, để, gài, lưu trữ, diễn đạt, đưa vào một vị trí hoặc trạng thái cụ thể
 > - **Dùng 1 mình (`put` đơn):** thay thế khoảng **40 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **48+ động từ / cách diễn đạt** khác nhau (tổng **88+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **48 cụm** (tổng **88+** cách diễn đạt).
 > - **Lưu ý văn phong:** `put` cực gọn trong giao tiếp, hướng dẫn thao tác & chat công sở. Trong văn viết trang trọng (báo cáo, email sếp/khách hàng, IELTS Writing), hãy đổi sang động từ cụ thể (*place, position, store, install, express, attribute, postpone, tolerate, propose...*).
 
 ---
@@ -59,7 +59,7 @@
 | 22 | **switch / turn** | chuyển sang chế độ | ***Put** your phone on silent.* (Để điện thoại chế độ im lặng đi.) |
 | 23 | **translate** | dịch sang ngôn ngữ | *How do you **put** this in English?* (Câu này tiếng Anh nói sao?) |
 | 24 | **bet / wager** | đặt cược | *I **put** \$10 on the red team.* (Tôi cược \$10 vào đội đỏ.) |
-| 25 | **move / reschedule** | dời, đẩy lịch | ***Put** the meeting to Monday.* (Dời họp sang thứ Hai.) |
+| 25 | **postpone / reschedule** | dời, đẩy lịch (*put back*) | ***Put** the meeting **back** to Monday.* (Dời họp sang thứ Hai.) |
 | 26 | **ask / pose** | đặt ra (câu hỏi) | *She **put** a fair question to the CTO.* (Cô ấy hỏi CTO một câu rất hợp lý.) |
 
 ### 1.3 Động từ ẩn trong cụm cố định (`put + N`) (14 động từ)
@@ -83,7 +83,7 @@
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (48+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (48 Cụm)
 
 ### 2.1 `put on`, `put off`, `put out` & nhóm dễ nhầm (16 cụm)
 

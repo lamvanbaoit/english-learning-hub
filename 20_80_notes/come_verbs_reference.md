@@ -1,10 +1,10 @@
-# Động Từ `come` — Bản Đồ 96+ Động Từ Thay Thế (42 Đơn + 54+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `come` — Bản Đồ 96+ Động Từ Thay Thế (42 Đơn + 54 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `come` / **came / come** (chú ý V3 quay về **come**, không phải *came*!)
 > - **Nghĩa cốt lõi:** tiến lại gần người nói/nghe, đến nơi, xảy ra, xuất hiện, bắt nguồn, trở nên
 > - **Dùng 1 mình (`come` đơn):** thay thế khoảng **42 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **54+ động từ / cách diễn đạt** khác nhau (tổng **96+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **54 cụm** (tổng **96+** cách diễn đạt).
 > - **Lưu ý văn phong:** phân biệt nhanh với `go`: `go` = đi **xa** khỏi người nói; `come` = đi **lại gần** phía người nói/người nghe (*Are you coming?*). Trong email trang trọng hoặc bài viết IELTS, nên đổi sang *arrive, attend, arise, originate, emerge, amount to...*.
 
 ---
@@ -65,13 +65,13 @@ Nhìn **từ đi kèm ngay sau `come`** là biết hướng nghĩa:
 | 23 | **become** | trở nên | *My dream **came** true.* (Ước mơ tôi thành sự thật.) |
 | 24 | **turn / loosen** | chuyển sang lỏng/tuột | *The knot **came** untied.* (Nút thắt bị tuột ra.) |
 | 25 | **amount to** | tổng cộng lên tới | *The bill **comes** to \$45.* (Hóa đơn hết \$45.) |
-| 26 | **result in** | dẫn tới | *Good code **comes** from clear thinking.* (Code tốt đến từ tư duy rõ ràng.) |
+| 26 | **result from / stem from** | bắt nguồn từ, đến từ | *Good code **comes** from clear thinking.* (Code tốt đến từ tư duy rõ ràng.) |
 | 27 | **rank / place** | xếp hạng | *She **came** first in the race.* (Cô ấy về nhất cuộc đua.) |
 | 28 | **succeed** | thành công | *I hope your demo **comes** off.* (Mong buổi demo của bạn thành công.) |
 | 29 | **realize / agree** | ngộ ra, đổi ý đồng ý | *He finally **came** around.* (Cuối cùng anh ấy cũng đồng ý.) |
 | 30 | **recover / awaken** | tỉnh lại | *She **came** to after a few minutes.* (Cô ấy tỉnh lại sau vài phút.) |
 | 31 | **detach** | bong ra, rơi ra | *A button **came** off my shirt.* (Cúc áo tôi bị rớt ra.) |
-| 32 | **be offered / priced** | được cung cấp / bán ở mức | *This laptop **comes** with a warranty.* (Laptop này có bảo hành.) |
+| 32 | **be priced / cost** (*come at*) | được bán ở mức giá / đi kèm cái giá | *Quality **comes** at a price.* (Chất lượng luôn đi kèm mức giá tương xứng.) |
 
 ### 1.4 Thời gian, thứ tự & cảm nhận đời thường (10 động từ)
 
@@ -90,7 +90,7 @@ Nhìn **từ đi kèm ngay sau `come`** là biết hướng nghĩa:
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (54+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (54 Cụm)
 
 ### 2.1 Xuất hiện, nảy sinh, tìm thấy & phát hành (18 cụm)
 

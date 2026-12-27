@@ -1,10 +1,10 @@
-# Động Từ `speak` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `speak` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `speak` / **spoke / spoken**
 > - **Nghĩa cốt lõi:** nói (nhấn mạnh **khả năng ngôn ngữ**, phát biểu trang trọng, đại diện phát ngôn và giao tiếp lịch sự hơn `talk`)
 > - **Dùng 1 mình (`speak` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **32+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **56+** cách diễn đạt).
 > - **Lưu ý văn phong:** `speak` rất chuẩn mực trong email, cuộc gọi khách hàng, họp hành và thuyết trình. Trong bài viết học thuật hoặc báo cáo, nên đổi sang *address, converse, articulate, testify, represent, advocate, comment...*.
 
 ---
@@ -36,7 +36,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `speak`** để nắm ngay ng�
 | 4 | **articulate** | diễn đạt mạch lạc, rõ ràng | *Try to **speak** clearly on the call.* (Hãy cố nói rõ ràng trong cuộc gọi.) |
 | 5 | **pronounce** | phát âm | *Practice helps you **speak** naturally.* (Luyện tập giúp bạn nói tự nhiên.) |
 | 6 | **utter / voice** | cất tiếng, phát ra lời | *He was too shocked to **speak**.* (Anh ấy sốc quá không thốt nên lời.) |
-| 7 | **translate / express** | diễn đạt ý bằng lời | *She can **speak** complex ideas simply.* (Cô ấy diễn đạt ý khó thật đơn giản.) |
+| 7 | **express / explain** | diễn đạt ý bằng lời | *She can **speak** clearly about complex ideas.* (Cô ấy diễn đạt mạch lạc về những ý tưởng phức tạp.) |
 | 8 | **respond / answer** | nhấc máy, trả lời | *Hello, Minh **speaking**.* (Alo, Minh đang nghe máy đây.) |
 | 9 | **mention** | nhắc đến, đề cập | *He rarely **speaks** of his past.* (Anh ấy hiếm khi nhắc về quá khứ.) |
 
@@ -57,11 +57,11 @@ Nhìn **từ hoặc giới từ đứng ngay sau `speak`** để nắm ngay ng�
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `speak` |
 | :---: | :--- | :--- | :--- |
-| 18 | **express** | bày tỏ (cảm xúc/chân thành) | *You need to **speak** your feelings.* (Bạn cần bày tỏ cảm xúc của mình.) |
+| 18 | **express** | bày tỏ (quan điểm/cảm xúc chân thành) | *You need to **speak** your mind.* (Bạn cần nói thẳng suy nghĩ của mình.) |
 | 19 | **negotiate / discuss** | trao đổi để giải quyết | *I'll **speak** to the landlord about rent.* (Tôi sẽ trao đổi với chủ nhà về tiền thuê.) |
 | 20 | **consult** | trao đổi tham vấn | *Let me **speak** with legal first.* (Để tôi trao đổi với bên pháp chế trước.) |
 | 21 | **indicate / show** | cho thấy, chứng tỏ | *Actions **speak** louder than words.* (Hành động nói lên nhiều hơn lời nói.) |
-| 22 | **reveal / reflect** | hé lộ, phản ánh | *Her tone **spoke** frustration.* (Giọng điệu cô ấy lộ rõ sự bực bội.) |
+| 22 | **reveal / reflect** | hé lộ, phản ánh (*speak of*) | *Her tone **spoke of** frustration.* (Giọng điệu cô ấy lộ rõ sự bực bội.) |
 | 23 | **greet / acknowledge** | chào hỏi (đang còn quan hệ) | *They aren't **speaking** after the fight.* (Sau trận cãi vã họ không thèm nói chuyện nữa.) |
 | 24 | **rebuke (*speak to*)** | nhắc nhở nghiêm khắc | *HR had to **speak** to him about deadlines.* (HR phải nhắc nhở anh ấy về hạn chót.) |
 
@@ -69,7 +69,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `speak`** để nắm ngay ng�
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (32+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi của `speak`
+### 2.1 Phrasal verbs cốt lõi của `speak` (10 cụm)
 
 | Cụm `speak` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `speak`** để nắm ngay ng�
 | **speak on** | comment, present on | phát biểu về chủ đề chuyên môn | *She'll **speak on** cloud costs.* |
 | **speak back** | reply defiantly | cãi lại (ít phổ biến hơn *talk back*) | *He never **speaks back** to mentors.* |
 
-### 2.2 Collocations đánh giá, phong cách nói & công sở
+### 2.2 Collocations đánh giá, phong cách nói & công sở (12 cụm)
 
 | Cụm `speak` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -101,7 +101,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `speak`** để nắm ngay ng�
 | **speak in public** | present, lecture | phát biểu trước đám đông | *I used to fear **speaking in public**.* |
 | **on speaking terms** | friendly, communicating | còn nói chuyện bình thường với nhau | *We're still **on speaking terms**.* |
 
-### 2.3 Thành ngữ & cụm chuyển ý cực chuẩn cho họp/IELTS
+### 2.3 Thành ngữ & cụm chuyển ý cực chuẩn cho họp/IELTS (10 cụm)
 
 | Cụm `speak` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

@@ -1,10 +1,10 @@
-# Động Từ `tell` — Bản Đồ 60+ Động Từ Thay Thế (26 Đơn + 34+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `tell` — Bản Đồ 60+ Động Từ Thay Thế (26 Đơn + 34 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `tell` / **told / told**
 > - **Nghĩa cốt lõi:** kể, báo cho ai biết, bảo ai làm gì, nhận ra và phân biệt
 > - **Dùng 1 mình (`tell` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **34+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **60+** cách diễn đạt).
 > - **Lưu ý văn phong:** `tell` luôn cực tự nhiên trong văn nói và tin nhắn. Trong email công việc, báo cáo hoặc bài thi IELTS Writing, nên đổi sang động từ chính xác hơn (*inform, notify, instruct, disclose, distinguish, recognize, predict...*).
 
 ---
@@ -71,7 +71,7 @@ Nhìn **từ đứng ngay sau `tell`** để đoán đúng nghĩa ngay:
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (34+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi của `tell`
+### 2.1 Phrasal verbs cốt lõi của `tell` (12 cụm)
 
 | Cụm `tell` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -88,7 +88,7 @@ Nhìn **từ đứng ngay sau `tell`** để đoán đúng nghĩa ngay:
 | **tell of** (trang trọng) | describe, narrate | kể về (thường trong văn viết) | *The book **tells of** a long journey.* |
 | **tell between** | choose, differentiate | phân định giữa hai lựa chọn | *Hard to **tell between** the two plans.* |
 
-### 2.2 Collocations thông dụng hằng ngày
+### 2.2 Collocations thông dụng hằng ngày (12 cụm)
 
 | Cụm `tell` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -105,7 +105,7 @@ Nhìn **từ đứng ngay sau `tell`** để đoán đúng nghĩa ngay:
 | **tell a tale** | narrate, indicate | kể chuyện; hé lộ điều gì | *The metrics **tell a tale**.* |
 | **tell one's side** | explain, defend | trình bày góc nhìn của mình | *Let him **tell his side** of it.* |
 
-### 2.3 Thành ngữ & cấu trúc phản xạ tự nhiên
+### 2.3 Thành ngữ & cấu trúc phản xạ tự nhiên (10 cụm)
 
 | Cụm `tell` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

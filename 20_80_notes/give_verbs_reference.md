@@ -1,10 +1,10 @@
-# Động Từ `give` — Bản Đồ 84+ Động Từ Thay Thế (38 Đơn + 46+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `give` — Bản Đồ 84+ Động Từ Thay Thế (38 Đơn + 46 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `give` / **gave / given**
 > - **Nghĩa cốt lõi:** đưa ra, trao tặng, cung cấp, gây ra, phát ra, nhượng bộ
 > - **Dùng 1 mình (`give` đơn):** thay thế khoảng **38 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **46+ động từ / cách diễn đạt** khác nhau (tổng **84+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **46 cụm** (tổng **84+** cách diễn đạt).
 > - **Lưu ý văn phong:** `give` cực tự nhiên trong **giao tiếp & công sở hàng ngày**. Trong email trang trọng, báo cáo hoặc bài thi IELTS/TOEIC Writing, nên đổi sang động từ cụ thể (*provide, offer, grant, donate, emit, deliver, yield, surrender, distribute...*).
 
 ---
@@ -80,7 +80,7 @@ Nhớ đối lập: `take` = lấy **vào**; `give` = đưa **ra** (thường h�
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (46+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (46 Cụm)
 
 ### 2.1 Phrasal verbs cốt lõi với `give` (16 cụm)
 
@@ -149,7 +149,7 @@ Nhớ đối lập: `take` = lấy **vào**; `give` = đưa **ra** (thường h�
 
 - **`give me` → `gimme` (/ˈɡɪmi/):** biến âm cực phổ biến khi nói nhanh → ***Gimme** a sec.* / ***Gimme** a hand.*
 - **`give you` → `givya` (/ˈɡɪvjə/):** *Let me **give you** a tip.*
-- **`give her / him` → `give 'er / 'im` (/ˈɡɪvər/ · /ˈɡɪm/):** mất âm `h` → ***Give 'im** a call.*
+- **`give her / him` → `give 'er / 'im` (/ˈɡɪvər/ · /ˈɡɪvɪm/):** mất âm `h` → ***Give 'im** a call.*
 - **`Give it a shot!`**: *Thử một lần xem sao!*
 - **`Give me a break!`**: *Thôi đi / Bớt giỡn đi / Đừng làm khó tôi!*
 - **`Give or take.`**: *Xê xích khoảng đó thôi.*

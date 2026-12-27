@@ -1,10 +1,10 @@
-# Động Từ `call` — Bản Đồ 64+ Động Từ Thay Thế (26 Đơn + 38+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `call` — Bản Đồ 64+ Động Từ Thay Thế (26 Đơn + 38 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `call` / called / called *(động từ có quy tắc, V2/V3 đọc `/kɔːld/`)*
 > - **Nghĩa cốt lõi:** gọi điện, gọi tên, gọi to, triệu tập, đặt tên/đánh giá, hủy bỏ (`call off`)
 > - **Dùng 1 mình (`call` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **38+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **64+** cách diễn đạt).
 > - **Lưu ý văn phong:** `call` cực kỳ đa năng trong cả giao tiếp lẫn công sở/IT. Trong văn bản trang trọng hoặc IELTS Writing, nên đổi sang *telephone, summon, convene, designate, classify, cancel, require, criticize...*.
 
 ---
@@ -71,7 +71,7 @@ Nhìn **tân ngữ hoặc tiểu từ đứng ngay sau `call`**:
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (38+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi của `call`
+### 2.1 Phrasal verbs cốt lõi của `call` (13 cụm)
 
 | Cụm `call` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -89,7 +89,7 @@ Nhìn **tân ngữ hoặc tiểu từ đứng ngay sau `call`**:
 | **call forth** | evoke, trigger | khơi gợi, gây ra | *It **called forth** strong debate.* |
 | **call out to** | shout to | gọi với theo ai | *I **called out to** the driver.* |
 
-### 2.2 Collocations công việc, họp hành & đời sống
+### 2.2 Collocations công việc, họp hành & đời sống (13 cụm)
 
 | Cụm `call` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -107,7 +107,7 @@ Nhìn **tân ngữ hoặc tiểu từ đứng ngay sau `call`**:
 | **be on call** | remain available | trực chiến (IT/bác sĩ) | *I'm **on call** this weekend.* |
 | **give sb a call** | phone sb | gọi cho ai một cuộc | ***Give me a call** tomorrow.* |
 
-### 2.3 Thành ngữ & cụm phản xạ cực hay dùng
+### 2.3 Thành ngữ & cụm phản xạ cực hay dùng (12 cụm)
 
 | Cụm `call` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

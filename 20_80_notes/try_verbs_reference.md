@@ -1,10 +1,10 @@
-# Động Từ `try` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `try` — Bản Đồ 54+ Động Từ Thay Thế (24 Đơn + 30 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `try` / tried / tried *(động từ có quy tắc, đổi `y` → `ied`, V2/V3 đọc `/traɪd/`)*
 > - **Nghĩa cốt lõi:** thử, cố gắng, trải nghiệm, nếm thử, thử thách sự kiên nhẫn, xét xử (pháp lý)
 > - **Dùng 1 mình (`try` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **30+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `try` cực ngắn và tự nhiên trong hội thoại hằng ngày. Trong văn viết học thuật, báo cáo công việc hoặc IELTS Writing, nên đổi sang *attempt, endeavor, strive, test, sample, evaluate, strain, prosecute...*.
 
 ---
@@ -37,7 +37,7 @@ Nhìn **từ đứng ngay sau `try`** là phân biệt ngay "nỗ lực làm vi�
 | 5 | **push / exert** | ráng thêm, thúc đẩy | *I'm **trying** hard to stay consistent.* (Tôi đang cố gắng giữ nhịp đều đặn.) |
 | 6 | **struggle** | chật vật cố làm | *He **tried** to stay awake in the meeting.* (Anh ấy gồng mình giữ tỉnh trong cuộc họp.) |
 | 7 | **seek** | tìm cách đạt được | *Let's **try** to reach a compromise.* (Hãy tìm cách đi đến thỏa thuận chung.) |
-| 8 | **persuade / coax** | thử thuyết phục / gọi lại | *I'll **try** calling him again later.* (Lát nữa tôi sẽ thử gọi lại cho anh ấy.) |
+| 8 | **make an effort** | bỏ công cố gắng, ráng thử | *At least **try** before giving up.* (Ít nhất cũng ráng thử trước khi bỏ cuộc đi.) |
 | 9 | **compete (for)** | cạnh tranh giành suất (*try for*) | *She's **trying** for a senior role.* (Cô ấy đang nỗ lực ứng tuyển vị trí senior.) |
 
 ### 1.2 Thử nghiệm, kiểm tra & trải nghiệm (8 động từ)
@@ -69,7 +69,7 @@ Nhìn **từ đứng ngay sau `try`** là phân biệt ngay "nỗ lực làm vi�
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (30+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi của `try`
+### 2.1 Phrasal verbs cốt lõi của `try` (10 cụm)
 
 | Cụm `try` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Nhìn **từ đứng ngay sau `try`** là phân biệt ngay "nỗ lực làm vi�
 | **try V-ing** | experiment with | làm thử một cách xem sao | ***Try** refreshing with Ctrl+F5.* |
 | **try and V** (văn nói) | attempt (informal) | cố gắng làm (tương đương *try to*) | ***Try and** get some rest.* |
 
-### 2.2 Collocations đời sống & công việc
+### 2.2 Collocations đời sống & công việc (10 cụm)
 
 | Cụm `try` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -99,7 +99,7 @@ Nhìn **từ đứng ngay sau `try`** là phân biệt ngay "nỗ lực làm vi�
 | **give it a try** | test, attempt | làm thử một lần xem sao | *Go ahead, **give it a try**!* |
 | **worth a try** | reasonable to test | đáng để thử đấy | *May not work, but **worth a try**.* |
 
-### 2.3 Thành ngữ & cấu trúc phản xạ tự nhiên
+### 2.3 Thành ngữ & cấu trúc phản xạ tự nhiên (10 cụm)
 
 | Cụm `try` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -118,7 +118,7 @@ Nhìn **từ đứng ngay sau `try`** là phân biệt ngay "nỗ lực làm vi�
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `try`
 
-- **`try to` → `tryna` (`/ˈtraɪnə/`):** *(rất phổ biến trong văn nói nhanh ở Mỹ, không dùng trong văn viết)* → *I'm **tryna** stay focused.* (= I'm trying to stay focused.)
+- **`trying to` → `tryna` (`/ˈtraɪnə/`):** *(rất phổ biến trong văn nói nhanh ở Mỹ, không dùng trong văn viết)* → *I'm **tryna** stay focused.* (= I'm trying to stay focused.)
 - **`trying to` → `tryin' to` (`/ˈtraɪɪn tə/`):** *She's **tryin' to** ship before 5.*
 - **`try and` → `/ˈtraɪən/`:** trong giao tiếp thân mật, người bản xứ hay nói ***Try and** be on time.* (= Try to be on time.)
 - **`Give it a try!`**: *Thử phát đi! / Cứ thử xem sao!*

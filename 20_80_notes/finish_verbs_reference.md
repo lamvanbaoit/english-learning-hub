@@ -1,79 +1,142 @@
-# Động Từ `finish` — Bản Đồ Động Từ Thay Thế (Đơn + Phrasal Verbs & Cụm Cố Định)
+# Động Từ `finish` — Bản Đồ 58+ Động Từ Thay Thế (24 Đơn + 34 Cụm)
 
-> **Tóm tắt nhanh (Nhóm 6: Thay đổi & hành động dự án):**
-> - **Dạng động từ (V1/V2/V3):** `finish` / `finished` / `finished`
-> - **Nghĩa cốt lõi:** hoàn thành, kết thúc, dùng hết
-> - **Dùng 1 mình (`finish` đơn):** thay thế **14 động từ thông dụng** trong giao tiếp.
-> - **Phrasal verbs & cụm cố định:** **12 cụm** hay gặp hằng ngày.
-> - **Ví dụ gốc 20/80:** *I'll **finish** the report by 5 p.m.*
-> - **Lưu ý văn phong:** `finish` tự nhiên hơn *complete* trong văn nói. Khi viết báo cáo, CV hoặc email trang trọng, nên đổi sang *complete, accomplish, finalize, conclude...*.
+> **Tóm tắt nhanh:**
+> - **Dạng động từ:** `finish` / finished / finished
+> - **Nghĩa cốt lõi:** hoàn thành công việc, kết thúc/ngừng lại, ăn/uống/dùng hết sạch, về đích và hoàn thiện bề mặt.
+> - **Dùng 1 mình (`finish` đơn):** thay thế **24 động từ thông dụng** trong giao tiếp & công việc.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt).
+> - **Lưu ý văn phong:** `finish` tự nhiên hơn *complete* trong văn nói. Khi viết báo cáo, CV, email trang trọng hoặc bài thi viết, nên đổi ngược về *complete, accomplish, finalize, conclude, graduate, consume...*.
 
 ---
 
 ## Mẹo Nhận Diện Nghĩa Của `finish` Trong 1 Giây
 
+Nhìn **dạng từ đứng ngay sau `finish`** để dùng chuẩn ngữ pháp và bắt đúng nghĩa:
+
 | Cấu trúc | Nghĩa chính | Ví dụ |
 | :--- | :--- | :--- |
-| `finish` + **Danh từ (việc/bài)** | Hoàn thành công việc | *finish the report*, *finish school* |
-| `finish` + **V-ing** (KHÔNG dùng `to V`) | Làm xong hành động gì | *finish reading*, *finish cooking* |
-| `finish` + **Đồ ăn / đồ uống** | Ăn/uống sạch hết | *finish your coffee* |
-| `finish` + **up / off / with** | Nghĩa riêng theo *phrasal verb* | *finish up*, *finish off*, *finish with* |
+| `finish` + **Danh từ (việc/bài/sách)** | Hoàn thành công việc, học xong | *finish the report*, *finish school* |
+| `finish` + **V-ing** *(KHÔNG dùng `to V`)* | Làm xong hành động gì | *finish reading*, *finish writing* |
+| `finish` + **Đồ ăn / đồ uống / ngân sách** | Ăn/uống/dùng sạch hết | *finish your coffee*, *finish the pizza* |
+| `finish` + **Số thứ tự / first / last** | Về đích ở vị trí nào | *finish first*, *finish second* |
+| `finish` + **with + Người/Đồ vật** | Dùng xong / làm việc xong với | *Are you **finished with** the pen?* |
+| `finish` + **up / off / out** | Nghĩa riêng theo *phrasal verb* | *finish up*, *finish off*, *finish out* |
 
 ---
 
-## Phần 1 — `finish` Dùng Một Mình (14 Động Từ Thay Thế)
+## Phần 1 — `finish` Dùng Một Mình (24 Động Từ Thay Thế)
+
+### 1.1 Hoàn thành công việc & dự án (8 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `finish` |
 | :---: | :--- | :--- | :--- |
-| 1 | **complete** | hoàn thành | *I'll **finish** the report by 5 p.m.* (Tôi sẽ hoàn thành báo cáo trước 5 giờ chiều.) |
-| 2 | **conclude** | kết thúc, bế mạc | *The workshop **finished** on time.* (Buổi workshop kết thúc đúng giờ.) |
-| 3 | **end** | chấm dứt, hết | *What time does class **finish**?* (Mấy giờ lớp học kết thúc?) |
+| 1 | **complete** | hoàn thành toàn bộ | *I'll **finish** the report by 5 p.m.* (Tôi sẽ hoàn thành báo cáo trước 5 giờ chiều.) |
+| 2 | **accomplish** | đạt được, làm trọn (mục tiêu) | *She **finished** her first marathon.* (Cô ấy hoàn thành giải marathon đầu tiên.) |
+| 3 | **finalize** | hoàn tất bước chốt cuối | *We need to **finish** the design today.* (Hôm nay chúng ta cần chốt xong thiết kế.) |
 | 4 | **wrap up** | gói ghém, khép lại | *Let's **finish** this section before lunch.* (Làm xong phần này trước bữa trưa nhé.) |
-| 5 | **accomplish** | đạt được, làm trọn | *She **finished** her first marathon.* (Cô ấy hoàn thành giải marathon đầu tiên.) |
-| 6 | **finalize** | hoàn tất bước cuối | *We need to **finish** the design today.* (Hôm nay chúng ta cần chốt xong thiết kế.) |
-| 7 | **consume** | ăn/uống hết sạch | *Did you **finish** all the pizza?* (Bạn ăn hết chỗ pizza rồi à?) |
-| 8 | **graduate** | tốt nghiệp, học xong | *He **finished** college last year.* (Anh ấy học xong đại học năm ngoái.) |
-| 9 | **polish** | đánh bóng, trau chuốt xong | *Let me **finish** the slides and send them.* (Để tôi làm xong slide rồi gửi.) |
-| 10 | **place / rank** | về đích ở vị trí (thể thao) | *They **finished** second in the league.* (Họ về nhì trong giải đấu.) |
-| 11 | **exhaust** | dùng cạn, tiêu hết | *I **finished** my monthly budget already.* (Tôi tiêu hết ngân sách tháng này rồi.) |
+| 5 | **achieve** | hoàn thành mục tiêu đã đặt | *The team **finished** every milestone on time.* (Đội hoàn thành mọi cột mốc đúng hạn.) |
+| 6 | **fulfill** | làm tròn, hoàn tất cam kết | *He **finished** his two-year contract.* (Anh ấy hoàn tất hợp đồng hai năm.) |
+| 7 | **execute** | thực hiện cho đến xong | *They **finished** the migration overnight.* (Họ hoàn tất việc chuyển đổi dữ liệu qua đêm.) |
+| 8 | **polish** | trau chuốt xong trước khi gửi | *Let me **finish** the slides and share them.* (Để tôi làm trau chuốt xong slide rồi chia sẻ.) |
+
+### 1.2 Kết thúc, ngừng lại & tốt nghiệp (8 động từ)
+
+| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `finish` |
+| :---: | :--- | :--- | :--- |
+| 9 | **conclude** | kết thúc, bế mạc | *The workshop **finished** on time.* (Buổi workshop kết thúc đúng giờ.) |
+| 10 | **end** | chấm dứt, hết giờ | *What time does class **finish**?* (Mấy giờ lớp học kết thúc?) |
+| 11 | **close** | đóng lại, tan (hội nghị/chợ) | *The session **finished** with a Q&A.* (Phiên họp kết thúc bằng phần hỏi đáp.) |
 | 12 | **stop** | dừng làm gì (kèm `V-ing`) | *I just **finished** talking to him.* (Tôi vừa nói chuyện xong với anh ấy.) |
-| 13 | **fulfill** | làm tròn, hoàn tất cam kết | *He **finished** his two-year contract.* (Anh ấy hoàn tất hợp đồng hai năm.) |
-| 14 | **coat / treat** | hoàn thiện bề mặt (gỗ/sơn) | *The table is **finished** with matte oil.* (Mặt bàn được phủ dầu mờ hoàn thiện.) |
+| 13 | **terminate** | chấm dứt (dự án/mối quan hệ) | *They **finished** the partnership last year.* (Họ chấm dứt quan hệ hợp tác năm ngoái.) |
+| 14 | **graduate** | tốt nghiệp, học xong | *He **finished** college in 2022.* (Anh ấy học xong đại học năm 2022.) |
+| 15 | **cease** | ngớt, ngừng (mưa/tiếng động) | *Wait until the rain **finishes**.* (Chờ đến khi trời tạnh mưa đã.) |
+| 16 | **settle** | giải quyết xong (tranh cãi/hóa đơn) | *Let's **finish** this debate right now.* (Giải quyết dứt điểm cuộc tranh luận này ngay đi.) |
+
+### 1.3 Dùng hết, về đích & hoàn thiện bề mặt (8 động từ)
+
+| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `finish` |
+| :---: | :--- | :--- | :--- |
+| 17 | **consume** | ăn/uống hết sạch | *Did you **finish** all the pizza?* (Bạn ăn hết chỗ pizza rồi à?) |
+| 18 | **exhaust / use up** | dùng cạn, tiêu hết | *I **finished** my monthly budget already.* (Tôi tiêu hết ngân sách tháng này rồi.) |
+| 19 | **drain / empty** | uống cạn (ly/chai) | *He **finished** his coffee in two sips.* (Anh ấy uống cạn ly cà phê trong hai ngụm.) |
+| 20 | **place / rank** | về đích ở vị trí (thể thao) | *They **finished** second in the league.* (Họ về nhì trong giải đấu.) |
+| 21 | **coat / treat** | hoàn thiện bề mặt (gỗ/sơn) | *The table is **finished** with matte oil.* (Mặt bàn được phủ dầu mờ hoàn thiện.) |
+| 22 | **refine** | gia công tinh chỉnh công đoạn cuối | *Workers **finished** the edges by hand.* (Thợ gia công hoàn thiện mép gỗ bằng tay.) |
+| 23 | **ruin / defeat** | làm tiêu đời, đánh gục | *One bad review **finished** the restaurant.* (Một bài đánh giá tệ khiến quán đó đóng cửa.) |
+| 24 | **devour** | đọc/xem trọn (sách/phim) | *She **finished** the whole series in a weekend.* (Cô ấy cày hết cả bộ phim trong một cuối tuần.) |
 
 ---
 
-## Phần 2 — Phrasal Verbs & Cụm Cố Định Với `finish` (12 cụm)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (34 Cụm)
+
+Khi kết hợp `finish` với tiểu từ, giới từ hoặc danh từ cố định, **34 cụm** dưới đây thay thế được hàng chục động từ chỉ hoàn tất, kết thúc và thi đấu.
+
+### 2.1 Phrasal verbs & giới từ cốt lõi (6 cụm)
 
 | Cụm `finish` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **finish up** | wrap up, complete | làm xong phần việc cuối | *I'll **finish up** in 10 minutes.* |
-| **finish off** | complete, consume | giải quyết/ăn nốt phần còn lại | *Who **finished off** the cake?* |
-| **finish with** | conclude, stop using | dùng xong đồ gì | *Are you **finished with** the pen?* |
-| **finish strong** | excel, deliver | kết thúc đầy ấn tượng, giữ phong độ đến cuối | *Let's **finish strong** this quarter!* |
-| **finish first / last** | win, place | về nhất / về chót | *Our team **finished first**.* |
+| **finish up** | wrap up, complete | làm xong phần việc cuối cùng | *I'll **finish up** in ten minutes.* |
+| **finish off** | complete, consume, defeat | ăn/làm nốt phần còn lại; kết liễu | *Who **finished off** the cake?* |
+| **finish out** | see through to the end | làm trọn nốt khoảng thời gian/hợp đồng | *He **finished out** the season strongly.* |
+| **finish with** | stop using, be done | dùng xong đồ gì, xong việc với ai | *Are you **finished with** the pen?* |
+| **finish in** | conclude in (place/time) | về đích ở hạng / xong trong khoảng | *We **finished in** under an hour.* |
+| **finish by** | complete before | hoàn thành trước mốc thời gian | ***Finish by** Friday noon, please.* |
+
+### 2.2 Công việc, học tập & thi đấu (15 cụm)
+
+| Cụm `finish` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
+| :--- | :--- | :--- | :--- |
+| **finish strong** | excel, deliver | giữ phong độ mạnh mẽ đến cuối | *Let's **finish strong** this quarter!* |
 | **finish on time** | meet deadline | hoàn thành đúng hạn | *We managed to **finish on time**.* |
-| **finish line** | goal, endpoint | vạch đích | *Keep going—we're near the **finish line**.* |
-| **be finished** | be done, be ruined | xong việc rồi / tiêu đời rồi | *I'm **finished** with this task.* |
-| **finish a sentence** | let sb speak | nói hết câu | *Let me **finish** my sentence.* |
+| **finish early** | beat the deadline | xong sớm hơn dự kiến | *The meeting **finished early**.* |
+| **finish late** | overrun | xong trễ giờ | *Our deploy **finished late** last night.* |
+| **finish first** | win | về nhất, dẫn đầu | *Our team **finished first**.* |
+| **finish last** | lose | về chót | *Nobody wants to **finish last**.* |
 | **finish the job** | complete, execute | làm cho trọn việc | *Just **finish the job** right.* |
-| **from start to finish** | completely | từ đầu đến cuối | *Great service from **start to finish**.* |
+| **finish a task** | close, complete | hoàn tất đầu việc | *I **finished the task** before lunch.* |
+| **finish a project** | deliver, wrap up | hoàn thành dự án | *We **finished the project** under budget.* |
+| **finish school** | graduate | tốt nghiệp, học xong | *She **finished school** last June.* |
+| **finish the race** | cross the line | hoàn thành cuộc đua | *Half the runners **finished the race**.* |
+| **finish a meal** | eat up | ăn xong bữa ăn | *Wait until everyone **finishes their meal**.* |
+| **finish a sentence** | let sb speak | nói hết câu | *Let me **finish** my sentence!* |
+| **finish a degree** | graduate | hoàn tất bằng cấp | *She **finished her degree** online.* |
+| **finish the sprint** | close sprint | khép lại chu kỳ làm việc (IT) | *Let's **finish the sprint** with zero blockers.* |
+
+### 2.3 Trạng thái, thành ngữ & câu cố định (13 cụm)
+
+| Cụm `finish` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
+| :--- | :--- | :--- | :--- |
+| **be finished** | be done, be ruined | xong việc rồi; hết thời/tiêu đời rồi | *I'm **finished** for today.* |
+| **be finished with** | be done with, break up | xong việc với; chấm dứt với | *I'm **finished with** this bug!* |
+| **finish line** | goal, endpoint | vạch đích | *Keep going—we're near the **finish line**.* |
+| **from start to finish** | completely | từ đầu đến cuối | *Great service **from start to finish**.* |
+| **finish weak** | fade, stumble | đuối dần ở cuối | *Don't train hard only to **finish weak**.* |
+| **finish on a high note** | end positively | kết thúc thật ấn tượng/tốt đẹp | *Let's **finish on a high note**.* |
+| **finish what you started** | follow through | làm cho đến cùng việc đã bắt đầu | *Always **finish what you started**.* |
+| **finish each other's sentences** | understand deeply | quá hiểu ý nhau | *Those two **finish each other's sentences**.* |
 | **nice guys finish last** | idiom | người hiền hay thiệt | *They say **nice guys finish last**.* |
+| **finish before dark** | wrap up early | làm xong trước khi trời tối | *We need to **finish before dark**.* |
+| **finish in style** | end impressively | khép lại đầy phong cách | *They **finished in style** with a win.* |
+| **photo finish** | tight ending | về đích sít sao phải soi ảnh | *It ended in a dramatic **photo finish**.* |
+| **finish in a tie** | draw, tie | kết thúc hòa nhau | *Both teams **finished in a tie**.* |
 
 ---
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `finish`
 
-- **`Are you finished?`**: *Bạn xong chưa?* (hoặc kiểu hỏi mỉa mai *"Nói xong chưa đấy?"*).
-- **`Let me finish.`**: *Để tôi nói nốt đã.*
-- **`I'm almost finished.`**: *Tôi sắp xong rồi.* (gần nghĩa với *I'm almost done*).
-- **`Finish it up!`**: *Làm nốt cho xong đi!*
-- **`You're finished!`**: *Cậu tiêu rồi! / Hết thời rồi!* (dùng đùa hoặc gay gắt).
+- **`finish` → `/ˈfɪnɪʃ/`**, quá khứ **`finished` → `/ˈfɪnɪʃt/`**: âm `/ʃ/` vô thanh nên `-ed` đọc là **`/t/`** (gọn 2 âm tiết, **không** đọc thành *fi-ni-shid*).
+- **`finish up` → `/ˌfɪnɪʃ ˈʌp/`:** nối mượt `/ʃ/` sang `/ʌ/`, trọng âm chính rơi vào `up` (*làm nốt cho xong*).
+- **`finish off` → `/ˌfɪnɪʃ ˈɔːf/`:** *ăn/làm nốt phần còn lại*.
+- **`finish it` → `/ˈfɪnɪʃ ɪt/`:** lướt nhanh `it` → *Go ahead and **finish it**!*
+- **`Are you finished?`:** *Bạn xong chưa?* (đổi giọng mỉa mai có thể mang nghĩa *"Nói xong chưa đấy?"*).
+- **`Let me finish.`:** *Để tôi nói nốt đã.*
+- **`I'm almost finished.`:** *Tôi sắp xong rồi.* (gần nghĩa với *I'm almost done.*).
+- **`You're finished!`:** *Cậu tiêu rồi! / Hết thời rồi!* (dùng đùa hoặc gay gắt).
 
 ---
 
-## Cách Học Nhanh (Quy Tắc 20/80)
+## Cách Học Nhanh Tài Liệu Này (Quy Tắc 20/80)
 
-1. Quy tắc ngữ pháp vàng: sau `finish` **luôn dùng `V-ing`**, tuyệt đối **không** dùng `to V` (*finish writing*, không nói *finish to write*).
-2. Thuộc **3 phrasal verb lõi**: *finish up* (làm xong), *finish off* (xử lý/ăn nốt), *finish with* (dùng xong).
-3. Phân biệt nhanh: *finish* = làm xong/ăn hết; *end* = dừng/hết thời gian (*The meeting ended*, *I finished the report*).
-4. Quay lại danh sách tổng: [100_dong_tu_thong_dung_20_80.md](file:///Users/lap14947/Desktop/English/20_80_notes/100_dong_tu_thong_dung_20_80.md).
+1. **Quy tắc ngữ pháp vàng:** sau `finish` **luôn dùng `V-ing`**, tuyệt đối **không** dùng `to V` (*finish writing*, KHÔNG nói *finish to write*).
+2. **Thuộc 10 cụm vàng công việc & đời sống:** *finish up, finish off, finish out, finish with, finish strong, finish on time, finish line, from start to finish, finish on a high note, finish what you started*.
+3. **Phân biệt nhanh để nói chuẩn:** `finish` = làm xong/ăn hết (*I **finished** the report*); `end` = dừng/hết thời gian (*The meeting **ended***); còn khi viết CV/báo cáo hãy nâng cấp thành *complete, accomplish* hoặc *finalize*.

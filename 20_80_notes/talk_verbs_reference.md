@@ -1,10 +1,10 @@
-# Động Từ `talk` — Bản Đồ 58+ Động Từ Thay Thế (24 Đơn + 34+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `talk` — Bản Đồ 58+ Động Từ Thay Thế (24 Đơn + 34 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `talk` / talked / talked *(động từ có quy tắc; lưu ý **âm `l` câm**: `/tɔːk/` — không đọc `/tɔːlk/`)*
 > - **Nghĩa cốt lõi:** nói chuyện, trò chuyện qua lại (thân mật hơn `speak`, nhấn mạnh tính **hai chiều**)
 > - **Dùng 1 mình (`talk` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **34+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `talk` cực tự nhiên trong đời sống, họp nhanh và nhắn tin nhóm. Trong email trang trọng hoặc bài thi viết IELTS Writing, đổi sang *discuss, negotiate, consult, persuade, dissuade, address, confer...*.
 
 ---
@@ -69,7 +69,7 @@ Nhìn **giới từ hoặc trạng từ đi sau `talk`** để hiểu ngay sắc
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (34+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi của `talk`
+### 2.1 Phrasal verbs cốt lõi của `talk` (12 cụm)
 
 | Cụm `talk` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -86,7 +86,7 @@ Nhìn **giới từ hoặc trạng từ đi sau `talk`** để hiểu ngay sắc
 | **talk out** | resolve by discussion | nói chuyện thẳng để giải quyết | *Let's **talk it out** before leaving.* |
 | **talk at** | lecture, monologue | nói một chiều không nghe ai | *He just **talks at** people.* |
 
-### 2.2 Collocations đời sống & công sở
+### 2.2 Collocations đời sống & công sở (12 cụm)
 
 | Cụm `talk` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ Nhìn **giới từ hoặc trạng từ đi sau `talk`** để hiểu ngay sắc
 | **talk to / with** | chat, communicate | nói chuyện với ai | *Can I **talk to** you a sec?* |
 | **talk in one's sleep** | mutter asleep | nói mớ khi ngủ | *He **talks in his sleep**.* |
 
-### 2.3 Thành ngữ & cấu trúc cực hay nghe
+### 2.3 Thành ngữ & cấu trúc cực hay nghe (10 cụm)
 
 | Cụm `talk` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -122,7 +122,7 @@ Nhìn **giới từ hoặc trạng từ đi sau `talk`** để hiểu ngay sắc
 
 ## Phần 3 — Biến Âm & Câu Cửa Miệng Văn Nói Với `talk`
 
-- **`talk` (`/tɔːk/`) — câm chữ `l`:** nhớ phát âm giống *tork*, không thêm âm `/l/`. **`talked` (`/tɔːkt/`)** đọc đuôi `/t/`.
+- **`talk` (`/tɔːk/`) — câm chữ `l`:** đọc nguyên âm tròn dài `/ɔː/` (không có âm `/r/` và không thêm âm `/l/`). **`talked` (`/tɔːkt/`)** đọc đuôi `/t/`.
 - **`What are you talking about?` → `Whatcha talkin' about?` (`/ˈwʌtʃə ˈtɔːkɪn əˌbaʊt/`):** *Bạn đang nói cái gì thế?*
 - **`talking to` → `talkin' to` (`/ˈtɔːkɪn tə/`):** *Who are you **talkin' to**?*
 - **`Talk is cheap.`**: *Nói suông thì dễ (làm mới khó).*

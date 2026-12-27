@@ -1,10 +1,10 @@
-# Động Từ `ask` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `ask` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `ask` / asked / asked *(động từ có quy tắc, V2/V3 đọc `/æskt/`)*
 > - **Nghĩa cốt lõi:** hỏi thông tin, nhờ vả, yêu cầu, mời mọc, rao giá
 > - **Dùng 1 mình (`ask` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **32+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **56+** cách diễn đạt).
 > - **Lưu ý văn phong:** `ask` thân thiện và linh hoạt trong hội thoại lẫn Slack/Teams. Trong email công việc trang trọng hoặc IELTS Writing, ưu tiên đổi sang *inquire, request, consult, invite, demand, seek...*.
 
 ---
@@ -36,7 +36,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `ask`** để đoán ngay ý đ
 | 4 | **consult** | hỏi ý kiến, tham khảo | *You should **ask** a doctor.* (Bạn nên hỏi ý kiến bác sĩ.) |
 | 5 | **probe** | dò hỏi sâu | *He kept **asking** about my salary.* (Anh ta cứ dò hỏi mãi về lương của tôi.) |
 | 6 | **wonder** | tự hỏi (*ask oneself*) | *I keep **asking** myself why I did that.* (Tôi cứ tự hỏi sao mình lại làm vậy.) |
-| 7 | **seek** | tìm kiếm (lời khuyên/hỗ trợ) | *Don't be afraid to **ask** advice.* (Đừng ngại xin lời khuyên.) |
+| 7 | **seek** | tìm kiếm (lời khuyên/hỗ trợ) (*ask for*) | *Don't be afraid to **ask for** advice.* (Đừng ngại xin lời khuyên.) |
 | 8 | **verify / check** | xác minh, hỏi cho chắc | *Let me **ask** the front desk.* (Để tôi hỏi lễ tân cho chắc.) |
 | 9 | **survey / poll** | khảo sát, thăm dò ý kiến | *Let's **ask** users what they prefer.* (Hãy hỏi người dùng xem họ thích gì hơn.) |
 
@@ -45,7 +45,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `ask`** để đoán ngay ý đ
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `ask` |
 | :---: | :--- | :--- | :--- |
 | 10 | **request** | yêu cầu lịch sự | *They **asked** for a later deadline.* (Họ đề nghị lùi hạn chót.) |
-| 11 | **demand** | đòi hỏi | *She **asked** an immediate answer.* (Cô ấy đòi có câu trả lời ngay lập tức.) |
+| 11 | **demand** | đòi hỏi (*ask for*) | *She **asked for** an immediate answer.* (Cô ấy đòi có câu trả lời ngay lập tức.) |
 | 12 | **beg** | năn nỉ, van xin | *He **asked** me for one more chance.* (Anh ấy xin tôi thêm một cơ hội nữa.) |
 | 13 | **plead** | khẩn cầu | *We **asked** them not to cancel the trip.* (Bọn tôi năn nỉ họ đừng hủy chuyến.) |
 | 14 | **urge** | hối thúc, đề nghị mạnh mẽ | *My coach **asked** me to push harder.* (Huấn luyện viên thúc tôi cố gắng hơn.) |
@@ -69,7 +69,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `ask`** để đoán ngay ý đ
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (32+ Động Từ Thay Thế)
 
-### 2.1 Phrasal verbs cốt lõi của `ask`
+### 2.1 Phrasal verbs cốt lõi của `ask` (10 cụm)
 
 | Cụm `ask` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,14 +84,14 @@ Nhìn **từ hoặc giới từ đứng ngay sau `ask`** để đoán ngay ý đ
 | **ask about** | inquire regarding | hỏi về chủ đề nào đó | *A user **asked about** SSO login.* |
 | **ask along** | invite to join | rủ đi cùng | *Let's **ask** Nam **along** tonight.* |
 
-### 2.2 Collocations công việc & đời sống
+### 2.2 Collocations công việc & đời sống (12 cụm)
 
 | Cụm `ask` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
 | **ask a favor** | request help | nhờ ai một việc | *Can I **ask** you **a quick favor**?* |
 | **ask permission** | seek approval | xin phép | *Did you **ask permission** first?* |
 | **ask directions** | seek guidance | hỏi đường | *Let's stop and **ask directions**.* |
-| **ask advice** | consult | xin lời khuyên | *I'd **ask** a senior dev's **advice**.* |
+| **ask (for) advice** | consult | xin lời khuyên | *I'd **ask for** a senior dev's advice.* |
 | **ask a question** | inquire, query | đặt câu hỏi | *Feel free to **ask a question**.* |
 | **ask for help** | seek assistance | nhờ giúp đỡ | *Never hesitate to **ask for help**.* |
 | **ask for feedback** | solicit input | xin ý kiến phản hồi | *I **asked for feedback** on the spec.* |
@@ -101,7 +101,7 @@ Nhìn **từ hoặc giới từ đứng ngay sau `ask`** để đoán ngay ý đ
 | **ask if / whether** | inquire | hỏi xem liệu có... không | *He **asked if** I was free tonight.* |
 | **ask oneself** | reflect, wonder | tự hỏi bản thân | *I **asked myself** if it was worth it.* |
 
-### 2.3 Thành ngữ & cách diễn đạt sắc thái cao
+### 2.3 Thành ngữ & cách diễn đạt sắc thái cao (10 cụm)
 
 | Cụm `ask` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

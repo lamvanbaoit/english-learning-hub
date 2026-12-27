@@ -1,10 +1,10 @@
-# Động Từ `make` — Bản Đồ 95+ Động Từ Thay Thế (45 Đơn + 50+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `make` — Bản Đồ 95+ Động Từ Thay Thế (45 Đơn + 50 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `make` / **made / made**
 > - **Nghĩa cốt lõi:** tạo ra cái mới, chế tạo, khiến cho, kiếm được, đạt được, thực hiện hành động
 > - **Dùng 1 mình (`make` đơn):** thay thế khoảng **45 động từ thông dụng**
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **50+ động từ / cách diễn đạt** khác nhau (tổng **95+ mục**).
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **50 cụm** (tổng **95+** cách diễn đạt).
 > - **Lưu ý văn phong:** phân biệt nhanh `make` vs `do`: `make` = **tạo ra sản phẩm/kết quả mới** (*make coffee, make a mistake*); `do` = **thực hiện nhiệm vụ/hoạt động** (*do homework, do laundry*). Trong email/báo cáo trang trọng hoặc IELTS Writing, nên đổi sang *create, produce, generate, earn, achieve, cause, ensure, compensate...*.
 
 ---
@@ -93,7 +93,7 @@ Nhìn **từ đi kèm ngay sau `make`** là đoán ra ngay nghĩa:
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (50+ Động Từ Thay Thế)
+## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (50 Cụm)
 
 ### 2.1 `make up`, `make out` & nhóm phrasal verbs đa nghĩa (17 cụm)
 
@@ -101,7 +101,7 @@ Nhìn **từ đi kèm ngay sau `make`** là đoán ra ngay nghĩa:
 | :--- | :--- | :--- | :--- |
 | **make up** (chuyện) | invent, fabricate, lie | bịa chuyện, nghĩ ra | *He **made up** an excuse.* |
 | **make up** (tình cảm) | reconcile, forgive | làm hòa lại | *Did you two **make up**?* |
-| **make up** (diện mạo) | apply cosmetics | trang điểm | *She **makes up** quickly.* |
+| **make up** (diện mạo) | apply cosmetics | trang điểm | *She **makes herself up** quickly.* |
 | **make up** (tỷ lệ) | constitute, compose | chiếm tỷ lệ, cấu thành | *Docs **make up** half the repo.* |
 | **make up** (bù) | replace, catch up | làm bù (buổi học/ca làm) | *I'll **make up** the missed hours.* |
 | **make up for** | compensate, offset | bù đắp lại cho | *Let me **make up for** being late.* |

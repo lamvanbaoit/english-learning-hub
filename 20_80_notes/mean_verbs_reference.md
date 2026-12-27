@@ -1,10 +1,10 @@
-# Động Từ `mean` — Bản Đồ 52+ Động Từ Thay Thế (24 Đơn + 28+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `mean` — Bản Đồ 52+ Động Từ Thay Thế (24 Đơn + 28 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `mean` / **meant / meant** *(chú ý phát âm quá khứ/V3 là **`/ment/`** — âm `e` ngắn giống `went`, KHÔNG đọc `/miːnt/`)*
 > - **Nghĩa cốt lõi:** có nghĩa là, ám chỉ, cố ý/dự định, dẫn tới, quan trọng với
 > - **Dùng 1 mình (`mean` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **28+ động từ / cách diễn đạt** khác nhau.
+> - **Giới từ & cụm cố định:** **28 cụm** (0 phrasal verb đổi nghĩa; tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `mean` cực hữu ích để giải thích và làm rõ ý khi nói. Trong văn viết học thuật/báo cáo, nên đổi sang *signify, denote, imply, indicate, intend, entail, result in*. Đừng nhầm động từ `mean` với **tính từ `mean`** (= *xấu tính, keo kiệt*, ví dụ: *Don't be mean*).
 
 ---
@@ -33,7 +33,7 @@ Nhìn **cấu trúc đi ngay sau `mean`** là phân biệt ngay 4 nghĩa cốt l
 | 1 | **signify** | biểu thị, có nghĩa là | *What does this icon **mean**?* (Biểu tượng này có nghĩa là gì?) |
 | 2 | **denote** | chỉ định, biểu đạt | *The green dot **means** she's online.* (Chấm xanh biểu thị cô ấy đang trực tuyến.) |
 | 3 | **represent** | tượng trưng cho | *The dove **means** peace.* (Chim bồ câu tượng trưng cho hòa bình.) |
-| 4 | **imply** | ám chỉ, ngụ ý | *Are you **meaning** I made a mistake?* (Ý bạn là tôi làm sai à?) |
+| 4 | **imply** | ám chỉ, ngụ ý | *Do you **mean** I made a mistake?* (Ý bạn là tôi làm sai à?) |
 | 5 | **refer to** | đề cập, ám chỉ tới | *Which branch do you **mean**?* (Bạn đang nói đến nhánh code nào?) |
 | 6 | **indicate** | cho thấy, báo hiệu | *A fever usually **means** an infection.* (Sốt thường báo hiệu có nhiễm trùng.) |
 | 7 | **suggest** | gợi ý, cho thấy | *That smile **means** good news.* (Nụ cười đó cho thấy có tin vui.) |
@@ -67,9 +67,9 @@ Nhìn **cấu trúc đi ngay sau `mean`** là phân biệt ngay 4 nghĩa cốt l
 
 ---
 
-## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (28+ Động Từ Thay Thế)
+## Phần 2 — Giới Từ & Cụm Cố Định Với `mean` (28 Cụm)
 
-### 2.1 Cấu trúc ý định & nghĩa vụ cốt lõi
+### 2.1 Cấu trúc ý định & nghĩa vụ cốt lõi (10 cụm)
 
 | Cụm `mean` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Nhìn **cấu trúc đi ngay sau `mean`** là phân biệt ngay 4 nghĩa cốt l
 | **be meant to (be/V)** | be supposed/destined | đáng lẽ phải / định mệnh | *We're **meant to** finish by 5.* |
 | **mean by that** | intend to say | có ý gì khi nói vậy | *What do you **mean by that**?* |
 
-### 2.2 Tầm quan trọng & diễn đạt rõ ràng
+### 2.2 Tầm quan trọng & diễn đạt rõ ràng (9 cụm)
 
 | Cụm `mean` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -96,9 +96,9 @@ Nhìn **cấu trúc đi ngay sau `mean`** là phân biệt ngay 4 nghĩa cốt l
 | **say what one means** | speak honestly | nói đúng điều mình nghĩ | *Always **say what you mean**.* |
 | **mean what one says** | be sincere, follow through | nói là làm, nói thật lòng | *He **means what he says**.* |
 | **get one's meaning across** | communicate clearly | truyền đạt đúng ý của mình | *I hope I **got my meaning across**.* |
-| **take sth the wrong way / misread meaning** | misunderstand | hiểu sai ý | *Don't misread what I **mean**.* |
+| **know what sb means** | empathize, understand | hiểu rõ ý/cảm giác của ai | *I **know what you mean** — it's exhausting.* |
 
-### 2.3 Cụm giới từ & thành ngữ trang trọng/đời thường
+### 2.3 Cụm giới từ & thành ngữ trang trọng/đời thường (9 cụm)
 
 | Cụm `mean` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |

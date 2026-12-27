@@ -1,10 +1,10 @@
-# Động Từ `pick` — Bản Đồ 67+ Động Từ Thay Thế (25 Đơn + 42+ Phrasal Verbs & Cụm Cố Định)
+# Động Từ `pick` — Bản Đồ 67+ Động Từ Thay Thế (25 Đơn + 42 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `pick / picked / picked` (động từ có quy tắc; `-ed` phát âm `/t/` → `/pɪkt/`)
 > - **Nghĩa cốt lõi:** dùng tay (hoặc mắt/não) **chọn tách một thứ ra** khỏi một tập hợp.
 > - **Dùng 1 mình (`pick` đơn):** thay thế khoảng **25 động từ thông dụng** trong giao tiếp.
-> - **Tính cả cụm động từ (`phrasal verbs`) & cụm cố định:** thay thế **42+ động từ / cách diễn đạt** khác nhau.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **42 cụm** (tổng **67+** cách diễn đạt).
 > - **Lưu ý văn phong:** `pick` rất tự nhiên trong văn nói và trao đổi hằng ngày. Khi viết email trang trọng hoặc IELTS Writing, ưu tiên đổi sang *select, choose, collect, criticize, acquire, detect*.
 
 ---
@@ -44,7 +44,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `pick`** là đoán ra ngay ng
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `pick` |
 | :---: | :--- | :--- | :--- |
 | 8 | **harvest / gather** | hái (hoa, trái cây) | *We went to **pick** strawberries.* (Bọn mình đi hái dâu.) |
-| 9 | **pluck** | ngắt, nhổ (cỏ, lông) | *She **picked** a leaf off the table.* (Cô ấy nhặt một chiếc lá khỏi bàn.) |
+| 9 | **pluck** | ngắt, nhổ (hoa, cỏ, lông) | *She **picked** a flower from the garden.* (Cô ấy ngắt một bông hoa từ vườn.) |
 | 10 | **remove / peel** | gỡ, bóc, cậy (nhãn/vẩy) | *Don't **pick** that sticker off.* (Đừng bóc cái nhãn đó ra.) |
 | 11 | **lift / pinch** | nhón, kẹp, bốc nhẹ | *He **picked** the dust off his sleeve.* (Anh ấy phủi nhặt bụi trên tay áo.) |
 | 12 | **clean / clear** | nhặt sạch (xương, rác) | *The cat **picked** the plate clean.* (Con mèo ăn sạch nhẵn cái đĩa.) |
@@ -68,7 +68,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `pick`** là đoán ra ngay ng
 | 20 | **provoke / start** | kiếm cớ gây sự (*pick a fight*) | *Don't **pick** an argument on Friday.* (Đừng gây tranh cãi vào thứ Sáu nhé.) |
 | 21 | **consult / tap** | khai thác ý kiến (*pick a brain*) | *Can I **pick** your brain for ten minutes?* (Cho tôi hỏi xin ý kiến bạn 10 phút nhé?) |
 | 22 | **spot / notice** | nhận ra, bắt được lỗi | *I couldn't **pick** a single flaw.* (Tôi không tìm ra nổi một lỗi nào.) |
-| 23 | **collect / gain** | thu thập (điểm, dữ liệu) | *The app **picks** great recommendations.* (App chọn gợi ý rất chuẩn.) |
+| 23 | **curate / compile** | tuyển chọn, tổng hợp (gợi ý, danh sách) | *The app **picks** great recommendations.* (App tuyển chọn các gợi ý rất chuẩn.) |
 | 24 | **criticize / find fault** | soi mói, bắt bẻ | *He loves to **pick** tiny formatting errors.* (Anh ấy thích soi mấy lỗi định dạng bé xíu.) |
 | 25 | **separate / untangle** | gỡ rối, tách sợi | *She **picked** the knot loose.* (Cô ấy gỡ được nút thắt ra.) |
 
@@ -76,7 +76,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `pick`** là đoán ra ngay ng
 
 ## Phần 2 — Tính Cả Phrasal Verbs & Cụm Cố Định (42+ Động Từ Thay Thế)
 
-### 2.1 `pick up` — 1 Cụm 10 Nghĩa Cực Đắt Giá
+### 2.1 `pick up` — 1 Cụm 10 Nghĩa Cực Đắt Giá (10 cụm)
 
 | Cụm `pick` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -91,7 +91,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `pick`** là đoán ra ngay ng
 | **pick up** (tiếp nối) | resume, continue | tiếp tục từ chỗ dừng | *Let's **pick up** where we left off.* |
 | **pick up** (dọn dẹp) | tidy, clean up | dọn dẹp gọn gàng | ***Pick up** your desk before leaving.* |
 
-### 2.2 Các phrasal verbs phổ biến khác với `pick`
+### 2.2 Các phrasal verbs phổ biến khác với `pick` (16 cụm)
 
 | Cụm `pick` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -112,7 +112,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `pick`** là đoán ra ngay ng
 | **pick up steam** | accelerate, gain momentum | tăng tốc, lấy đà | *The initiative is **picking up steam**.* |
 | **pick up speed** | accelerate | tăng tốc độ | *Downloads **picked up speed** overnight.* |
 
-### 2.3 Thành ngữ & cụm cố định cực tự nhiên
+### 2.3 Thành ngữ & cụm cố định cực tự nhiên (16 cụm)
 
 | Cụm `pick` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
@@ -139,7 +139,7 @@ Nhìn **giới từ hoặc tân ngữ đứng sau `pick`** là đoán ra ngay ng
 
 - **`picked` phát âm `/pɪkt/`:** kết thúc bằng `/t/` sắc gọn, **không** đọc thành *pic-kịt*.
 - **`pick it up` → `/ˈpɪkɪɾʌp/`:** nối mượt thành 1 cụm nhịp (*pi-ki-dup*), nghe rất khác từng từ tách rời!
-- **`pick up` → `/ˈpɪkʌp/`:** `k` nối liền sang `up` (*pi-cup*), trọng âm rơi vào **up**.
+- **`pick up` → `/ˌpɪkˈʌp/`:** `k` nối liền sang `up` (*pi-cup*), trọng âm rơi vào **up**.
 - **`pick up on` → `/ˈpɪkʌpɑːn/`:** nói liền ba từ như một khối.
 - **`Can I pick your brain?`**: *Cho tôi hỏi xin ý kiến bạn chút được không?* (câu networking cực hay).
 - **`Pick up the pace!`**: *Nhanh tay lên chút nào!*
