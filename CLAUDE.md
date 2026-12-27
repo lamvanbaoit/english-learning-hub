@@ -23,7 +23,8 @@ Content is authored as files, then compiled into JS globals that the pages load 
 
 | Source | Command | Output |
 |---|---|---|
-| `20_80_notes/*.md` (all) + folder stats | `python3 build_dashboard.py` | `dashboard_data.js` (`window.DASH_DOCS`, `window.DASH_STATS`) |
+| Folder & content stats | `python3 build_dashboard.py` | `dashboard_data.js` (`window.DASH_STATS`) |
+| `20_80_notes/*.md` (un-numbered docs & 98 verb maps) | `python3 20_80_notes/build.py` | `20_80_notes/data.js` (`window.NOTES_GROUPS`, `window.NOTES_DATA`) |
 | `20_80_notes/<N> - <slug>_20_80.md` (numbered) | `python3 patterns/build.py` | `patterns/data.js` (`window.PATTERNS`) |
 | `dictation/lessons/*.json` | `python3 dictation/build_lessons.py` | `dictation/lessons_data.js` |
 
@@ -31,8 +32,9 @@ Never hand-edit the generated `*_data.js` files. `build_lessons.py` validates re
 
 ## Architecture
 
-- `index.html` (root): dashboard/hub. Lists the 20/80 reference docs (un-numbered `.md` in `20_80_notes/`, embedded in `dashboard_data.js`) and links to the sub-apps.
-- `patterns/`: viewer for the ~500 numbered pattern notes (`N - name_20_80.md`). The numbered-filename regex `^\d+\s*-\s*.+\.md$` is what distinguishes "patterns" (`patterns/build.py`) from "docs" (`build_dashboard.py`), so naming matters. `build.py` also parses `→` drill lines out of each note.
+- `index.html` (root): dashboard/hub. Links to the sub-apps (`dictation/`, `patterns/`, `20_80_notes/`) and provides unified search across `patterns/data.js` and `20_80_notes/data.js`.
+- `20_80_notes/`: single-page viewer (`index.html`, `style.css`, `app.js`, `build.py`, `data.js`) for the un-numbered 20/80 reference docs (8 summary guides + 98 `*_verbs_reference.md` verb maps grouped into 10 topics).
+- `patterns/`: viewer for the ~500 numbered pattern notes (`N - name_20_80.md`). The numbered-filename regex `^\d+\s*-\s*.+\.md$` is what distinguishes "patterns" (`patterns/build.py`) from "docs" (`20_80_notes/build.py`), so naming matters. `build.py` also parses `→` drill lines out of each note.
 - `dictation/`: 90 dictation lessons driven by `lessons/*.json` + mp3 audio (or a YouTube `videoId`).
 - `shared/`: code used by every page.
   - `sync.js` must be loaded in `<head>` *before* the app script. It pulls the latest progress synchronously from the server, then monkey-patches `Storage.prototype.setItem/removeItem` to track changes and push them ~1.5s later. Only localStorage keys with the prefixes in `PREFIXES` (`hub:`, `mau_cau_`, `btfl_`, `dtfl_`, `etfl_`, `speak_now_`, `video_int_`) are synced, so new apps must use one of these prefixes (or add one) for their progress to persist across machines. Merge is per-key, newest edit wins (timestamps in `sync:meta`).

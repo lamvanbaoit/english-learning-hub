@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
-Gom dữ liệu cho dashboard (index.html ở thư mục gốc).
-- Nhúng các tài liệu 20/80 (file .md KHÔNG đánh số trong 20_80_notes/) vào dashboard_data.js
-  để mở được trực tiếp bằng file:// (không cần server).
-- Đếm số lượng thực tế: số mẫu câu, số file audio/video/pdf của từng khóa.
+Gom thống kê cho trang chủ (index.html ở thư mục gốc) vào dashboard_data.js.
+Nội dung 106 tài liệu 20/80 được đóng gói riêng trong 20_80_notes/data.js
+bởi lệnh:  python3 20_80_notes/build.py
 Chạy lại khi thêm / sửa file:  python3 build_dashboard.py
 """
 import json
@@ -15,6 +14,7 @@ NOTES = BASE / "20_80_notes"
 OUT = BASE / "dashboard_data.js"
 
 NUMBERED = re.compile(r"^\d+\s*-\s*.+\.md$")
+VERB_REF = re.compile(r"^[a-z]+_verbs_reference\.md$")
 
 
 def count_files(folder: Path, exts) -> int:
@@ -24,19 +24,6 @@ def count_files(folder: Path, exts) -> int:
 
 
 def main():
-    docs = []
-    for p in sorted(NOTES.glob("*.md")):
-        if NUMBERED.match(p.name):
-            continue
-        md = p.read_text(encoding="utf-8")
-        first = next((l for l in md.splitlines() if l.startswith("# ")), p.stem)
-        docs.append({
-            "id": p.stem,
-            "file": p.name,
-            "title": first.lstrip("# ").strip(),
-            "md": md,
-        })
-
     folders = [d.name for d in BASE.iterdir() if d.is_dir() and not d.name.startswith(".")]
     stats = {}
     for name in folders:
@@ -48,14 +35,26 @@ def main():
             "apkg": count_files(d, {".apkg"}),
             "md": count_files(d, {".md"}),
         }
-    stats["_patterns"] = sum(1 for p in NOTES.glob("*.md") if NUMBERED.match(p.name))
+
+    all_md = list(NOTES.glob("*.md"))
+    patterns_cnt = sum(1 for p in all_md if NUMBERED.match(p.name))
+    unnumbered = [p for p in all_md if not NUMBERED.match(p.name)]
+    verbs_cnt = sum(1 for p in unnumbered if VERB_REF.match(p.name))
+    core_cnt = len(unnumbered) - verbs_cnt
+
+    stats["_patterns"] = patterns_cnt
+    stats["_notes_total"] = len(unnumbered)
+    stats["_notes_core"] = core_cnt
+    stats["_notes_verbs"] = verbs_cnt
 
     OUT.write_text(
-        "window.DASH_DOCS = " + json.dumps(docs, ensure_ascii=False) + ";\n"
         "window.DASH_STATS = " + json.dumps(stats, ensure_ascii=False) + ";\n",
         encoding="utf-8",
     )
-    print(f"Wrote {OUT.name}: {len(docs)} docs, {stats['_patterns']} patterns, folders={sorted(folders)}")
+    print(
+        f"Wrote {OUT.name}: {len(unnumbered)} docs ({core_cnt} core + {verbs_cnt} verbs), "
+        f"{patterns_cnt} patterns, folders={sorted(folders)}"
+    )
 
 
 if __name__ == "__main__":

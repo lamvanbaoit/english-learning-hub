@@ -148,11 +148,15 @@ mark { background: color-mix(in srgb, var(--warn) 30%, transparent); color: inhe
 </div>
 
 <script src="dashboard_data.js"></script>
+<script src="20_80_notes/data.js"></script>
 <script src="patterns/data.js"></script>
 <script>
-const DOCS = window.DASH_DOCS || [];
+const DOCS = window.NOTES_DATA || window.DASH_DOCS || [];
 const S = window.DASH_STATS || {};
 const st = (f, k) => (S[f] && S[f][k]) || 0;
+const NOTES_TOTAL = S._notes_total || DOCS.length;
+const NOTES_CORE = S._notes_core || DOCS.filter(d => d.kind === "core").length;
+const NOTES_VERBS = S._notes_verbs || DOCS.filter(d => d.kind === "verb").length;
 
 const GROUPS = [
   { key: "listen",  label: "Nghe chép & Video",      color: "--c-listen" },
@@ -165,17 +169,14 @@ const APPS = [
     desc: "90 bài hội thoại + 288 truyện ngắn DailyDictation offline (MP3 + gợi ý từng từ), kèm Full transcript, Từ vựng Oxford UK/US, Nối âm và Mẫu câu gắn nhãn CEFR.",
     tags: ["90 Conversations", "288 Short Stories", "Oxford UK/US", "CEFR A1–B2"] },
   { id: "patterns", group: "pattern", icon: "💬", title: "500 Mẫu Câu 20/80", sub: "3 chặng • 16 nhóm chủ đề",
-    desc: "Xem và luyện " + (S._patterns || 100) + " mẫu câu thông dụng từ 20_80_notes.",
-    tags: [(S._patterns || 100) + " mẫu câu", "3 chặng · 16 nhóm"] },
+    desc: "Xem và luyện " + (S._patterns || 500) + " mẫu câu thông dụng từ 20_80_notes.",
+    tags: [(S._patterns || 500) + " mẫu câu", "3 chặng · 16 nhóm"] },
+  { id: "20_80_notes", group: "doc", icon: "📚", title: "Tài Liệu 20/80 (" + NOTES_TOTAL + " tài liệu)", sub: NOTES_CORE + " tài liệu tổng hợp • " + NOTES_VERBS + " bản đồ động từ",
+    desc: "Đọc và tra cứu toàn bộ tài liệu 20/80 trong một trang duy nhất: ~100 động từ, Phrasal Verbs, Collocations, Cụm danh từ, Chunks, Từ vựng IT và bản đồ 98 động từ theo 10 nhóm.",
+    tags: [NOTES_CORE + " tài liệu tổng hợp", NOTES_VERBS + " bản đồ động từ", "10 nhóm chủ đề"] },
 ];
 
-const DOC_ICONS = { phuong_phap_hoc_20_80: "🧭", english_vocabulary: "🗂️", "50_chunks_phan_xa_20_80": "⚡" };
-const ITEMS = [
-  ...APPS.map(a => ({ ...a, kind: "app", href: a.id + "/index.html", path: a.id + "/" })),
-  ...DOCS.map(d => ({ id: "doc:" + d.id, kind: "doc", group: "doc", icon: DOC_ICONS[d.id] || "📄",
-    title: d.title.replace(/\s*\(.*?\)\s*$/, "").replace(/^~/, ""), sub: (d.title.match(/\((.*?)\)/) || [,"Tài liệu"])[1],
-    desc: summary(d.md), tags: [countItems(d.md)].filter(Boolean), path: "20_80_notes/" + d.file, doc: d })),
-];
+const ITEMS = APPS.map(a => ({ ...a, kind: "app", href: a.id + "/index.html", path: a.id + "/" }));
 
 function summary(md) {
   const line = md.split("\n").map(l => l.replace(/^>\s*/, "").trim())
@@ -351,7 +352,7 @@ const PAT_INDEX = (window.PATTERNS || []).flatMap(p => p.drills.map(d => {
 const DOC_LINES = DOCS.flatMap(d => d.md.split("\n")
   .filter(l => l.trim() && !/^#|^\s*\|?\s*:?-{2,}|^\s*---/.test(l))
   .map(l => { const text = stripMd(l).replace(/^\s*(>|[-*]|\d+\.)\s*/, "").replace(/\s*\|\s*/g, " · ").replace(/^·\s*|\s*·$/g, "").trim();
-    return { id: "doc:" + d.id, title: d.title, text, s: norm(text) }; })
+    return { id: d.id, title: d.shortTitle || d.title, text, s: norm(text) }; })
   .filter(x => x.text.length > 3));
 
 function hl(text, q) {
@@ -376,7 +377,7 @@ function renderHits() {
       <button data-say="${esc(x.en)}" title="Nghe">🔊</button><a class="go" href="patterns/index.html#${x.pid}" data-open="patterns">Mở mẫu →</a></div>`).join("")}${more(pats.length, 8)}</div>` : ""}
     ${docs.length ? `<div><h3>📄 Trong tài liệu 20/80 (${docs.length})</h3>${docs.slice(0, 6).map(x => `
       <div class="hit-row"><div class="m"><div>${hl(x.text, q)}</div><div class="src">${esc(x.title)}</div></div>
-      <button data-doc="${esc(x.id)}">Đọc →</button></div>`).join("")}${more(docs.length, 6)}</div>` : ""}
+      <a class="go" href="20_80_notes/index.html#${encodeURIComponent(x.id)}" data-open="20_80_notes">Đọc →</a></div>`).join("")}${more(docs.length, 6)}</div>` : ""}
     ${missed.length ? `<div><h3>📒 Sổ nghe sót (${missed.length})</h3>${missed.slice(-6).reverse().map(x => `
       <div class="hit-row"><div class="m"><div class="en">${hl(x.text, q)}</div><div class="src">${esc(x.course)} · ${esc(x.unit || "")}</div></div>
       <button data-say="${esc(x.text)}" title="Nghe">🔊</button></div>`).join("")}</div>` : ""}
@@ -410,7 +411,12 @@ function openNotebook() {
 }
 
 render();
-if (location.hash) { const id = decodeURIComponent(location.hash.slice(1)); if (ITEMS.some(x => x.id === id)) openDoc(id); }
+if (location.hash) {
+  const raw = decodeURIComponent(location.hash.slice(1));
+  if (raw.startsWith("doc:")) {
+    location.replace("20_80_notes/index.html#" + encodeURIComponent(raw.slice(4)));
+  }
+}
 </script>
 </body>
 </html>

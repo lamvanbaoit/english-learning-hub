@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Tài Liệu 20/80 — English Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261227-1" />
+  <link rel="stylesheet" href="../shared/theme.css?v=20261213-11" />
+  <script src="../shared/sync.js?v=20261215-2"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a class="btn icon" href="../index.html" title="Về English Learning Hub">🏠</a>
+      <button class="btn icon mobile-only" id="menuBtn" type="button" title="Danh sách tài liệu">☰</button>
+      <span class="brand-title">📚 Tài Liệu 20/80</span>
+      <span class="badge" id="countBadge">0 tài liệu</span>
+    </div>
+    <div class="top-actions">
+      <span id="syncSlot"></span>
+      <button class="btn" id="themeBtn" type="button" title="Đổi giao diện sáng / tối">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <div class="cat-switch" id="catSwitch" role="tablist">
+          <button class="cs-btn active" type="button" data-cat="all">Tất cả <span class="cs-cnt" id="cntAll">0</span></button>
+          <button class="cs-btn" type="button" data-cat="core">📚 Tổng hợp <span class="cs-cnt" id="cntCore">0</span></button>
+          <button class="cs-btn" type="button" data-cat="verb">⚡ Động từ <span class="cs-cnt" id="cntVerb">0</span></button>
+        </div>
+
+        <input id="search" type="search" placeholder="🔍 Tìm động từ, cụm từ, chủ đề… (phím /)" autocomplete="off" />
+
+        <select id="groupFilter" class="group-select" title="Lọc theo nhóm chủ đề"></select>
+
+        <div class="filters" id="statusFilters">
+          <button class="chip active" type="button" data-filter="all">Tất cả</button>
+          <button class="chip" type="button" data-filter="todo">⚪ Chưa học</button>
+          <button class="chip" type="button" data-filter="done">✅ Đã học</button>
+          <button class="chip" type="button" data-filter="fav">⭐</button>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <span id="progressText">0/0</span>
+        </div>
+      </div>
+
+      <nav class="list" id="list"></nav>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <main class="main">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <button class="btn" id="prevBtn" type="button" title="Tài liệu trước (←)">← Trước</button>
+          <button class="btn" id="nextBtn" type="button" title="Tài liệu tiếp (→)">Tiếp →</button>
+          <select id="tocSelect" class="toc-select" title="Đi tới mục trong tài liệu" hidden></select>
+        </div>
+        <div class="toolbar-right">
+          <button class="btn" id="speakBtn" type="button" title="Nghe phát âm động từ" hidden>🔊 Nghe</button>
+          <button class="btn" id="favBtn" type="button" title="Đánh dấu yêu thích">☆</button>
+          <button class="btn" id="doneBtn" type="button">⚪ Đánh dấu đã học</button>
+        </div>
+      </div>
+
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js?v=20261227-1"></script>
+  <script src="app.js?v=20261227-1"></script>
+</body>
+</html>
