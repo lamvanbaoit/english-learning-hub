@@ -148,7 +148,7 @@ mark { background: color-mix(in srgb, var(--warn) 30%, transparent); color: inhe
 </div>
 
 <script src="dashboard_data.js"></script>
-<script src="20_80_notes/data.js"></script>
+<script src="20_80_notes/data.js?v=20261227-4"></script>
 <script src="patterns/data.js"></script>
 <script>
 const DOCS = window.NOTES_DATA || window.DASH_DOCS || [];
@@ -157,6 +157,9 @@ const st = (f, k) => (S[f] && S[f][k]) || 0;
 const NOTES_TOTAL = S._notes_total || DOCS.length;
 const NOTES_CORE = S._notes_core || DOCS.filter(d => d.kind === "core").length;
 const NOTES_VERBS = S._notes_verbs || DOCS.filter(d => d.kind === "verb").length;
+const t1Cnt = DOCS.filter(d => d.tier === 1).length || 30;
+const t2Cnt = DOCS.filter(d => d.tier === 2).length || 50;
+const t3Cnt = DOCS.filter(d => d.tier === 3).length || 18;
 
 const GROUPS = [
   { key: "listen",  label: "Nghe chép & Video",      color: "--c-listen" },
@@ -171,9 +174,9 @@ const APPS = [
   { id: "patterns", group: "pattern", icon: "💬", title: "500 Mẫu Câu 20/80", sub: "3 chặng • 16 nhóm chủ đề",
     desc: "Xem và luyện " + (S._patterns || 500) + " mẫu câu thông dụng từ 20_80_notes.",
     tags: [(S._patterns || 500) + " mẫu câu", "3 chặng · 16 nhóm"] },
-  { id: "20_80_notes", group: "doc", icon: "📚", title: "Tài Liệu 20/80 (" + NOTES_TOTAL + " tài liệu)", sub: NOTES_CORE + " tài liệu tổng hợp • " + NOTES_VERBS + " bản đồ động từ",
-    desc: "Đọc và tra cứu toàn bộ tài liệu 20/80 trong một trang duy nhất: ~100 động từ, Phrasal Verbs, Collocations, Cụm danh từ, Chunks, Từ vựng IT và bản đồ 98 động từ theo 10 nhóm.",
-    tags: [NOTES_CORE + " tài liệu tổng hợp", NOTES_VERBS + " bản đồ động từ", "10 nhóm chủ đề"] },
+  { id: "20_80_notes", group: "doc", icon: "⚡", title: "Động Từ 20/80 (" + NOTES_VERBS + " động từ)", sub: "3 tầng học trọng tâm • 10 nhóm chủ đề",
+    desc: "Bản đồ " + NOTES_VERBS + " động từ thông dụng chia 3 tầng 20/80: Tầng 1 Siêu lõi (" + t1Cnt + " từ ~60–70% hội thoại), Tầng 2 Hội thoại tự nhiên (" + t2Cnt + " từ ~80–85%), Tầng 3 Công sở & IT (" + t3Cnt + " từ ~90–95%).",
+    tags: ["🔥 T1 Siêu lõi (" + t1Cnt + ")", "💬 T2 Hội thoại (" + t2Cnt + ")", "💼 T3 Công sở & IT (" + t3Cnt + ")"] },
 ];
 
 const ITEMS = APPS.map(a => ({ ...a, kind: "app", href: a.id + "/index.html", path: a.id + "/" }));

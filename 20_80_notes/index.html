@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Tài Liệu 20/80 — English Learning Hub</title>
+  <title>98 Động Từ 20/80 — English Learning Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261227-1" />
+  <link rel="stylesheet" href="style.css?v=20261227-4" />
   <link rel="stylesheet" href="../shared/theme.css?v=20261213-11" />
   <script src="../shared/sync.js?v=20261215-2"></script>
 </head>
@@ -16,8 +16,8 @@
     <div class="brand">
       <a class="btn icon" href="../index.html" title="Về English Learning Hub">🏠</a>
       <button class="btn icon mobile-only" id="menuBtn" type="button" title="Danh sách tài liệu">☰</button>
-      <span class="brand-title">📚 Tài Liệu 20/80</span>
-      <span class="badge" id="countBadge">0 tài liệu</span>
+      <span class="brand-title">⚡ Động Từ 20/80</span>
+      <span class="badge" id="countBadge">0 động từ</span>
     </div>
     <div class="top-actions">
       <span id="syncSlot"></span>
@@ -32,6 +32,13 @@
           <button class="cs-btn active" type="button" data-cat="all">Tất cả <span class="cs-cnt" id="cntAll">0</span></button>
           <button class="cs-btn" type="button" data-cat="core">📚 Tổng hợp <span class="cs-cnt" id="cntCore">0</span></button>
           <button class="cs-btn" type="button" data-cat="verb">⚡ Động từ <span class="cs-cnt" id="cntVerb">0</span></button>
+        </div>
+
+        <div class="tier-switch" id="tierSwitch" role="tablist" aria-label="Lọc theo tầng học 20/80">
+          <button class="tier-btn active" type="button" data-tier="all">Tất cả</button>
+          <button class="tier-btn t1" type="button" data-tier="t1" title="Siêu lõi (~60–70% hội thoại)">🔥 T1 <span class="cs-cnt" id="cntT1">0</span></button>
+          <button class="tier-btn t2" type="button" data-tier="t2" title="Hội thoại 20/80 (~80–85% hội thoại)">💬 T2 <span class="cs-cnt" id="cntT2">0</span></button>
+          <button class="tier-btn t3" type="button" data-tier="t3" title="Công sở & IT (~90–95% công việc)">💼 T3 <span class="cs-cnt" id="cntT3">0</span></button>
         </div>
 
         <input id="search" type="search" placeholder="🔍 Tìm động từ, cụm từ, chủ đề… (phím /)" autocomplete="off" />
@@ -59,6 +66,7 @@
     <main class="main">
       <div class="toolbar">
         <div class="toolbar-left">
+          <button class="btn roadmap-btn" id="roadmapBtn" type="button" title="Xem tổng quan lộ trình 3 tầng">🎯 Lộ trình 3 Tầng</button>
           <button class="btn" id="prevBtn" type="button" title="Tài liệu trước (←)">← Trước</button>
           <button class="btn" id="nextBtn" type="button" title="Tài liệu tiếp (→)">Tiếp →</button>
           <select id="tocSelect" class="toc-select" title="Đi tới mục trong tài liệu" hidden></select>
@@ -76,7 +84,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="data.js?v=20261227-1"></script>
-  <script src="app.js?v=20261227-1"></script>
+  <script src="data.js?v=20261227-4"></script>
+  <script src="app.js?v=20261227-4"></script>
 </body>
 </html>

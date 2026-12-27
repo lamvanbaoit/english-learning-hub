@@ -14,61 +14,93 @@ OUT = BASE / "data.js"
 NUMBERED_RE = re.compile(r"^\d+\s*-\s*.+\.md$")
 VERB_FILE_RE = re.compile(r"^([a-z]+)_verbs_reference\.md$")
 
-CORE_META = {
-    "100_dong_tu_thong_dung_20_80": ("⚡", "~100 Động Từ & 323 Cụm Động Từ", 1),
-    "100_phrasal_verbs_20_80": ("🔀", "100 Cụm Động Từ (Phrasal Verbs)", 2),
-    "100_cum_danh_tu_20_80": ("📦", "100 Cụm Danh Từ (Noun Phrases)", 3),
-    "150_collocations_20_80": ("🧩", "150 Cụm Kết Hợp Từ (Collocations)", 4),
-    "50_chunks_phan_xa_20_80": ("💬", "50 Cụm Phản Xạ & Nối Ý (Chunks)", 5),
-    "155_dong_tu_20_80": ("💼", "155 Động Từ Công Sở & IT", 6),
-    "english_vocabulary": ("🗂️", "Từ Vựng Theo Chủ Đề (4.412 từ)", 7),
-    "toeic_dailydictation_matches": ("🎯", "Bài TOEIC DailyDictation ⭐", 8),
+CORE_META = {}
+
+# 3 tầng học trọng tâm 20/80
+TIER1_VERBS = {
+    # Nhóm 1: 10 động từ vạn năng
+    "get", "go", "come", "take", "make", "give", "put", "keep", "let", "set",
+    # Nhóm 2: 8 động từ tư duy & cảm xúc lõi
+    "know", "think", "feel", "want", "need", "like", "mean", "understand",
+    # Nhóm 3: 6 động từ giao tiếp siêu tần suất
+    "say", "tell", "ask", "speak", "talk", "call",
+    # Nhóm 4–7: 6 động từ hành động & công việc lõi
+    "run", "work", "find", "use", "try", "help",
 }
 
+TIER3_VERBS = {
+    # Dự án & kỹ thuật (3)
+    "fix", "build", "create",
+    # Quan điểm công việc (3)
+    "plan", "agree", "disagree",
+    # Xã giao công sở (2)
+    "celebrate", "apologize",
+    # Nhóm 10: Công nghệ & đời sống số (10)
+    "search", "send", "type", "click", "post", "upload", "download", "save", "delete", "reply",
+}
 
-def parse_verb_overview(overview_path: Path):
-    """Đọc 10 nhóm và metadata 98 động từ từ 100_dong_tu_thong_dung_20_80.md."""
-    groups = [{"id": "core", "label": "Tài liệu tổng hợp 20/80", "short": "Tài liệu tổng hợp", "icon": "📚"}]
-    verb_meta = {}
-    if not overview_path.is_file():
-        return groups, verb_meta
+TIERS = [
+    {
+        "id": "t1",
+        "num": 1,
+        "icon": "🔥",
+        "label": "Tầng 1: Siêu lõi",
+        "short": "T1 · Siêu lõi",
+        "coverage": "~60–70% hội thoại",
+        "desc": "Ưu tiên học trước tiên: 30 động từ xương sống (10 động từ vạn năng Nhóm 1 + lõi tư duy, giao tiếp & hành động).",
+        "missingCore": [
+            {"v": "be", "vi": "thì, là, ở — xương sống mọi câu"},
+            {"v": "have", "vi": "có; ăn/họp/xem (have lunch, have a look, have a meeting)"},
+            {"v": "do", "vi": "làm (do a favor, do my best)"},
+            {"v": "see", "vi": "thấy, hiểu (see what I mean)"},
+            {"v": "look", "vi": "nhìn, trông (look for / up / after / over)"},
+        ],
+    },
+    {
+        "id": "t2",
+        "num": 2,
+        "icon": "💬",
+        "label": "Tầng 2: Hội thoại 20/80",
+        "short": "T2 · Hội thoại",
+        "coverage": "~80–85% hội thoại",
+        "desc": "Mở rộng sang 50 động từ đời sống, di chuyển, sinh hoạt & tương tác hằng ngày.",
+        "missingCore": [
+            {"v": "hear", "vi": "nghe thấy (giác quan)"},
+            {"v": "listen", "vi": "lắng nghe (listen to)"},
+            {"v": "watch", "vi": "xem (watch out)"},
+            {"v": "turn", "vi": "bật/tắt, rẽ (turn on / off / out / down)"},
+            {"v": "bring", "vi": "mang lại (bring up / back)"},
+            {"v": "leave", "vi": "rời đi, để lại (leave out)"},
+            {"v": "pick", "vi": "chọn, đón (pick up)"},
+            {"v": "check", "vi": "kiểm tra (check in / out)"},
+            {"v": "hold", "vi": "giữ, chờ (hold on)"},
+            {"v": "stay", "vi": "ở lại (stay up / in)"},
+            {"v": "spend", "vi": "dành, tiêu (spend time / money)"},
+            {"v": "play", "vi": "chơi, đóng vai (play a role)"},
+            {"v": "happen", "vi": "xảy ra (what happened?)"},
+            {"v": "become", "vi": "trở nên (biến đổi trạng thái)"},
+            {"v": "wear", "vi": "mặc, đeo (wear out)"},
+        ],
+    },
+    {
+        "id": "t3",
+        "num": 3,
+        "icon": "💼",
+        "label": "Tầng 3: Công sở & IT",
+        "short": "T3 · Công sở & IT",
+        "coverage": "~90–95% công việc",
+        "desc": "Chuyên sâu cho môi trường đi làm & IT: 18 động từ dự án, quan điểm công việc & công nghệ số.",
+        "missingCore": [],
+    },
+]
 
-    cur_group = None
-    for line in overview_path.read_text(encoding="utf-8").splitlines():
-        gm = re.match(r"^##\s+Nhóm\s+(\d+):\s+(.+?)\s*—", line)
-        if gm:
-            num = int(gm.group(1))
-            full_label = gm.group(2).strip()
-            short_name = re.sub(r"\s*\([^)]*\)\s*$", "", full_label).strip()
-            cur_group = num
-            groups.append({
-                "id": f"g{num}",
-                "num": num,
-                "label": f"Nhóm {num}: {full_label}",
-                "short": f"{num}. {short_name}",
-            })
-            continue
-        if cur_group and line.startswith("|"):
-            rm = re.match(
-                r"^\|\s*(\d+)\s*\|\s*\*\*([a-z]+)\*\*(?:[^|]*)\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|",
-                line,
-            )
-            if rm:
-                verb = rm.group(2).strip()
-                if verb in verb_meta:
-                    continue
-                forms = re.sub(r"\*\*|\*", "", rm.group(3)).strip()
-                vi = re.sub(r"\*\*|\*", "", rm.group(4)).strip()
-                phrasal = re.sub(r"\*\*|\*", "", rm.group(5)).strip()
-                verb_meta[verb] = {
-                    "stt": int(rm.group(1)),
-                    "group": f"g{cur_group}",
-                    "groupNum": cur_group,
-                    "forms": forms,
-                    "vi": vi,
-                    "phrasal": phrasal,
-                }
-    return groups, verb_meta
+
+def load_verb_meta(meta_path: Path):
+    """Đọc 10 nhóm và metadata 98 động từ từ verbs_meta.json."""
+    if not meta_path.is_file():
+        return [], {}
+    raw = json.loads(meta_path.read_text(encoding="utf-8"))
+    return list(raw.get("groups", [])), dict(raw.get("verbs", {}))
 
 
 def extract_title(md: str, fallback: str) -> str:
@@ -89,7 +121,7 @@ def extract_summary(md: str) -> str:
 
 
 def main():
-    groups, verb_meta = parse_verb_overview(BASE / "100_dong_tu_thong_dung_20_80.md")
+    groups, verb_meta = load_verb_meta(BASE / "verbs_meta.json")
 
     core_items = []
     verb_items = []
@@ -116,10 +148,18 @@ def main():
                     group_id = f"g{group_num}"
                 else:
                     group_id = "g0"
+            if verb in TIER1_VERBS:
+                tier = 1
+            elif verb in TIER3_VERBS:
+                tier = 3
+            else:
+                tier = 2
             verb_items.append({
                 "id": doc_id,
                 "file": p.name,
                 "kind": "verb",
+                "tier": tier,
+                "tierId": f"t{tier}",
                 "group": group_id,
                 "groupNum": group_num,
                 "stt": meta.get("stt", 999),
@@ -133,11 +173,13 @@ def main():
                 "md": md,
             })
         else:
-            icon, short_title, order = CORE_META.get(doc_id, ("📄", title.lstrip("~").strip(), 99))
+            icon, short_title, order, tier = CORE_META.get(doc_id, ("📄", title.lstrip("~").strip(), 99, 2))
             core_items.append({
                 "id": doc_id,
                 "file": p.name,
                 "kind": "core",
+                "tier": tier,
+                "tierId": f"t{tier}",
                 "group": "core",
                 "order": order,
                 "icon": icon,
@@ -156,17 +198,39 @@ def main():
     for item in verb_items:
         item.pop("groupNum", None)
 
+    # Sanity check: đảm bảo không gõ nhầm động từ trong TIER1_VERBS / TIER3_VERBS
+    verb_set = {v["verb"] for v in verb_items}
+    missing_t1 = sorted(TIER1_VERBS - verb_set)
+    missing_t3 = sorted(TIER3_VERBS - verb_set)
+    overlap_t1_t3 = sorted(TIER1_VERBS & TIER3_VERBS)
+    assert not missing_t1, f"TIER1_VERBS không tồn tại: {missing_t1}"
+    assert not missing_t3, f"TIER3_VERBS không tồn tại: {missing_t3}"
+    assert not overlap_t1_t3, f"Trùng giữa TIER1_VERBS và TIER3_VERBS: {overlap_t1_t3}"
+
+    if core_items:
+        groups.insert(0, {"id": "core", "label": "Tài liệu tổng hợp 20/80", "short": "Tài liệu tổng hợp", "icon": "📚"})
     if any(v["group"] == "g0" for v in verb_items):
         groups.append({"id": "g0", "num": 0, "label": "Động từ khác", "short": "Động từ khác"})
 
     items = core_items + verb_items
 
+    tier_stats = []
+    for t in TIERS:
+        tid = t["id"]
+        tc = sum(1 for x in core_items if x["tierId"] == tid)
+        tv = sum(1 for x in verb_items if x["tierId"] == tid)
+        tier_stats.append(f"T{t['num']}: {tc + tv} ({tc}+{tv})")
+
     OUT.write_text(
+        "window.NOTES_TIERS = " + json.dumps(TIERS, ensure_ascii=False) + ";\n"
         "window.NOTES_GROUPS = " + json.dumps(groups, ensure_ascii=False) + ";\n"
         "window.NOTES_DATA = " + json.dumps(items, ensure_ascii=False) + ";\n",
         encoding="utf-8",
     )
-    print(f"Đã gom {len(items)} tài liệu ({len(core_items)} tổng hợp + {len(verb_items)} động từ) -> {OUT}")
+    print(
+        f"Đã gom {len(items)} tài liệu ({len(core_items)} tổng hợp + {len(verb_items)} động từ) "
+        f"| {', '.join(tier_stats)} -> {OUT}"
+    )
 
 
 if __name__ == "__main__":

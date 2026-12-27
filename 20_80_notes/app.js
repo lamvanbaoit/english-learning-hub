@@ -1,6 +1,8 @@
 (function () {
   const DATA = window.NOTES_DATA || [];
   const GROUPS = window.NOTES_GROUPS || [];
+  const TIERS = window.NOTES_TIERS || [];
+  const ROADMAP_ID = "__roadmap__";
   const $ = (id) => document.getElementById(id);
   const content = $("content");
 
@@ -28,6 +30,7 @@
   const byFile = new Map(DATA.map((d) => [d.file.toLowerCase(), d]));
   const verbToDoc = new Map(DATA.filter((d) => d.kind === "verb" && d.verb).map((d) => [d.verb.toLowerCase(), d]));
   const groupById = new Map(GROUPS.map((g) => [g.id, g]));
+  const tierById = new Map(TIERS.map((t) => [t.id, t]));
 
   DATA.forEach((d) => {
     d._searchTitle = norm([d.shortTitle, d.title, d.verb, d.vi, d.forms, d.file].filter(Boolean).join(" "));
@@ -74,18 +77,20 @@
       done: new Set(LS.get("notes_done", [])),
       favs: new Set(LS.get("notes_favs", [])),
       cat: LS.get("notes_cat", "all"),
+      tier: LS.get("notes_tier", "all"),
       group: LS.get("notes_group", "all"),
-      cur: LS.get("notes_cur", DATA[0].id),
+      cur: LS.get("notes_cur", ROADMAP_ID),
     };
   }
 
   const init = loadPersisted();
   const state = {
     cat: ["all", "core", "verb"].includes(init.cat) ? init.cat : "all",
+    tier: ["all", "t1", "t2", "t3"].includes(init.tier) ? init.tier : "all",
     group: init.group || "all",
     filter: "all",
     query: "",
-    current: byId.has(init.cur) ? init.cur : DATA[0].id,
+    current: init.cur === ROADMAP_ID || byId.has(init.cur) ? init.cur : ROADMAP_ID,
     done: init.done,
     favs: init.favs,
   };
@@ -93,6 +98,16 @@
   function applyHash() {
     const raw = decodeURIComponent(location.hash.replace(/^#/, "")).replace(/^doc:/, "");
     if (!raw) return false;
+    if (raw === "roadmap" || raw === ROADMAP_ID) {
+      state.current = ROADMAP_ID;
+      return true;
+    }
+    if (["t1", "t2", "t3"].includes(raw)) {
+      state.tier = raw;
+      LS.set("notes_tier", raw);
+      state.current = ROADMAP_ID;
+      return true;
+    }
     if (byId.has(raw)) {
       state.current = raw;
       return true;
@@ -119,6 +134,9 @@
     if (target) {
       const display = label.endsWith(".md") ? target.shortTitle : label;
       return `<a href="#${encodeURIComponent(target.id)}" class="doc-link" data-nav-doc="${esc(target.id)}">📄 ${esc(display)}</a>`;
+    }
+    if (base === "100_dong_tu_thong_dung_20_80.md") {
+      return `<a href="#roadmap" class="doc-link" data-open-roadmap="1">🎯 Lộ trình 3 Tầng</a>`;
     }
     return `<span class="muted-ref">${esc(label)}</span>`;
   }
@@ -294,8 +312,16 @@
     return html;
   }
 
-  // Biến tên động từ trong 100_dong_tu_thong_dung_20_80 thành link mở thẳng bản đồ động từ
+  // Biến tên động từ trong 100_dong_tu_thong_dung_20_80 thành link mở thẳng bản đồ động từ kèm nhãn tầng
   function enhanceOverviewLinks(container) {
+    const makeTierTag = (target) => {
+      if (!target.tierId) return null;
+      const span = document.createElement("span");
+      span.className = `tier-tag ${target.tierId}`;
+      span.textContent = `T${target.tier}`;
+      span.title = tierById.get(target.tierId)?.label || `Tầng ${target.tier}`;
+      return span;
+    };
     container.querySelectorAll("tbody tr").forEach((tr) => {
       const cells = tr.querySelectorAll("td");
       if (cells.length < 5) return;
@@ -311,6 +337,8 @@
       a.title = `Mở bản đồ động từ "${target.verb}"`;
       a.innerHTML = `${esc(strong.textContent)} ↗`;
       strong.replaceWith(a);
+      const badge = makeTierTag(target);
+      if (badge) a.insertAdjacentElement("afterend", badge);
     });
     container.querySelectorAll("ul > li > strong:first-child").forEach((st) => {
       const code = st.querySelector("code");
@@ -371,19 +399,37 @@
     const verbCount = DATA.filter((d) => d.kind === "verb").length;
     const verbGroups = GROUPS.filter((g) => g.id !== "core");
 
-    sel.innerHTML = `
-      <option value="all">📂 Tất cả nhóm (${DATA.length} tài liệu)</option>
-      <option value="core">📚 Tài liệu tổng hợp (${coreCount})</option>
-      <optgroup label="⚡ 98 Động từ thông dụng (10 nhóm)">
-        <option value="verbs_all">⭐ Toàn bộ động từ (${verbCount})</option>
-        ${verbGroups
-          .map((g) => {
-            const cnt = DATA.filter((d) => d.group === g.id).length;
-            return `<option value="${esc(g.id)}">${esc(g.short)} (${cnt})</option>`;
-          })
-          .join("")}
-      </optgroup>
-    `;
+    if (coreCount === 0) {
+      $("catSwitch").hidden = true;
+      state.cat = "all";
+      if (state.group === "core" || state.group === "verbs_all") state.group = "all";
+      sel.innerHTML = `
+        <option value="all">📂 Tất cả ${verbCount} động từ (10 nhóm)</option>
+        <optgroup label="⚡ Lọc theo 10 nhóm chủ đề">
+          ${verbGroups
+            .map((g) => {
+              const cnt = DATA.filter((d) => d.group === g.id).length;
+              return `<option value="${esc(g.id)}">${esc(g.short)} (${cnt})</option>`;
+            })
+            .join("")}
+        </optgroup>
+      `;
+    } else {
+      $("catSwitch").hidden = false;
+      sel.innerHTML = `
+        <option value="all">📂 Tất cả nhóm (${DATA.length} tài liệu)</option>
+        <option value="core">📚 Tài liệu tổng hợp (${coreCount})</option>
+        <optgroup label="⚡ ${verbCount} Động từ thông dụng (10 nhóm)">
+          <option value="verbs_all">⭐ Toàn bộ động từ (${verbCount})</option>
+          ${verbGroups
+            .map((g) => {
+              const cnt = DATA.filter((d) => d.group === g.id).length;
+              return `<option value="${esc(g.id)}">${esc(g.short)} (${cnt})</option>`;
+            })
+            .join("")}
+        </optgroup>
+      `;
+    }
 
     $("cntAll").textContent = DATA.length;
     $("cntCore").textContent = coreCount;
@@ -393,10 +439,24 @@
   function matchScope(d) {
     if (state.cat === "core" && d.kind !== "core") return false;
     if (state.cat === "verb" && d.kind !== "verb") return false;
+    if (state.tier !== "all" && d.tierId !== state.tier) return false;
     if (state.group === "all") return true;
     if (state.group === "core") return d.kind === "core";
     if (state.group === "verbs_all") return d.kind === "verb";
     return d.group === state.group;
+  }
+
+  function sortByTier(arr) {
+    arr.sort((a, b) => {
+      const ta = a.tier || 9;
+      const tb = b.tier || 9;
+      if (ta !== tb) return ta - tb;
+      const ka = a.kind === "core" ? 0 : 1;
+      const kb = b.kind === "core" ? 0 : 1;
+      if (ka !== kb) return ka - kb;
+      return (a.stt || 999) - (b.stt || 999);
+    });
+    return arr;
   }
 
   function filtered() {
@@ -416,8 +476,25 @@
         const bExact = b.verb && b.verb === q ? 0 : b._searchTitle.includes(q) ? 1 : 2;
         return aExact - bExact;
       });
+    } else if (!/^g\d+$/.test(state.group)) {
+      sortByTier(matches);
     }
     return matches;
+  }
+
+  function setTier(nextTier) {
+    state.tier = ["all", "t1", "t2", "t3"].includes(nextTier) ? nextTier : "all";
+    LS.set("notes_tier", state.tier);
+    // Nếu đang lọc theo một nhóm chủ đề cụ thể mà tầng mới không có mục nào thì tự động bỏ lọc nhóm
+    if (/^g\d+$/.test(state.group)) {
+      const hasAny = DATA.some((d) => matchScope(d));
+      if (!hasAny) {
+        state.group = state.cat === "verb" ? "verbs_all" : "all";
+        LS.set("notes_group", state.group);
+      }
+    }
+    renderDoc();
+    renderList();
   }
 
   // ---------- Render Sidebar ----------
@@ -425,10 +502,22 @@
     const scopeDocs = DATA.filter(matchScope);
     const list = filtered();
 
+    // Cập nhật số lượng trên 3 nút tầng theo danh mục hiện tại (Tất cả / Tổng hợp / Động từ)
+    const catDocs = DATA.filter((d) => {
+      if (state.cat === "core") return d.kind === "core";
+      if (state.cat === "verb") return d.kind === "verb";
+      return true;
+    });
+    ["t1", "t2", "t3"].forEach((tid, idx) => {
+      const el = $("cntT" + (idx + 1));
+      if (el) el.textContent = catDocs.filter((d) => d.tierId === tid).length;
+    });
+
+    const unitLabel = DATA.every((d) => d.kind === "verb") ? "động từ" : "tài liệu";
     $("countBadge").textContent =
       scopeDocs.length === DATA.length
-        ? `${DATA.length} tài liệu`
-        : `${scopeDocs.length}/${DATA.length} tài liệu`;
+        ? `${DATA.length} ${unitLabel}`
+        : `${scopeDocs.length}/${DATA.length} ${unitLabel}`;
 
     const doneInScope = scopeDocs.filter((d) => state.done.has(d.id)).length;
     const totalScope = scopeDocs.length || 1;
@@ -438,10 +527,15 @@
         : `${doneInScope}/${scopeDocs.length} mục này`;
     $("progressFill").style.width = `${(doneInScope / totalScope) * 100}%`;
 
-    // Đồng bộ trạng thái tab & dropdown
+    // Đồng bộ trạng thái tab, tầng, nút lộ trình & dropdown
     document.querySelectorAll("#catSwitch .cs-btn").forEach((b) => {
       b.classList.toggle("active", b.dataset.cat === state.cat);
     });
+    document.querySelectorAll("#tierSwitch .tier-btn").forEach((b) => {
+      b.classList.toggle("active", b.dataset.tier === state.tier);
+    });
+    $("roadmapBtn").classList.toggle("active", state.current === ROADMAP_ID);
+
     const sel = $("groupFilter");
     if (sel.value !== state.group) sel.value = state.group;
     sel.hidden = state.cat === "core";
@@ -452,20 +546,24 @@
     }
 
     const q = state.query.trim();
-    const useGroups = !q && state.group !== "core" && !/^g\d+$/.test(state.group);
+    const useTierHeaders = !q && !/^g\d+$/.test(state.group) && TIERS.length > 0;
     let html = "";
-    let lastGroup = null;
+    let lastTier = null;
 
     list.forEach((d) => {
-      if (useGroups && d.group !== lastGroup) {
-        lastGroup = d.group;
-        const g = groupById.get(d.group);
-        const cnt = list.filter((x) => x.group === d.group).length;
-        html += `<div class="list-group-hdr">${esc(g ? g.short : d.group)}<span>${cnt}</span></div>`;
+      if (useTierHeaders && d.tierId !== lastTier) {
+        lastTier = d.tierId;
+        const t = tierById.get(d.tierId);
+        const tierList = list.filter((x) => x.tierId === d.tierId);
+        const tierDone = tierList.filter((x) => state.done.has(x.id)).length;
+        html += `<div class="list-group-hdr tier-hdr ${esc(d.tierId)}">${esc(
+          t ? `${t.icon} ${t.label}` : d.tierId
+        )}<span>${tierDone}/${tierList.length}</span></div>`;
       }
       const badge = d.kind === "core" ? d.icon || "📄" : d.stt;
-      const sub = d.kind === "verb" ? [d.vi, d.phrasal].filter(Boolean).join(" · ") : "";
-      const marks = `${state.favs.has(d.id) ? "⭐" : ""}${state.done.has(d.id) ? "✅" : ""}`;
+      const sub = d.kind === "verb" ? [d.vi, d.phrasal].filter(Boolean).join(" · ") : d.kind === "core" ? "Tài liệu tổng hợp" : "";
+      const tierPill = !useTierHeaders && d.tierId ? `<span class="tier-tag ${esc(d.tierId)}">T${d.tier}</span>` : "";
+      const marks = `${tierPill}${state.favs.has(d.id) ? "⭐" : ""}${state.done.has(d.id) ? "✅" : ""}`;
       html += `<button class="item kind-${d.kind} ${d.id === state.current ? "active" : ""}" data-id="${esc(d.id)}" title="${esc(d.title)}">
         <span class="num">${esc(badge)}</span>
         <span class="meta">
@@ -481,8 +579,139 @@
     if (act) act.scrollIntoView({ block: "nearest" });
   }
 
+  // ---------- Tier overview strip & Roadmap view ----------
+  function renderTierStrip() {
+    if (!TIERS.length) return "";
+    return `<div class="tier-strip" aria-label="Tổng quan 3 tầng học 20/80">${TIERS.map((t) => {
+      const docs = DATA.filter((d) => d.tierId === t.id);
+      const done = docs.filter((d) => state.done.has(d.id)).length;
+      const pct = docs.length ? (done / docs.length) * 100 : 0;
+      const active = state.tier === t.id ? "active" : "";
+      return `<button class="tier-card ${esc(t.id)} ${active}" type="button" data-pick-tier="${esc(t.id)}" title="${esc(
+        t.desc
+      )}">
+        <div class="tier-card-top">
+          <span class="tier-card-title">${esc(t.icon)} ${esc(t.short)}</span>
+          <span class="tier-card-cov">${esc(t.coverage)}</span>
+        </div>
+        <div class="tier-card-prog">
+          <div class="tier-card-bar"><div class="tier-card-fill" style="width:${pct}%"></div></div>
+          <span>${done}/${docs.length}</span>
+        </div>
+      </button>`;
+    }).join("")}</div>`;
+  }
+
+  function renderRoadmap() {
+    const sections = TIERS.map((t) => {
+      const tierDocs = DATA.filter((d) => d.tierId === t.id);
+      const cores = tierDocs.filter((d) => d.kind === "core");
+      const verbs = tierDocs.filter((d) => d.kind === "verb").sort((a, b) => (a.stt || 999) - (b.stt || 999));
+      const doneCnt = tierDocs.filter((d) => state.done.has(d.id)).length;
+      const pct = tierDocs.length ? (doneCnt / tierDocs.length) * 100 : 0;
+
+      const coreHtml = cores.length
+        ? `<div class="rm-subhdr">Tài liệu tổng hợp (${cores.length})</div>
+           <div class="rm-core-grid">${cores
+             .map((c) => {
+               const isDone = state.done.has(c.id);
+               return `<button class="rm-core-card ${isDone ? "done" : ""}" type="button" data-nav-doc="${esc(c.id)}">
+                 <span class="rm-core-ico">${esc(c.icon || "📄")}</span>
+                 <span class="rm-core-meta">
+                   <strong>${esc(c.shortTitle)}</strong>
+                   <small>${isDone ? "✅ Đã học" : "Bấm để đọc →"}</small>
+                 </span>
+               </button>`;
+             })
+             .join("")}</div>`
+        : "";
+
+      const verbHtml = verbs.length
+        ? `<div class="rm-subhdr">Động từ có bản đồ thay thế (${verbs.length})</div>
+           <div class="rm-verb-grid">${verbs
+             .map((v) => {
+               const isDone = state.done.has(v.id);
+               return `<button class="rm-verb-chip ${isDone ? "done" : ""}" type="button" data-nav-doc="${esc(v.id)}" title="${esc(
+                 [v.verb, v.forms, v.vi].filter(Boolean).join(" — ")
+               )}">
+                 <span class="rm-verb-top"><span>${esc(v.verb)}</span>${isDone ? "<span>✅</span>" : ""}</span>
+                 <span class="rm-verb-vi">${esc(v.vi || "")}</span>
+               </button>`;
+             })
+             .join("")}</div>`
+        : "";
+
+      const missing = t.missingCore || [];
+      const missingHtml = missing.length
+        ? `<div class="rm-missing-box">
+             <div class="rm-missing-title">➕ ${missing.length} động từ văn nói siêu phổ biến cần nhớ thêm (chưa có file bản đồ riêng — bấm để nghe 🔊)</div>
+             <div class="rm-missing-list">${missing
+               .map(
+                 (m) =>
+                   `<button class="rm-missing-chip" type="button" data-say="${esc(m.v)}" title="Nghe phát âm ${esc(m.v)}"><b>${esc(
+                     m.v
+                   )}</b> <span>${esc(m.vi)}</span></button>`
+               )
+               .join("")}</div>
+           </div>`
+        : "";
+
+      return `<section class="rm-section ${esc(t.id)}">
+        <div class="rm-head">
+          <h2>${esc(t.icon)} ${esc(t.label)} <span class="rm-cov">${esc(t.coverage)}</span></h2>
+          <button class="btn" type="button" data-filter-tier="${esc(t.id)}">${
+            state.tier === t.id ? "✓ Đang lọc tầng này" : `Lọc danh sách T${t.num} →`
+          }</button>
+        </div>
+        <p class="rm-desc">${esc(t.desc)}</p>
+        <div class="rm-prog-row">
+          <div class="tier-card-bar"><div class="tier-card-fill" style="width:${pct}%"></div></div>
+          <span>${doneCnt}/${tierDocs.length} đã học (${Math.round(pct)}%)</span>
+        </div>
+        ${coreHtml}
+        ${verbHtml}
+        ${missingHtml}
+      </section>`;
+    }).join("");
+
+    const coreTotal = DATA.filter((d) => d.kind === "core").length;
+    const verbTotal = DATA.filter((d) => d.kind === "verb").length;
+    const introText =
+      coreTotal === 0
+        ? `Toàn bộ <strong>${verbTotal} động từ thông dụng</strong> được chia thành 3 tầng ưu tiên để học trọng tâm, không dàn trải. Bấm vào bất kỳ động từ nào bên dưới để mở bản đồ thay thế &amp; phrasal verbs.`
+        : `Toàn bộ <strong>${DATA.length} tài liệu</strong> (gồm <strong>${coreTotal} tài liệu tổng hợp</strong> và <strong>${verbTotal} bản đồ động từ</strong>) được chia thành 3 tầng ưu tiên để học trọng tâm, không dàn trải. Bấm vào bất kỳ thẻ nào bên dưới để mở bài học ngay.`;
+
+    return `<article class="doc roadmap">
+      <div class="roadmap-intro">
+        <h1>🎯 Lộ trình 3 Tầng Động Từ 20/80</h1>
+        <p>${introText}</p>
+      </div>
+      ${sections}
+    </article>`;
+  }
+
   // ---------- Render Document ----------
   function renderDoc() {
+    const stripHtml = renderTierStrip();
+
+    if (state.current === ROADMAP_ID) {
+      LS.set("notes_cur", ROADMAP_ID);
+      if (decodeURIComponent(location.hash.replace(/^#/, "")) !== "roadmap") {
+        history.replaceState(null, "", "#roadmap");
+      }
+      document.title = "Lộ trình 3 Tầng — Tài Liệu 20/80";
+      content.innerHTML = stripHtml + renderRoadmap();
+      content.scrollTop = 0;
+
+      $("tocSelect").hidden = true;
+      $("tocSelect").innerHTML = "";
+      $("speakBtn").hidden = true;
+      $("doneBtn").hidden = true;
+      $("favBtn").hidden = true;
+      $("roadmapBtn").classList.add("active");
+      return;
+    }
+
     const doc = byId.get(state.current) || DATA[0];
     state.current = doc.id;
     LS.set("notes_cur", doc.id);
@@ -491,20 +720,41 @@
     }
     document.title = `${doc.shortTitle} — Tài Liệu 20/80`;
 
+    $("doneBtn").hidden = false;
+    $("favBtn").hidden = false;
+    $("roadmapBtn").classList.remove("active");
+
     const headings = [];
     const bodyHtml = renderMarkdown(doc.md, headings);
 
-    // Header meta cho bài động từ
+    // Header meta: hiện pill tầng cho mọi tài liệu + metadata chi tiết cho động từ
+    const tierObj = tierById.get(doc.tierId);
+    const tierPill = tierObj
+      ? `<button type="button" class="meta-pill tier-pill ${esc(tierObj.id)}" data-pick-tier="${esc(tierObj.id)}" title="Lọc theo ${esc(
+          tierObj.label
+        )}">${esc(tierObj.icon)} ${esc(tierObj.label)}</button>`
+      : "";
     let metaBar = "";
     if (doc.kind === "verb") {
       const grp = groupById.get(doc.group);
       const overview = byId.get("100_dong_tu_thong_dung_20_80");
       metaBar = `<div class="doc-meta-bar">
+        ${tierPill}
         ${grp ? `<span class="meta-pill pri">⚡ ${esc(grp.short)}</span>` : ""}
         ${doc.stt ? `<span class="meta-pill">#${doc.stt} / 98</span>` : ""}
         ${doc.forms ? `<span class="meta-pill">V2/V3: <b>${esc(doc.forms)}</b></span>` : ""}
         ${doc.phrasal ? `<span class="meta-pill">${esc(doc.phrasal)}</span>` : ""}
-        ${overview ? `<a class="meta-pill link" href="#${encodeURIComponent(overview.id)}" data-nav-doc="${esc(overview.id)}">↩ Danh sách ~100 động từ</a>` : ""}
+        ${
+          overview
+            ? `<a class="meta-pill link" href="#${encodeURIComponent(overview.id)}" data-nav-doc="${esc(overview.id)}">↩ Danh sách ~100 động từ</a>`
+            : `<button type="button" class="meta-pill link" data-open-roadmap="1">🎯 Lộ trình 3 Tầng</button>`
+        }
+      </div>`;
+    } else if (tierPill) {
+      metaBar = `<div class="doc-meta-bar">
+        ${tierPill}
+        <span class="meta-pill">${esc(tierObj.coverage)}</span>
+        <button type="button" class="meta-pill link" data-open-roadmap="1">🎯 Xem Lộ trình 3 Tầng</button>
       </div>`;
     }
 
@@ -530,7 +780,7 @@
           </div>`
         : "";
 
-    content.innerHTML = `<article class="doc">${metaBar}<div id="docBody">${bodyHtml}</div>${footHtml}</article>`;
+    content.innerHTML = `${stripHtml}<article class="doc">${metaBar}<div id="docBody">${bodyHtml}</div>${footHtml}</article>`;
     content.scrollTop = 0;
 
     const docBody = $("docBody");
@@ -599,10 +849,21 @@
 
   // ---------- Navigation ----------
   function openDoc(id, ensureVisible = false) {
+    if (id === ROADMAP_ID) {
+      state.current = ROADMAP_ID;
+      closeMobileSidebar();
+      renderDoc();
+      renderList();
+      return;
+    }
     if (!byId.has(id)) return;
     state.current = id;
     if (ensureVisible) {
       const target = byId.get(id);
+      if (state.tier !== "all" && target.tierId !== state.tier) {
+        state.tier = "all";
+        LS.set("notes_tier", state.tier);
+      }
       if (!matchScope(target)) {
         state.cat = "all";
         state.group = "all";
@@ -617,6 +878,11 @@
 
   function go(step) {
     const list = filtered().length ? filtered() : DATA;
+    if (state.current === ROADMAP_ID) {
+      const target = step > 0 ? list[0] : list[list.length - 1];
+      if (target) openDoc(target.id);
+      return;
+    }
     let idx = list.findIndex((d) => d.id === state.current);
     idx = idx === -1 ? 0 : (idx + step + list.length) % list.length;
     openDoc(list[idx].id);
@@ -655,10 +921,42 @@
   });
 
   content.addEventListener("click", (e) => {
+    const sayBtn = e.target.closest("[data-say]");
+    if (sayBtn) {
+      say(sayBtn.dataset.say);
+      return;
+    }
+    const rmBtn = e.target.closest("[data-open-roadmap]");
+    if (rmBtn) {
+      openDoc(ROADMAP_ID);
+      return;
+    }
+    const filterTierBtn = e.target.closest("[data-filter-tier]");
+    if (filterTierBtn) {
+      const tid = filterTierBtn.dataset.filterTier;
+      setTier(state.tier === tid ? "all" : tid);
+      return;
+    }
+    const pickTierBtn = e.target.closest("[data-pick-tier]");
+    if (pickTierBtn) {
+      const tid = pickTierBtn.dataset.pickTier;
+      setTier(state.tier === tid ? "all" : tid);
+      return;
+    }
     const nav = e.target.closest("[data-nav-doc]");
     if (!nav) return;
     e.preventDefault();
     openDoc(nav.dataset.navDoc, true);
+  });
+
+  $("roadmapBtn").addEventListener("click", () => {
+    openDoc(ROADMAP_ID);
+  });
+
+  $("tierSwitch").addEventListener("click", (e) => {
+    const btn = e.target.closest(".tier-btn");
+    if (!btn) return;
+    setTier(btn.dataset.tier);
   });
 
   $("catSwitch").addEventListener("click", (e) => {
@@ -719,7 +1017,9 @@
 
   $("doneBtn").addEventListener("click", () => {
     const id = state.current;
+    if (id === ROADMAP_ID) return;
     const doc = byId.get(id);
+    if (!doc) return;
     if (state.done.has(id)) {
       state.done.delete(id);
       toast(`Đã bỏ đánh dấu "${doc.shortTitle}"`);
@@ -729,12 +1029,17 @@
     }
     saveDone();
     updateToolbar(doc);
+    const prevScroll = content.scrollTop;
+    renderDoc();
+    content.scrollTop = prevScroll;
     renderList();
   });
 
   $("favBtn").addEventListener("click", () => {
     const id = state.current;
+    if (id === ROADMAP_ID) return;
     const doc = byId.get(id);
+    if (!doc) return;
     if (state.favs.has(id)) {
       state.favs.delete(id);
       toast(`Đã bỏ yêu thích "${doc.shortTitle}"`);
@@ -775,10 +1080,13 @@
     const fresh = loadPersisted();
     state.done = fresh.done;
     state.favs = fresh.favs;
+    if (["all", "t1", "t2", "t3"].includes(fresh.tier)) state.tier = fresh.tier;
     const t = LS.get("theme", null);
     if (t) root.dataset.theme = t;
     syncThemeBtn();
+    const prevScroll = content.scrollTop;
     renderDoc();
+    content.scrollTop = prevScroll;
     renderList();
   });
 
