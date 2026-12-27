@@ -1,850 +1,830 @@
 {
-  "groups": [
-    {
-      "id": "g1",
-      "num": 1,
-      "label": "Nhóm 1: Hành động cơ bản (Basic action)",
-      "short": "1. Hành động cơ bản"
-    },
-    {
-      "id": "g2",
-      "num": 2,
-      "label": "Nhóm 2: Suy nghĩ & cảm xúc (Thinking & feeling)",
-      "short": "2. Suy nghĩ & cảm xúc"
-    },
-    {
-      "id": "g3",
-      "num": 3,
-      "label": "Nhóm 3: Giao tiếp (Communication)",
-      "short": "3. Giao tiếp"
-    },
-    {
-      "id": "g4",
-      "num": 4,
-      "label": "Nhóm 4: Di chuyển (Movement)",
-      "short": "4. Di chuyển"
-    },
-    {
-      "id": "g5",
-      "num": 5,
-      "label": "Nhóm 5: Sinh hoạt hằng ngày (Everyday life)",
-      "short": "5. Sinh hoạt hằng ngày"
-    },
-    {
-      "id": "g6",
-      "num": 6,
-      "label": "Nhóm 6: Thay đổi & hành động dự án (Change & action)",
-      "short": "6. Thay đổi & hành động dự án"
-    },
-    {
-      "id": "g7",
-      "num": 7,
-      "label": "Nhóm 7: Hỗ trợ & học tập (Helper & learning)",
-      "short": "7. Hỗ trợ & học tập"
-    },
-    {
-      "id": "g8",
-      "num": 8,
-      "label": "Nhóm 8: Quyết định & quan điểm (Deciding & opinion)",
-      "short": "8. Quyết định & quan điểm"
-    },
-    {
-      "id": "g9",
-      "num": 9,
-      "label": "Nhóm 9: Xã hội & tương tác (Social)",
-      "short": "9. Xã hội & tương tác"
-    },
-    {
-      "id": "g10",
-      "num": 10,
-      "label": "Nhóm 10: Công nghệ & đời sống số (Digital & modern)",
-      "short": "10. Công nghệ & đời sống số"
-    }
-  ],
   "verbs": {
+    "be": {
+      "tier": 1,
+      "order": 1,
+      "forms": "was, were / been",
+      "vi": "thì, là, ở, tồn tại",
+      "phrasal": "60 cụm"
+    },
+    "have": {
+      "tier": 1,
+      "order": 2,
+      "forms": "had / had",
+      "vi": "có, ăn uống, trải qua",
+      "phrasal": "56 cụm"
+    },
+    "do": {
+      "tier": 1,
+      "order": 3,
+      "forms": "did / done",
+      "vi": "làm, thực hiện",
+      "phrasal": "55 cụm"
+    },
     "get": {
-      "stt": 1,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 4,
       "forms": "got / got (gotten)",
       "vi": "lấy, nhận, trở nên",
-      "phrasal": "16 cụm"
+      "phrasal": "115 cụm"
     },
     "go": {
-      "stt": 2,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 5,
       "forms": "went / gone",
       "vi": "đi",
-      "phrasal": "14 cụm"
+      "phrasal": "82 cụm"
     },
     "come": {
-      "stt": 3,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 6,
       "forms": "came / come",
       "vi": "đến, tới",
-      "phrasal": "13 cụm"
+      "phrasal": "54 cụm"
     },
     "take": {
-      "stt": 4,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 7,
       "forms": "took / taken",
       "vi": "lấy, cầm, mất (thời gian)",
-      "phrasal": "14 cụm"
+      "phrasal": "52 cụm"
     },
     "make": {
-      "stt": 5,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 8,
       "forms": "made / made",
       "vi": "làm, tạo ra, khiến",
-      "phrasal": "8 cụm"
+      "phrasal": "50 cụm"
     },
     "give": {
-      "stt": 6,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 9,
       "forms": "gave / given",
       "vi": "đưa, cho, trao",
-      "phrasal": "7 cụm"
+      "phrasal": "46 cụm"
     },
     "put": {
-      "stt": 7,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 10,
       "forms": "put / put",
       "vi": "đặt, để",
-      "phrasal": "12 cụm"
+      "phrasal": "48 cụm"
     },
     "keep": {
-      "stt": 8,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 11,
       "forms": "kept / kept",
       "vi": "giữ, duy trì",
-      "phrasal": "9 cụm"
+      "phrasal": "44 cụm"
     },
     "let": {
-      "stt": 9,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 12,
       "forms": "let / let",
       "vi": "để, cho phép",
-      "phrasal": "7 cụm"
+      "phrasal": "42 cụm"
     },
     "set": {
-      "stt": 10,
-      "group": "g1",
-      "groupNum": 1,
+      "tier": 1,
+      "order": 13,
       "forms": "set / set",
       "vi": "đặt, thiết lập",
-      "phrasal": "9 cụm"
+      "phrasal": "44 cụm"
+    },
+    "see": {
+      "tier": 1,
+      "order": 14,
+      "forms": "saw / seen",
+      "vi": "thấy, hiểu, gặp",
+      "phrasal": "48 cụm"
+    },
+    "look": {
+      "tier": 1,
+      "order": 15,
+      "forms": "looked / looked",
+      "vi": "nhìn, trông có vẻ",
+      "phrasal": "58 cụm"
     },
     "know": {
-      "stt": 11,
-      "group": "g2",
-      "groupNum": 2,
+      "tier": 1,
+      "order": 16,
       "forms": "knew / known",
       "vi": "biết",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "32 cụm"
     },
     "think": {
-      "stt": 12,
-      "group": "g2",
-      "groupNum": 2,
+      "tier": 1,
+      "order": 17,
       "forms": "thought / thought",
       "vi": "nghĩ, suy nghĩ",
-      "phrasal": "5 cụm"
+      "phrasal": "34 cụm"
     },
     "feel": {
-      "stt": 13,
-      "group": "g2",
-      "groupNum": 2,
+      "tier": 1,
+      "order": 18,
       "forms": "felt / felt",
       "vi": "cảm thấy",
-      "phrasal": "2 cụm"
+      "phrasal": "30 cụm"
     },
     "want": {
-      "stt": 14,
-      "group": "g2",
-      "groupNum": 2,
+      "tier": 1,
+      "order": 19,
       "forms": "wanted / wanted",
       "vi": "muốn",
-      "phrasal": "2 cụm"
+      "phrasal": "28 cụm"
     },
     "need": {
-      "stt": 15,
-      "group": "g2",
-      "groupNum": 2,
+      "tier": 1,
+      "order": 20,
       "forms": "needed / needed",
       "vi": "cần",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "love": {
-      "stt": 16,
-      "group": "g2",
-      "groupNum": 2,
-      "forms": "loved / loved",
-      "vi": "yêu, rất thích",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "28 cụm"
     },
     "like": {
-      "stt": 17,
-      "group": "g2",
-      "groupNum": 2,
+      "tier": 1,
+      "order": 21,
       "forms": "liked / liked",
       "vi": "thích",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "hate": {
-      "stt": 18,
-      "group": "g2",
-      "groupNum": 2,
-      "forms": "hated / hated",
-      "vi": "ghét",
-      "phrasal": "1 cụm"
+      "phrasal": "30 cụm"
     },
     "mean": {
-      "stt": 19,
-      "group": "g2",
-      "groupNum": 2,
+      "tier": 1,
+      "order": 22,
       "forms": "meant / meant",
       "vi": "có nghĩa là, ý là",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "28 cụm"
     },
     "understand": {
-      "stt": 20,
-      "group": "g2",
-      "groupNum": 2,
+      "tier": 1,
+      "order": 23,
       "forms": "understood / understood",
       "vi": "hiểu",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "28 cụm"
     },
     "say": {
-      "stt": 21,
-      "group": "g3",
-      "groupNum": 3,
+      "tier": 1,
+      "order": 24,
       "forms": "said / said",
       "vi": "nói (nội dung)",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "32 cụm"
     },
     "tell": {
-      "stt": 22,
-      "group": "g3",
-      "groupNum": 3,
+      "tier": 1,
+      "order": 25,
       "forms": "told / told",
       "vi": "kể, bảo, nói với ai",
-      "phrasal": "3 cụm"
+      "phrasal": "34 cụm"
     },
     "ask": {
-      "stt": 23,
-      "group": "g3",
-      "groupNum": 3,
+      "tier": 1,
+      "order": 26,
       "forms": "asked / asked",
       "vi": "hỏi, yêu cầu",
-      "phrasal": "5 cụm"
+      "phrasal": "32 cụm"
     },
     "speak": {
-      "stt": 24,
-      "group": "g3",
-      "groupNum": 3,
+      "tier": 1,
+      "order": 27,
       "forms": "spoke / spoken",
       "vi": "nói (ngôn ngữ / phát biểu)",
-      "phrasal": "3 cụm"
+      "phrasal": "32 cụm"
     },
     "talk": {
-      "stt": 25,
-      "group": "g3",
-      "groupNum": 3,
+      "tier": 1,
+      "order": 28,
       "forms": "talked / talked",
       "vi": "nói chuyện, trao đổi",
-      "phrasal": "6 cụm"
-    },
-    "answer": {
-      "stt": 26,
-      "group": "g3",
-      "groupNum": 3,
-      "forms": "answered / answered",
-      "vi": "trả lời",
-      "phrasal": "3 cụm"
-    },
-    "explain": {
-      "stt": 27,
-      "group": "g3",
-      "groupNum": 3,
-      "forms": "explained / explained",
-      "vi": "giải thích",
-      "phrasal": "1 cụm"
+      "phrasal": "34 cụm"
     },
     "call": {
-      "stt": 28,
-      "group": "g3",
-      "groupNum": 3,
+      "tier": 1,
+      "order": 29,
       "forms": "called / called",
       "vi": "gọi điện, gọi",
-      "phrasal": "7 cụm"
-    },
-    "write": {
-      "stt": 29,
-      "group": "g3",
-      "groupNum": 3,
-      "forms": "wrote / written",
-      "vi": "viết",
-      "phrasal": "5 cụm"
-    },
-    "read": {
-      "stt": 30,
-      "group": "g3",
-      "groupNum": 3,
-      "forms": "read / read (đọc /red/)",
-      "vi": "đọc",
-      "phrasal": "5 cụm"
-    },
-    "walk": {
-      "stt": 31,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "walked / walked",
-      "vi": "đi bộ",
-      "phrasal": "5 cụm"
+      "phrasal": "38 cụm"
     },
     "run": {
-      "stt": 32,
-      "group": "g4",
-      "groupNum": 4,
+      "tier": 1,
+      "order": 30,
       "forms": "ran / run",
       "vi": "chạy, vận hành",
-      "phrasal": "11 cụm"
-    },
-    "drive": {
-      "stt": 33,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "drove / driven",
-      "vi": "lái xe (ô tô)",
-      "phrasal": "4 cụm"
-    },
-    "ride": {
-      "stt": 34,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "rode / ridden",
-      "vi": "đi, lái (xe máy, xe đạp)",
-      "phrasal": "3 cụm"
-    },
-    "fly": {
-      "stt": 35,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "flew / flown",
-      "vi": "bay",
-      "phrasal": "4 cụm"
-    },
-    "sit": {
-      "stt": 36,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "sat / sat",
-      "vi": "ngồi",
-      "phrasal": "6 cụm"
-    },
-    "stand": {
-      "stt": 37,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "stood / stood",
-      "vi": "đứng",
-      "phrasal": "7 cụm"
-    },
-    "move": {
-      "stt": 38,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "moved / moved",
-      "vi": "di chuyển, chuyển chỗ",
-      "phrasal": "6 cụm"
-    },
-    "stop": {
-      "stt": 39,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "stopped / stopped",
-      "vi": "dừng lại",
-      "phrasal": "4 cụm"
-    },
-    "arrive": {
-      "stt": 40,
-      "group": "g4",
-      "groupNum": 4,
-      "forms": "arrived / arrived",
-      "vi": "đến nơi",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "eat": {
-      "stt": 41,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "ate / eaten",
-      "vi": "ăn",
-      "phrasal": "4 cụm"
-    },
-    "drink": {
-      "stt": 42,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "drank / drunk",
-      "vi": "uống",
-      "phrasal": "3 cụm"
-    },
-    "cook": {
-      "stt": 43,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "cooked / cooked",
-      "vi": "nấu ăn",
-      "phrasal": "1 cụm"
-    },
-    "sleep": {
-      "stt": 44,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "slept / slept",
-      "vi": "ngủ",
-      "phrasal": "5 cụm"
-    },
-    "wake": {
-      "stt": 45,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "woke / woken",
-      "vi": "thức dậy (`wake up`)",
-      "phrasal": "2 cụm"
-    },
-    "wash": {
-      "stt": 46,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "washed / washed",
-      "vi": "rửa, giặt",
-      "phrasal": "5 cụm"
-    },
-    "clean": {
-      "stt": 47,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "cleaned / cleaned",
-      "vi": "dọn dẹp, lau chùi",
-      "phrasal": "4 cụm"
-    },
-    "buy": {
-      "stt": 48,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "bought / bought",
-      "vi": "mua",
-      "phrasal": "4 cụm"
-    },
-    "pay": {
-      "stt": 49,
-      "group": "g5",
-      "groupNum": 5,
-      "forms": "paid / paid",
-      "vi": "trả tiền, thanh toán",
-      "phrasal": "6 cụm"
+      "phrasal": "46 cụm"
     },
     "work": {
-      "stt": 50,
-      "group": "g5",
-      "groupNum": 5,
+      "tier": 1,
+      "order": 31,
       "forms": "worked / worked",
       "vi": "làm việc, hoạt động",
-      "phrasal": "7 cụm"
-    },
-    "start": {
-      "stt": 51,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "started / started",
-      "vi": "bắt đầu",
-      "phrasal": "4 cụm"
-    },
-    "open": {
-      "stt": 53,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "opened / opened",
-      "vi": "mở",
-      "phrasal": "3 cụm"
-    },
-    "close": {
-      "stt": 54,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "closed / closed",
-      "vi": "đóng",
-      "phrasal": "5 cụm"
-    },
-    "finish": {
-      "stt": 55,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "finished / finished",
-      "vi": "hoàn thành, kết thúc",
-      "phrasal": "3 cụm"
-    },
-    "break": {
-      "stt": 56,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "broke / broken",
-      "vi": "làm vỡ, hỏng, nghỉ giải lao",
-      "phrasal": "7 cụm"
-    },
-    "fix": {
-      "stt": 57,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "fixed / fixed",
-      "vi": "sửa chữa, khắc phục",
-      "phrasal": "2 cụm"
-    },
-    "build": {
-      "stt": 58,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "built / built",
-      "vi": "xây dựng",
-      "phrasal": "3 cụm"
-    },
-    "create": {
-      "stt": 59,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "created / created",
-      "vi": "tạo ra, sáng tạo",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "change": {
-      "stt": 60,
-      "group": "g6",
-      "groupNum": 6,
-      "forms": "changed / changed",
-      "vi": "thay đổi",
-      "phrasal": "4 cụm"
-    },
-    "help": {
-      "stt": 61,
-      "group": "g7",
-      "groupNum": 7,
-      "forms": "helped / helped",
-      "vi": "giúp đỡ",
-      "phrasal": "1 cụm"
-    },
-    "try": {
-      "stt": 62,
-      "group": "g7",
-      "groupNum": 7,
-      "forms": "tried / tried",
-      "vi": "thử, cố gắng",
-      "phrasal": "3 cụm"
-    },
-    "learn": {
-      "stt": 63,
-      "group": "g7",
-      "groupNum": 7,
-      "forms": "learned / learned (hoặc learnt)",
-      "vi": "học",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "teach": {
-      "stt": 64,
-      "group": "g7",
-      "groupNum": 7,
-      "forms": "taught / taught",
-      "vi": "dạy",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "show": {
-      "stt": 65,
-      "group": "g7",
-      "groupNum": 7,
-      "forms": "showed / shown",
-      "vi": "chỉ, cho xem, trình bày",
-      "phrasal": "4 cụm"
+      "phrasal": "38 cụm"
     },
     "find": {
-      "stt": 66,
-      "group": "g7",
-      "groupNum": 7,
+      "tier": 1,
+      "order": 32,
       "forms": "found / found",
       "vi": "tìm thấy",
-      "phrasal": "1 cụm"
-    },
-    "lose": {
-      "stt": 67,
-      "group": "g7",
-      "groupNum": 7,
-      "forms": "lost / lost",
-      "vi": "mất, thua",
-      "phrasal": "1 cụm"
+      "phrasal": "32 cụm"
     },
     "use": {
-      "stt": 68,
-      "group": "g7",
-      "groupNum": 7,
+      "tier": 1,
+      "order": 33,
       "forms": "used / used",
       "vi": "sử dụng",
-      "phrasal": "1 cụm"
+      "phrasal": "30 cụm"
+    },
+    "try": {
+      "tier": 1,
+      "order": 34,
+      "forms": "tried / tried",
+      "vi": "thử, cố gắng",
+      "phrasal": "30 cụm"
+    },
+    "help": {
+      "tier": 1,
+      "order": 35,
+      "forms": "helped / helped",
+      "vi": "giúp đỡ",
+      "phrasal": "30 cụm"
+    },
+    "turn": {
+      "tier": 2,
+      "order": 1,
+      "forms": "turned / turned",
+      "vi": "xoay, rẽ, chuyển, bật/tắt",
+      "phrasal": "46 cụm"
+    },
+    "bring": {
+      "tier": 2,
+      "order": 2,
+      "forms": "brought / brought",
+      "vi": "mang lại, đưa đến",
+      "phrasal": "44 cụm"
+    },
+    "leave": {
+      "tier": 2,
+      "order": 3,
+      "forms": "left / left",
+      "vi": "rời đi, để lại",
+      "phrasal": "40 cụm"
+    },
+    "pick": {
+      "tier": 2,
+      "order": 4,
+      "forms": "picked / picked",
+      "vi": "chọn, nhặt, đón",
+      "phrasal": "42 cụm"
+    },
+    "check": {
+      "tier": 2,
+      "order": 5,
+      "forms": "checked / checked",
+      "vi": "kiểm tra, rà soát",
+      "phrasal": "42 cụm"
+    },
+    "hold": {
+      "tier": 2,
+      "order": 6,
+      "forms": "held / held",
+      "vi": "giữ, cầm, tổ chức",
+      "phrasal": "45 cụm"
+    },
+    "play": {
+      "tier": 2,
+      "order": 7,
+      "forms": "played / played",
+      "vi": "chơi, đóng vai, phát",
+      "phrasal": "44 cụm"
+    },
+    "wear": {
+      "tier": 2,
+      "order": 8,
+      "forms": "wore / worn",
+      "vi": "mặc, đeo, mòn",
+      "phrasal": "38 cụm"
+    },
+    "hear": {
+      "tier": 2,
+      "order": 9,
+      "forms": "heard / heard",
+      "vi": "nghe thấy",
+      "phrasal": "28 cụm"
+    },
+    "listen": {
+      "tier": 2,
+      "order": 10,
+      "forms": "listened / listened",
+      "vi": "lắng nghe",
+      "phrasal": "26 cụm"
+    },
+    "watch": {
+      "tier": 2,
+      "order": 11,
+      "forms": "watched / watched",
+      "vi": "xem, theo dõi, canh chừng",
+      "phrasal": "32 cụm"
+    },
+    "stay": {
+      "tier": 2,
+      "order": 12,
+      "forms": "stayed / stayed",
+      "vi": "ở lại, duy trì",
+      "phrasal": "32 cụm"
+    },
+    "spend": {
+      "tier": 2,
+      "order": 13,
+      "forms": "spent / spent",
+      "vi": "dành (thời gian), tiêu (tiền)",
+      "phrasal": "28 cụm"
+    },
+    "happen": {
+      "tier": 2,
+      "order": 14,
+      "forms": "happened / happened",
+      "vi": "xảy ra, tình cờ",
+      "phrasal": "28 cụm"
+    },
+    "become": {
+      "tier": 2,
+      "order": 15,
+      "forms": "became / become",
+      "vi": "trở nên, trở thành",
+      "phrasal": "30 cụm"
+    },
+    "love": {
+      "tier": 2,
+      "order": 16,
+      "forms": "loved / loved",
+      "vi": "yêu, rất thích",
+      "phrasal": "12 cụm"
+    },
+    "hate": {
+      "tier": 2,
+      "order": 17,
+      "forms": "hated / hated",
+      "vi": "ghét",
+      "phrasal": "11 cụm"
+    },
+    "answer": {
+      "tier": 2,
+      "order": 18,
+      "forms": "answered / answered",
+      "vi": "trả lời",
+      "phrasal": "12 cụm"
+    },
+    "explain": {
+      "tier": 2,
+      "order": 19,
+      "forms": "explained / explained",
+      "vi": "giải thích",
+      "phrasal": "11 cụm"
+    },
+    "write": {
+      "tier": 2,
+      "order": 20,
+      "forms": "wrote / written",
+      "vi": "viết",
+      "phrasal": "14 cụm"
+    },
+    "read": {
+      "tier": 2,
+      "order": 21,
+      "forms": "read / read (đọc /red/)",
+      "vi": "đọc",
+      "phrasal": "14 cụm"
+    },
+    "walk": {
+      "tier": 2,
+      "order": 22,
+      "forms": "walked / walked",
+      "vi": "đi bộ",
+      "phrasal": "14 cụm"
+    },
+    "drive": {
+      "tier": 2,
+      "order": 23,
+      "forms": "drove / driven",
+      "vi": "lái xe (ô tô)",
+      "phrasal": "14 cụm"
+    },
+    "ride": {
+      "tier": 2,
+      "order": 24,
+      "forms": "rode / ridden",
+      "vi": "đi, lái (xe máy, xe đạp)",
+      "phrasal": "12 cụm"
+    },
+    "fly": {
+      "tier": 2,
+      "order": 25,
+      "forms": "flew / flown",
+      "vi": "bay",
+      "phrasal": "13 cụm"
+    },
+    "sit": {
+      "tier": 2,
+      "order": 26,
+      "forms": "sat / sat",
+      "vi": "ngồi",
+      "phrasal": "14 cụm"
+    },
+    "stand": {
+      "tier": 2,
+      "order": 27,
+      "forms": "stood / stood",
+      "vi": "đứng",
+      "phrasal": "16 cụm"
+    },
+    "move": {
+      "tier": 2,
+      "order": 28,
+      "forms": "moved / moved",
+      "vi": "di chuyển, chuyển chỗ",
+      "phrasal": "16 cụm"
+    },
+    "stop": {
+      "tier": 2,
+      "order": 29,
+      "forms": "stopped / stopped",
+      "vi": "dừng lại",
+      "phrasal": "14 cụm"
+    },
+    "arrive": {
+      "tier": 2,
+      "order": 30,
+      "forms": "arrived / arrived",
+      "vi": "đến nơi",
+      "phrasal": "8 cụm"
+    },
+    "eat": {
+      "tier": 2,
+      "order": 31,
+      "forms": "ate / eaten",
+      "vi": "ăn",
+      "phrasal": "14 cụm"
+    },
+    "drink": {
+      "tier": 2,
+      "order": 32,
+      "forms": "drank / drunk",
+      "vi": "uống",
+      "phrasal": "13 cụm"
+    },
+    "cook": {
+      "tier": 2,
+      "order": 33,
+      "forms": "cooked / cooked",
+      "vi": "nấu ăn",
+      "phrasal": "12 cụm"
+    },
+    "sleep": {
+      "tier": 2,
+      "order": 34,
+      "forms": "slept / slept",
+      "vi": "ngủ",
+      "phrasal": "14 cụm"
+    },
+    "wake": {
+      "tier": 2,
+      "order": 35,
+      "forms": "woke / woken",
+      "vi": "thức dậy (`wake up`)",
+      "phrasal": "12 cụm"
+    },
+    "wash": {
+      "tier": 2,
+      "order": 36,
+      "forms": "washed / washed",
+      "vi": "rửa, giặt",
+      "phrasal": "14 cụm"
+    },
+    "clean": {
+      "tier": 2,
+      "order": 37,
+      "forms": "cleaned / cleaned",
+      "vi": "dọn dẹp, lau chùi",
+      "phrasal": "13 cụm"
+    },
+    "buy": {
+      "tier": 2,
+      "order": 38,
+      "forms": "bought / bought",
+      "vi": "mua",
+      "phrasal": "13 cụm"
+    },
+    "pay": {
+      "tier": 2,
+      "order": 39,
+      "forms": "paid / paid",
+      "vi": "trả tiền, thanh toán",
+      "phrasal": "15 cụm"
+    },
+    "start": {
+      "tier": 2,
+      "order": 40,
+      "forms": "started / started",
+      "vi": "bắt đầu",
+      "phrasal": "14 cụm"
+    },
+    "open": {
+      "tier": 2,
+      "order": 41,
+      "forms": "opened / opened",
+      "vi": "mở",
+      "phrasal": "14 cụm"
+    },
+    "close": {
+      "tier": 2,
+      "order": 42,
+      "forms": "closed / closed",
+      "vi": "đóng",
+      "phrasal": "14 cụm"
+    },
+    "finish": {
+      "tier": 2,
+      "order": 43,
+      "forms": "finished / finished",
+      "vi": "hoàn thành, kết thúc",
+      "phrasal": "12 cụm"
+    },
+    "break": {
+      "tier": 2,
+      "order": 44,
+      "forms": "broke / broken",
+      "vi": "làm vỡ, hỏng, nghỉ giải lao",
+      "phrasal": "18 cụm"
+    },
+    "change": {
+      "tier": 2,
+      "order": 45,
+      "forms": "changed / changed",
+      "vi": "thay đổi",
+      "phrasal": "14 cụm"
+    },
+    "learn": {
+      "tier": 2,
+      "order": 46,
+      "forms": "learned / learned (hoặc learnt)",
+      "vi": "học",
+      "phrasal": "9 cụm"
+    },
+    "teach": {
+      "tier": 2,
+      "order": 47,
+      "forms": "taught / taught",
+      "vi": "dạy",
+      "phrasal": "9 cụm"
+    },
+    "show": {
+      "tier": 2,
+      "order": 48,
+      "forms": "showed / shown",
+      "vi": "chỉ, cho xem, trình bày",
+      "phrasal": "12 cụm"
+    },
+    "lose": {
+      "tier": 2,
+      "order": 49,
+      "forms": "lost / lost",
+      "vi": "mất, thua",
+      "phrasal": "12 cụm"
     },
     "share": {
-      "stt": 69,
-      "group": "g7",
-      "groupNum": 7,
+      "tier": 2,
+      "order": 50,
       "forms": "shared / shared",
       "vi": "chia sẻ",
-      "phrasal": "1 cụm"
+      "phrasal": "10 cụm"
     },
     "remember": {
-      "stt": 70,
-      "group": "g7",
-      "groupNum": 7,
+      "tier": 2,
+      "order": 51,
       "forms": "remembered / remembered",
       "vi": "nhớ",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "9 cụm"
     },
     "decide": {
-      "stt": 71,
-      "group": "g8",
-      "groupNum": 8,
+      "tier": 2,
+      "order": 52,
       "forms": "decided / decided",
       "vi": "quyết định",
-      "phrasal": "2 cụm"
+      "phrasal": "10 cụm"
     },
     "choose": {
-      "stt": 72,
-      "group": "g8",
-      "groupNum": 8,
+      "tier": 2,
+      "order": 53,
       "forms": "chose / chosen",
       "vi": "chọn lựa",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "plan": {
-      "stt": 73,
-      "group": "g8",
-      "groupNum": 8,
-      "forms": "planned / planned",
-      "vi": "lên kế hoạch",
-      "phrasal": "3 cụm"
+      "phrasal": "10 cụm"
     },
     "hope": {
-      "stt": 74,
-      "group": "g8",
-      "groupNum": 8,
+      "tier": 2,
+      "order": 54,
       "forms": "hoped / hoped",
       "vi": "hy vọng",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "10 cụm"
     },
     "wish": {
-      "stt": 75,
-      "group": "g8",
-      "groupNum": 8,
+      "tier": 2,
+      "order": 55,
       "forms": "wished / wished",
       "vi": "ước, chúc",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "10 cụm"
     },
     "believe": {
-      "stt": 76,
-      "group": "g8",
-      "groupNum": 8,
+      "tier": 2,
+      "order": 56,
       "forms": "believed / believed",
       "vi": "tin, tin tưởng",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "agree": {
-      "stt": 77,
-      "group": "g8",
-      "groupNum": 8,
-      "forms": "agreed / agreed",
-      "vi": "đồng ý",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "disagree": {
-      "stt": 78,
-      "group": "g8",
-      "groupNum": 8,
-      "forms": "disagreed / disagreed",
-      "vi": "không đồng ý",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "10 cụm"
     },
     "forget": {
-      "stt": 79,
-      "group": "g8",
-      "groupNum": 8,
+      "tier": 2,
+      "order": 57,
       "forms": "forgot / forgotten",
       "vi": "quên",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "11 cụm"
     },
     "guess": {
-      "stt": 80,
-      "group": "g8",
-      "groupNum": 8,
+      "tier": 2,
+      "order": 58,
       "forms": "guessed / guessed",
       "vi": "đoán",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "10 cụm"
     },
     "meet": {
-      "stt": 81,
-      "group": "g9",
-      "groupNum": 9,
+      "tier": 2,
+      "order": 59,
       "forms": "met / met",
       "vi": "gặp gỡ, họp",
-      "phrasal": "1 cụm"
+      "phrasal": "18 cụm"
     },
     "visit": {
-      "stt": 82,
-      "group": "g9",
-      "groupNum": 9,
+      "tier": 2,
+      "order": 60,
       "forms": "visited / visited",
       "vi": "ghé thăm",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "12 cụm"
     },
     "join": {
-      "stt": 83,
-      "group": "g9",
-      "groupNum": 9,
+      "tier": 2,
+      "order": 61,
       "forms": "joined / joined",
       "vi": "tham gia",
-      "phrasal": "2 cụm"
+      "phrasal": "14 cụm"
     },
     "invite": {
-      "stt": 84,
-      "group": "g9",
-      "groupNum": 9,
+      "tier": 2,
+      "order": 62,
       "forms": "invited / invited",
       "vi": "mời",
-      "phrasal": "5 cụm"
-    },
-    "celebrate": {
-      "stt": 85,
-      "group": "g9",
-      "groupNum": 9,
-      "forms": "celebrated / celebrated",
-      "vi": "ăn mừng, kỷ niệm",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "13 cụm"
     },
     "thank": {
-      "stt": 86,
-      "group": "g9",
-      "groupNum": 9,
+      "tier": 2,
+      "order": 63,
       "forms": "thanked / thanked",
       "vi": "cảm ơn",
-      "phrasal": "0 (V + giới từ)"
-    },
-    "apologize": {
-      "stt": 87,
-      "group": "g9",
-      "groupNum": 9,
-      "forms": "apologized / apologized",
-      "vi": "xin lỗi",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "13 cụm"
     },
     "promise": {
-      "stt": 88,
-      "group": "g9",
-      "groupNum": 9,
+      "tier": 2,
+      "order": 64,
       "forms": "promised / promised",
       "vi": "hứa",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "13 cụm"
     },
     "wait": {
-      "stt": 89,
-      "group": "g9",
-      "groupNum": 9,
+      "tier": 2,
+      "order": 65,
       "forms": "waited / waited",
       "vi": "chờ đợi",
-      "phrasal": "4 cụm"
+      "phrasal": "15 cụm"
+    },
+    "fix": {
+      "tier": 3,
+      "order": 1,
+      "forms": "fixed / fixed",
+      "vi": "sửa chữa, khắc phục",
+      "phrasal": "12 cụm"
+    },
+    "build": {
+      "tier": 3,
+      "order": 2,
+      "forms": "built / built",
+      "vi": "xây dựng",
+      "phrasal": "12 cụm"
+    },
+    "create": {
+      "tier": 3,
+      "order": 3,
+      "forms": "created / created",
+      "vi": "tạo ra, sáng tạo",
+      "phrasal": "11 cụm"
+    },
+    "plan": {
+      "tier": 3,
+      "order": 4,
+      "forms": "planned / planned",
+      "vi": "lên kế hoạch",
+      "phrasal": "11 cụm"
+    },
+    "agree": {
+      "tier": 3,
+      "order": 5,
+      "forms": "agreed / agreed",
+      "vi": "đồng ý",
+      "phrasal": "11 cụm"
+    },
+    "disagree": {
+      "tier": 3,
+      "order": 6,
+      "forms": "disagreed / disagreed",
+      "vi": "không đồng ý",
+      "phrasal": "10 cụm"
+    },
+    "celebrate": {
+      "tier": 3,
+      "order": 7,
+      "forms": "celebrated / celebrated",
+      "vi": "ăn mừng, kỷ niệm",
+      "phrasal": "12 cụm"
+    },
+    "apologize": {
+      "tier": 3,
+      "order": 8,
+      "forms": "apologized / apologized",
+      "vi": "xin lỗi",
+      "phrasal": "12 cụm"
     },
     "search": {
-      "stt": 90,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 9,
       "forms": "searched / searched",
       "vi": "tìm kiếm",
-      "phrasal": "1 cụm"
+      "phrasal": "10 cụm"
     },
     "send": {
-      "stt": 91,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 10,
       "forms": "sent / sent",
       "vi": "gửi",
-      "phrasal": "5 cụm"
+      "phrasal": "14 cụm"
     },
     "type": {
-      "stt": 92,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 11,
       "forms": "typed / typed",
       "vi": "gõ phím",
-      "phrasal": "3 cụm"
+      "phrasal": "9 cụm"
     },
     "click": {
-      "stt": 93,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 12,
       "forms": "clicked / clicked",
       "vi": "nhấn chuột, bấm vào",
-      "phrasal": "3 cụm"
+      "phrasal": "10 cụm"
     },
     "post": {
-      "stt": 94,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 13,
       "forms": "posted / posted",
       "vi": "đăng tải",
-      "phrasal": "1 cụm"
+      "phrasal": "10 cụm"
     },
     "upload": {
-      "stt": 95,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 14,
       "forms": "uploaded / uploaded",
       "vi": "tải lên",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "8 cụm"
     },
     "download": {
-      "stt": 96,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 15,
       "forms": "downloaded / downloaded",
       "vi": "tải xuống",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "8 cụm"
     },
     "save": {
-      "stt": 97,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 16,
       "forms": "saved / saved",
       "vi": "lưu lại, tiết kiệm",
-      "phrasal": "2 cụm"
+      "phrasal": "12 cụm"
     },
     "delete": {
-      "stt": 98,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 17,
       "forms": "deleted / deleted",
       "vi": "xóa",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "9 cụm"
     },
     "reply": {
-      "stt": 99,
-      "group": "g10",
-      "groupNum": 10,
+      "tier": 3,
+      "order": 18,
       "forms": "replied / replied",
       "vi": "phản hồi, trả lời",
-      "phrasal": "0 (V + giới từ)"
+      "phrasal": "9 cụm"
     }
   }
 }

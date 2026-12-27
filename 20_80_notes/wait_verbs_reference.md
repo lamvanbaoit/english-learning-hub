@@ -79,6 +79,6 @@ Nhìn **giới từ hoặc từ đứng ngay sau `wait`** để đoán đúng ng
 
 ## Cách Học Nhanh (Quy Tắc 20/80)
 
-1. **Nhớ giới từ bắt buộc:** luôn là `wait **for** sb/sth` — không bao giờ nói `wait sb` (chỉ có *await sb* mới không cần `for`).
+1. **Nhớ giới từ bắt buộc:** luôn là `wait` **for** sb/sth — không bao giờ nói `wait sb` (chỉ có *await sb* mới không cần `for`).
 2. **Thuộc 4 phrasal verbs cốt lõi:** *wait **up*** (thức chờ / đợi với), *wait **around*** (ngồi chờ mòn mỏi), *wait **on*** (phục vụ bàn), *wait **out*** (chờ cơn bão/khó khăn đi qua).
 3. **Nắm chắc V2/V3:** `wait` → **waited / waited** và quay lại danh sách tổng tại [100_dong_tu_thong_dung_20_80.md](file:///Users/lap14947/Desktop/English/20_80_notes/100_dong_tu_thong_dung_20_80.md).

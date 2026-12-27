@@ -73,6 +73,6 @@ Nhìn **giới từ đứng ngay sau `apologize`** để dùng đúng ngữ phá
 
 ## Cách Học Nhanh (Quy Tắc 20/80)
 
-1. **Nhớ đúng cặp giới từ:** `apologize **to** sb **for** sth` — tuyệt đối không nói `apologize sb` (thiếu `to`).
+1. **Nhớ đúng cặp giới từ:** `apologize` **to** sb **for** sth — tuyệt đối không nói `apologize sb` (thiếu `to`).
 2. **Chọn đúng văn phong:** nói với bạn bè dùng *Sorry / My bad*; gửi email khách hàng hoặc sếp dùng *I apologize for the delay / inconvenience*.
 3. **Nắm chắc V2/V3:** `apologize` → **apologized / apologized** và quay lại danh sách tổng tại [100_dong_tu_thong_dung_20_80.md](file:///Users/lap14947/Desktop/English/20_80_notes/100_dong_tu_thong_dung_20_80.md).
