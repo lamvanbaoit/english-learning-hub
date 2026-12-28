@@ -130,6 +130,7 @@
     cardIdx: 0,
     cardOrder: [],
     cardJustSolved: false,
+    lastPracticeDocId: null,
     drillCtx: null,
   };
 
@@ -202,7 +203,8 @@
     let s = String(raw || "")
       .replace(/[\u2018\u2019\u2032`]/g, "'")
       .replace(/[\u201C\u201D]/g, '"')
-      .replace(/(\d)\.(\d{2})\b/g, "$1:$2");
+      .replace(/(\d)\.(\d{2})\b/g, "$1:$2")
+      .replace(/\b(\d{1,2})h(\d{2})\b/gi, "$1:$2");
     s = s.replace(/([a-zA-Z0-9])[-–—]([a-zA-Z0-9])/g, "$1 $2");
     s = s.replace(/([a-zA-Z0-9])[-–—]([a-zA-Z0-9])/g, "$1 $2");
 
@@ -216,11 +218,13 @@
       .replace(/\bi'm\b/gi, "I am")
       .replace(/\b(you|we|they)'re\b/gi, "$1 are")
       .replace(/\b(i|you|we|they)'ve\b/gi, "$1 have")
-      .replace(/\b(i|you|he|she|it|we|they)'ll\b/gi, "$1 will")
+      .replace(/\b(i|you|he|she|it|we|they|what|who|that|there)'ll\b/gi, "$1 will")
+      .replace(/\b(i|you|he|she|we|they)'d\s+better\b/gi, "$1 had better")
       .replace(/\b(i|you|he|she|we|they)'d\b/gi, "$1 would")
       .replace(/\b(is|are|was|were|do|does|did|have|has|had|could|would|should|must|need)n't\b/gi, "$1 not")
       .replace(/\b(it|he|she|that|there|here|what|who|where|when|how)'s\s+(got|gotten|been)\b/gi, "$1 has $2")
-      .replace(/\b(it|he|she|that|there|here|what|who|where|when|how)'s\b/gi, "$1 is");
+      .replace(/\b(it|he|she|that|there|here|what|who|where|when|how)'s\b/gi, "$1 is")
+      .replace(/\b([a-zA-Z]+)'s\s+(here|there|ready|close|busy|done|gone|over|late|fine|good|great)\b/gi, "$1 is $2");
 
     s = s.replace(/[^a-zA-Z0-9:'\s]/g, " ");
     const parts = s.split(/\s+/).map((w) => w.replace(/^[':]+|[':]+$/g, "")).filter(Boolean);
@@ -322,7 +326,7 @@
     const revealCount = Math.max(0, level - 1);
     let revealedSoFar = 0;
     const masked = words.map((w) => {
-      const m = w.match(/^([^a-zA-Z0-9]*)([a-zA-Z0-9':.-]+)([^a-zA-Z0-9]*)$/);
+      const m = w.match(/^([^a-zA-Z0-9]*)([a-zA-Z0-9]+(?:[':.-][a-zA-Z0-9]+)*)([^a-zA-Z0-9]*)$/);
       if (!m) return w;
       const [, lead, core, trail] = m;
       if (core.length <= 1) return w;
@@ -344,7 +348,7 @@
         <span class="drill-meta-tag">${item.wordCount} từ</span>
       </div>
       <div class="drill-form" ${isSolved ? "hidden" : ""}>
-        <input type="text" class="drill-input" value="" placeholder="Gõ tiếng Anh (${item.wordCount} từ)… Enter để kiểm tra" autocomplete="off" autocapitalize="sentences" spellcheck="false" aria-label="Gõ tiếng Anh cho câu: ${esc(item.viPlain)}" />
+        <input type="text" class="drill-input" lang="en" value="" placeholder="Gõ tiếng Anh (${item.wordCount} từ)… Enter để kiểm tra" autocomplete="off" autocorrect="off" autocapitalize="sentences" spellcheck="false" aria-label="Gõ tiếng Anh cho câu: ${esc(item.viPlain)}" />
         <div class="drill-actions">
           <button type="button" class="drill-btn primary" data-drill-act="check">Kiểm tra</button>
           <button type="button" class="drill-btn" data-drill-act="hint" title="Gợi ý chữ cái đầu / mở dần từng từ">💡 Gợi ý</button>
@@ -362,6 +366,52 @@
     </div>`;
   }
 
+  const VI_DIACRITIC_RE = /[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]/i;
+  function isValidViPromptText(viPlain) {
+    if (!viPlain) return false;
+    if (/^(❌|✗|không\s+(dùng|nói)\b|chứ\s+không\b)/i.test(viPlain)) return false;
+    return VI_DIACRITIC_RE.test(viPlain);
+  }
+
+  function extractDrillPairsFromCell(html, decoder) {
+    const decodeText = (h) => {
+      decoder.innerHTML = h;
+      return decoder.textContent.trim();
+    };
+    // Trường hợp gộp 2 câu: *EN 1* / *EN 2* (VI 1 / VI 2)
+    const dualRe =
+      /^\s*(<strong>\s*<em>[\s\S]*?<\/em>\s*<\/strong>|<em>[\s\S]*?<\/em>)\s*\/\s*(<strong>\s*<em>[\s\S]*?<\/em>\s*<\/strong>|<em>[\s\S]*?<\/em>)\s*\(([^()]+)\)\s*$/;
+    const dm = html.match(dualRe);
+    if (dm && dm[3].includes("/")) {
+      const parts = dm[3].split(/\s*\/\s*/);
+      if (parts.length === 2) {
+        const vi1 = decodeText(parts[0]);
+        const vi2 = decodeText(parts[1]);
+        if (isValidViPromptText(vi1) && isValidViPromptText(vi2)) {
+          return [
+            { enWrapHtml: dm[1], viPlain: vi1 },
+            { enWrapHtml: dm[2], viPlain: vi2 },
+          ];
+        }
+      }
+    }
+
+    const pairRe = /(<strong>\s*<em>[\s\S]*?<\/em>\s*<\/strong>|<em>[\s\S]*?<\/em>)\s*\(([^()]+)\)/g;
+    const rawMatches = [...html.matchAll(pairRe)];
+    if (!rawMatches.length) return [];
+    const leftover = html.replace(pairRe, "").replace(/[,;/\s]+/g, "").trim();
+    if (leftover.includes("<em>")) return [];
+
+    const out = [];
+    for (const m of rawMatches) {
+      const cleanedViHtml = m[2].replace(/\s*[—–-]\s*nhẹ hơn\s*<em>[\s\S]*?<\/em>/i, "");
+      const viPlain = decodeText(cleanedViHtml);
+      if (!isValidViPromptText(viPlain)) return [];
+      out.push({ enWrapHtml: m[1], viPlain });
+    }
+    return out;
+  }
+
   function setupPracticeInDoc(docBody, doc) {
     const items = [];
     const byUid = new Map();
@@ -369,6 +419,8 @@
     const secMap = new Map();
     const solvedSet = getDocSolvedSet(doc.id, false);
     const decoder = document.createElement("div");
+    const docChanged = state.lastPracticeDocId !== doc.id;
+    state.lastPracticeDocId = doc.id;
 
     let curH2 = "";
     let curH2Id = "";
@@ -398,9 +450,8 @@
         const tds = tr.querySelectorAll("td");
         if (tds.length < 3) return;
         const lastTd = tds[tds.length - 1];
-        const pairRe = /(<strong>\s*<em>[\s\S]*?<\/em>\s*<\/strong>|<em>[\s\S]*?<\/em>)\s*\(([^()]+)\)/g;
-        const matches = [...lastTd.innerHTML.matchAll(pairRe)];
-        if (!matches.length) return;
+        const pairs = extractDrillPairsFromCell(lastTd.innerHTML, decoder);
+        if (!pairs.length) return;
 
         let targetPhrase = "";
         let cueEn = "";
@@ -423,13 +474,12 @@
           meaningVi = tds[1].textContent.trim();
         }
 
-        const rowItems = matches.map((m) => {
-          decoder.innerHTML = m[1];
+        const rowItems = pairs.map((p) => {
+          decoder.innerHTML = p.enWrapHtml;
           const enPlain = decoder.textContent.trim();
           const emNode = decoder.querySelector("em");
-          const enInnerHtml = emNode ? emNode.innerHTML : m[1];
-          decoder.innerHTML = m[2];
-          const viPlain = decoder.textContent.trim();
+          const enInnerHtml = emNode ? emNode.innerHTML : p.enWrapHtml;
+          const viPlain = p.viPlain;
           const hash = hashEn(enPlain);
           const uid = `dr-${items.length}`;
           const item = {
@@ -440,7 +490,7 @@
             enInnerHtml,
             viPlain,
             tokens: normalizeEnTokens(enPlain),
-            wordCount: enPlain.split(/\s+/).filter(Boolean).length,
+            wordCount: enPlain.split(/\s+/).filter((w) => /[a-zA-Z0-9]/.test(w)).length,
             partKey,
             h2Id: curH2Id,
             secId,
@@ -475,6 +525,12 @@
     });
 
     state.drillCtx = { doc, items, byUid, sections };
+    if (docChanged) {
+      state.cardIdx = 0;
+      state.cardJustSolved = false;
+      const validScopes = new Set(["p1p2", "all", "p1", "p2", ...sections.map((s) => s.id)]);
+      if (!validScopes.has(state.cardScope)) state.cardScope = "p1p2";
+    }
 
     if (!items.length) {
       $("practiceBtn").hidden = true;
@@ -494,7 +550,7 @@
       stage.className = "flashcard-stage";
       stage.id = "flashcardStage";
       panel.after(stage);
-      rebuildCardDeck(false);
+      rebuildCardDeck(docChanged);
     }
     refreshPracticeHeader();
     if (state.practiceView === "card") renderFlashcardStage();
@@ -660,7 +716,7 @@
       ${item.meaningVi ? `<div class="fc-meaning-sub">Nghĩa cụm / động từ: <strong>${esc(item.meaningVi)}</strong></div>` : ""}
     </div>
     <div class="fc-input-row">
-      <input type="text" class="fc-input" id="fcInput" value="" placeholder="Gõ câu tiếng Anh (${item.wordCount} từ) rồi nhấn Enter…" autocomplete="off" autocapitalize="sentences" spellcheck="false" />
+      <input type="text" class="fc-input" id="fcInput" lang="en" value="" placeholder="Gõ câu tiếng Anh (${item.wordCount} từ) rồi nhấn Enter…" autocomplete="off" autocorrect="off" autocapitalize="sentences" spellcheck="false" />
       <button type="button" class="drill-btn primary" style="height:44px;padding:0 16px" data-fc-act="check">↵ Kiểm tra</button>
     </div>
     <div class="drill-feedback" id="fcFeedback" hidden></div>
@@ -730,7 +786,7 @@
       item.hintLevel = 0;
       markItemSolved(item, true);
       if (state.practiceAudio) say(item.enPlain);
-      // Tự động chuyển con trỏ sang ô chưa gõ kế tiếp trong bảng
+      // Tự động chuyển con trỏ sang ô chưa gõ kế tiếp phía dưới trong bảng
       const allInputs = Array.from(content.querySelectorAll(".drill-item:not(.solved) .drill-input")).filter(
         (el) => el.offsetParent !== null
       );
@@ -738,10 +794,14 @@
         const uid = el.closest(".drill-item")?.dataset.drillUid;
         const it = state.drillCtx?.byUid.get(uid);
         return it && it.idx > item.idx;
-      }) || allInputs[0];
+      });
       if (nextInput) {
         nextInput.focus({ preventScroll: true });
-        nextInput.scrollIntoView({ behavior: "smooth", block: "center" });
+        const cRect = content.getBoundingClientRect();
+        const iRect = nextInput.getBoundingClientRect();
+        if (iRect.bottom > cRect.bottom - 36 || iRect.top < cRect.top + 48) {
+          nextInput.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
       }
     } else {
       input.classList.add("err");
@@ -1294,9 +1354,9 @@
     enhanceEnExamples(docBody);
     $("hideEnBtn").hidden = state.practice;
 
-    // Highlight nếu đang có từ khóa tìm kiếm
+    // Highlight nếu đang có từ khóa tìm kiếm (chỉ hiện thanh nhảy khi có kết quả hiển thị trên màn hình)
     const q = state.query.trim();
-    if (q.length >= 2) {
+    if (q.length >= 2 && !(state.practice && state.practiceView === "card")) {
       const hits = highlightInDoc(docBody, q);
       if (hits > 0) {
         const bar = document.createElement("div");
@@ -1306,9 +1366,9 @@
         docBody.prepend(bar);
         let curMark = -1;
         $("jumpMatchBtn").onclick = () => {
-          const marks = docBody.querySelectorAll("mark");
+          const marks = Array.from(docBody.querySelectorAll("mark")).filter((m) => m.offsetParent !== null);
           if (!marks.length) return;
-          if (curMark >= 0 && marks[curMark]) marks[curMark].classList.remove("cur");
+          docBody.querySelectorAll("mark.cur").forEach((m) => m.classList.remove("cur"));
           curMark = (curMark + 1) % marks.length;
           marks[curMark].classList.add("cur");
           marks[curMark].scrollIntoView({ behavior: "smooth", block: "center" });
@@ -1444,8 +1504,9 @@
       return;
     }
     if (act === "next") {
-      if (state.practiceTodoOnly) {
-        rebuildCardDeck(false);
+      if (state.practiceTodoOnly && state.cardJustSolved) {
+        state.cardOrder = state.cardOrder.filter((uid) => uid !== item.uid);
+        if (state.cardIdx >= state.cardOrder.length) state.cardIdx = 0;
       } else {
         state.cardIdx = (state.cardIdx + 1) % state.cardOrder.length;
       }
@@ -1463,6 +1524,7 @@
       item.hintLevel++;
       if (fb) {
         fb.hidden = false;
+        fb.dataset.mode = "hint";
         fb.innerHTML = `<div>💡 Gợi ý: <span class="drill-hint-code">${esc(buildProgressiveHint(item.enPlain, item.hintLevel))}</span></div>`;
       }
       if (input) input.focus();
@@ -1470,8 +1532,14 @@
     }
     if (act === "reveal") {
       if (fb) {
-        fb.hidden = false;
-        fb.innerHTML = `<div>👁 Đáp án: <em class="drill-en-html">${item.enInnerHtml}</em> — Gõ lại vào ô trên rồi nhấn Enter để ghi nhớ!</div>`;
+        if (!fb.hidden && fb.dataset.mode === "reveal") {
+          fb.hidden = true;
+          fb.dataset.mode = "";
+        } else {
+          fb.hidden = false;
+          fb.dataset.mode = "reveal";
+          fb.innerHTML = `<div>👁 Đáp án: <em class="drill-en-html">${item.enInnerHtml}</em> — Gõ lại vào ô trên rồi nhấn Enter để ghi nhớ!</div>`;
+        }
       }
       if (input) input.focus();
       return;
@@ -1502,6 +1570,7 @@
       } else {
         input.classList.add("err");
         fb.hidden = false;
+        fb.dataset.mode = "diff";
         fb.innerHTML = res.html;
       }
     }
@@ -1590,17 +1659,25 @@
       } else if (act === "hint" && fb) {
         item.hintLevel++;
         fb.hidden = false;
+        fb.dataset.mode = "hint";
         fb.innerHTML = `<div>💡 Gợi ý: <span class="drill-hint-code">${esc(buildProgressiveHint(item.enPlain, item.hintLevel))}</span></div>`;
         if (input) input.focus();
       } else if (act === "listen") {
         say(item.enPlain);
         if (input && !box.classList.contains("solved")) input.focus();
       } else if (act === "reveal" && fb) {
-        fb.hidden = false;
-        fb.innerHTML = `<div>👁 Đáp án: <em class="drill-en-html">${item.enInnerHtml}</em> — Gõ lại vào ô trên rồi nhấn Enter nhé!</div>`;
+        if (!fb.hidden && fb.dataset.mode === "reveal") {
+          fb.hidden = true;
+          fb.dataset.mode = "";
+        } else {
+          fb.hidden = false;
+          fb.dataset.mode = "reveal";
+          fb.innerHTML = `<div>👁 Đáp án: <em class="drill-en-html">${item.enInnerHtml}</em> — Gõ lại vào ô trên rồi nhấn Enter nhé!</div>`;
+        }
         if (input) input.focus();
       } else if (act === "retry") {
         item.hintLevel = 0;
+        if (item.tr) item.tr.querySelectorAll(".peek").forEach((c) => c.classList.remove("peek"));
         markItemSolved(item, false);
         if (input) {
           input.value = "";
@@ -1647,6 +1724,7 @@
   });
 
   content.addEventListener("keydown", (e) => {
+    if (e.isComposing || e.keyCode === 229) return;
     if (e.target.classList?.contains("drill-input")) {
       if (e.key === "Enter") {
         e.preventDefault();
@@ -1743,9 +1821,15 @@
   $("tocSelect").addEventListener("change", (e) => {
     const id = e.target.value;
     if (!id) return;
+    e.target.value = "";
+    if (state.practice && state.practiceView === "card") {
+      state.practiceView = "table";
+      LS.set("notes_practice_view", "table");
+      syncHideEnUi();
+      renderDoc();
+    }
     const el = document.getElementById(id);
     if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-    e.target.value = "";
   });
 
   $("prevBtn").addEventListener("click", () => go(-1));
@@ -1771,7 +1855,8 @@
     }
     saveDone();
     updateToolbar(doc);
-    renderDoc({ keepScroll: true });
+    const strip = content.querySelector(".tier-strip");
+    if (strip) strip.outerHTML = renderTierStrip();
     renderList();
   });
 
@@ -1789,7 +1874,6 @@
     }
     saveFavs();
     updateToolbar(doc);
-    renderDoc({ keepScroll: true });
     renderList();
   });
 
@@ -1823,7 +1907,9 @@
     state.favs = fresh.favs;
     state.typedMap = fresh.typedMap;
     if (["all", "t1", "t2", "t3"].includes(fresh.tier)) state.tier = fresh.tier;
-    if (fresh.cur === ROADMAP_ID || byId.has(fresh.cur)) state.current = fresh.cur;
+    if (!applyHash() && (fresh.cur === ROADMAP_ID || byId.has(fresh.cur))) {
+      state.current = fresh.cur;
+    }
     state.hideEn = fresh.hideEn !== false;
     state.practice = fresh.practice !== false;
     state.practiceView = fresh.practiceView === "card" ? "card" : "table";
