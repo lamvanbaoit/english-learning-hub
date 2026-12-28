@@ -80,52 +80,52 @@ Nhìn **từ đi ngay sau `read`** (hoặc chủ ngữ là máy móc/biển báo
 
 | Cụm `read` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **read out** | recite, announce | đọc to thành tiếng | ***Read out** the error message.* |
-| **read over** | proofread, review | đọc rà soát lại | ***Read over** your PR description.* |
-| **read through** | inspect, examine | đọc kỹ từ đầu tới cuối | *I **read through** the whole contract.* |
-| **read up on** | research, study | đọc tìm hiểu sâu về chủ đề | *I need to **read up on** tax rules.* |
-| **read into** | overanalyze, infer | suy diễn quá đà | *Don't **read too much into** his tone.* |
-| **read off** | announce from list | đọc lần lượt từ danh sách | *She **read off** the winners' names.* |
-| **read back** | repeat to verify | đọc lại để xác nhận | *Let me **read back** your order.* |
-| **read on** | continue reading | đọc tiếp đi | *Curious? **Read on** for details.* |
-| **read ahead** | preview upcoming | đọc trước phần sau | *Try to **read ahead** before class.* |
-| **read aloud** | vocalize, recite | đọc lớn tiếng | *He **read aloud** to his kids.* |
-| **read to (sb)** | narrate aloud | đọc truyện/sách cho ai nghe | *Mom **read to** me every night.* |
+| **read out** | recite, announce | đọc to thành tiếng | ***Read out** the error message.* (Đọc to thông báo lỗi lên đi.) |
+| **read over** | proofread, review | đọc rà soát lại | ***Read over** your PR description.* (Đọc rà lại mô tả PR của bạn đi.) |
+| **read through** | inspect, examine | đọc kỹ từ đầu tới cuối | *I **read through** the whole contract.* (Tôi đã đọc kỹ toàn bộ hợp đồng.) |
+| **read up on** | research, study | đọc tìm hiểu sâu về chủ đề | *I need to **read up on** tax rules.* (Tôi cần đọc tìm hiểu kỹ về quy định thuế.) |
+| **read into** | overanalyze, infer | suy diễn quá đà | *Don't **read too much into** his tone.* (Đừng suy diễn quá nhiều từ giọng điệu của anh ấy.) |
+| **read off** | announce from list | đọc lần lượt từ danh sách | *She **read off** the winners' names.* (Cô ấy đọc lần lượt tên những người thắng cuộc.) |
+| **read back** | repeat to verify | đọc lại để xác nhận | *Let me **read back** your order.* (Để tôi đọc lại đơn hàng của bạn nhé.) |
+| **read on** | continue reading | đọc tiếp đi | *Curious? **Read on** for details.* (Tò mò rồi à? Đọc tiếp để biết chi tiết.) |
+| **read ahead** | preview upcoming | đọc trước phần sau | *Try to **read ahead** before class.* (Hãy cố đọc trước bài trước khi lên lớp.) |
+| **read aloud** | vocalize, recite | đọc lớn tiếng | *He **read aloud** to his kids.* (Anh ấy đọc thành tiếng cho các con nghe.) |
+| **read to (sb)** | narrate aloud | đọc truyện/sách cho ai nghe | *Mom **read to** me every night.* (Mẹ đọc truyện cho tôi nghe mỗi tối.) |
 
 ### 2.2 Cụm học tập, công việc & kỹ thuật (12 cụm)
 
 | Cụm `read` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **read the fine print** | check details | đọc kỹ điều khoản nhỏ | *Always **read the fine print**.* |
-| **read a map** | navigate | xem/hiểu bản đồ | *I'm awful at **reading maps**.* |
-| **read the instructions** | check guide | đọc hướng dẫn trước khi làm | *Please **read the instructions** first.* |
-| **read the docs** | inspect documentation | đọc tài liệu kỹ thuật | *Just **read the docs**, it's clear.* |
-| **read the data** | analyze metrics | đọc hiểu số liệu | *How do you **read the data**?* |
-| **read for gist** | skim | đọc nắm ý chính | ***Read for gist** before zooming in.* |
-| **read for detail** | scan carefully | đọc kỹ chi tiết | *Now **read for detail** on page 2.* |
-| **read receipts** | view confirmations | xác nhận "đã xem" tin nhắn | *He turned **read receipts** off.* |
-| **read-only** | immutable, view-only | chế độ chỉ xem, không sửa được | *The folder is **read-only** now.* |
-| **read error** | loading failure | lỗi đọc dữ liệu | *We hit a disk **read error**.* |
-| **read the changelog** | check release notes | đọc nhật ký thay đổi phiên bản | *Always **read the changelog** before upgrading.* |
-| **read carefully** | examine closely | đọc cẩn thận | ***Read carefully** before signing.* |
+| **read the fine print** | check details | đọc kỹ điều khoản nhỏ | *Always **read the fine print**.* (Luôn đọc kỹ các điều khoản chữ nhỏ.) |
+| **read a map** | navigate | xem/hiểu bản đồ | *I'm awful at **reading maps**.* (Tôi rất tệ trong việc xem bản đồ.) |
+| **read the instructions** | check guide | đọc hướng dẫn trước khi làm | *Please **read the instructions** first.* (Vui lòng đọc hướng dẫn trước.) |
+| **read the docs** | inspect documentation | đọc tài liệu kỹ thuật | *Just **read the docs**, it's clear.* (Cứ đọc tài liệu đi, viết rõ lắm.) |
+| **read the data** | analyze metrics | đọc hiểu số liệu | *How do you **read the data**?* (Bạn đọc hiểu số liệu đó như thế nào?) |
+| **read for gist** | skim | đọc nắm ý chính | ***Read for gist** before zooming in.* (Đọc lướt lấy ý chính trước khi soi chi tiết.) |
+| **read for detail** | scan carefully | đọc kỹ chi tiết | *Now **read for detail** on page 2.* (Giờ thì đọc kỹ chi tiết ở trang 2.) |
+| **read receipts** | view confirmations | xác nhận "đã xem" tin nhắn | *He turned **read receipts** off.* (Anh ấy đã tắt chế độ báo "đã xem".) |
+| **read-only** | immutable, view-only | chế độ chỉ xem, không sửa được | *The folder is **read-only** now.* (Thư mục này giờ chỉ ở chế độ xem.) |
+| **read error** | loading failure | lỗi đọc dữ liệu | *We hit a disk **read error**.* (Chúng tôi gặp lỗi đọc ổ đĩa.) |
+| **read the changelog** | check release notes | đọc nhật ký thay đổi phiên bản | *Always **read the changelog** before upgrading.* (Luôn đọc nhật ký thay đổi trước khi nâng cấp.) |
+| **read carefully** | examine closely | đọc cẩn thận | ***Read carefully** before signing.* (Đọc kỹ trước khi ký.) |
 
 ### 2.3 Thành ngữ & giao tiếp sắc sảo (13 cụm)
 
 | Cụm `read` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **read between the lines** | infer hidden meaning | hiểu ẩn ý đằng sau câu chữ | *Try to **read between the lines**.* |
-| **read the room** | sense the mood | tinh ý nắm bắt không khí | *He really can't **read the room**.* |
-| **read sb's mind** | guess thoughts | đọc suy nghĩ của ai | *Whoa, you **read my mind**!* |
-| **read my lips** | listen carefully | nghe cho kỹ đây | ***Read my lips**: no more delays.* |
-| **read sb like a book** | understand easily | hiểu thấu ai như lòng bàn tay | *I can **read him like a book**.* |
-| **read the tea leaves** | predict trends | đoán xu hướng sắp tới | *Hard to **read the tea leaves** now.* |
-| **read the riot act** | scold severely | mắng cho một trận té tát | *The boss **read them the riot act**.* |
-| **good read** | enjoyable article/book | bài viết/cuốn sách đáng đọc | *That blog post is a **good read**.* |
-| **quick read** | short article | bài đọc ngắn gọn | *Here's a **quick read** on caching.* |
-| **must-read** | essential reading | tài liệu/sách nhất định phải đọc | *This RFC is a **must-read**.* |
-| **take a read on** | gauge, assess | thăm dò, đánh giá nhanh | *Let's **take a read on** customer mood.* |
-| **leave sb on read** | ignore message | xem tin nhắn rồi bơ không trả lời | *She **left me on read** all day!* |
-| **well-read** | knowledgeable | đọc nhiều, hiểu biết rộng | *Our tech lead is very **well-read**.* |
+| **read between the lines** | infer hidden meaning | hiểu ẩn ý đằng sau câu chữ | *Try to **read between the lines**.* (Hãy cố hiểu ẩn ý đằng sau câu chữ.) |
+| **read the room** | sense the mood | tinh ý nắm bắt không khí | *He really can't **read the room**.* (Anh ta thực sự chẳng biết nắm bắt không khí xung quanh.) |
+| **read sb's mind** | guess thoughts | đọc suy nghĩ của ai | *Whoa, you **read my mind**!* (Ồ, bạn đọc trúng suy nghĩ của tôi luôn!) |
+| **read my lips** | listen carefully | nghe cho kỹ đây | ***Read my lips**: no more delays.* (Nghe cho kỹ đây: không trì hoãn thêm nữa.) |
+| **read sb like a book** | understand easily | hiểu thấu ai như lòng bàn tay | *I can **read him like a book**.* (Tôi hiểu thấu anh ta như lòng bàn tay.) |
+| **read the tea leaves** | predict trends | đoán xu hướng sắp tới | *Hard to **read the tea leaves** now.* (Giờ khó mà đoán trước xu hướng lắm.) |
+| **read the riot act** | scold severely | mắng cho một trận té tát | *The boss **read them the riot act**.* (Sếp đã mắng cho họ một trận té tát.) |
+| **good read** | enjoyable article/book | bài viết/cuốn sách đáng đọc | *That blog post is a **good read**.* (Bài blog đó rất đáng đọc.) |
+| **quick read** | short article | bài đọc ngắn gọn | *Here's a **quick read** on caching.* (Đây là một bài đọc ngắn về bộ nhớ đệm.) |
+| **must-read** | essential reading | tài liệu/sách nhất định phải đọc | *This RFC is a **must-read**.* (Bản RFC này là tài liệu nhất định phải đọc.) |
+| **take a read on** | gauge, assess | thăm dò, đánh giá nhanh | *Let's **take a read on** customer mood.* (Hãy thăm dò nhanh tâm trạng khách hàng xem.) |
+| **leave sb on read** | ignore message | xem tin nhắn rồi bơ không trả lời | *She **left me on read** all day!* (Cô ấy xem tin nhắn của tôi rồi bơ cả ngày!) |
+| **well-read** | knowledgeable | đọc nhiều, hiểu biết rộng | *Our tech lead is very **well-read**.* (Trưởng nhóm kỹ thuật của chúng tôi hiểu biết rất rộng.) |
 
 ---
 

@@ -1,10 +1,10 @@
-# Động Từ `share` — Bản Đồ 58+ Động Từ Thay Thế (24 Đơn + 34 Cụm)
+# Động Từ `share` — Bản Đồ 62+ Động Từ Thay Thế (28 Đơn + 34 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `share` / shared / shared
 > - **Nghĩa cốt lõi:** chia sẻ (file, màn hình, thông tin), phân chia đều, dùng chung/ở ghép, tâm sự và cùng gánh vác/trải qua.
-> - **Dùng 1 mình (`share` đơn):** thay thế **24 động từ thông dụng** trong giao tiếp & công việc.
-> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt; lưu ý thẳng thắn: `share` hầu như chỉ có **1 *phrasal verb* thực sự** là `share out`, phần còn lại là kết hợp giới từ & collocation cố định).
+> - **Dùng 1 mình (`share` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp & công việc.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **62+** cách diễn đạt; lưu ý thẳng thắn: `share` hầu như chỉ có **1 *phrasal verb* thực sự** là `share out`, phần còn lại là kết hợp giới từ & collocation cố định).
 > - **Lưu ý văn phong:** `share` rất phổ biến trong giao tiếp công sở, họp online và đời sống. Khi viết trang trọng hơn, hãy đổi ngược sang *distribute, divide, allocate, disclose, publish, exchange, contribute, co-own...*.
 
 ---
@@ -24,46 +24,50 @@ Nhìn **tân ngữ hoặc giới từ đi ngay sau `share`** là dùng chuẩn n
 
 ---
 
-## Phần 1 — `share` Dùng Một Mình (24 Động Từ Thay Thế)
+## Phần 1 — `share` Dùng Một Mình (28 Động Từ Thay Thế)
 
-### 1.1 Phân phát, chia phần & đăng tải (8 động từ)
+### 1.1 Phân phát, chia phần & đăng tải (9 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `share` |
 | :---: | :--- | :--- | :--- |
 | 1 | **distribute** | phân phát, gửi cho nhiều người | *I'll **share** the slides after the meeting.* (Tôi sẽ gửi slide cho mọi người sau cuộc họp.) |
-| 2 | **divide / split** | chia nhỏ, chia tiền | *Let's **share** the taxi fare.* (Chúng ta chia nhau tiền taxi nhé.) |
-| 3 | **allocate** | phân bổ (việc/ngân sách) | *We **shared** the workload across three devs.* (Chúng tôi phân bổ khối lượng việc cho ba lập trình viên.) |
-| 4 | **publish** | công bố, xuất bản | *They **shared** the final report online.* (Họ công bố báo cáo cuối cùng lên mạng.) |
-| 5 | **post** | đăng lên mạng xã hội | *She **shared** a photo from her trip.* (Cô ấy đăng một tấm ảnh từ chuyến đi.) |
-| 6 | **forward** | chuyển tiếp đường dẫn/nội dung | *Could you **share** that invite with Nam?* (Bạn chuyển tiếp lời mời đó cho Nam nhé?) |
-| 7 | **circulate** | truyền tay, lan truyền | *The meme got **shared** in every chat.* (Tấm ảnh chế được lan truyền khắp các nhóm chat.) |
-| 8 | **broadcast** | trình chiếu/phát cho cả nhóm xem | *Can you **share** your screen on Zoom?* (Bạn trình chiếu màn hình trên Zoom được không?) |
+| 2 | **divide** | phân chia đều (phần/tài nguyên) | *They **shared** the profits among the founders.* (Họ chia lợi nhuận cho các nhà sáng lập.) |
+| 3 | **split** | chia nhỏ, chia tiền | *Let's **share** the taxi fare.* (Chúng ta chia nhau tiền taxi nhé.) |
+| 4 | **allocate** | phân bổ (việc/ngân sách) | *We **shared** the workload across three devs.* (Chúng tôi phân bổ khối lượng việc cho ba lập trình viên.) |
+| 5 | **publish** | công bố, xuất bản | *They **shared** the final report online.* (Họ công bố báo cáo cuối cùng lên mạng.) |
+| 6 | **post** | đăng lên mạng xã hội | *She **shared** a photo from her trip.* (Cô ấy đăng một tấm ảnh từ chuyến đi.) |
+| 7 | **forward** | chuyển tiếp đường dẫn/nội dung | *Could you **share** that invite with Nam?* (Bạn chuyển tiếp lời mời đó cho Nam nhé?) |
+| 8 | **circulate** | truyền tay, lan truyền | *The meme got **shared** in every chat.* (Tấm ảnh chế được lan truyền khắp các nhóm chat.) |
+| 9 | **broadcast** | trình chiếu/phát cho cả nhóm xem | *Can you **share** your screen on Zoom?* (Bạn trình chiếu màn hình trên Zoom được không?) |
 
-### 1.2 Kể lại, tiết lộ & trao đổi thông tin (8 động từ)
-
-| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `share` |
-| :---: | :--- | :--- | :--- |
-| 9 | **tell** | kể lại, cho biết | *Can you **share** what happened?* (Bạn kể lại chuyện gì đã xảy ra được không?) |
-| 10 | **reveal / disclose** | tiết lộ (thông tin/dữ liệu) | *He rarely **shares** personal details.* (Anh ấy hiếm khi tiết lộ chuyện riêng tư.) |
-| 11 | **confide** | tâm sự, giãi bày | *I'm glad I could **share** this with you.* (Tôi mừng vì có thể tâm sự điều này với bạn.) |
-| 12 | **contribute** | đóng góp (ý kiến/kinh nghiệm) | *Feel free to **share** your ideas.* (Cứ thoải mái đóng góp ý tưởng nhé.) |
-| 13 | **exchange** | trao đổi (mẹo/kinh nghiệm) | *They **shared** tips on learning English.* (Họ trao đổi mẹo học tiếng Anh.) |
-| 14 | **communicate** | truyền đạt thông tin | *Please **share** any blockers in stand-up.* (Vui lòng báo mọi vướng mắc trong buổi họp đứng.) |
-| 15 | **impart** | truyền lại (kiến thức/giá trị) | *Mentors **share** practical wisdom.* (Người hướng dẫn truyền lại kinh nghiệm thực tế.) |
-| 16 | **report** | báo cáo, cập nhật kết quả | *Let's **share** the Q3 numbers tomorrow.* (Mai mình cập nhật số liệu quý 3 nhé.) |
-
-### 1.3 Dùng chung, cùng trải qua & gánh vác (8 động từ)
+### 1.2 Kể lại, tiết lộ & trao đổi thông tin (9 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `share` |
 | :---: | :--- | :--- | :--- |
-| 17 | **occupy / use together** | ở chung, dùng chung | *Two interns **share** one desk.* (Hai thực tập sinh dùng chung một bàn.) |
-| 18 | **experience** | cùng trải qua | *We **share** a long history together.* (Chúng tôi đã cùng trải qua quãng đường dài.) |
-| 19 | **hold in common** | có chung (sở thích/quan điểm) | *We **share** the same sense of humor.* (Bọn mình có chung khiếu hài hước.) |
-| 20 | **bear / shoulder** | cùng gánh vác (trách nhiệm) | *Everyone **shares** responsibility here.* (Mọi người ở đây đều cùng gánh trách nhiệm.) |
-| 21 | **co-own** | đồng sở hữu | *The brothers **share** a family café.* (Hai anh em đồng sở hữu một quán cà phê gia đình.) |
-| 22 | **pool** | gom chung (nguồn lực/tiền) | *Let's **share** our budget for the gift.* (Mình gom chung tiền mua quà nhé.) |
-| 23 | **participate** | cùng tham dự/hưởng lợi | *All staff **share** the year-end bonus.* (Toàn bộ nhân viên đều được hưởng thưởng cuối năm.) |
-| 24 | **empathize** | đồng cảm, sẻ chia cảm xúc | *I truly **share** your frustration.* (Tôi thực sự đồng cảm với sự bực bội của bạn.) |
+| 10 | **tell** | kể lại, cho biết | *Can you **share** what happened?* (Bạn kể lại chuyện gì đã xảy ra được không?) |
+| 11 | **reveal** | tiết lộ (chuyện riêng tư/bí mật) | *He rarely **shares** personal details.* (Anh ấy hiếm khi tiết lộ chuyện riêng tư.) |
+| 12 | **disclose** | công khai (thông tin/dữ liệu) | *We never **share** customer emails with outsiders.* (Chúng tôi không bao giờ công khai email khách hàng cho bên ngoài.) |
+| 13 | **confide** | tâm sự, giãi bày | *I'm glad I could **share** this with you.* (Tôi mừng vì có thể tâm sự điều này với bạn.) |
+| 14 | **contribute** | đóng góp (ý kiến/kinh nghiệm) | *Feel free to **share** your ideas.* (Cứ thoải mái đóng góp ý tưởng nhé.) |
+| 15 | **exchange** | trao đổi (mẹo/kinh nghiệm) | *They **shared** tips on learning English.* (Họ trao đổi mẹo học tiếng Anh.) |
+| 16 | **communicate** | truyền đạt thông tin | *Please **share** any blockers in stand-up.* (Vui lòng báo mọi vướng mắc trong buổi họp đứng.) |
+| 17 | **impart** | truyền lại (kiến thức/giá trị) | *Mentors **share** practical wisdom.* (Người hướng dẫn truyền lại kinh nghiệm thực tế.) |
+| 18 | **report** | báo cáo, cập nhật kết quả | *Let's **share** the Q3 numbers tomorrow.* (Mai mình cập nhật số liệu quý 3 nhé.) |
+
+### 1.3 Dùng chung, cùng trải qua & gánh vác (10 động từ)
+
+| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `share` |
+| :---: | :--- | :--- | :--- |
+| 19 | **occupy** | ở chung, sinh hoạt chung không gian | *Three roommates **share** this cozy flat.* (Ba người bạn ở chung căn hộ ấm cúng này.) |
+| 20 | **use together** | dùng chung (đồ vật/thiết bị) | *Two interns **share** one desk.* (Hai thực tập sinh dùng chung một bàn.) |
+| 21 | **experience** | cùng trải qua | *We **share** a long history together.* (Chúng tôi đã cùng trải qua quãng đường dài.) |
+| 22 | **hold in common** | có chung (sở thích/quan điểm) | *We **share** the same sense of humor.* (Bọn mình có chung khiếu hài hước.) |
+| 23 | **bear** | cùng chịu (chi phí/hậu quả) | *Both firms **share** the legal costs.* (Cả hai công ty cùng chịu chi phí pháp lý.) |
+| 24 | **shoulder** | cùng gánh vác (trách nhiệm) | *Everyone **shares** responsibility here.* (Mọi người ở đây đều cùng gánh trách nhiệm.) |
+| 25 | **co-own** | đồng sở hữu | *The brothers **share** a family café.* (Hai anh em đồng sở hữu một quán cà phê gia đình.) |
+| 26 | **pool** | gom chung (nguồn lực/tiền) | *Let's **share** our budget for the gift.* (Mình gom chung tiền mua quà nhé.) |
+| 27 | **participate** | cùng tham dự/hưởng lợi | *All staff **share** the year-end bonus.* (Toàn bộ nhân viên đều được hưởng thưởng cuối năm.) |
+| 28 | **empathize** | đồng cảm, sẻ chia cảm xúc | *I truly **share** your frustration.* (Tôi thực sự đồng cảm với sự bực bội của bạn.) |
 
 ---
 
@@ -75,50 +79,50 @@ Khi kết hợp `share` với giới từ hoặc danh từ cố định, **34 c�
 
 | Cụm `share` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **share out** | divide, distribute | chia đều phần việc/tài nguyên (*phrasal verb*) | *Let's **share out** the tasks fairly.* |
-| **share sth with sb** | tell, give part to | chia sẻ thứ gì với ai | ***Share** your notes **with** the team.* |
-| **share in** | partake in, enjoy | cùng hưởng, cùng góp phần trong | *Everyone **shares in** the reward.* |
-| **share between** | split between two | chia đôi giữa hai người/bên | *We **shared** the pie **between** us.* |
-| **share among** | divide among many | phân chia cho nhiều người | ***Share** the samples **among** the group.* |
+| **share out** | divide, distribute | chia đều phần việc/tài nguyên (*phrasal verb*) | *Let's **share out** the tasks fairly.* (Hãy chia đều công việc một cách công bằng.) |
+| **share sth with sb** | tell, give part to | chia sẻ thứ gì với ai | ***Share** your notes **with** the team.* (Chia sẻ ghi chú của bạn với cả nhóm nhé.) |
+| **share in** | partake in, enjoy | cùng hưởng, cùng góp phần trong | *Everyone **shares in** the reward.* (Ai cũng được cùng hưởng phần thưởng.) |
+| **share between** | split between two | chia đôi giữa hai người/bên | *We **shared** the pie **between** us.* (Chúng tôi chia đôi chiếc bánh.) |
+| **share among** | divide among many | phân chia cho nhiều người | ***Share** the samples **among** the group.* (Chia các mẫu thử cho cả nhóm đi.) |
 
 ### 2.2 Công việc, công nghệ & cộng tác (15 cụm)
 
 | Cụm `share` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **share your screen** | broadcast, present | trình chiếu/chia sẻ màn hình | *Could you **share your screen**?* |
-| **share a link** | send, forward | gửi đường dẫn tài liệu | *I'll **share a link** in Slack.* |
-| **share a file** | upload, send | chia sẻ tệp tin | ***Share the file** with edit access.* |
-| **share notes** | exchange notes | trao đổi ghi chú cuộc họp | *Let's **share notes** after the call.* |
-| **share feedback** | comment, advise | gửi nhận xét, góp ý | *Please **share your feedback** openly.* |
-| **share thoughts** | opine, comment | nêu suy nghĩ, quan điểm | *Feel free to **share your thoughts**.* |
-| **share an update** | report, brief | cập nhật tiến độ | *Time to **share a quick update**.* |
-| **share data** | disclose, transmit | chia sẻ dữ liệu | *Never **share** private **data**.* |
-| **share access** | grant permission | cấp quyền truy cập chung | *Please **share access** to the repo.* |
-| **share the load** | cooperate, help out | san sẻ gánh nặng công việc | *We can **share the load** together.* |
-| **share responsibility** | co-own accountability | cùng chịu trách nhiệm | *Both teams **share responsibility**.* |
-| **share credit** | acknowledge jointly | cùng hưởng công lao | *They **shared the credit** fairly.* |
-| **share blame** | accept joint fault | cùng chịu lỗi khi hỏng việc | *Don't shift it—**share the blame**.* |
-| **share knowledge** | mentor, document | chia sẻ kiến thức trong team | *Wiki pages help **share knowledge**.* |
-| **share best practices** | advise, standardize | chia sẻ kinh nghiệm chuẩn | *Let's **share best practices** weekly.* |
+| **share your screen** | broadcast, present | trình chiếu/chia sẻ màn hình | *Could you **share your screen**?* (Bạn chia sẻ màn hình giúp được không?) |
+| **share a link** | send, forward | gửi đường dẫn tài liệu | *I'll **share a link** in Slack.* (Tôi sẽ gửi đường dẫn vào Slack.) |
+| **share a file** | upload, send | chia sẻ tệp tin | ***Share the file** with edit access.* (Chia sẻ tệp kèm quyền chỉnh sửa nhé.) |
+| **share notes** | exchange notes | trao đổi ghi chú cuộc họp | *Let's **share notes** after the call.* (Họp xong mình trao đổi ghi chú nhé.) |
+| **share feedback** | comment, advise | gửi nhận xét, góp ý | *Please **share your feedback** openly.* (Vui lòng góp ý thẳng thắn nhé.) |
+| **share thoughts** | opine, comment | nêu suy nghĩ, quan điểm | *Feel free to **share your thoughts**.* (Cứ thoải mái chia sẻ suy nghĩ của bạn.) |
+| **share an update** | report, brief | cập nhật tiến độ | *Time to **share a quick update**.* (Đến lúc cập nhật nhanh tình hình rồi.) |
+| **share data** | disclose, transmit | chia sẻ dữ liệu | *Never **share** private **data**.* (Không bao giờ chia sẻ dữ liệu riêng tư.) |
+| **share access** | grant permission | cấp quyền truy cập chung | *Please **share access** to the repo.* (Vui lòng cấp quyền truy cập kho mã nguồn.) |
+| **share the load** | cooperate, help out | san sẻ gánh nặng công việc | *We can **share the load** together.* (Chúng ta có thể cùng san sẻ công việc.) |
+| **share responsibility** | co-own accountability | cùng chịu trách nhiệm | *Both teams **share responsibility**.* (Cả hai đội cùng chịu trách nhiệm.) |
+| **share credit** | acknowledge jointly | cùng hưởng công lao | *They **shared the credit** fairly.* (Họ cùng chia sẻ công lao rất công bằng.) |
+| **share blame** | accept joint fault | cùng chịu lỗi khi hỏng việc | *Don't shift it—**share the blame**.* (Đừng đổ lỗi—hãy cùng chịu trách nhiệm.) |
+| **share knowledge** | mentor, document | chia sẻ kiến thức trong team | *Wiki pages help **share knowledge**.* (Trang wiki giúp chia sẻ kiến thức nội bộ.) |
+| **share best practices** | advise, standardize | chia sẻ kinh nghiệm chuẩn | *Let's **share best practices** weekly.* (Hãy chia sẻ kinh nghiệm chuẩn hằng tuần.) |
 
 ### 2.3 Sinh hoạt, giao tiếp & thành ngữ (14 cụm)
 
 | Cụm `share` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **share a meal** | dine together | ăn chung một bữa cơm | *Let's **share a meal** this Friday.* |
-| **share a ride** | carpool | đi chung xe, chia tiền xe | *Let's **share a ride** to the airport.* |
-| **share a room** | live together | ở ghép chung phòng | *They **shared a room** in college.* |
-| **share a bill** | split the tab | chia tiền hóa đơn | *We always **share the bill**.* |
-| **share a secret** | confide, reveal | kể bí mật cho ai | *Don't tell—I'll **share a secret**.* |
-| **share a laugh** | laugh together | cười vui với nhau | *We **shared a good laugh** about it.* |
-| **share a bond** | connect closely | có sợi dây gắn kết thân thiết | *They **share a strong bond**.* |
-| **share a story** | recount, tell | kể một câu chuyện | *She **shared a story** from childhood.* |
-| **share the news** | announce, tell | báo tin vui/mới | *We can't wait to **share the news**!* |
-| **share alike** | split equally | chia đều ngang nhau | *The siblings **share alike**.* |
-| **share and share alike** | split fairly | cùng chia sẻ công bằng với nhau | *Remember: **share and share alike**.* |
-| **do your fair share** | contribute equally | làm tròn phần việc của mình | *Everyone must **do their fair share**.* |
-| **share a vision** | align on goals | có chung tầm nhìn | *Founders must **share a vision**.* |
-| **share the spotlight** | co-star, highlight | cùng tỏa sáng, không giành hết chú ý | *She gladly **shared the spotlight**.* |
+| **share a meal** | dine together | ăn chung một bữa cơm | *Let's **share a meal** this Friday.* (Thứ Sáu này ăn chung một bữa nhé.) |
+| **share a ride** | carpool | đi chung xe, chia tiền xe | *Let's **share a ride** to the airport.* (Đi chung xe ra sân bay nhé.) |
+| **share a room** | live together | ở ghép chung phòng | *They **shared a room** in college.* (Họ từng ở chung phòng thời đại học.) |
+| **share a bill** | split the tab | chia tiền hóa đơn | *We always **share the bill**.* (Bọn mình luôn chia tiền hóa đơn.) |
+| **share a secret** | confide, reveal | kể bí mật cho ai | *Don't tell—I'll **share a secret**.* (Đừng kể ai nhé—tôi bật mí bí mật này.) |
+| **share a laugh** | laugh together | cười vui với nhau | *We **shared a good laugh** about it.* (Bọn mình đã cười thả ga về chuyện đó.) |
+| **share a bond** | connect closely | có sợi dây gắn kết thân thiết | *They **share a strong bond**.* (Họ có mối gắn kết rất bền chặt.) |
+| **share a story** | recount, tell | kể một câu chuyện | *She **shared a story** from childhood.* (Cô ấy kể một câu chuyện thời thơ ấu.) |
+| **share the news** | announce, tell | báo tin vui/mới | *We can't wait to **share the news**!* (Bọn mình nóng lòng muốn báo tin vui này!) |
+| **share alike** | split equally | chia đều ngang nhau | *The siblings **share alike**.* (Anh chị em trong nhà chia đều như nhau.) |
+| **share and share alike** | split fairly | cùng chia sẻ công bằng với nhau | *Remember: **share and share alike**.* (Nhớ nhé: có phúc cùng hưởng, chia sẻ công bằng.) |
+| **do your fair share** | contribute equally | làm tròn phần việc của mình | *Everyone must **do their fair share**.* (Ai cũng phải làm tròn phần việc của mình.) |
+| **share a vision** | align on goals | có chung tầm nhìn | *Founders must **share a vision**.* (Người sáng lập phải có chung tầm nhìn.) |
+| **share the spotlight** | co-star, highlight | cùng tỏa sáng, không giành hết chú ý | *She gladly **shared the spotlight**.* (Cô ấy vui vẻ nhường hào quang cho mọi người.) |
 
 ---
 

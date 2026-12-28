@@ -1,10 +1,10 @@
-# Động Từ `forget` — Bản Đồ 48+ Động Từ Thay Thế (22 Đơn + 26 Cụm)
+# Động Từ `forget` — Bản Đồ 49+ Động Từ Thay Thế (23 Đơn + 26 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `forget` / **forgot / forgotten** *(bất quy tắc; văn nói Mỹ đôi khi dùng V3 là `forgot`)*
 > - **Nghĩa cốt lõi:** quên, bỏ sót, để quên đồ, lỡ hẹn hoặc gạt một chuyện ra khỏi đầu.
-> - **Dùng 1 mình (`forget` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
-> - **Giới từ & cụm cố định:** **26 cụm** (tổng **48+** cách diễn đạt) *(không có phrasal verb đổi nghĩa riêng, chủ yếu dùng giới từ `about`, cặp `to V / V-ing` & collocation)*.
+> - **Dùng 1 mình (`forget` đơn):** thay thế khoảng **23 động từ thông dụng** trong giao tiếp và công việc.
+> - **Giới từ & cụm cố định:** **26 cụm** (tổng **49+** cách diễn đạt) *(không có phrasal verb đổi nghĩa riêng, chủ yếu dùng giới từ `about`, cặp `to V / V-ing` & collocation)*.
 > - **Lưu ý văn phong:** Nắm chắc cặp cấu trúc vàng **`forget to V`** (quên **chưa** làm) ≠ **`forget V-ing`** (quên mất chuyện **đã** làm). Trong văn viết trang trọng, nên đổi sang *overlook, omit, neglect, disregard*.
 
 ---
@@ -24,9 +24,9 @@ Nhìn **dạng động từ hoặc giới từ đứng ngay sau `forget`** là k
 
 ---
 
-## Phần 1 — `forget` Dùng Một Mình (22 Động Từ Thay Thế)
+## Phần 1 — `forget` Dùng Một Mình (23 Động Từ Thay Thế)
 
-### 1.1 Quên nhớ, mất ký ức & bỏ lỡ (8 động từ)
+### 1.1 Quên nhớ, mất ký ức & bỏ lỡ (9 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `forget` |
 | :---: | :--- | :--- | :--- |
@@ -37,31 +37,32 @@ Nhìn **dạng động từ hoặc giới từ đứng ngay sau `forget`** là k
 | 5 | **draw a blank** | không nhớ ra nổi | *During the demo, I **forgot** the shortcut key.* (Lúc demo tôi quên mất phím tắt.) |
 | 6 | **misplace** | để đâu mất không nhớ | *I **forgot** where I saved that screenshot.* (Tôi quên mất mình lưu ảnh chụp đó ở đâu.) |
 | 7 | **block out** | cố xóa khỏi trí nhớ | *He wants to **forget** that stressful launch.* (Anh ấy muốn quên đi đợt ra mắt căng thẳng đó.) |
-| 8 | **erase / wipe** | xóa sạch khỏi đầu | *I can't **forget** how unfair that felt.* (Tôi không thể quên cảm giác bất công đó.) |
+| 8 | **erase** | xóa sạch khỏi đầu | *I can't **forget** how unfair that felt.* (Tôi không thể xóa khỏi đầu cảm giác bất công đó.) |
+| 9 | **wipe** | quên trắng, xóa sạch dấu vết trong ký ức | *A long vacation helped me **forget** all that work stress.* (Kỳ nghỉ dài giúp tôi quên trắng hết căng thẳng công việc.) |
 
 ### 1.2 Bỏ sót, chểnh mảng & để quên đồ (7 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `forget` |
 | :---: | :--- | :--- | :--- |
-| 9 | **overlook** | bỏ sót, không để ý | *Sorry, I **forgot** to attach the invoice.* (Xin lỗi, tôi bỏ sót việc đính kèm hóa đơn.) |
-| 10 | **neglect** | lơ là, quên không làm | *He **forgot** to water the plants all week.* (Cả tuần anh ấy quên tưới cây.) |
-| 11 | **omit** | bỏ quên, lược mất | *Don't **forget** your phone number on the form.* (Đừng quên ghi số điện thoại lên mẫu đơn.) |
-| 12 | **leave behind** | để quên lại ở nơi cũ | *She **forgot** her umbrella on the bus.* (Cô ấy để quên ô trên xe buýt.) |
-| 13 | **skip** | bỏ qua không tính tới | *Never **forget** to back up your notes.* (Đừng bao giờ quên sao lưu ghi chú.) |
-| 14 | **drop** (một chi tiết) | đánh rơi, sót mất | *I **forgot** the pricing table in the draft.* (Tôi làm sót mất bảng giá trong bản nháp.) |
-| 15 | **fail** (to do) | không làm được vì quên | *I **forgot** to hit send on that reply.* (Tôi quên mất chưa bấm gửi câu trả lời đó.) |
+| 10 | **overlook** | bỏ sót, không để ý | *Sorry, I **forgot** to attach the invoice.* (Xin lỗi, tôi bỏ sót việc đính kèm hóa đơn.) |
+| 11 | **neglect** | lơ là, quên không làm | *He **forgot** to water the plants all week.* (Cả tuần anh ấy quên tưới cây.) |
+| 12 | **omit** | bỏ quên, lược mất | *Don't **forget** your phone number on the form.* (Đừng quên ghi số điện thoại lên mẫu đơn.) |
+| 13 | **leave behind** | để quên lại ở nơi cũ | *She **forgot** her umbrella on the bus.* (Cô ấy để quên ô trên xe buýt.) |
+| 14 | **skip** | bỏ qua không tính tới | *Never **forget** to back up your notes.* (Đừng bao giờ quên sao lưu ghi chú.) |
+| 15 | **drop** (một chi tiết) | đánh rơi, sót mất | *I **forgot** the pricing table in the draft.* (Tôi làm sót mất bảng giá trong bản nháp.) |
+| 16 | **fail** (to do) | không làm được vì quên | *I **forgot** to hit send on that reply.* (Tôi quên mất chưa bấm gửi câu trả lời đó.) |
 
 ### 1.3 Gạt bỏ, tha thứ & tạm không bận tâm (7 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `forget` |
 | :---: | :--- | :--- | :--- |
-| 16 | **dismiss** | gạt ra khỏi đầu | *Just **forget** what he said yesterday.* (Cứ gạt bỏ những gì anh ta nói hôm qua đi.) |
-| 17 | **forgive** | bỏ qua, không chấp nhặt | *Let's **forget** the argument and move on.* (Hãy bỏ qua chuyện cãi vã và đi tiếp đi.) |
-| 18 | **let go** | buông bỏ | *She finally **forgot** the old grudge.* (Cuối cùng cô ấy cũng buông bỏ hiềm khích cũ.) |
-| 19 | **disregard** | tạm gạt qua, không bận tâm | ***Forget** the fancy template for now.* (Tạm bỏ qua mẫu cầu kỳ đó đi.) |
-| 20 | **ignore** | phớt lờ, không màng tới | *He **forgot** his manners in that meeting.* (Anh ấy quên mất phép lịch sự trong cuộc họp đó.) |
-| 21 | **abandon** | từ bỏ (ý định, quá khứ) | *Just **forget** the side project this month.* (Tháng này tạm gác dự án phụ lại đi.) |
-| 22 | **drop** (chủ đề) | thôi không nhắc nữa | *Ugh, **forget** the whole conversation.* (Thôi, bỏ qua hết cuộc nói chuyện đó đi.) |
+| 17 | **dismiss** | gạt ra khỏi đầu | *Just **forget** what he said yesterday.* (Cứ gạt bỏ những gì anh ta nói hôm qua đi.) |
+| 18 | **forgive** | bỏ qua, không chấp nhặt | *Let's **forget** the argument and move on.* (Hãy bỏ qua chuyện cãi vã và đi tiếp đi.) |
+| 19 | **let go** | buông bỏ | *She finally **forgot** the old grudge.* (Cuối cùng cô ấy cũng buông bỏ hiềm khích cũ.) |
+| 20 | **disregard** | tạm gạt qua, không bận tâm | ***Forget** the fancy template for now.* (Tạm bỏ qua mẫu cầu kỳ đó đi.) |
+| 21 | **ignore** | phớt lờ, không màng tới | *He **forgot** his manners in that meeting.* (Anh ấy quên mất phép lịch sự trong cuộc họp đó.) |
+| 22 | **abandon** | từ bỏ (ý định, quá khứ) | *Just **forget** the side project this month.* (Tháng này tạm gác dự án phụ lại đi.) |
+| 23 | **drop** (chủ đề) | thôi không nhắc nữa | *Ugh, **forget** the whole conversation.* (Thôi, bỏ qua hết cuộc nói chuyện đó đi.) |
 
 ---
 
@@ -73,42 +74,42 @@ Nhìn **dạng động từ hoặc giới từ đứng ngay sau `forget`** là k
 
 | Cụm `forget` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **forget about sth / sb** | drop, dismiss, overlook | bỏ qua, quên bẵng chuyện gì | ***Forget about** it, we're fine.* |
-| **forget to V** | fail to do | quên **chưa** làm | *I **forgot to** reply to your DM.* |
-| **forget V-ing** | fail to recall | quên mất chuyện **đã** làm | *I **forgot locking** the front door.* |
-| **forget oneself** | lose composure | quên mất chừng mực, lỡ lời | *Sorry, I **forgot myself** for a second.* |
-| **forget how to V** | lose a skill | quên cách làm gì | *I **forgot how to** ride a bike.* |
-| **forget to mention** | omit | quên nhắc đến | *I **forgot to mention** one detail.* |
-| **forget one's place** | overstep boundaries | quên vị trí/vai trò của mình | *He **forgot his place** in the call.* |
-| **don't forget to V** | remember to | đừng quên làm gì nhé | ***Don't forget to** pull latest code.* |
-| **lest we forget** *(trang trọng)* | to remember | để chúng ta không bao giờ quên | *Archive this **lest we forget** why.* |
+| **forget about sth / sb** | drop, dismiss, overlook | bỏ qua, quên bẵng chuyện gì | ***Forget about** it, we're fine.* (Bỏ qua chuyện đó đi, chúng ta ổn mà.) |
+| **forget to V** | fail to do | quên **chưa** làm | *I **forgot to** reply to your DM.* (Tôi quên chưa trả lời tin nhắn riêng của bạn.) |
+| **forget V-ing** | fail to recall | quên mất chuyện **đã** làm | *I **forgot locking** the front door.* (Tôi quên mất là mình đã khóa cửa trước rồi.) |
+| **forget oneself** | lose composure | quên mất chừng mực, lỡ lời | *Sorry, I **forgot myself** for a second.* (Xin lỗi, tôi nhất thời lỡ lời mất kiểm soát.) |
+| **forget how to V** | lose a skill | quên cách làm gì | *I **forgot how to** ride a bike.* (Tôi quên mất cách đi xe đạp rồi.) |
+| **forget to mention** | omit | quên nhắc đến | *I **forgot to mention** one detail.* (Tôi quên nhắc đến một chi tiết.) |
+| **forget one's place** | overstep boundaries | quên vị trí/vai trò của mình | *He **forgot his place** in the call.* (Anh ấy quên mất vị trí của mình trong cuộc họp.) |
+| **don't forget to V** | remember to | đừng quên làm gì nhé | ***Don't forget to** pull latest code.* (Đừng quên kéo mã nguồn mới nhất về nhé.) |
+| **lest we forget** *(trang trọng)* | to remember | để chúng ta không bao giờ quên | *Archive this **lest we forget** why.* (Lưu trữ lại để chúng ta không quên lý do.) |
 
 ### 2.2 Mức độ quên & trạng từ đi kèm (9 cụm)
 
 | Cụm `forget` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **completely forget** | blank out on | quên sạch sành sanh | *I **completely forgot** about Tuesday!* |
-| **totally forget** | space out | quên mất tiêu (văn nói) | *Oh man, I **totally forgot**!* |
-| **nearly / almost forget** | barely recall | suýt nữa thì quên | *I **almost forgot** to sign out.* |
-| **easily forget** | slip easily | dễ bị quên | *I **easily forget** Wi-Fi codes.* |
-| **temporarily forget** | momentarily blank | nhất thời quên mất | *She **temporarily forgot** the URL.* |
-| **conveniently forget** | pretend to forget | cố tình giả vờ quên | *He **conveniently forgot** his promise.* |
-| **never forget** | always remember | nhớ mãi không quên | *I'll **never forget** that kindness.* |
-| **hard to forget** | unforgettable | khó mà quên được | *That outage was **hard to forget**.* |
-| **best forgotten** | move past | tốt nhất nên cho qua | *That bug is **best forgotten**.* |
+| **completely forget** | blank out on | quên sạch sành sanh | *I **completely forgot** about Tuesday!* (Tôi quên sạch chuyện thứ Ba rồi!) |
+| **totally forget** | space out | quên mất tiêu (văn nói) | *Oh man, I **totally forgot**!* (Ôi trời, tôi quên mất tiêu!) |
+| **nearly / almost forget** | barely recall | suýt nữa thì quên | *I **almost forgot** to sign out.* (Tôi suýt nữa thì quên đăng xuất.) |
+| **easily forget** | slip easily | dễ bị quên | *I **easily forget** Wi-Fi codes.* (Tôi rất dễ quên mật khẩu Wi-Fi.) |
+| **temporarily forget** | momentarily blank | nhất thời quên mất | *She **temporarily forgot** the URL.* (Cô ấy nhất thời quên mất đường dẫn.) |
+| **conveniently forget** | pretend to forget | cố tình giả vờ quên | *He **conveniently forgot** his promise.* (Anh ta cố tình làm ngơ lời hứa của mình.) |
+| **never forget** | always remember | nhớ mãi không quên | *I'll **never forget** that kindness.* (Tôi sẽ không bao giờ quên lòng tốt đó.) |
+| **hard to forget** | unforgettable | khó mà quên được | *That outage was **hard to forget**.* (Sự cố gián đoạn đó thật khó quên.) |
+| **best forgotten** | move past | tốt nhất nên cho qua | *That bug is **best forgotten**.* (Lỗi đó tốt nhất nên cho qua đi.) |
 
 ### 2.3 Thành ngữ & câu cửa miệng giao tiếp (8 cụm)
 
 | Cụm `forget` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **forget it** | drop it, never mind | thôi bỏ đi, khỏi cần nữa | *Ugh, **forget it**—I'll do it.* |
-| **forgive and forget** | reconcile, move on | tha thứ và bỏ qua | *It's time to **forgive and forget**.* |
-| **forget one's own head** | be scatterbrained | hay quên kinh khủng (nói đùa) | *He'd **forget his own head**!* |
-| **forget-me-not** | keepsake, flower | hoa lưu ly / vật nhắc nhớ | *She sketched a **forget-me-not**.* |
-| **how could I forget** | recall vividly | làm sao tôi quên được chứ | ***How could I forget** your birthday?* |
-| **don't forget about me** | keep in mind | đừng bỏ quên tôi đấy nhé | *Enjoy Bali—**don't forget about me**!* |
-| **I forget** *(hiện tại đơn)* | can't recall now | tự dưng giờ tôi không nhớ ra | *What's the file called? **I forget**.* |
-| **let's not forget** | keep in mind | cũng đừng quên rằng | ***Let's not forget** the mobile view.* |
+| **forget it** | drop it, never mind | thôi bỏ đi, khỏi cần nữa | *Ugh, **forget it**—I'll do it.* (Thôi bỏ đi—tôi tự làm cho.) |
+| **forgive and forget** | reconcile, move on | tha thứ và bỏ qua | *It's time to **forgive and forget**.* (Đã đến lúc tha thứ và cho qua rồi.) |
+| **forget one's own head** | be scatterbrained | hay quên kinh khủng (nói đùa) | *He'd **forget his own head**!* (Anh ấy đãng trí đến mức quên cả đầu mình mất!) |
+| **forget-me-not** | keepsake, flower | hoa lưu ly / vật nhắc nhớ | *She sketched a **forget-me-not**.* (Cô ấy vẽ phác một bông hoa lưu ly.) |
+| **how could I forget** | recall vividly | làm sao tôi quên được chứ | ***How could I forget** your birthday?* (Làm sao tôi quên sinh nhật bạn được chứ?) |
+| **don't forget about me** | keep in mind | đừng bỏ quên tôi đấy nhé | *Enjoy Bali—**don't forget about me**!* (Đi Bali vui vẻ nhé—đừng quên tôi đấy!) |
+| **I forget** *(hiện tại đơn)* | can't recall now | tự dưng giờ tôi không nhớ ra | *What's the file called? **I forget**.* (Tệp đó tên gì nhỉ? Tôi tự dưng quên mất.) |
+| **let's not forget** | keep in mind | cũng đừng quên rằng | ***Let's not forget** the mobile view.* (Cũng đừng quên giao diện điện thoại đấy.) |
 
 ---
 

@@ -1,10 +1,10 @@
-# Động Từ `say` — Bản Đồ 56+ Động Từ Thay Thế (24 Đơn + 32 Cụm)
+# Động Từ `say` — Bản Đồ 66+ Động Từ Thay Thế (34 Đơn + 32 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `say` / **said / said** *(phát âm V2/V3: `/sed/`, không đọc `/seɪd/`)*
 > - **Nghĩa cốt lõi:** nói (nhấn mạnh **nội dung** lời nói, câu chữ, thông tin hiển thị trên biển báo/tài liệu/màn hình)
-> - **Dùng 1 mình (`say` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
-> - **Giới từ & cụm cố định:** **32 cụm** (0 phrasal verb đổi nghĩa; tổng **56+** cách diễn đạt).
+> - **Dùng 1 mình (`say` đơn):** thay thế khoảng **34 động từ thông dụng** trong giao tiếp.
+> - **Giới từ & cụm cố định:** **32 cụm** (0 phrasal verb đổi nghĩa; tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `say` rất gọn khi kể lại lời người khác hoặc trích dẫn thông tin. Trong email công việc, báo cáo hoặc bài thi viết IELTS Writing, nên đổi sang động từ cụ thể (*state, declare, report, indicate, assert, respond, estimate...*).
 
 ---
@@ -33,9 +33,9 @@ Nhìn **thành phần đứng ngay sau `say`** để hiểu ngay sắc thái câ
 
 ---
 
-## Phần 1 — `say` Dùng Một Mình (24 Động Từ Thay Thế)
+## Phần 1 — `say` Dùng Một Mình (34 Động Từ Thay Thế)
 
-### 1.1 Trình bày, khẳng định & đề cập (9 động từ)
+### 1.1 Trình bày, khẳng định & đề cập (11 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `say` |
 | :---: | :--- | :--- | :--- |
@@ -45,34 +45,44 @@ Nhìn **thành phần đứng ngay sau `say`** để hiểu ngay sắc thái câ
 | 4 | **express** | bày tỏ (ý kiến/cảm xúc) | *I just wanted to **say** thanks.* (Tôi chỉ muốn bày tỏ lời cảm ơn.) |
 | 5 | **claim** | cho là, tuyên bố (chưa kiểm chứng) | *He **says** he knows the CTO.* (Anh ta bảo là quen CTO.) |
 | 6 | **assert** | khẳng định mạnh mẽ | *She **said** she had done nothing wrong.* (Cô ấy khẳng định mình không làm gì sai.) |
-| 7 | **admit / acknowledge** | thừa nhận | *He **said** he broke the staging build.* (Anh ấy thừa nhận mình làm lỗi bản staging.) |
-| 8 | **remark / comment** | nhận xét, bình luận | *"It's freezing today," she **said**.* ("Hôm nay lạnh cóng luôn," cô ấy nhận xét.) |
-| 9 | **report** | báo cáo, đưa tin | *The news **says** traffic is blocked.* (Bản tin báo đường đang kẹt cứng.) |
+| 7 | **admit** | thừa nhận lỗi/sự thật | *He **said** he broke the staging build.* (Anh ấy thừa nhận mình làm lỗi bản staging.) |
+| 8 | **acknowledge** | công nhận, xác nhận sự việc | *Management **said** the timeline was unrealistic.* (Ban quản lý thừa nhận tiến độ đó không thực tế.) |
+| 9 | **remark** | nhận xét ngắn gọn | *"It's freezing today," she **said**.* ("Hôm nay lạnh cóng luôn," cô ấy nhận xét.) |
+| 10 | **comment** | bình luận, góp ý | *Nobody **said** a thing about the new layout.* (Không ai bình luận gì về bố cục mới cả.) |
+| 11 | **report** | báo cáo, đưa tin | *The news **says** traffic is blocked.* (Bản tin báo đường đang kẹt cứng.) |
 
-### 1.2 Phản hồi, giải thích & trình bày lại (8 động từ)
-
-| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `say` |
-| :---: | :--- | :--- | :--- |
-| 10 | **reply / respond** | đáp lại, trả lời | *I asked her why, and she **said** nothing.* (Tôi hỏi sao, nhưng cô ấy không đáp gì.) |
-| 11 | **add** | nói thêm | *"And bring snacks," he **said**.* ("Nhớ mang đồ ăn vặt nữa nhé," anh ấy nói thêm.) |
-| 12 | **pronounce** | phát âm, đọc | *How do you **say** this French word?* (Từ tiếng Pháp này phát âm thế nào?) |
-| 13 | **translate** | diễn đạt sang ngôn ngữ khác | *How do you **say** "deadline" in Vietnamese?* (Từ "deadline" tiếng Việt nói sao nhỉ?) |
-| 14 | **recite** | đọc thuộc, đọc lại | *They **said** a prayer before dinner.* (Họ đọc lời cầu nguyện trước bữa tối.) |
-| 15 | **clarify / explain** | giải thích ý | *What are you trying to **say**?* (Bạn đang cố nói/giải thích điều gì thế?) |
-| 16 | **utter / voice** | thốt ra, nói thành lời | *He left without **saying** a single word.* (Anh ấy rời đi không nói một lời nào.) |
-| 17 | **instruct** | dặn dò, chỉ đạo (ngắn) | *The ticket **says** to restart the service.* (Ticket ghi là phải khởi động lại dịch vụ.) |
-
-### 1.3 Hiển thị thông tin, suy đoán & ước lượng (7 động từ)
+### 1.2 Phản hồi, giải thích & trình bày lại (11 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `say` |
 | :---: | :--- | :--- | :--- |
-| 18 | **read (a sign/text)** | ghi, viết (trên biển/nhãn/màn hình) | *The label **says** "Wash cold".* (Nhãn áo ghi "Giặt nước lạnh".) |
-| 19 | **indicate / show** | cho thấy, biểu thị | *What does your gut **say**?* (Trực giác bạn mách bảo gì?) |
-| 20 | **mean / reveal** | mang ý nghĩa, nói lên | *That **says** a lot about him.* (Điều đó nói lên rất nhiều về con người anh ấy.) |
-| 21 | **suppose / assume** | giả sử | ***Say** we leave at 7 — is that okay?* (Giả sử mình đi lúc 7 giờ — ổn không?) |
-| 22 | **estimate / guess** | ước chừng, đoán | *I'd **say** it takes about two hours.* (Tôi đoán mất tầm hai tiếng.) |
-| 23 | **predict / suggest** | dự báo, gợi ý | *The forecast **says** rain all afternoon.* (Dự báo thời tiết bảo mưa cả chiều.) |
-| 24 | **suggest (as an example)** | gợi ý ví dụ, chẳng hạn | *How about, **say**, Thursday at 3?* (Hay là tầm thứ Năm lúc 3 giờ chẳng hạn?) |
+| 12 | **reply** | đáp lại câu hỏi/lời nhắn | *I asked her why, and she **said** nothing.* (Tôi hỏi sao, nhưng cô ấy không đáp gì.) |
+| 13 | **respond** | phản hồi lại đề nghị/ý kiến | *When offered the role, he **said** he needed a day.* (Khi được mời nhận vị trí đó, anh ấy bảo cần một ngày để suy nghĩ.) |
+| 14 | **add** | nói thêm | *"And bring snacks," he **said**.* ("Nhớ mang đồ ăn vặt nữa nhé," anh ấy nói thêm.) |
+| 15 | **pronounce** | phát âm, đọc | *How do you **say** this French word?* (Từ tiếng Pháp này phát âm thế nào?) |
+| 16 | **translate** | diễn đạt sang ngôn ngữ khác | *How do you **say** "deadline" in Vietnamese?* (Từ "deadline" tiếng Việt nói sao nhỉ?) |
+| 17 | **recite** | đọc thuộc, đọc lại | *They **said** a prayer before dinner.* (Họ đọc lời cầu nguyện trước bữa tối.) |
+| 18 | **clarify** | làm rõ ý đang nói | *What are you trying to **say**?* (Bạn đang cố nói/làm rõ điều gì thế?) |
+| 19 | **explain** | giải thích cụ thể | *She **said** the delay was due to customs.* (Cô ấy giải thích rằng sự chậm trễ là do thủ tục hải quan.) |
+| 20 | **utter** | thốt ra thành lời | *He left without **saying** a single word.* (Anh ấy rời đi không nói một lời nào.) |
+| 21 | **voice** | nói lên (quan ngại/ý kiến) | *Several devs **said** they felt burned out.* (Một vài lập trình viên bày tỏ rằng họ thấy kiệt sức.) |
+| 22 | **instruct** | dặn dò, chỉ đạo (ngắn) | *The ticket **says** to restart the service.* (Ticket ghi là phải khởi động lại dịch vụ.) |
+
+### 1.3 Hiển thị thông tin, suy đoán & ước lượng (12 động từ)
+
+| # | Động từ gốc | Nghĩa | Ví dụ thay bằng `say` |
+| :---: | :--- | :--- | :--- |
+| 23 | **read (a sign/text)** | ghi, viết (trên biển/nhãn/màn hình) | *The label **says** "Wash cold".* (Nhãn áo ghi "Giặt nước lạnh".) |
+| 24 | **indicate** | chỉ ra, biểu thị dấu hiệu | *The dashboard **says** latency is dropping.* (Bảng điều khiển cho thấy độ trễ đang giảm.) |
+| 25 | **show** | cho thấy, mách bảo | *What does your gut **say**?* (Trực giác bạn mách bảo gì?) |
+| 26 | **mean** | mang ý nghĩa | *That **says** a lot about him.* (Điều đó nói lên rất nhiều về con người anh ấy.) |
+| 27 | **reveal** | hé lộ bản chất/thông tin | *His quick apology **says** he truly cares.* (Lời xin lỗi nhanh chóng cho thấy anh ấy thực sự quan tâm.) |
+| 28 | **suppose** | giả sử tình huống | ***Say** we leave at 7 — is that okay?* (Giả sử mình đi lúc 7 giờ — ổn không?) |
+| 29 | **assume** | tạm coi là đúng | ***Say** the budget stays flat; what gets cut first?* (Giả định ngân sách giữ nguyên thì phần nào bị cắt trước?) |
+| 30 | **estimate** | ước tính con số | *I'd **say** it takes about two hours.* (Tôi đoán mất tầm hai tiếng.) |
+| 31 | **guess** | phỏng đoán nhanh | *How old is he? I'd **say** around thirty.* (Anh ấy bao nhiêu tuổi? Tôi đoán tầm ba mươi.) |
+| 32 | **predict** | dự báo trước | *The forecast **says** rain all afternoon.* (Dự báo thời tiết bảo mưa cả chiều.) |
+| 33 | **suggest** (gợi ý/ám chỉ) | gợi ý, cho thấy khả năng | *Early numbers **say** users prefer dark mode.* (Số liệu ban đầu cho thấy người dùng thích chế độ tối hơn.) |
+| 34 | **suggest** (as an example) | nêu ví dụ, chẳng hạn | *How about, **say**, Thursday at 3?* (Hay là tầm thứ Năm lúc 3 giờ chẳng hạn?) |
 
 ---
 
@@ -82,48 +92,48 @@ Nhìn **thành phần đứng ngay sau `say`** để hiểu ngay sắc thái câ
 
 | Cụm `say` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **say sth to sb** | inform, tell | nói điều gì với ai | *She **said** nothing **to** us.* |
-| **say no (to)** | refuse, decline, reject | từ chối | *I can't **say no** to free pizza.* |
-| **say yes (to)** | accept, agree | đồng ý | *She **said yes** to the job offer.* |
-| **say hello / hi / bye** | greet, bid farewell | chào hỏi, tạm biệt | ***Say** hi to your mom for me.* |
-| **say sorry / excuse me** | apologize | xin lỗi | *He didn't even **say sorry**.* |
-| **say thanks / thank you** | thank, appreciate | cảm ơn | *Drop by to **say thanks**.* |
-| **say goodbye (to)** | part with, abandon | tạm biệt; từ bỏ thứ gì | ***Say goodbye** to manual work.* |
-| **say grace** | pray | cầu nguyện trước bữa ăn | *Grandpa always **says grace**.* |
-| **say a few words** | speak briefly, address | phát biểu vài lời ngắn | *He **said a few words** at launch.* |
-| **say the word** | command, request | chỉ cần nói một tiếng | *Need backup? Just **say the word**.* |
-| **say so** | confirm, instruct | nói vậy, bảo thế | *If you **say so**, let's try it.* |
+| **say sth to sb** | inform, tell | nói điều gì với ai | *She **said** nothing **to** us.* (Cô ấy không nói gì với chúng tôi cả.) |
+| **say no (to)** | refuse, decline, reject | từ chối | *I can't **say no** to free pizza.* (Tôi không thể từ chối pizza miễn phí.) |
+| **say yes (to)** | accept, agree | đồng ý | *She **said yes** to the job offer.* (Cô ấy đã nhận lời mời làm việc.) |
+| **say hello / hi / bye** | greet, bid farewell | chào hỏi, tạm biệt | ***Say** hi to your mom for me.* (Gửi lời chào mẹ bạn giúp tôi nhé.) |
+| **say sorry / excuse me** | apologize | xin lỗi | *He didn't even **say sorry**.* (Anh ta thậm chí không thèm xin lỗi.) |
+| **say thanks / thank you** | thank, appreciate | cảm ơn | *Drop by to **say thanks**.* (Ghé qua để nói lời cảm ơn.) |
+| **say goodbye (to)** | part with, abandon | tạm biệt; từ bỏ thứ gì | ***Say goodbye** to manual work.* (Nói lời tạm biệt với công việc thủ công đi.) |
+| **say grace** | pray | cầu nguyện trước bữa ăn | *Grandpa always **says grace**.* (Ông nội luôn cầu nguyện trước bữa ăn.) |
+| **say a few words** | speak briefly, address | phát biểu vài lời ngắn | *He **said a few words** at launch.* (Anh ấy phát biểu vài lời tại buổi ra mắt.) |
+| **say the word** | command, request | chỉ cần nói một tiếng | *Need backup? Just **say the word**.* (Cần hỗ trợ à? Chỉ cần nói một tiếng thôi.) |
+| **say so** | confirm, instruct | nói vậy, bảo thế | *If you **say so**, let's try it.* (Nếu bạn đã nói vậy thì cứ thử xem.) |
 
 ### 2.2 Xác nhận, bày tỏ quan điểm & dẫn chứng (11 cụm)
 
 | Cụm `say` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **say for sure / certain** | confirm, guarantee | khẳng định chắc chắn | *I can't **say for sure** yet.* |
-| **say a lot (about)** | reveal, reflect | phản ánh rất nhiều về | *That **says a lot** about leadership.* |
-| **say it to one's face** | confront | nói thẳng vào mặt | *I'd rather **say it to his face**.* |
-| **say what you mean** | be direct, clarify | nói thẳng đúng ý mình | *Just **say what you mean**.* |
-| **to say the least** | understate | nói nhẹ nhàng nhất thì cũng là... | *It was chaotic, **to say the least**.* |
-| **say no more** | understand, stop | hiểu rồi, khỏi nói thêm | ***Say no more** — I'm in.* |
-| **say out loud** | voice, vocalize | nói thành tiếng | *It feels weird to **say out loud**.* |
-| **say (so) in advance** | warn, inform early | báo trước | *Thanks for **saying so** in advance.* |
-| **say something for** | defend, justify | nói một lời bào chữa/ưu điểm | *There's something to be **said for** simplicity.* |
-| **it says here...** | state, report | ở đây có ghi là... | ***It says here** the store closes at 9.* |
-| **have a say (in)** | participate, influence | có tiếng nói, quyền góp ý | *Devs should **have a say** in scope.* |
+| **say for sure / certain** | confirm, guarantee | khẳng định chắc chắn | *I can't **say for sure** yet.* (Tôi chưa thể khẳng định chắc chắn được.) |
+| **say a lot (about)** | reveal, reflect | phản ánh rất nhiều về | *That **says a lot** about leadership.* (Điều đó nói lên rất nhiều về cách lãnh đạo.) |
+| **say it to one's face** | confront | nói thẳng vào mặt | *I'd rather **say it to his face**.* (Tôi thà nói thẳng vào mặt anh ta.) |
+| **say what you mean** | be direct, clarify | nói thẳng đúng ý mình | *Just **say what you mean**.* (Cứ nói thẳng điều bạn nghĩ đi.) |
+| **to say the least** | understate | nói nhẹ nhàng nhất thì cũng là... | *It was chaotic, **to say the least**.* (Nói giảm nhẹ thì chuyện đó thật hỗn loạn.) |
+| **say no more** | understand, stop | hiểu rồi, khỏi nói thêm | ***Say no more** — I'm in.* (Khỏi nói thêm — tôi tham gia!) |
+| **say out loud** | voice, vocalize | nói thành tiếng | *It feels weird to **say out loud**.* (Nói thành tiếng nghe thấy ngại ngại sao ấy.) |
+| **say (so) in advance** | warn, inform early | báo trước | *Thanks for **saying so** in advance.* (Cảm ơn bạn đã báo trước.) |
+| **say something for** | defend, justify | nói một lời bào chữa/ưu điểm | *There's something to be **said for** simplicity.* (Sự đơn giản cũng có ưu điểm riêng của nó.) |
+| **it says here...** | state, report | ở đây có ghi là... | ***It says here** the store closes at 9.* (Ở đây ghi cửa hàng đóng cửa lúc 9 giờ.) |
+| **have a say (in)** | participate, influence | có tiếng nói, quyền góp ý | *Devs should **have a say** in scope.* (Lập trình viên nên có tiếng nói về phạm vi dự án.) |
 
 ### 2.3 Thành ngữ & cấu trúc câu hay gặp trong công việc/đời sống (10 cụm)
 
 | Cụm `say` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **say nothing of** | besides, not to mention | chưa kể đến, không nói tới | *Costly, to **say nothing of** the risk.* |
-| **hard to say** | be uncertain, doubt | khó nói trước được | *It's **hard to say** before testing.* |
-| **needless to say** | obviously, clearly | khỏi phải nói cũng biết | ***Needless to say**, everyone agreed.* |
-| **that is to say** | clarify, rephrase | nghĩa là, nói cách khác | *Tomorrow, **that is to say**, Friday.* |
-| **go without saying** | be obvious | hiển nhiên không cần nói | *Security **goes without saying**.* |
-| **when all is said and done** | ultimately, conclude | sau tất cả, chung quy lại | ***When all is said and done**, we shipped.* |
-| **easier said than done** | be difficult | nói thì dễ, làm mới khó | *Refactoring is **easier said than done**.* |
-| **say cheese** | smile (for photo) | cười lên nào (khi chụp ảnh) | *Everyone, **say cheese**!* |
-| **say uncle** | surrender, give up | chịu thua, xin hàng | *He wouldn't **say uncle**.* |
-| **before you can say X** | happen instantly | trong chớp mắt | *Fixed it **before you could say** "bug".* |
+| **say nothing of** | besides, not to mention | chưa kể đến, không nói tới | *Costly, to **say nothing of** the risk.* (Đắt đỏ lắm, chưa kể đến rủi ro.) |
+| **hard to say** | be uncertain, doubt | khó nói trước được | *It's **hard to say** before testing.* (Chưa kiểm thử thì khó nói trước được.) |
+| **needless to say** | obviously, clearly | khỏi phải nói cũng biết | ***Needless to say**, everyone agreed.* (Khỏi phải nói, ai cũng đồng ý hết.) |
+| **that is to say** | clarify, rephrase | nghĩa là, nói cách khác | *Tomorrow, **that is to say**, Friday.* (Ngày mai, nói cách khác là thứ Sáu.) |
+| **go without saying** | be obvious | hiển nhiên không cần nói | *Security **goes without saying**.* (Bảo mật là điều hiển nhiên không cần phải nói.) |
+| **when all is said and done** | ultimately, conclude | sau tất cả, chung quy lại | ***When all is said and done**, we shipped.* (Sau tất cả thì chúng tôi cũng đã phát hành xong.) |
+| **easier said than done** | be difficult | nói thì dễ, làm mới khó | *Refactoring is **easier said than done**.* (Tái cấu trúc mã nguồn nói thì dễ, làm mới khó.) |
+| **say cheese** | smile (for photo) | cười lên nào (khi chụp ảnh) | *Everyone, **say cheese**!* (Mọi người cười lên nào!) |
+| **say uncle** | surrender, give up | chịu thua, xin hàng | *He wouldn't **say uncle**.* (Anh ta nhất quyết không chịu thua.) |
+| **before you can say X** | happen instantly | trong chớp mắt | *Fixed it **before you could say** "bug".* (Sửa xong trong nháy mắt luôn.) |
 
 ---
 

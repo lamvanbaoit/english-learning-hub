@@ -78,44 +78,44 @@
 
 | Cụm `care` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **care about** | value, prioritize | quan tâm, coi trọng | *We **care about** user privacy.* |
-| **care for (người/vật)** | tend, look after | chăm sóc, trông nom | *She **cares for** her grandparents.* |
-| **care for (món/việc)** | like, desire | thích, muốn dùng | *Would you **care for** coffee?* |
-| **care to V** | wish, want | muốn/sẵn lòng làm gì | *Do you **care to** comment?* |
-| **not care for** | dislike | không thích, không hợp | *I **don't care for** cold pizza.* |
-| **care enough to V** | bother to | đủ quan tâm để làm | *He **cared enough to** call back.* |
+| **care about** | value, prioritize | quan tâm, coi trọng | *We **care about** user privacy.* (Chúng tôi coi trọng quyền riêng tư của người dùng.) |
+| **care for (người/vật)** | tend, look after | chăm sóc, trông nom | *She **cares for** her grandparents.* (Cô ấy chăm sóc ông bà của mình.) |
+| **care for (món/việc)** | like, desire | thích, muốn dùng | *Would you **care for** coffee?* (Bạn có muốn dùng chút cà phê không?) |
+| **care to V** | wish, want | muốn/sẵn lòng làm gì | *Do you **care to** comment?* (Bạn có muốn nêu ý kiến không?) |
+| **not care for** | dislike | không thích, không hợp | *I **don't care for** cold pizza.* (Tôi không thích pizza nguội.) |
+| **care enough to V** | bother to | đủ quan tâm để làm | *He **cared enough to** call back.* (Anh ấy đủ quan tâm để gọi lại.) |
 
 ### 2.2 Collocations & cụm `take care` cực thông dụng (12 cụm)
 
 | Cụm `care` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **take care** | stay safe, farewell | bảo trọng nhé, giữ sức khỏe | *Bye! **Take care**!* |
-| **take care of** | handle, tend, pay | lo liệu, chăm sóc, xử lý | *I'll **take care of** the invoices.* |
-| **take good care of** | protect, maintain | giữ gìn/chăm sóc kỹ | ***Take good care of** this laptop.* |
-| **take care of yourself** | rest, stay healthy | nhớ tự chăm mình nhé | *Work's busy—**take care of yourself**.* |
-| **couldn't care less** | be indifferent | chẳng quan tâm tí nào (cực thờ ơ) | *I **couldn't care less** about gossip.* |
-| **care deeply** | cherish, devote | quan tâm sâu sắc | *She **cares deeply** about design.* |
-| **care little about** | dismiss, ignore | chẳng mấy mặn mà với | *He **cares little about** titles.* |
-| **handle with care** | treat gently | nhẹ tay, cẩn thận kẻo hỏng | *Glass inside—**handle with care**!* |
-| **without a care** | relax freely | vô tư lự, không lo nghĩ | *Kids play **without a care**.* |
-| **be in good care** | be well tended | được chăm sóc chu đáo | *Your dog is **in good care**.* |
-| **not a care in the world** | be carefree | thảnh thơi hoàn toàn | *He slept with **not a care in the world**.* |
-| **care package** | send supplies | gói quà/đồ tiếp tế | *Mom sent a **care package**.* |
+| **take care** | stay safe, farewell | bảo trọng nhé, giữ sức khỏe | *Bye! **Take care**!* (Tạm biệt nhé! Bảo trọng!) |
+| **take care of** | handle, tend, pay | lo liệu, chăm sóc, xử lý | *I'll **take care of** the invoices.* (Để tôi lo phần hóa đơn cho.) |
+| **take good care of** | protect, maintain | giữ gìn/chăm sóc kỹ | ***Take good care of** this laptop.* (Nhớ giữ gìn cái laptop này cẩn thận nhé.) |
+| **take care of yourself** | rest, stay healthy | nhớ tự chăm mình nhé | *Work's busy—**take care of yourself**.* (Công việc bận rộn lắm—nhớ tự chăm sóc bản thân nhé.) |
+| **couldn't care less** | be indifferent | chẳng quan tâm tí nào (cực thờ ơ) | *I **couldn't care less** about gossip.* (Tôi chẳng quan tâm chút nào đến chuyện ngồi lê đôi mách.) |
+| **care deeply** | cherish, devote | quan tâm sâu sắc | *She **cares deeply** about design.* (Cô ấy rất tâm huyết với thiết kế.) |
+| **care little about** | dismiss, ignore | chẳng mấy mặn mà với | *He **cares little about** titles.* (Anh ấy chẳng mấy bận tâm đến chức danh.) |
+| **handle with care** | treat gently | nhẹ tay, cẩn thận kẻo hỏng | *Glass inside—**handle with care**!* (Bên trong là đồ thủy tinh—nhẹ tay thôi!) |
+| **without a care** | relax freely | vô tư lự, không lo nghĩ | *Kids play **without a care**.* (Lũ trẻ vui chơi chẳng chút âu lo.) |
+| **be in good care** | be well tended | được chăm sóc chu đáo | *Your dog is **in good care**.* (Chú chó của bạn đang được chăm sóc rất chu đáo.) |
+| **not a care in the world** | be carefree | thảnh thơi hoàn toàn | *He slept with **not a care in the world**.* (Anh ấy ngủ ngon lành, không chút vướng bận.) |
+| **care package** | send supplies | gói quà/đồ tiếp tế | *Mom sent a **care package**.* (Mẹ gửi cho một thùng đồ tiếp tế.) |
 
 ### 2.3 Thành ngữ & câu cửa miệng giao tiếp (10 cụm)
 
 | Cụm `care` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **who cares** | dismiss, shrug off | ai mà thèm quan tâm / kệ đi | *Rain on Sunday? **Who cares**!* |
-| **I don't care** | be indifferent | tôi sao cũng được / mặc kệ | *Pizza or pho? **I don't care**.* |
-| **see if I care** | dismiss defiantly | tưởng tôi thèm quan tâm à | *Leave then—**see if I care**!* |
-| **as if I care** | mock indifference | cứ như tôi quan tâm lắm ấy | ***As if I care** what he posted.* |
-| **for all I care** | disregard | tùy ý thôi, tôi mặc kệ | *Paint it pink **for all I care**.* |
-| **if you care to ask** | invite politely | nếu bạn có hứng muốn hỏi | *I have ideas **if you care to ask**.* |
-| **give a care** | bother, mind | thèm để tâm (thường phủ định) | *He doesn't **give a care**.* |
-| **leave it in my care** | entrust | cứ giao tôi lo cho | ***Leave it in my care** this weekend.* |
-| **care to join?** | invite | muốn đi cùng không? | *Grabbing ramen—**care to join?*** |
-| **take care of business** | execute, resolve | giải quyết gọn công việc | *Let's **take care of business** first.* |
+| **who cares** | dismiss, shrug off | ai mà thèm quan tâm / kệ đi | *Rain on Sunday? **Who cares**!* (Chủ nhật mưa à? Kệ đi!) |
+| **I don't care** | be indifferent | tôi sao cũng được / mặc kệ | *Pizza or pho? **I don't care**.* (Pizza hay phở? Tôi sao cũng được.) |
+| **see if I care** | dismiss defiantly | tưởng tôi thèm quan tâm à | *Leave then—**see if I care**!* (Đi thì đi—tưởng tôi thèm quan tâm à!) |
+| **as if I care** | mock indifference | cứ như tôi quan tâm lắm ấy | ***As if I care** what he posted.* (Cứ làm như tôi quan tâm anh ta đăng gì ấy.) |
+| **for all I care** | disregard | tùy ý thôi, tôi mặc kệ | *Paint it pink **for all I care**.* (Sơn màu hồng luôn cũng được, tôi chẳng màng.) |
+| **if you care to ask** | invite politely | nếu bạn có hứng muốn hỏi | *I have ideas **if you care to ask**.* (Tôi có vài ý tưởng nếu bạn muốn nghe.) |
+| **give a care** | bother, mind | thèm để tâm (thường phủ định) | *He doesn't **give a care**.* (Anh ta chẳng thèm để tâm chút nào.) |
+| **leave it in my care** | entrust | cứ giao tôi lo cho | ***Leave it in my care** this weekend.* (Cuối tuần này cứ để tôi trông coi cho.) |
+| **care to join?** | invite | muốn đi cùng không? | *Grabbing ramen—**care to join?*** (Đi ăn mì ramen nhé—tham gia cùng không?) |
+| **take care of business** | execute, resolve | giải quyết gọn công việc | *Let's **take care of business** first.* (Mình giải quyết gọn công việc trước đã.) |
 
 ---
 

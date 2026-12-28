@@ -82,54 +82,54 @@ Nhìn **tân ngữ hoặc tiểu từ đứng ngay sau `move`** là bắt trúng
 
 | Cụm `move` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **move in** | relocate, settle in | dọn đồ vào ở | *We **moved in** last Sunday.* |
-| **move out** | vacate, depart | dọn đồ chuyển đi | *They're **moving out** on Friday.* |
-| **move in with** | cohabit | dọn về sống chung với | *He **moved in with** his cousin.* |
-| **move away** | relocate far, leave | dọn đi xa; tránh xa | *My childhood friend **moved away**.* |
-| **move over** | shift, make room | nhích sang nhường chỗ | ***Move over** a bit so I can sit.* |
-| **move along** | proceed, keep going | đi tiếp đi, đừng đứng cản | ***Move along**, folks, nothing to see.* |
-| **move aside** | step aside, yield | đứng nép sang một bên | *Please **move aside** for the cart.* |
-| **move around** | travel, shift seats | đi lại nhiều nơi, đổi chỗ | *She **moves around** a lot for work.* |
-| **move across** | shift, relocate | chuyển sang bên kia/đội khác | *He **moved across** to sales.* |
-| **move into** | enter, expand into | dọn vào; lấn sang lĩnh vực mới | *They're **moving into** fintech.* |
-| **move through** | navigate, process | đi xuyên qua; xử lý qua | *Let's **move through** the agenda.* |
-| **move down** | descend, shift lower | dời xuống dưới; hạ cấp | *Let's **move down** to bullet three.* |
-| **move toward** | approach, progress | tiến gần tới | *We're **moving toward** a deal.* |
+| **move in** | relocate, settle in | dọn đồ vào ở | *We **moved in** last Sunday.* (Bọn mình dọn vào ở Chủ nhật tuần trước.) |
+| **move out** | vacate, depart | dọn đồ chuyển đi | *They're **moving out** on Friday.* (Thứ Sáu này họ dọn đi.) |
+| **move in with** | cohabit | dọn về sống chung với | *He **moved in with** his cousin.* (Anh ấy dọn về ở chung với anh họ.) |
+| **move away** | relocate far, leave | dọn đi xa; tránh xa | *My childhood friend **moved away**.* (Người bạn thuở nhỏ của tôi đã chuyển đi xa.) |
+| **move over** | shift, make room | nhích sang nhường chỗ | ***Move over** a bit so I can sit.* (Nhích sang một chút cho tôi ngồi với.) |
+| **move along** | proceed, keep going | đi tiếp đi, đừng đứng cản | ***Move along**, folks, nothing to see.* (Đi tiếp đi mọi người, chẳng có gì để xem đâu.) |
+| **move aside** | step aside, yield | đứng nép sang một bên | *Please **move aside** for the cart.* (Làm ơn nép sang một bên nhường đường cho xe đẩy.) |
+| **move around** | travel, shift seats | đi lại nhiều nơi, đổi chỗ | *She **moves around** a lot for work.* (Cô ấy đi lại nhiều nơi vì công việc.) |
+| **move across** | shift, relocate | chuyển sang bên kia/đội khác | *He **moved across** to sales.* (Anh ấy chuyển sang bộ phận kinh doanh.) |
+| **move into** | enter, expand into | dọn vào; lấn sang lĩnh vực mới | *They're **moving into** fintech.* (Họ đang lấn sang lĩnh vực công nghệ tài chính.) |
+| **move through** | navigate, process | đi xuyên qua; xử lý qua | *Let's **move through** the agenda.* (Mình cùng đi nhanh qua chương trình họp nhé.) |
+| **move down** | descend, shift lower | dời xuống dưới; hạ cấp | *Let's **move down** to bullet three.* (Chuyển xuống ý thứ ba nhé.) |
+| **move toward** | approach, progress | tiến gần tới | *We're **moving toward** a deal.* (Chúng tôi đang tiến gần tới một thỏa thuận.) |
 
 ### 2.2 Phrasal verbs công việc, tiến độ & lịch họp (12 cụm)
 
 | Cụm `move` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **move on (to)** | advance, transition | chuyển sang phần mới; bước tiếp | *Let's **move on** to slide 5.* |
-| **move up** | advance, reschedule earlier | thăng chức; đôn lịch sớm lên | *Can we **move** the call **up**?* |
-| **move back** | postpone, return | lùi lịch muộn hơn; dọn về lại | *They **moved** the launch **back**.* |
-| **move forward** | proceed, execute | tiến lên, tiếp tục triển khai | *Let's **move forward** with Plan A.* |
-| **move ahead** | proceed, advance | xúc tiến thực hiện | *We decided to **move ahead** anyway.* |
-| **move up the ladder** | advance career | thăng tiến trong sự nghiệp | *She **moved up the ladder** fast.* |
-| **move off** | depart, start moving | rời bến, lăn bánh | *The bus **moved off** right away.* |
-| **move in on** | encroach, target | áp sát, tiến vào chiếm lĩnh | *Rivals are **moving in on** our niche.* |
-| **move the needle** | create real impact | tạo thay đổi rõ rệt | *Will this feature **move the needle**?* |
-| **move the goalposts** | change rules unfairly | đổi luật giữa chừng | *Stop **moving the goalposts** on us!* |
-| **move things along** | accelerate, push | đẩy nhanh tiến độ | *Let's **move things along**, guys.* |
-| **move past** | forgive, recover | vượt qua chuyện cũ | *We need to **move past** that outage.* |
+| **move on (to)** | advance, transition | chuyển sang phần mới; bước tiếp | *Let's **move on** to slide 5.* (Chuyển sang slide số 5 nhé.) |
+| **move up** | advance, reschedule earlier | thăng chức; đôn lịch sớm lên | *Can we **move** the call **up**?* (Mình đôn cuộc gọi lên sớm hơn được không?) |
+| **move back** | postpone, return | lùi lịch muộn hơn; dọn về lại | *They **moved** the launch **back**.* (Họ lùi ngày ra mắt lại.) |
+| **move forward** | proceed, execute | tiến lên, tiếp tục triển khai | *Let's **move forward** with Plan A.* (Cứ tiến hành theo phương án A đi.) |
+| **move ahead** | proceed, advance | xúc tiến thực hiện | *We decided to **move ahead** anyway.* (Dù vậy chúng tôi vẫn quyết định xúc tiến.) |
+| **move up the ladder** | advance career | thăng tiến trong sự nghiệp | *She **moved up the ladder** fast.* (Cô ấy thăng tiến rất nhanh.) |
+| **move off** | depart, start moving | rời bến, lăn bánh | *The bus **moved off** right away.* (Xe buýt lăn bánh đi ngay.) |
+| **move in on** | encroach, target | áp sát, tiến vào chiếm lĩnh | *Rivals are **moving in on** our niche.* (Đối thủ đang lấn vào phân khúc của mình.) |
+| **move the needle** | create real impact | tạo thay đổi rõ rệt | *Will this feature **move the needle**?* (Tính năng này có tạo khác biệt rõ rệt không?) |
+| **move the goalposts** | change rules unfairly | đổi luật giữa chừng | *Stop **moving the goalposts** on us!* (Đừng đổi luật giữa chừng nữa!) |
+| **move things along** | accelerate, push | đẩy nhanh tiến độ | *Let's **move things along**, guys.* (Mình đẩy nhanh tiến độ lên nhé mọi người.) |
+| **move past** | forgive, recover | vượt qua chuyện cũ | *We need to **move past** that outage.* (Chúng ta cần gác lại sự cố sập hệ thống đó.) |
 
 ### 2.3 Thành ngữ & cụm giao tiếp hằng ngày (13 cụm)
 
 | Cụm `move` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **make a move** | act, initiate | hành động; chủ động làm quen | *It's time to **make a move**.* |
-| **get a move on** | hurry up | nhanh chân lên nào | ***Get a move on**, we're late!* |
-| **keep moving** | persist, continue | tiếp tục đi, không bỏ cuộc | *Just **keep moving** forward.* |
-| **on the move** | busy, traveling | luôn bận rộn di chuyển | *He's always **on the move**.* |
-| **smart move** | wise decision | quyết định thông minh | *Hiring her was a **smart move**.* |
-| **wrong move** | mistake, blunder | nước đi sai lầm | *One **wrong move** breaks the build.* |
-| **power move** | bold tactic | nước đi thể hiện bản lĩnh | *Pitching live was a **power move**.* |
-| **move heaven and earth** | strive intensely | dốc toàn lực làm mọi cách | *She **moved heaven and earth** to help.* |
-| **move mountains** | achieve the impossible | làm được điều tưởng không thể | *Good teamwork can **move mountains**.* |
-| **bust a move** | dance, hurry | nhảy hết mình (slang); nhanh lên | *He **busted a move** at the party.* |
-| **move with the times** | adapt, modernize | theo kịp thời đại | *Brands have to **move with the times**.* |
-| **move in sync** | coordinate | phối hợp nhịp nhàng | *Design and dev **moved in sync**.* |
-| **be moved to tears** | weep from emotion | xúc động rơi nước mắt | *I was **moved to tears** by the clip.* |
+| **make a move** | act, initiate | hành động; chủ động làm quen | *It's time to **make a move**.* (Đã đến lúc hành động rồi.) |
+| **get a move on** | hurry up | nhanh chân lên nào | ***Get a move on**, we're late!* (Nhanh chân lên nào, muộn rồi!) |
+| **keep moving** | persist, continue | tiếp tục đi, không bỏ cuộc | *Just **keep moving** forward.* (Cứ tiếp tục tiến về phía trước thôi.) |
+| **on the move** | busy, traveling | luôn bận rộn di chuyển | *He's always **on the move**.* (Anh ấy lúc nào cũng tất bật di chuyển.) |
+| **smart move** | wise decision | quyết định thông minh | *Hiring her was a **smart move**.* (Tuyển cô ấy là một quyết định sáng suốt.) |
+| **wrong move** | mistake, blunder | nước đi sai lầm | *One **wrong move** breaks the build.* (Chỉ cần một bước sai là hỏng bản build ngay.) |
+| **power move** | bold tactic | nước đi thể hiện bản lĩnh | *Pitching live was a **power move**.* (Thuyết trình trực tiếp là một nước đi đầy bản lĩnh.) |
+| **move heaven and earth** | strive intensely | dốc toàn lực làm mọi cách | *She **moved heaven and earth** to help.* (Cô ấy làm đủ mọi cách để giúp đỡ.) |
+| **move mountains** | achieve the impossible | làm được điều tưởng không thể | *Good teamwork can **move mountains**.* (Làm việc nhóm tốt có thể làm được điều phi thường.) |
+| **bust a move** | dance, hurry | nhảy hết mình (slang); nhanh lên | *He **busted a move** at the party.* (Anh ấy nhảy cực sung ở bữa tiệc.) |
+| **move with the times** | adapt, modernize | theo kịp thời đại | *Brands have to **move with the times**.* (Các thương hiệu phải bắt kịp thời đại.) |
+| **move in sync** | coordinate | phối hợp nhịp nhàng | *Design and dev **moved in sync**.* (Đội thiết kế và lập trình phối hợp rất nhịp nhàng.) |
+| **be moved to tears** | weep from emotion | xúc động rơi nước mắt | *I was **moved to tears** by the clip.* (Tôi xúc động rơi nước mắt khi xem đoạn clip.) |
 
 ---
 

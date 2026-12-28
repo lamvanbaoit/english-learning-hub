@@ -78,45 +78,45 @@ Nhìn **thứ đứng ngay sau `follow`** để bắt ngay nghĩa chính:
 
 | Cụm `follow` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **follow up** | check in, revisit | hỏi thăm lại, liên hệ tiếp | *I'll **follow up** next Tuesday.* |
-| **follow up on** | investigate, revisit | kiểm tra tiếp về việc gì | *Let's **follow up on** that bug report.* |
-| **follow up with** | contact, reconnect | nhắn/gọi nối tiếp cho ai | *Can you **follow up with** Legal?* |
-| **follow through** | complete, execute | làm cho tới nơi tới chốn | *Ideas matter less than **following through**.* |
-| **follow through on** | deliver, fulfill | thực hiện đúng lời hứa/kế hoạch | *He **followed through on** every promise.* |
-| **follow along** | keep up, track | xem/đọc theo sát mạch | *Open the PDF and **follow along**.* |
-| **follow on** | continue, succeed | tiếp nối (phần trước) | *This workshop **follows on** from Day 1.* |
-| **follow out** | escort out, complete | tiễn ra ngoài; hoàn tất tới cuối | *She **followed** the guest **out**.* |
+| **follow up** | check in, revisit | hỏi thăm lại, liên hệ tiếp | *I'll **follow up** next Tuesday.* (Tôi sẽ liên hệ lại vào thứ Ba tới.) |
+| **follow up on** | investigate, revisit | kiểm tra tiếp về việc gì | *Let's **follow up on** that bug report.* (Hãy kiểm tra tiếp báo cáo lỗi đó.) |
+| **follow up with** | contact, reconnect | nhắn/gọi nối tiếp cho ai | *Can you **follow up with** Legal?* (Bạn nhắn hỏi tiếp bộ phận Pháp chế được không?) |
+| **follow through** | complete, execute | làm cho tới nơi tới chốn | *Ideas matter less than **following through**.* (Ý tưởng không quan trọng bằng việc làm tới cùng.) |
+| **follow through on** | deliver, fulfill | thực hiện đúng lời hứa/kế hoạch | *He **followed through on** every promise.* (Anh ấy thực hiện đúng mọi lời hứa.) |
+| **follow along** | keep up, track | xem/đọc theo sát mạch | *Open the PDF and **follow along**.* (Mở file PDF ra và theo dõi cùng nhé.) |
+| **follow on** | continue, succeed | tiếp nối (phần trước) | *This workshop **follows on** from Day 1.* (Buổi hội thảo này tiếp nối từ Ngày 1.) |
+| **follow out** | escort out, complete | tiễn ra ngoài; hoàn tất tới cuối | *She **followed** the guest **out**.* (Cô ấy tiễn khách ra ngoài.) |
 
 ### 2.2 Giới từ & collocations công việc, đời sống (11 cụm)
 
 | Cụm `follow` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **follow closely** | monitor, track | theo dõi sát sao | *We're **following** the outage **closely**.* |
-| **follow instructions** | obey, execute | làm đúng hướng dẫn | *Read and **follow** the **instructions**.* |
-| **follow the rules** | comply, abide | tuân thủ luật lệ | *Everyone has to **follow the rules**.* |
-| **follow a procedure** | adhere, comply | thực hiện đúng quy trình | *Always **follow** the incident **procedure**.* |
-| **follow a routine** | maintain, stick to | giữ thói quen đều đặn | *I **follow** a morning **routine**.* |
-| **follow the trend** | adopt, track | bắt kịp xu hướng | *Brands try to **follow the trend**.* |
-| **follow the news** | stay informed | cập nhật tin tức | *Do you **follow the news** daily?* |
-| **follow back** | reciprocate (MXH) | theo dõi lại (mạng xã hội) | *Thanks for the comment—I **followed back**!* |
-| **follow a recipe** | cook per steps | nấu đúng công thức | *I **followed** the **recipe** step by step.* |
-| **follow a link** | click, navigate | bấm vào đường dẫn | ***Follow** the **link** below to verify.* |
-| **follow a diet** | stick to, restrict | ăn kiêng theo chế độ | *He's **following** a low-sugar **diet**.* |
+| **follow closely** | monitor, track | theo dõi sát sao | *We're **following** the outage **closely**.* (Chúng tôi đang theo dõi sát sự cố gián đoạn.) |
+| **follow instructions** | obey, execute | làm đúng hướng dẫn | *Read and **follow** the **instructions**.* (Đọc và làm đúng theo hướng dẫn.) |
+| **follow the rules** | comply, abide | tuân thủ luật lệ | *Everyone has to **follow the rules**.* (Ai cũng phải tuân thủ quy định.) |
+| **follow a procedure** | adhere, comply | thực hiện đúng quy trình | *Always **follow** the incident **procedure**.* (Luôn làm đúng quy trình xử lý sự cố.) |
+| **follow a routine** | maintain, stick to | giữ thói quen đều đặn | *I **follow** a morning **routine**.* (Tôi duy trì một thói quen buổi sáng.) |
+| **follow the trend** | adopt, track | bắt kịp xu hướng | *Brands try to **follow the trend**.* (Các thương hiệu cố gắng bắt kịp xu hướng.) |
+| **follow the news** | stay informed | cập nhật tin tức | *Do you **follow the news** daily?* (Bạn có cập nhật tin tức hằng ngày không?) |
+| **follow back** | reciprocate (MXH) | theo dõi lại (mạng xã hội) | *Thanks for the comment—I **followed back**!* (Cảm ơn bạn đã bình luận—tôi theo dõi lại rồi nhé!) |
+| **follow a recipe** | cook per steps | nấu đúng công thức | *I **followed** the **recipe** step by step.* (Tôi nấu theo từng bước của công thức.) |
+| **follow a link** | click, navigate | bấm vào đường dẫn | ***Follow** the **link** below to verify.* (Bấm vào đường dẫn bên dưới để xác minh.) |
+| **follow a diet** | stick to, restrict | ăn kiêng theo chế độ | *He's **following** a low-sugar **diet**.* (Anh ấy đang ăn kiêng ít đường.) |
 
 ### 2.3 Thành ngữ & cụm cố định cực thông dụng (10 cụm)
 
 | Cụm `follow` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **follow suit** | copy, match | làm theo y hệt người khác | *When one bank cut rates, rivals **followed suit**.* |
-| **follow the lead** | mirror, defer to | làm theo hướng dẫn/tín hiệu của ai | *Let's **follow** Mina's **lead** on this.* |
-| **follow in someone's footsteps** | emulate, continue | nối gót, đi theo con đường ai | *She **followed in her mom's footsteps**.* |
-| **follow your heart** | trust emotion | nghe theo trái tim | *Sometimes you just **follow your heart**.* |
-| **follow your gut** | trust instinct | tin vào linh cảm | *I **followed my gut** and passed.* |
-| **follow the crowd** | conform, copy | chạy theo số đông | *Don't just **follow the crowd**.* |
-| **follow the money** | investigate funding | lần theo dòng tiền để hiểu bản chất | *To see the motive, **follow the money**.* |
-| **follow to the letter** | obey strictly | làm đúng từng li từng tí | *They **followed** the contract **to the letter**.* |
-| **as follows** | list, detail | như sau (mở đầu danh sách) | *The steps are **as follows**:* |
-| **a hard act to follow** | set a high bar | hình mẫu quá khó vượt qua | *Her keynote is **a hard act to follow**.* |
+| **follow suit** | copy, match | làm theo y hệt người khác | *When one bank cut rates, rivals **followed suit**.* (Khi một ngân hàng giảm lãi suất, đối thủ liền làm theo.) |
+| **follow the lead** | mirror, defer to | làm theo hướng dẫn/tín hiệu của ai | *Let's **follow** Mina's **lead** on this.* (Việc này cứ làm theo dẫn dắt của Mina nhé.) |
+| **follow in someone's footsteps** | emulate, continue | nối gót, đi theo con đường ai | *She **followed in her mom's footsteps**.* (Cô ấy nối gót con đường của mẹ mình.) |
+| **follow your heart** | trust emotion | nghe theo trái tim | *Sometimes you just **follow your heart**.* (Đôi khi bạn chỉ cần nghe theo trái tim thôi.) |
+| **follow your gut** | trust instinct | tin vào linh cảm | *I **followed my gut** and passed.* (Tôi tin vào linh cảm và đã từ chối.) |
+| **follow the crowd** | conform, copy | chạy theo số đông | *Don't just **follow the crowd**.* (Đừng chỉ chạy theo số đông.) |
+| **follow the money** | investigate funding | lần theo dòng tiền để hiểu bản chất | *To see the motive, **follow the money**.* (Muốn thấy động cơ thì cứ lần theo dòng tiền.) |
+| **follow to the letter** | obey strictly | làm đúng từng li từng tí | *They **followed** the contract **to the letter**.* (Họ thực hiện hợp đồng đúng từng chữ một.) |
+| **as follows** | list, detail | như sau (mở đầu danh sách) | *The steps are **as follows**:* (Các bước cụ thể như sau:) |
+| **a hard act to follow** | set a high bar | hình mẫu quá khó vượt qua | *Her keynote is **a hard act to follow**.* (Bài phát biểu của cô ấy quá xuất sắc, khó ai vượt qua.) |
 
 ---
 

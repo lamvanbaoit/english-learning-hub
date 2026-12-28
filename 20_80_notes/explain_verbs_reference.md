@@ -75,50 +75,50 @@ Khi kết hợp `explain` với cấu trúc ngữ pháp hoặc danh từ cố đ
 
 | Cụm `explain` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **explain away** | excuse, minimize | biện minh làm nhẹ lỗi (*phrasal verb*) | *You can't **explain away** a missed deadline.* |
-| **explain sth to sb** | clarify for | giải thích điều gì cho ai | *She **explained** the rules **to** us.* |
-| **explain oneself** | justify | giải thích lý do hành động của mình | *I'll give you a chance to **explain yourself**.* |
-| **explain how** | demonstrate | giải thích cách làm/cơ chế | ***Explain how** the cache works.* |
-| **explain why** | account for, justify | giải thích nguyên nhân | ***Explain why** you chose Option B.* |
-| **explain that** | state, clarify | trình bày, giải trình rằng | *He **explained that** flights were full.* |
+| **explain away** | excuse, minimize | biện minh làm nhẹ lỗi (*phrasal verb*) | *You can't **explain away** a missed deadline.* (Bạn không thể biện minh để lờ đi việc trễ hạn.) |
+| **explain sth to sb** | clarify for | giải thích điều gì cho ai | *She **explained** the rules **to** us.* (Cô ấy giải thích các quy tắc cho chúng tôi.) |
+| **explain oneself** | justify | giải thích lý do hành động của mình | *I'll give you a chance to **explain yourself**.* (Tôi sẽ cho bạn cơ hội giải thích hành động của mình.) |
+| **explain how** | demonstrate | giải thích cách làm/cơ chế | ***Explain how** the cache works.* (Hãy giải thích cơ chế hoạt động của bộ nhớ đệm.) |
+| **explain why** | account for, justify | giải thích nguyên nhân | ***Explain why** you chose Option B.* (Hãy giải thích lý do bạn chọn phương án B.) |
+| **explain that** | state, clarify | trình bày, giải trình rằng | *He **explained that** flights were full.* (Anh ấy giải trình rằng các chuyến bay đã kín chỗ.) |
 
 ### 2.2 Giải thích trong công việc, học tập & đời sống (15 cụm)
 
 | Cụm `explain` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **explain in detail** | elaborate | giải thích cặn kẽ từng chi tiết | *He **explained it in detail**.* |
-| **explain briefly** | summarize | giải thích ngắn gọn | *Let me **explain briefly**.* |
-| **explain clearly** | clarify | giải thích rõ ràng, dễ hiểu | *The teacher **explained it clearly**.* |
-| **explain step by step** | walk through | hướng dẫn, giải thích từng bước | *Can you **explain step by step**?* |
-| **explain the reason** | justify, account for | nêu rõ lý do | *She **explained the reason** calmly.* |
-| **explain the difference** | distinguish | giải thích sự khác nhau | *Can you **explain the difference**?* |
-| **explain the rules** | instruct | phổ biến, giải thích luật chơi | *Let me **explain the rules** first.* |
-| **explain the process** | describe, outline | trình bày quy trình | *She **explained the onboarding process**.* |
-| **explain the problem** | diagnose, describe | nêu rõ vấn đề đang gặp | ***Explain the problem** in the ticket.* |
-| **explain the idea** | pitch, present | trình bày ý tưởng | *He **explained the idea** in five minutes.* |
-| **explain the results** | interpret | diễn giải kết quả số liệu | *How do we **explain the results**?* |
-| **explain the concept** | teach, define | giảng giải khái niệm | *That video **explains the concept** well.* |
-| **explain the plan** | brief, outline | phổ biến kế hoạch | *Let's **explain the plan** before kickoff.* |
-| **explain the situation** | brief, clarify | trình bày rõ tình hình hiện tại | *Call the client and **explain the situation**.* |
-| **explain the context** | give background | cung cấp bối cảnh trước khi bàn | ***Explain the context** for new hires.* |
+| **explain in detail** | elaborate | giải thích cặn kẽ từng chi tiết | *He **explained it in detail**.* (Anh ấy giải thích việc đó rất chi tiết.) |
+| **explain briefly** | summarize | giải thích ngắn gọn | *Let me **explain briefly**.* (Để tôi giải thích ngắn gọn nhé.) |
+| **explain clearly** | clarify | giải thích rõ ràng, dễ hiểu | *The teacher **explained it clearly**.* (Giáo viên giải thích rất rõ ràng.) |
+| **explain step by step** | walk through | hướng dẫn, giải thích từng bước | *Can you **explain step by step**?* (Bạn giải thích từng bước được không?) |
+| **explain the reason** | justify, account for | nêu rõ lý do | *She **explained the reason** calmly.* (Cô ấy bình tĩnh nêu rõ lý do.) |
+| **explain the difference** | distinguish | giải thích sự khác nhau | *Can you **explain the difference**?* (Bạn giải thích sự khác biệt giúp được không?) |
+| **explain the rules** | instruct | phổ biến, giải thích luật chơi | *Let me **explain the rules** first.* (Để tôi phổ biến luật chơi trước nhé.) |
+| **explain the process** | describe, outline | trình bày quy trình | *She **explained the onboarding process**.* (Cô ấy trình bày quy trình hội nhập.) |
+| **explain the problem** | diagnose, describe | nêu rõ vấn đề đang gặp | ***Explain the problem** in the ticket.* (Hãy nêu rõ vấn đề trong ticket.) |
+| **explain the idea** | pitch, present | trình bày ý tưởng | *He **explained the idea** in five minutes.* (Anh ấy trình bày ý tưởng trong năm phút.) |
+| **explain the results** | interpret | diễn giải kết quả số liệu | *How do we **explain the results**?* (Chúng ta diễn giải kết quả này thế nào?) |
+| **explain the concept** | teach, define | giảng giải khái niệm | *That video **explains the concept** well.* (Video đó giảng giải khái niệm rất hay.) |
+| **explain the plan** | brief, outline | phổ biến kế hoạch | *Let's **explain the plan** before kickoff.* (Hãy phổ biến kế hoạch trước khi khởi động dự án.) |
+| **explain the situation** | brief, clarify | trình bày rõ tình hình hiện tại | *Call the client and **explain the situation**.* (Gọi cho khách hàng và trình bày rõ tình hình đi.) |
+| **explain the context** | give background | cung cấp bối cảnh trước khi bàn | ***Explain the context** for new hires.* (Hãy cung cấp bối cảnh cho nhân sự mới.) |
 
 ### 2.3 Phản xạ văn nói & cụm cố định hay gặp (13 cụm)
 
 | Cụm `explain` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **hard to explain** | indescribable | khó mà diễn tả/giải thích | *It's a weird feeling—**hard to explain**.* |
-| **easy to explain** | straightforward | dễ giải thích, dễ hiểu | *The fix is actually **easy to explain**.* |
-| **nothing to explain** | no excuse needed | chẳng có gì phải giải thích cả | *Relax—there's **nothing to explain**.* |
-| **no need to explain** | already understood | khỏi cần giải thích nữa | ***No need to explain**, I get it.* |
-| **try to explain** | attempt to clarify | cố gắng giải thích | *Don't **try to explain** it away.* |
-| **refuse to explain** | withhold reasons | từ chối giải thích | *They **refused to explain** the delay.* |
-| **fail to explain** | leave unclear | không giải thích được | *The doc **fails to explain** setup.* |
-| **explain it simply** | simplify | nói ngắn gọn dễ hiểu thôi | *Please **explain it simply**.* |
-| **explain like I'm five** | break down simply | giải thích thật dễ hiểu như cho trẻ con | ***Explain like I'm five**, please.* |
-| **explain your thinking** | justify, show logic | trình bày cách suy luận | *In interviews, **explain your thinking**.* |
-| **explain what happened** | recount, report | thuật lại chuyện đã xảy ra | *Can you **explain what happened**?* |
-| **explain the joke** | clarify humor | giải thích ý hài hước | *If you have to **explain the joke**, it failed.* |
-| **explain away the blame** | deflect fault | biện minh rũ bỏ trách nhiệm | *Stop trying to **explain away the blame**.* |
+| **hard to explain** | indescribable | khó mà diễn tả/giải thích | *It's a weird feeling—**hard to explain**.* (Một cảm giác lạ lắm—khó diễn tả thành lời.) |
+| **easy to explain** | straightforward | dễ giải thích, dễ hiểu | *The fix is actually **easy to explain**.* (Cách sửa thực ra rất dễ giải thích.) |
+| **nothing to explain** | no excuse needed | chẳng có gì phải giải thích cả | *Relax—there's **nothing to explain**.* (Thoải mái đi—chẳng có gì phải giải thích đâu.) |
+| **no need to explain** | already understood | khỏi cần giải thích nữa | ***No need to explain**, I get it.* (Khỏi cần giải thích, tôi hiểu rồi.) |
+| **try to explain** | attempt to clarify | cố gắng giải thích | *Don't **try to explain** it away.* (Đừng cố biện minh cho qua chuyện.) |
+| **refuse to explain** | withhold reasons | từ chối giải thích | *They **refused to explain** the delay.* (Họ từ chối giải thích về sự chậm trễ.) |
+| **fail to explain** | leave unclear | không giải thích được | *The doc **fails to explain** setup.* (Tài liệu không giải thích được cách cài đặt.) |
+| **explain it simply** | simplify | nói ngắn gọn dễ hiểu thôi | *Please **explain it simply**.* (Làm ơn giải thích đơn giản thôi.) |
+| **explain like I'm five** | break down simply | giải thích thật dễ hiểu như cho trẻ con | ***Explain like I'm five**, please.* (Giải thích thật dễ hiểu như nói với trẻ 5 tuổi đi.) |
+| **explain your thinking** | justify, show logic | trình bày cách suy luận | *In interviews, **explain your thinking**.* (Khi phỏng vấn, hãy trình bày rõ cách tư duy của bạn.) |
+| **explain what happened** | recount, report | thuật lại chuyện đã xảy ra | *Can you **explain what happened**?* (Bạn thuật lại chuyện gì đã xảy ra được không?) |
+| **explain the joke** | clarify humor | giải thích ý hài hước | *If you have to **explain the joke**, it failed.* (Nếu phải giải thích câu đùa thì nó thất bại rồi.) |
+| **explain away the blame** | deflect fault | biện minh rũ bỏ trách nhiệm | *Stop trying to **explain away the blame**.* (Đừng cố biện minh để rũ bỏ trách nhiệm nữa.) |
 
 ---
 

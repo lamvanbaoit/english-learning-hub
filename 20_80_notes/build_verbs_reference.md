@@ -82,50 +82,50 @@ Nhìn **tân ngữ hoặc tiểu từ đứng ngay sau `build`** để đoán ch
 
 | Cụm `build` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **build up** | accumulate, strengthen | tích lũy, bồi đắp, dồn lại | *Stress can **build up** fast.* |
-| **build up to (sth)** | lead up to, prepare | dẫn dắt / chuẩn bị dần tới | *The film **builds up to** a twist.* |
-| **build sb up** | praise, encourage | bơm tinh thần, khen để ai tự tin | *Great mentors **build you up**.* |
-| **build on / upon** | expand, leverage | phát triển tiếp trên nền sẵn có | *Let's **build on** last sprint's win.* |
-| **build out** | expand, scale up | mở rộng, hoàn thiện toàn bộ hệ thống | *We're **building out** the API layer.* |
-| **build in / into** | embed, integrate | tích hợp sẵn vào bên trong | *Logging is **built into** the SDK.* |
-| **build around** | center on, organize around | thiết kế xoay quanh | *The app is **built around** habits.* |
-| **build from (sth)** | derive, start from | phát triển từ nền tảng nào | *We **built** the guide **from** notes.* |
-| **build down** | reduce gradually | giảm dần mức độ/chi phí | *They tried to **build down** debt.* |
-| **build over** | construct atop | xây đè/phủ lên trên | *A mall was **built over** the lot.* |
-| **build together** | collaborate, co-create | cùng nhau xây dựng | *We **built** this product **together**.* |
-| **be built for** | suit, be designed for | sinh ra để / chịu tải tốt cho | *This laptop is **built for** travel.* |
+| **build up** | accumulate, strengthen | tích lũy, bồi đắp, dồn lại | *Stress can **build up** fast.* (Căng thẳng có thể tích tụ rất nhanh.) |
+| **build up to (sth)** | lead up to, prepare | dẫn dắt / chuẩn bị dần tới | *The film **builds up to** a twist.* (Bộ phim dẫn dắt dần tới một cú ngoặt.) |
+| **build sb up** | praise, encourage | bơm tinh thần, khen để ai tự tin | *Great mentors **build you up**.* (Người hướng dẫn giỏi luôn nâng tinh thần bạn lên.) |
+| **build on / upon** | expand, leverage | phát triển tiếp trên nền sẵn có | *Let's **build on** last sprint's win.* (Hãy phát triển tiếp từ thành quả sprint trước.) |
+| **build out** | expand, scale up | mở rộng, hoàn thiện toàn bộ hệ thống | *We're **building out** the API layer.* (Chúng tôi đang mở rộng tầng API.) |
+| **build in / into** | embed, integrate | tích hợp sẵn vào bên trong | *Logging is **built into** the SDK.* (Tính năng ghi log đã được tích hợp sẵn trong SDK.) |
+| **build around** | center on, organize around | thiết kế xoay quanh | *The app is **built around** habits.* (Ứng dụng được thiết kế xoay quanh thói quen.) |
+| **build from (sth)** | derive, start from | phát triển từ nền tảng nào | *We **built** the guide **from** notes.* (Chúng tôi xây dựng hướng dẫn từ các ghi chú.) |
+| **build down** | reduce gradually | giảm dần mức độ/chi phí | *They tried to **build down** debt.* (Họ cố gắng giảm dần khoản nợ.) |
+| **build over** | construct atop | xây đè/phủ lên trên | *A mall was **built over** the lot.* (Một trung tâm thương mại được xây phủ lên bãi đất đó.) |
+| **build together** | collaborate, co-create | cùng nhau xây dựng | *We **built** this product **together**.* (Chúng tôi cùng nhau xây dựng sản phẩm này.) |
+| **be built for** | suit, be designed for | sinh ra để / chịu tải tốt cho | *This laptop is **built for** travel.* (Chiếc laptop này sinh ra để mang đi công tác.) |
 
 ### 2.2 Sự nghiệp, đội nhóm & chiến lược (11 cụm)
 
 | Cụm `build` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **build trust** | earn confidence | xây dựng lòng tin | *Honesty **builds trust** fast.* |
-| **build momentum** | accelerate | tạo đà phát triển | *Sign-ups are **building momentum**.* |
-| **build a team** | recruit, assemble | xây dựng đội ngũ | *She excels at **building a team**.* |
-| **build a case** | gather evidence | xây dựng lập luận có bằng chứng | *Collect metrics to **build a case**.* |
-| **build rapport** | connect warmly | tạo sự ăn ý, thân thiện | *Small talk **builds rapport**.* |
-| **build consensus** | align stakeholders | tạo sự đồng thuận | *PMs spend hours **building consensus**.* |
-| **build a brand** | establish identity | xây dựng thương hiệu | *Consistency **builds a brand**.* |
-| **build a habit** | form a routine | xây dựng thói quen | *Start tiny to **build a habit**.* |
-| **build a career** | advance professionally | gây dựng sự nghiệp | *He **built a career** in data.* |
-| **build resilience** | toughen, adapt | rèn sức bền tinh thần | *Hard bugs **build resilience**.* |
-| **build wealth** | accumulate assets | tích lũy tài sản | *Index funds help **build wealth**.* |
+| **build trust** | earn confidence | xây dựng lòng tin | *Honesty **builds trust** fast.* (Sự trung thực xây dựng lòng tin rất nhanh.) |
+| **build momentum** | accelerate | tạo đà phát triển | *Sign-ups are **building momentum**.* (Lượt đăng ký đang tạo đà tăng trưởng.) |
+| **build a team** | recruit, assemble | xây dựng đội ngũ | *She excels at **building a team**.* (Cô ấy rất giỏi xây dựng đội ngũ.) |
+| **build a case** | gather evidence | xây dựng lập luận có bằng chứng | *Collect metrics to **build a case**.* (Thu thập số liệu để xây dựng lập luận.) |
+| **build rapport** | connect warmly | tạo sự ăn ý, thân thiện | *Small talk **builds rapport**.* (Trò chuyện xã giao giúp tạo sự thân thiện.) |
+| **build consensus** | align stakeholders | tạo sự đồng thuận | *PMs spend hours **building consensus**.* (PM dành hàng giờ để tạo sự đồng thuận.) |
+| **build a brand** | establish identity | xây dựng thương hiệu | *Consistency **builds a brand**.* (Sự nhất quán tạo nên thương hiệu.) |
+| **build a habit** | form a routine | xây dựng thói quen | *Start tiny to **build a habit**.* (Bắt đầu từ việc nhỏ để xây dựng thói quen.) |
+| **build a career** | advance professionally | gây dựng sự nghiệp | *He **built a career** in data.* (Anh ấy gây dựng sự nghiệp trong ngành dữ liệu.) |
+| **build resilience** | toughen, adapt | rèn sức bền tinh thần | *Hard bugs **build resilience**.* (Những lỗi khó giúp rèn sự bền bỉ.) |
+| **build wealth** | accumulate assets | tích lũy tài sản | *Index funds help **build wealth**.* (Quỹ chỉ số giúp tích lũy tài sản.) |
 
 ### 2.3 Đời sống, kỹ thuật & tính từ/thành ngữ (11 cụm)
 
 | Cụm `build` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **build from scratch** | start anew | xây từ con số 0 | *They **built** it **from scratch**.* |
-| **build muscle** | bulk up, strengthen | tăng cơ bắp | *Lift heavy to **build muscle**.* |
-| **build bridges** | reconcile, connect | nối nhịp cầu, hòa giải | *This meetup **builds bridges**.* |
-| **build castles in the air** | daydream | mơ mộng viển vông | *Stop **building castles in the air**.* |
-| **build a buffer** | reserve margin | tạo khoảng đệm an toàn | ***Build a buffer** into estimates.* |
-| **build confidence** | empower, reassure | xây sự tự tin | *Practice **builds confidence**.* |
-| **built-in** | integrated, native | tích hợp sẵn (tính từ) | *It has a **built-in** mic.* |
-| **built-up area** | urban zone | khu vực đô thị đông đúc | *Slow down in **built-up areas**.* |
-| **build-up** | accumulation, lead-in | sự tích tụ / màn dạo đầu | *Clear the **build-up** of dust.* |
-| **build failure / pass** | compile status | lỗi / thành công khi đóng gói code | *Fix the **build failure** on CI.* |
-| **well-built** | sturdy, athletic | chắc chắn / vạm vỡ | *That's a **well-built** desk.* |
+| **build from scratch** | start anew | xây từ con số 0 | *They **built** it **from scratch**.* (Họ xây dựng nó từ con số 0.) |
+| **build muscle** | bulk up, strengthen | tăng cơ bắp | *Lift heavy to **build muscle**.* (Nâng tạ nặng để tăng cơ bắp.) |
+| **build bridges** | reconcile, connect | nối nhịp cầu, hòa giải | *This meetup **builds bridges**.* (Buổi gặp mặt này giúp gắn kết mọi người.) |
+| **build castles in the air** | daydream | mơ mộng viển vông | *Stop **building castles in the air**.* (Đừng mơ mộng viển vông nữa.) |
+| **build a buffer** | reserve margin | tạo khoảng đệm an toàn | ***Build a buffer** into estimates.* (Hãy chừa khoảng đệm an toàn trong ước lượng.) |
+| **build confidence** | empower, reassure | xây sự tự tin | *Practice **builds confidence**.* (Luyện tập giúp xây dựng sự tự tin.) |
+| **built-in** | integrated, native | tích hợp sẵn (tính từ) | *It has a **built-in** mic.* (Nó có micro tích hợp sẵn.) |
+| **built-up area** | urban zone | khu vực đô thị đông đúc | *Slow down in **built-up areas**.* (Giảm tốc độ ở khu vực đông dân cư.) |
+| **build-up** | accumulation, lead-in | sự tích tụ / màn dạo đầu | *Clear the **build-up** of dust.* (Dọn sạch lớp bụi tích tụ đi.) |
+| **build failure / pass** | compile status | lỗi / thành công khi đóng gói code | *Fix the **build failure** on CI.* (Sửa lỗi đóng gói trên CI đi.) |
+| **well-built** | sturdy, athletic | chắc chắn / vạm vỡ | *That's a **well-built** desk.* (Đó là một cái bàn rất chắc chắn.) |
 
 ---
 

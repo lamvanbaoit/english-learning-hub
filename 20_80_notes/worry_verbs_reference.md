@@ -76,42 +76,42 @@ Nhìn **tân ngữ (người hay việc)** và **giới từ** sau `worry` để
 
 | Cụm `worry` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **worry about** | fret over, concern | lo lắng về ai/việc gì | *Don't **worry about** the cost.* |
-| **worry over** | agonize, obsess | nghĩ ngợi day dứt về | *She **worried over** the wording.* |
-| **worry for** | fear for | lo cho sự an toàn của ai | *We **worry for** your safety.* |
-| **worry yourself about** | overthink | tự làm mình lo lắng vì | *Don't **worry yourself about** it.* |
-| **worry at** | gnaw, fiddle | gặm nhấm, mân mê mãi | *He **worried at** the loose button.* |
+| **worry about** | fret over, concern | lo lắng về ai/việc gì | *Don't **worry about** the cost.* (Đừng lo về chi phí.) |
+| **worry over** | agonize, obsess | nghĩ ngợi day dứt về | *She **worried over** the wording.* (Cô ấy day dứt mãi về cách dùng từ.) |
+| **worry for** | fear for | lo cho sự an toàn của ai | *We **worry for** your safety.* (Chúng tôi lo cho sự an toàn của bạn.) |
+| **worry yourself about** | overthink | tự làm mình lo lắng vì | *Don't **worry yourself about** it.* (Đừng tự làm mình bận tâm vì chuyện đó.) |
+| **worry at** | gnaw, fiddle | gặm nhấm, mân mê mãi | *He **worried at** the loose button.* (Anh ấy cứ mân mê mãi cái cúc áo lỏng.) |
 
 ### 2.2 Collocations & cụm tính từ thông dụng (11 cụm)
 
 | Cụm `worry` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **worried sick** | panic, dread | lo phát ốm, lo đứng ngồi không yên | *Mom was **worried sick** all night.* |
-| **worried stiff** | panic, freeze | lo cứng cả người | *She looked **worried stiff**.* |
-| **worried to death** | panic extremely | lo muốn chết | *Don't disappear—I was **worried to death**.* |
-| **worry wart** | overthink, fret | người hay lo xa (*cũng viết:* worrywart) | *Relax, stop being a **worry wart**.* |
-| **not worry at all** | stay calm | chẳng lo chút nào | *I'm **not worried at all**.* |
-| **worry too much** | overthink | lo lắng quá mức | *You **worry too much**—it's fine!* |
-| **worry needlessly** | fret pointlessly | lo hão, lo vô cớ | *Turns out I **worried needlessly**.* |
-| **deeply worried** | dread, concern | cực kỳ lo ngại | *Doctors were **deeply worried**.* |
-| **worry lines** | furrow (trán) | nếp nhăn vì lo nghĩ | *Exams gave him **worry lines**.* |
-| **cause for worry** | alarm, signal risk | lý do đáng lo | *A minor dip is no **cause for worry**.* |
-| **free of worry** | relax, unwind | nhẹ nhõm, hết lo | *Finally **free of worry** after launch.* |
+| **worried sick** | panic, dread | lo phát ốm, lo đứng ngồi không yên | *Mom was **worried sick** all night.* (Mẹ lo đứng ngồi không yên suốt cả đêm.) |
+| **worried stiff** | panic, freeze | lo cứng cả người | *She looked **worried stiff**.* (Trông cô ấy lo đến cứng đờ cả người.) |
+| **worried to death** | panic extremely | lo muốn chết | *Don't disappear—I was **worried to death**.* (Đừng biến mất kiểu đó—tôi lo muốn chết đi được.) |
+| **worry wart** | overthink, fret | người hay lo xa (*cũng viết:* worrywart) | *Relax, stop being a **worry wart**.* (Thư giãn đi, đừng lo xa quá thế.) |
+| **not worry at all** | stay calm | chẳng lo chút nào | *I'm **not worried at all**.* (Tôi chẳng lo lắng chút nào cả.) |
+| **worry too much** | overthink | lo lắng quá mức | *You **worry too much**—it's fine!* (Bạn lo quá rồi—mọi thứ ổn mà!) |
+| **worry needlessly** | fret pointlessly | lo hão, lo vô cớ | *Turns out I **worried needlessly**.* (Hóa ra tôi chỉ lo hão thôi.) |
+| **deeply worried** | dread, concern | cực kỳ lo ngại | *Doctors were **deeply worried**.* (Các bác sĩ cực kỳ lo ngại.) |
+| **worry lines** | furrow (trán) | nếp nhăn vì lo nghĩ | *Exams gave him **worry lines**.* (Thi cử làm trán cậu ấy hằn nếp nhăn vì lo.) |
+| **cause for worry** | alarm, signal risk | lý do đáng lo | *A minor dip is no **cause for worry**.* (Sụt giảm nhẹ không có gì đáng lo cả.) |
+| **free of worry** | relax, unwind | nhẹ nhõm, hết lo | *Finally **free of worry** after launch.* (Cuối cùng cũng nhẹ nhõm hết lo sau ngày ra mắt.) |
 
 ### 2.3 Thành ngữ & câu cửa miệng trấn an (10 cụm)
 
 | Cụm `worry` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **don't worry** | relax, calm down | đừng lo nhé | ***Don't worry**, we'll fix it.* |
-| **don't worry about it** | dismiss, brush off | không có gì đâu / khỏi bận tâm | *Spilled tea? **Don't worry about it**.* |
-| **no worries** | accept, reassure | không sao đâu / có gì đâu (cực phổ biến) | *Late by 5 minutes? **No worries**!* |
-| **not to worry** | reassure | không phải lo đâu (rất tự nhiên) | *Card declined—**not to worry**, try cash.* |
-| **why worry?** | shrug off | lo làm gì cho mệt? | *It's done—**why worry?*** |
-| **worry yourself sick** | stress intensely | tự lo đến sinh bệnh | *You'll **worry yourself sick** over this.* |
-| **the least of my worries** | deprioritize | điều ít đáng lo nhất lúc này | *The paint color is **the least of my worries**.* |
-| **one less thing to worry about** | relieve | bớt đi được một nỗi lo | *Auto-save is **one less thing to worry about**.* |
-| **have enough to worry about** | feel overwhelmed | đã đủ chuyện để lo rồi | *I **have enough to worry about** right now.* |
-| **worry-free** | relax, rest easy | không chút âu lo | *Enjoy a **worry-free** weekend.* |
+| **don't worry** | relax, calm down | đừng lo nhé | ***Don't worry**, we'll fix it.* (Đừng lo, chúng ta sẽ sửa được thôi.) |
+| **don't worry about it** | dismiss, brush off | không có gì đâu / khỏi bận tâm | *Spilled tea? **Don't worry about it**.* (Đổ trà à? Không có gì đâu.) |
+| **no worries** | accept, reassure | không sao đâu / có gì đâu (cực phổ biến) | *Late by 5 minutes? **No worries**!* (Trễ 5 phút à? Không sao đâu!) |
+| **not to worry** | reassure | không phải lo đâu (rất tự nhiên) | *Card declined—**not to worry**, try cash.* (Thẻ bị từ chối—không sao đâu, thử trả tiền mặt nhé.) |
+| **why worry?** | shrug off | lo làm gì cho mệt? | *It's done—**why worry?*** (Chuyện xong rồi—lo làm gì nữa?) |
+| **worry yourself sick** | stress intensely | tự lo đến sinh bệnh | *You'll **worry yourself sick** over this.* (Bạn sẽ tự lo đến phát ốm vì chuyện này mất.) |
+| **the least of my worries** | deprioritize | điều ít đáng lo nhất lúc này | *The paint color is **the least of my worries**.* (Màu sơn là chuyện ít đáng lo nhất lúc này.) |
+| **one less thing to worry about** | relieve | bớt đi được một nỗi lo | *Auto-save is **one less thing to worry about**.* (Tự động lưu giúp bớt đi được một nỗi lo.) |
+| **have enough to worry about** | feel overwhelmed | đã đủ chuyện để lo rồi | *I **have enough to worry about** right now.* (Lúc này tôi đã đủ chuyện để lo rồi.) |
+| **worry-free** | relax, rest easy | không chút âu lo | *Enjoy a **worry-free** weekend.* (Chúc bạn một cuối tuần chẳng chút âu lo.) |
 
 ---
 

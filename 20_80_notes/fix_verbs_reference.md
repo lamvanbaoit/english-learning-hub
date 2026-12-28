@@ -1,10 +1,10 @@
-# Động Từ `fix` — Bản Đồ 64+ Động Từ Thay Thế (28 Đơn + 36 Cụm)
+# Động Từ `fix` — Bản Đồ 66+ Động Từ Thay Thế (30 Đơn + 36 Cụm)
 
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `fix` / **fixed / fixed** (có quy tắc; đuôi `-ed` bật âm `/t/`)
 > - **Nghĩa cốt lõi:** sửa chữa, khắc phục lỗi, thu xếp, ấn định/chốt, chuẩn bị nhanh (đồ ăn/tóc) và gắn chặt vào vị trí.
-> - **Dùng 1 mình (`fix` đơn):** thay thế khoảng **28 động từ thông dụng** trong đời sống và công việc kỹ thuật.
-> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **64+** cách diễn đạt).
+> - **Dùng 1 mình (`fix` đơn):** thay thế khoảng **30 động từ thông dụng** trong đời sống và công việc kỹ thuật.
+> - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `fix` cực kỳ phổ biến trong văn nói Anh–Mỹ và môi trường IT. Khi viết báo cáo kỹ thuật, RCA hoặc email trang trọng, nên đổi ngược về động từ gốc cụ thể (*repair, resolve, rectify, patch, schedule, finalize, fasten*).
 
 ---
@@ -24,7 +24,7 @@ Nhìn **từ đứng ngay sau `fix`** để đoán chính xác nghĩa:
 
 ---
 
-## Phần 1 — `fix` Dùng Một Mình (28 Động Từ Thay Thế)
+## Phần 1 — `fix` Dùng Một Mình (30 Động Từ Thay Thế)
 
 ### 1.1 Sửa chữa, vá lỗi & khắc phục sự cố (8 động từ)
 
@@ -63,7 +63,7 @@ Nhìn **từ đứng ngay sau `fix`** để đoán chính xác nghĩa:
 | 21 | **cure** | chữa dứt điểm (thông tục) | *A good nap can **fix** a bad mood.* (Một giấc ngủ ngon chữa được tâm trạng tệ.) |
 | 22 | **solve** | giải quyết vấn đề thực tế | *Adding an index **fixed** the slow query.* (Thêm chỉ mục đã xử lý được truy vấn chậm.) |
 
-### 1.4 Tập trung, gian lận & tác động khác (6 động từ)
+### 1.4 Tập trung, gian lận & tác động khác (8 động từ)
 
 | # | Động từ gốc | Nghĩa | Ví dụ thay bằng `fix` |
 | :---: | :--- | :--- | :--- |
@@ -71,8 +71,10 @@ Nhìn **từ đứng ngay sau `fix`** để đoán chính xác nghĩa:
 | 24 | **direct** | hướng ánh nhìn/chú ý về | *All eyes were **fixed** on the speaker.* (Mọi ánh mắt đều hướng về diễn giả.) |
 | 25 | **rig** | dàn xếp, thao túng gian lận | *Fans claimed the match was **fixed**.* (Khán giả cho rằng trận đấu bị dàn xếp.) |
 | 26 | **manipulate** | can thiệp trái phép (kết quả) | *Nobody can **fix** an audited vote.* (Không ai thao túng được cuộc bỏ phiếu có kiểm toán.) |
-| 27 | **punish / get back at** | xử đẹp, cho bài học (thông tục) | *I'll **fix** him for taking my seat!* (Rồi tôi cho cậu ta biết tay vì dám lấy chỗ tôi!) |
-| 28 | **neuter / spay** | triệt sản thú cưng (Anh–Mỹ) | *We got our cat **fixed** last spring.* (Mùa xuân trước chúng tôi đã triệt sản cho mèo.) |
+| 27 | **punish** | trừng phạt, cho biết tay (thông tục) | *I'll **fix** him for taking my seat!* (Rồi tôi cho cậu ta biết tay vì dám lấy chỗ tôi!) |
+| 28 | **get back at** | trả đũa cho bõ tức | *He joked he'd **fix** his brother for the prank.* (Anh ấy đùa rằng sẽ trả đũa em trai vì trò chơi khăm.) |
+| 29 | **neuter** | thiến thú cưng đực (Anh–Mỹ) | *We got our male dog **fixed** last year.* (Năm ngoái chúng tôi đã triệt sản cho chú chó đực.) |
+| 30 | **spay** | triệt sản thú cưng cái (Anh–Mỹ) | *We got our cat **fixed** last spring.* (Mùa xuân trước chúng tôi đã triệt sản cho mèo.) |
 
 ---
 
@@ -82,52 +84,52 @@ Nhìn **từ đứng ngay sau `fix`** để đoán chính xác nghĩa:
 
 | Cụm `fix` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **fix up** | renovate, refurbish | sửa sang, tân trang lại | *We **fixed up** the old kitchen.* |
-| **fix sb up (with sth)** | provide, arrange | thu xếp, lo cho ai thứ gì | *I can **fix you up with** a spare laptop.* |
-| **fix sb up with (sb)** | matchmake, introduce | mai mối, giới thiệu hẹn hò | *She **fixed me up with** her cousin.* |
-| **fix on / upon** | decide on, select | chốt chọn phương án/ngày | *We **fixed on** June 10 for launch.* |
-| **fix sth to / on** | mount, fasten | gắn cố định vào đâu | ***Fix** the sign **to** the gate.* |
-| **fix into** | secure within | lắp khớp vào trong | *The lock **fixes into** the frame.* |
-| **fix over** | repair thoroughly | sửa lại toàn bộ | *They **fixed over** the leaky roof.* |
-| **fix it for sb** | arrange, pull strings | thu xếp giúp ai | *He **fixed it for** us to leave early.* |
-| **fix one's eyes on** | stare, gaze | nhìn chằm chằm vào | *His eyes were **fixed on** the door.* |
-| **fix one's mind on** | concentrate on | dồn tâm trí, quyết tâm làm gì | *She **fixed her mind on** IELTS 7.5.* |
-| **fix the blame on** | blame, pin on | đổ lỗi lên đầu ai | *Don't **fix the blame on** one dev.* |
-| **fix a leak** | seal, stop seepage | vá chỗ rò rỉ (nước/dữ liệu) | *We must **fix the memory leak**.* |
+| **fix up** | renovate, refurbish | sửa sang, tân trang lại | *We **fixed up** the old kitchen.* (Chúng tôi đã sửa sang lại căn bếp cũ.) |
+| **fix sb up (with sth)** | provide, arrange | thu xếp, lo cho ai thứ gì | *I can **fix you up with** a spare laptop.* (Tôi có thể thu xếp cho bạn một chiếc laptop dự phòng.) |
+| **fix sb up with (sb)** | matchmake, introduce | mai mối, giới thiệu hẹn hò | *She **fixed me up with** her cousin.* (Cô ấy mai mối tôi với em họ cô ấy.) |
+| **fix on / upon** | decide on, select | chốt chọn phương án/ngày | *We **fixed on** June 10 for launch.* (Chúng tôi chốt ngày 10 tháng 6 để ra mắt.) |
+| **fix sth to / on** | mount, fasten | gắn cố định vào đâu | ***Fix** the sign **to** the gate.* (Gắn biển báo cố định lên cổng đi.) |
+| **fix into** | secure within | lắp khớp vào trong | *The lock **fixes into** the frame.* (Ổ khóa lắp khớp gọn vào trong khung.) |
+| **fix over** | repair thoroughly | sửa lại toàn bộ | *They **fixed over** the leaky roof.* (Họ đã sửa lại toàn bộ mái nhà bị dột.) |
+| **fix it for sb** | arrange, pull strings | thu xếp giúp ai | *He **fixed it for** us to leave early.* (Anh ấy thu xếp cho chúng tôi được về sớm.) |
+| **fix one's eyes on** | stare, gaze | nhìn chằm chằm vào | *His eyes were **fixed on** the door.* (Ánh mắt anh ấy dán chặt vào cánh cửa.) |
+| **fix one's mind on** | concentrate on | dồn tâm trí, quyết tâm làm gì | *She **fixed her mind on** IELTS 7.5.* (Cô ấy quyết tâm đạt IELTS 7.5.) |
+| **fix the blame on** | blame, pin on | đổ lỗi lên đầu ai | *Don't **fix the blame on** one dev.* (Đừng đổ hết lỗi lên đầu một lập trình viên.) |
+| **fix a leak** | seal, stop seepage | vá chỗ rò rỉ (nước/dữ liệu) | *We must **fix the memory leak**.* (Chúng ta phải vá lỗi rò rỉ bộ nhớ.) |
 
 ### 2.2 Sửa lỗi kỹ thuật, quy trình & kinh doanh (12 cụm)
 
 | Cụm `fix` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **fix a bug / issue** | debug, resolve | sửa lỗi phần mềm | *Please **fix this bug** before QA.* |
-| **fix a typo** | proofread, correct | sửa lỗi đánh máy | *I pushed a commit to **fix a typo**.* |
-| **fix a flaw** | remedy, eliminate | khắc phục khiếm khuyết | *This patch **fixes a critical flaw**.* |
-| **fix the root cause** | address fundamentally | xử lý tận gốc nguyên nhân | *Don't mask it — **fix the root cause**.* |
-| **fix a date / time** | schedule, lock in | chốt ngày giờ | *Have you **fixed a date** yet?* |
-| **fix the price / rate** | peg, lock price | ấn định giá cố định | *They **fixed the rate** for two years.* |
-| **fix a broken process** | streamline, overhaul | chỉnh lại quy trình hỏng | *New checklists **fixed the process**.* |
-| **fix a problem** | solve, remedy | giải quyết rắc rối | *Let's **fix this problem** calmly.* |
-| **fix dinner / lunch** | prepare, cook | nấu/chuẩn bị bữa tối, trưa | *I'll **fix dinner** while you rest.* |
-| **fix a drink** | pour, mix | pha cho ai một ly nước | *Let me **fix you a drink**.* |
-| **fix a flat** | patch/change tire | vá/thay lốp xịt | *He learned how to **fix a flat**.* |
-| **fix one's makeup / hair** | touch up, tidy | dặm phấn, chỉnh tóc | *She went to **fix her makeup**.* |
+| **fix a bug / issue** | debug, resolve | sửa lỗi phần mềm | *Please **fix this bug** before QA.* (Vui lòng sửa lỗi này trước khi chuyển sang QA.) |
+| **fix a typo** | proofread, correct | sửa lỗi đánh máy | *I pushed a commit to **fix a typo**.* (Tôi đã đẩy một commit để sửa lỗi đánh máy.) |
+| **fix a flaw** | remedy, eliminate | khắc phục khiếm khuyết | *This patch **fixes a critical flaw**.* (Bản vá này khắc phục một lỗ hổng nghiêm trọng.) |
+| **fix the root cause** | address fundamentally | xử lý tận gốc nguyên nhân | *Don't mask it — **fix the root cause**.* (Đừng che giấu — hãy xử lý tận gốc nguyên nhân.) |
+| **fix a date / time** | schedule, lock in | chốt ngày giờ | *Have you **fixed a date** yet?* (Bạn đã chốt ngày chưa?) |
+| **fix the price / rate** | peg, lock price | ấn định giá cố định | *They **fixed the rate** for two years.* (Họ ấn định mức giá cố định trong hai năm.) |
+| **fix a broken process** | streamline, overhaul | chỉnh lại quy trình hỏng | *New checklists **fixed the process**.* (Danh sách kiểm tra mới đã chỉnh lại quy trình.) |
+| **fix a problem** | solve, remedy | giải quyết rắc rối | *Let's **fix this problem** calmly.* (Hãy bình tĩnh giải quyết vấn đề này.) |
+| **fix dinner / lunch** | prepare, cook | nấu/chuẩn bị bữa tối, trưa | *I'll **fix dinner** while you rest.* (Tôi sẽ nấu bữa tối trong lúc bạn nghỉ ngơi.) |
+| **fix a drink** | pour, mix | pha cho ai một ly nước | *Let me **fix you a drink**.* (Để tôi pha cho bạn một ly nước.) |
+| **fix a flat** | patch/change tire | vá/thay lốp xịt | *He learned how to **fix a flat**.* (Anh ấy đã học cách vá lốp xe bị xịt.) |
+| **fix one's makeup / hair** | touch up, tidy | dặm phấn, chỉnh tóc | *She went to **fix her makeup**.* (Cô ấy đi dặm lại lớp trang điểm.) |
 
 ### 2.3 Danh từ, tính từ & thành ngữ với `fix` (12 cụm)
 
 | Cụm `fix` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **quick fix** | workaround, band-aid | cách vá tạm thời | *That's only a **quick fix**.* |
-| **temporary fix** | stopgap, patch | giải pháp tạm thời | *Restarting is a **temporary fix**.* |
-| **permanent fix** | lasting solution | cách sửa triệt để | *We need a **permanent fix**.* |
-| **hot fix (hotfix)** | urgent patch | bản vá khẩn cấp | *DevOps shipped a **hotfix** at 2 a.m.* |
-| **be in a fix** | be in trouble | rơi vào thế bí, rắc rối | *We're **in a real fix** right now.* |
-| **get a fix on** | locate, determine | xác định vị trí / hiểu rõ tình hình | *I can't **get a fix on** the issue.* |
-| **get one's fix** | satisfy a craving | được thỏa cơn ghiền (cà phê/phim) | *Need my morning coffee **fix**.* |
-| **fixed price / rate** | flat fee | giá/mức cố định | *It's a **fixed price** project.* |
-| **fixed cost** | standing expense | chi phí cố định | *Rent is our largest **fixed cost**.* |
-| **fixed mindset** | rigid thinking | tư duy bảo thủ, cố định | *Avoid a **fixed mindset**.* |
-| **fixed schedule** | set timetable | lịch trình cố định | *She works a **fixed schedule**.* |
-| **fixed grin / smile** | forced smile | nụ cười gượng gạo, cứng đờ | *He kept a **fixed smile** all night.* |
+| **quick fix** | workaround, band-aid | cách vá tạm thời | *That's only a **quick fix**.* (Đó chỉ là cách chữa cháy tạm thời thôi.) |
+| **temporary fix** | stopgap, patch | giải pháp tạm thời | *Restarting is a **temporary fix**.* (Khởi động lại chỉ là giải pháp tạm thời.) |
+| **permanent fix** | lasting solution | cách sửa triệt để | *We need a **permanent fix**.* (Chúng ta cần một giải pháp triệt để.) |
+| **hot fix (hotfix)** | urgent patch | bản vá khẩn cấp | *DevOps shipped a **hotfix** at 2 a.m.* (Nhóm DevOps tung bản vá khẩn lúc 2 giờ sáng.) |
+| **be in a fix** | be in trouble | rơi vào thế bí, rắc rối | *We're **in a real fix** right now.* (Lúc này chúng ta thực sự đang gặp rắc rối lớn.) |
+| **get a fix on** | locate, determine | xác định vị trí / hiểu rõ tình hình | *I can't **get a fix on** the issue.* (Tôi chưa xác định rõ được vấn đề nằm ở đâu.) |
+| **get one's fix** | satisfy a craving | được thỏa cơn ghiền (cà phê/phim) | *Need my morning coffee **fix**.* (Tôi cần ly cà phê sáng cho đỡ ghiền.) |
+| **fixed price / rate** | flat fee | giá/mức cố định | *It's a **fixed price** project.* (Đó là dự án có mức giá cố định.) |
+| **fixed cost** | standing expense | chi phí cố định | *Rent is our largest **fixed cost**.* (Tiền thuê nhà là khoản chi phí cố định lớn nhất của chúng tôi.) |
+| **fixed mindset** | rigid thinking | tư duy bảo thủ, cố định | *Avoid a **fixed mindset**.* (Hãy tránh tư duy bảo thủ.) |
+| **fixed schedule** | set timetable | lịch trình cố định | *She works a **fixed schedule**.* (Cô ấy làm việc theo lịch trình cố định.) |
+| **fixed grin / smile** | forced smile | nụ cười gượng gạo, cứng đờ | *He kept a **fixed smile** all night.* (Anh ấy giữ nụ cười gượng gạo suốt buổi tối.) |
 
 ---
 
