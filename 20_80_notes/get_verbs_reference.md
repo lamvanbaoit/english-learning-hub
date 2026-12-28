@@ -15,12 +15,12 @@ Não người bản xứ không nhớ "get có 40 nghĩa" — họ nhìn **từ 
 
 | Cấu trúc | Nghĩa chính | Ví dụ |
 | :--- | :--- | :--- |
-| `get` + **Danh từ** | Nhận / mua / lấy / bị | *get a gift*, *get coffee*, *get a cold* |
-| `get` + **Tính từ** | Trở nên / chuyển trạng thái | *get tired*, *get dark*, *get angry* |
-| `get` + **(to) Nơi chốn** | Đi đến / về tới | *get home*, *get to work* |
-| `get` + **V3 (quá khứ phân từ)** | Bị / được / đổi trạng thái | *get fired*, *get married*, *get lost* |
-| `get` + **Người + to V** | Nhờ / thuyết phục / khiến | *get him to help* |
-| `get` + **Giới từ / Trạng từ** | Nghĩa riêng theo *phrasal verb* | *get up*, *get over*, *get rid of* |
+| `get` + **Danh từ** | Nhận / mua / lấy / bị | *get a gift* (nhận quà), *get coffee* (mua cà phê), *get a cold* (bị cảm) |
+| `get` + **Tính từ** | Trở nên / chuyển trạng thái | *get tired* (bị mệt), *get dark* (trời tối dần), *get angry* (nổi giận) |
+| `get` + **(to) Nơi chốn** | Đi đến / về tới | *get home* (về tới nhà), *get to work* (tới chỗ làm) |
+| `get` + **V3 (quá khứ phân từ)** | Bị / được / đổi trạng thái | *get fired* (bị sa thải), *get married* (kết hôn), *get lost* (bị lạc) |
+| `get` + **Người + to V** | Nhờ / thuyết phục / khiến | *get him to help* (nhờ/thuyết phục anh ấy giúp) |
+| `get` + **Giới từ / Trạng từ** | Nghĩa riêng theo *phrasal verb* | *get up* (thức dậy), *get over* (vượt qua), *get rid of* (vứt bỏ) |
 
 ---
 
@@ -141,148 +141,148 @@ Khi kết hợp `get` với giới từ, trạng từ hoặc danh từ cố đ�
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **get up** | wake (up), rise, stand (up) | thức dậy, đứng dậy | *I **get up** at 6:30.* |
-| **get out (of bed)** | leave, exit | rời giường, bước ra | *Time to **get out** of bed.* |
-| **get in** | enter, board (car/taxi) | vào trong, lên ô tô | ***Get in** the car!* |
-| **get out (of)** | exit, disembark (car/taxi) | ra ngoài, xuống ô tô | ***Get out** at the corner.* |
-| **get on** | board, mount (bus/train/bike) | lên xe buýt/tàu/máy bay | *We **got on** the wrong bus.* |
-| **get off** | alight, disembark, leave | xuống xe buýt/tàu | ***Get off** at the next stop.* |
-| **get back** | return | quay về, trở lại | *When did you **get back**?* |
-| **get home** | return home, arrive home | về tới nhà | *I **got home** late.* |
-| **get away** | escape, flee, vacation | trốn thoát, đi xả hơi | *I need to **get away** this weekend.* |
-| **get around** | travel, circulate, commute | đi lại, di chuyển | *It's easy to **get around** by metro.* |
-| **get over (to)** | visit, drop by, come over | ghé qua | ***Get over** here when you can.* |
-| **get across** | cross | băng qua | *Wait for the light to **get across**.* |
-| **get past** | pass, bypass | đi vượt qua | *Excuse me, can I **get past**?* |
-| **get ahead (of)** | overtake, surpass, advance, succeed | vượt lên trước, thăng tiến, thành công | *He worked hard to **get ahead of** the competition.* |
-| **get behind** | lag, fall behind | tụt lại phía sau | *Don't **get behind** on your work.* |
-| **get through** (traffic/crowd) | navigate, squeeze through | luồn qua, đi xuyên qua | *It took an hour to **get through** traffic.* |
-| **get out of town** | depart, relocate, travel | rời thành phố | *Let's **get out of town** for a bit.* |
-| **get lost** | wander, disappear | bị lạc (hoặc "cút đi") | *We **got lost** in the old quarter.* |
-| **get going** | depart, leave, start | khởi hành, bắt đầu đi | *We should **get going** soon.* |
-| **get moving** | hurry, proceed, depart | nhanh chân lên, bắt đầu đi | *Let's **get moving**!* |
+| **get up** | wake (up), rise, stand (up) | thức dậy, đứng dậy | *I **get up** at 6:30.* (Tôi thức dậy lúc 6 giờ 30.) |
+| **get out (of bed)** | leave, exit | rời giường, bước ra | *Time to **get out** of bed.* (Đến giờ rời khỏi giường rồi.) |
+| **get in** | enter, board (car/taxi) | vào trong, lên ô tô | ***Get in** the car!* (Lên xe đi!) |
+| **get out (of)** | exit, disembark (car/taxi) | ra ngoài, xuống ô tô | ***Get out** at the corner.* (Xuống ở góc đường nhé.) |
+| **get on** | board, mount (bus/train/bike) | lên xe buýt/tàu/máy bay | *We **got on** the wrong bus.* (Bọn mình lên nhầm xe buýt rồi.) |
+| **get off** | alight, disembark, leave | xuống xe buýt/tàu | ***Get off** at the next stop.* (Xuống ở trạm kế tiếp nhé.) |
+| **get back** | return | quay về, trở lại | *When did you **get back**?* (Bạn quay về lúc nào vậy?) |
+| **get home** | return home, arrive home | về tới nhà | *I **got home** late.* (Tôi về tới nhà muộn.) |
+| **get away** | escape, flee, vacation | trốn thoát, đi xả hơi | *I need to **get away** this weekend.* (Cuối tuần này tôi cần đi xả hơi.) |
+| **get around** | travel, circulate, commute | đi lại, di chuyển | *It's easy to **get around** by metro.* (Đi lại bằng tàu điện ngầm rất dễ.) |
+| **get over (to)** | visit, drop by, come over | ghé qua | ***Get over** here when you can.* (Khi nào rảnh ghé qua đây nhé.) |
+| **get across** | cross | băng qua | *Wait for the light to **get across**.* (Chờ đèn xanh rồi băng qua đường.) |
+| **get past** | pass, bypass | đi vượt qua | *Excuse me, can I **get past**?* (Xin lỗi, cho tôi đi qua nhờ chút?) |
+| **get ahead (of)** | overtake, surpass, advance, succeed | vượt lên trước, thăng tiến, thành công | *He worked hard to **get ahead of** the competition.* (Anh ấy làm việc chăm chỉ để vượt lên trước đối thủ.) |
+| **get behind** | lag, fall behind | tụt lại phía sau | *Don't **get behind** on your work.* (Đừng để tụt tiến độ công việc nhé.) |
+| **get through** (traffic/crowd) | navigate, squeeze through | luồn qua, đi xuyên qua | *It took an hour to **get through** traffic.* (Mất cả tiếng mới thoát khỏi kẹt xe.) |
+| **get out of town** | depart, relocate, travel | rời thành phố | *Let's **get out of town** for a bit.* (Rời thành phố đi đâu đó một chút đi.) |
+| **get lost** | wander, disappear | bị lạc (hoặc "cút đi") | *We **got lost** in the old quarter.* (Bọn mình bị lạc trong khu phố cổ.) |
+| **get going** | depart, leave, start | khởi hành, bắt đầu đi | *We should **get going** soon.* (Bọn mình nên sớm xuất phát thôi.) |
+| **get moving** | hurry, proceed, depart | nhanh chân lên, bắt đầu đi | *Let's **get moving**!* (Nhanh chân lên nào!) |
 
 ### 2.2 Giao tiếp, mối quan hệ & xã giao (20 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **get along (with)** | harmonize, socialize, bond | hòa hợp, hợp tính | *We **get along** really well.* |
-| **get on (with)** | cooperate, befriend | hòa hợp (Anh–Anh) | *Do you **get on** with your boss?* |
-| **get together** | meet, gather, reunite | tụ họp, gặp mặt | *Let's **get together** on Friday.* |
-| **get back to (sb)** | reply, respond, follow up | phản hồi lại sau | *I'll **get back to** you tomorrow.* |
-| **get in touch (with)** | contact, reach out, message | liên hệ, giữ liên lạc | *Let's **get in touch** soon.* |
-| **get through (to sb)** | connect, reach (by phone) | gọi điện kết nối được | *I couldn't **get through** to him.* |
-| **get across (to sb)** | communicate, convey, explain | truyền đạt cho hiểu | *She **got her point across** clearly.* |
-| **get to know** | meet, acquaint, discover | làm quen, tìm hiểu | *I want to **get to know** the team.* |
-| **get back together** | reconcile, reunite | quay lại (yêu lại) | *They **got back together**.* |
-| **get married** | wed, marry | kết hôn | *They **got married** in June.* |
-| **get engaged** | betroth, commit | đính hôn | *We **got engaged** last month.* |
-| **get divorced** | divorce, separate | ly hôn | *His parents **got divorced**.* |
-| **get introduced** | meet, acquaint | được giới thiệu | *We **got introduced** at a party.* |
-| **get word (of)** | hear, learn, discover | nghe tin, hay tin | *Did you **get word** about the meeting?* |
-| **get hold of (sb)** | reach, contact, locate | liên lạc/tìm được ai | *I can't **get hold of** Linh.* |
-| **get along without** | manage without, survive without | sống/làm mà không cần | *I can't **get along without** coffee.* |
-| **get on someone's nerves** | irritate, annoy, frustrate | làm ai phát bực | *That song **gets on my nerves**.* |
-| **get on someone's good side** | flatter, please, appease | lấy lòng ai | *Try to **get on his good side**.* |
-| **get into an argument** | argue, fight, dispute | cãi nhau | *Don't **get into an argument**.* |
-| **get it out** | express, confess, vent | nói ra cho nhẹ lòng | *Just **get it out**.* |
+| **get along (with)** | harmonize, socialize, bond | hòa hợp, hợp tính | *We **get along** really well.* (Bọn mình rất hợp tính nhau.) |
+| **get on (with)** | cooperate, befriend | hòa hợp (Anh–Anh) | *Do you **get on** with your boss?* (Bạn có hòa hợp với sếp không?) |
+| **get together** | meet, gather, reunite | tụ họp, gặp mặt | *Let's **get together** on Friday.* (Thứ Sáu hẹn gặp nhau đi.) |
+| **get back to (sb)** | reply, respond, follow up | phản hồi lại sau | *I'll **get back to** you tomorrow.* (Ngày mai tôi sẽ phản hồi lại bạn.) |
+| **get in touch (with)** | contact, reach out, message | liên hệ, giữ liên lạc | *Let's **get in touch** soon.* (Sớm liên lạc lại nhé.) |
+| **get through (to sb)** | connect, reach (by phone) | gọi điện kết nối được | *I couldn't **get through** to him.* (Tôi không gọi nối máy được cho anh ấy.) |
+| **get across (to sb)** | communicate, convey, explain | truyền đạt cho hiểu | *She **got her point across** clearly.* (Cô ấy truyền đạt ý mình rất rõ ràng.) |
+| **get to know** | meet, acquaint, discover | làm quen, tìm hiểu | *I want to **get to know** the team.* (Tôi muốn làm quen với cả đội.) |
+| **get back together** | reconcile, reunite | quay lại (yêu lại) | *They **got back together**.* (Họ quay lại với nhau rồi.) |
+| **get married** | wed, marry | kết hôn | *They **got married** in June.* (Họ kết hôn vào tháng Sáu.) |
+| **get engaged** | betroth, commit | đính hôn | *We **got engaged** last month.* (Bọn mình đính hôn tháng trước.) |
+| **get divorced** | divorce, separate | ly hôn | *His parents **got divorced**.* (Bố mẹ anh ấy đã ly hôn.) |
+| **get introduced** | meet, acquaint | được giới thiệu | *We **got introduced** at a party.* (Bọn mình được giới thiệu ở một bữa tiệc.) |
+| **get word (of)** | hear, learn, discover | nghe tin, hay tin | *Did you **get word** about the meeting?* (Bạn nghe tin gì về cuộc họp chưa?) |
+| **get hold of (sb)** | reach, contact, locate | liên lạc/tìm được ai | *I can't **get hold of** Linh.* (Tôi không liên lạc được với Linh.) |
+| **get along without** | manage without, survive without | sống/làm mà không cần | *I can't **get along without** coffee.* (Tôi không chịu nổi nếu thiếu cà phê.) |
+| **get on someone's nerves** | irritate, annoy, frustrate | làm ai phát bực | *That song **gets on my nerves**.* (Bài hát đó làm tôi phát bực.) |
+| **get on someone's good side** | flatter, please, appease | lấy lòng ai | *Try to **get on his good side**.* (Cố lấy lòng anh ấy chút đi.) |
+| **get into an argument** | argue, fight, dispute | cãi nhau | *Don't **get into an argument**.* (Đừng có lao vào cãi nhau.) |
+| **get it out** | express, confess, vent | nói ra cho nhẹ lòng | *Just **get it out**.* (Cứ nói hết ra cho nhẹ lòng đi.) |
 
 ### 2.3 Công việc, xử lý vấn đề & vượt khó (24 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **get over** | overcome, recover, heal | vượt qua (bệnh, buồn) | *She's **getting over** a cold.* |
-| **get through** | finish, complete, survive | làm xong, vượt qua | *We'll **get through** this week.* |
-| **get by** | survive, manage, cope | xoay xở đủ sống/đủ dùng | *My English is enough to **get by**.* |
-| **get on with** | continue, resume, proceed | tiếp tục làm việc | *Let's **get on with** the task.* |
-| **get down to** | focus on, start, tackle | bắt tay vào làm nghiêm túc | *Let's **get down to** business.* |
-| **get around to** | manage, find time | có thời gian bắt tay làm | *I finally **got around to** reading it.* |
-| **get rid of** | remove, discard, eliminate, clean | vứt bỏ, loại bỏ, tẩy sạch (vết bẩn/mùi) | ***Get rid of** those old files.* / *How do I **get rid of** this stain?* |
-| **get out of** | avoid, evade, dodge, escape | né tránh trách nhiệm | *He tried to **get out of** cleaning.* |
-| **get away with** | escape punishment, cheat | làm sai mà thoát tội | *He **got away with** being late.* |
-| **get back** (sth) | recover, reclaim, retrieve | lấy lại, đòi lại | *Did you **get your money back**?* |
-| **get back at** | retaliate, revenge | trả đũa | *Don't try to **get back at** him.* |
-| **get around** (a rule) | bypass, circumvent, evade | lách luật, né quy định | *They found a way to **get around** it.* |
-| **get over with** | finish, endure, conclude | làm cho xong quách | *Let's **get the test over with**.* |
-| **get started** | begin, start, commence | bắt đầu | *Ready to **get started**?* |
-| **get done** | finish, accomplish, wrap up | làm xong | *I need to **get this done** today.* |
-| **get organized** | organize, arrange, tidy | sắp xếp gọn gàng | *I really need to **get organized**.* |
-| **get promoted** | advance, upgrade | được thăng chức | *She **got promoted** to manager.* |
-| **get fired / laid off** | dismiss, terminate | bị sa thải / cắt giảm | *He **got fired** last week.* |
-| **get hired** | employ, recruit | được nhận vào làm | *I **got hired**!* |
-| **get paid** | earn, receive salary | được trả lương | *We **get paid** on the 5th.* |
-| **get ready** | prepare, gear up | chuẩn bị | ***Get ready** to leave.* |
-| **get stuck** | stall, jam, trap | bị kẹt, bị bí | *I **got stuck** on question 3.* |
-| **get out of hand** | escalate, spiral | vượt tầm kiểm soát | *Things **got out of hand**.* |
-| **get straight** | clarify, confirm, straighten | làm rõ, xác nhận lại | *Let me **get this straight**.* |
+| **get over** | overcome, recover, heal | vượt qua (bệnh, buồn) | *She's **getting over** a cold.* (Cô ấy đang khỏi dần cơn cảm.) |
+| **get through** | finish, complete, survive | làm xong, vượt qua | *We'll **get through** this week.* (Bọn mình sẽ vượt qua tuần này thôi.) |
+| **get by** | survive, manage, cope | xoay xở đủ sống/đủ dùng | *My English is enough to **get by**.* (Tiếng Anh của tôi đủ để xoay xở.) |
+| **get on with** | continue, resume, proceed | tiếp tục làm việc | *Let's **get on with** the task.* (Tiếp tục làm công việc thôi.) |
+| **get down to** | focus on, start, tackle | bắt tay vào làm nghiêm túc | *Let's **get down to** business.* (Vào việc chính thôi nào.) |
+| **get around to** | manage, find time | có thời gian bắt tay làm | *I finally **got around to** reading it.* (Cuối cùng tôi cũng có thời gian đọc nó.) |
+| **get rid of** | remove, discard, eliminate, clean | vứt bỏ, loại bỏ, tẩy sạch (vết bẩn/mùi) | ***Get rid of** those old files.* (Xóa mấy file cũ đó đi.) / *How do I **get rid of** this stain?* (Làm sao tẩy sạch vết bẩn này?) |
+| **get out of** | avoid, evade, dodge, escape | né tránh trách nhiệm | *He tried to **get out of** cleaning.* (Cậu ấy cố trốn việc dọn dẹp.) |
+| **get away with** | escape punishment, cheat | làm sai mà thoát tội | *He **got away with** being late.* (Anh ấy đi muộn mà chẳng bị phạt.) |
+| **get back** (sth) | recover, reclaim, retrieve | lấy lại, đòi lại | *Did you **get your money back**?* (Bạn đã lấy lại được tiền chưa?) |
+| **get back at** | retaliate, revenge | trả đũa | *Don't try to **get back at** him.* (Đừng cố trả đũa anh ta.) |
+| **get around** (a rule) | bypass, circumvent, evade | lách luật, né quy định | *They found a way to **get around** it.* (Họ tìm được cách lách qua nó.) |
+| **get over with** | finish, endure, conclude | làm cho xong quách | *Let's **get the test over with**.* (Làm cho xong quách bài kiểm tra đi.) |
+| **get started** | begin, start, commence | bắt đầu | *Ready to **get started**?* (Sẵn sàng bắt đầu chưa?) |
+| **get done** | finish, accomplish, wrap up | làm xong | *I need to **get this done** today.* (Hôm nay tôi cần làm xong việc này.) |
+| **get organized** | organize, arrange, tidy | sắp xếp gọn gàng | *I really need to **get organized**.* (Tôi thật sự cần sắp xếp mọi thứ gọn lại.) |
+| **get promoted** | advance, upgrade | được thăng chức | *She **got promoted** to manager.* (Cô ấy được thăng chức lên quản lý.) |
+| **get fired / laid off** | dismiss, terminate | bị sa thải / cắt giảm | *He **got fired** last week.* (Tuần trước anh ấy bị sa thải.) |
+| **get hired** | employ, recruit | được nhận vào làm | *I **got hired**!* (Tôi được nhận vào làm rồi!) |
+| **get paid** | earn, receive salary | được trả lương | *We **get paid** on the 5th.* (Bọn mình được trả lương vào mùng 5.) |
+| **get ready** | prepare, gear up | chuẩn bị | ***Get ready** to leave.* (Chuẩn bị đi thôi.) |
+| **get stuck** | stall, jam, trap | bị kẹt, bị bí | *I **got stuck** on question 3.* (Tôi bị bí ở câu số 3.) |
+| **get out of hand** | escalate, spiral | vượt tầm kiểm soát | *Things **got out of hand**.* (Mọi chuyện vượt tầm kiểm soát rồi.) |
+| **get straight** | clarify, confirm, straighten | làm rõ, xác nhận lại | *Let me **get this straight**.* (Để tôi xác nhận lại cho rõ chuyện này.) |
 
 ### 2.4 Học tập, thói quen, sở thích & cảm xúc (20 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **get into** | enjoy, engage, join, enter | bắt đầu thích, tham gia | *I'm **getting into** podcasts.* |
-| **get out of** (habit) | quit, stop, abandon | bỏ (thói quen) | *I'm trying to **get out of** that habit.* |
-| **get used to** | adapt, adjust, accustom | quen dần với | *You'll **get used to** the weather.* |
-| **get tired of** | tire of, dislike, lose interest | chán ngấy | *I'm **getting tired of** waiting.* |
-| **get down** (sb) | depress, discourage, sadden | làm buồn nản | *Don't let it **get you down**.* |
-| **get carried away** | overreact, overdo, lose control | bị cuốn quá đà | *Sorry, I **got carried away**.* |
-| **get upset / mad** | anger, panic, freak out | nổi giận, buồn bực | *Don't **get mad** at me.* |
-| **get excited** | thrill, energize | hào hứng | *I'm **getting excited** for the trip.* |
-| **get nervous** | worry, fret | hồi hộp, lo lắng | *He always **gets nervous** before tests.* |
-| **get bored** | lose interest, yawn | thấy chán | *I **get bored** easily.* |
-| **get embarrassed** | blush, feel ashamed | ngại ngùng, xấu hổ | *She **got embarrassed** on stage.* |
-| **get confused** | misunderstand, mix up | bị rối, nhầm lẫn | *I **got confused** by the map.* |
-| **get distracted** | lose focus, wander | bị phân tâm | *I **get distracted** by my phone.* |
-| **get inspired** | motivate, encourage | được truyền cảm hứng | *I **got inspired** by her talk.* |
-| **get better** | improve, recover, heal | khá hơn, khỏe hơn | *Hope you **get better** soon!* |
-| **get worse** | worsen, deteriorate | tệ đi, xấu hơn | *The traffic is **getting worse**.* |
-| **get along** (progress) | progress, develop, fare | tiến triển | *How are you **getting along**?* |
-| **get caught up (in)** | involve, absorb, entangle | bị cuốn vào | *I **got caught up** in a meeting.* |
-| **get caught up (on)** | update, review, catch up | cập nhật, làm bù | *I need to **get caught up** on emails.* |
-| **get the hang of** | master, learn, understand | nắm được mẹo/cách làm | *You'll **get the hang of** it soon.* |
+| **get into** | enjoy, engage, join, enter | bắt đầu thích, tham gia | *I'm **getting into** podcasts.* (Tôi đang bắt đầu mê nghe podcast.) |
+| **get out of** (habit) | quit, stop, abandon | bỏ (thói quen) | *I'm trying to **get out of** that habit.* (Tôi đang cố bỏ thói quen đó.) |
+| **get used to** | adapt, adjust, accustom | quen dần với | *You'll **get used to** the weather.* (Rồi bạn sẽ quen với thời tiết thôi.) |
+| **get tired of** | tire of, dislike, lose interest | chán ngấy | *I'm **getting tired of** waiting.* (Tôi phát chán vì chờ đợi rồi.) |
+| **get down** (sb) | depress, discourage, sadden | làm buồn nản | *Don't let it **get you down**.* (Đừng để chuyện đó làm bạn nản lòng.) |
+| **get carried away** | overreact, overdo, lose control | bị cuốn quá đà | *Sorry, I **got carried away**.* (Xin lỗi, tôi bị cuốn quá đà rồi.) |
+| **get upset / mad** | anger, panic, freak out | nổi giận, buồn bực | *Don't **get mad** at me.* (Đừng giận tôi nhé.) |
+| **get excited** | thrill, energize | hào hứng | *I'm **getting excited** for the trip.* (Tôi đang hào hứng chờ chuyến đi.) |
+| **get nervous** | worry, fret | hồi hộp, lo lắng | *He always **gets nervous** before tests.* (Anh ấy lúc nào cũng hồi hộp trước kỳ thi.) |
+| **get bored** | lose interest, yawn | thấy chán | *I **get bored** easily.* (Tôi rất dễ thấy chán.) |
+| **get embarrassed** | blush, feel ashamed | ngại ngùng, xấu hổ | *She **got embarrassed** on stage.* (Cô ấy bị ngượng trên sân khấu.) |
+| **get confused** | misunderstand, mix up | bị rối, nhầm lẫn | *I **got confused** by the map.* (Tôi nhìn bản đồ mà rối luôn.) |
+| **get distracted** | lose focus, wander | bị phân tâm | *I **get distracted** by my phone.* (Tôi hay bị phân tâm vì điện thoại.) |
+| **get inspired** | motivate, encourage | được truyền cảm hứng | *I **got inspired** by her talk.* (Tôi được truyền cảm hứng từ bài nói của cô ấy.) |
+| **get better** | improve, recover, heal | khá hơn, khỏe hơn | *Hope you **get better** soon!* (Mong bạn mau khỏe lại nhé!) |
+| **get worse** | worsen, deteriorate | tệ đi, xấu hơn | *The traffic is **getting worse**.* (Giao thông đang ngày càng tệ hơn.) |
+| **get along** (progress) | progress, develop, fare | tiến triển | *How are you **getting along**?* (Mọi việc của bạn tiến triển sao rồi?) |
+| **get caught up (in)** | involve, absorb, entangle | bị cuốn vào | *I **got caught up** in a meeting.* (Tôi bị kẹt trong cuộc họp.) |
+| **get caught up (on)** | update, review, catch up | cập nhật, làm bù | *I need to **get caught up** on emails.* (Tôi cần xử lý bù đống email.) |
+| **get the hang of** | master, learn, understand | nắm được mẹo/cách làm | *You'll **get the hang of** it soon.* (Bạn sẽ sớm nắm được cách làm thôi.) |
 
 ### 2.5 Sinh hoạt hằng ngày & thành ngữ cực thông dụng (29 cụm)
 
 | Cụm `get` | Động từ thay thế | Nghĩa tiếng Việt | Ví dụ ngắn |
 | :--- | :--- | :--- | :--- |
-| **get dressed** | dress, clothe | mặc quần áo | *Hurry up and **get dressed**.* |
-| **get undressed** | undress, strip | cởi quần áo | *Go **get undressed** for bed.* |
-| **get changed** | change clothes | thay đồ | *I need to **get changed** first.* |
-| **get washed** | wash, bathe | rửa ráy, tắm rửa | *Go **get washed** before dinner.* |
-| **get hurt / injured** | injure, wound, harm | bị thương | *Be careful or you'll **get hurt**.* |
-| **get sick / ill** | sicken, fall ill | bị ốm | *Dress warm so you don't **get sick**.* |
-| **get drunk** | intoxicate | say rượu | *He **got drunk** at the party.* |
-| **get pregnant** | conceive | mang thai | *She **got pregnant** last year.* |
-| **get wet** | soak, drench | bị ướt | *Bring an umbrella or you'll **get wet**.* |
-| **get burned** | burn, scald | bị bỏng | *Watch out, you'll **get burned**.* |
-| **get fixed** | repair, mend | được sửa chữa | *I need to **get my phone fixed**.* |
-| **get checked** | inspect, examine | đi kiểm tra | *You should **get that checked**.* |
-| **get tested** | test, screen | đi xét nghiệm/kiểm tra | *I'm going to **get tested**.* |
-| **get pulled over** | stop (by police) | bị cảnh sát tuýt còi | *He **got pulled over** for speeding.* |
-| **get ripped off** | overcharge, scam, cheat | bị chặt chém, lừa tiền | *We **got ripped off** at that shop.* |
-| **get scammed** | defraud, trick | bị lừa đảo | *Be careful not to **get scammed**.* |
-| **get hacked** | breach, compromise | bị hack | *My account **got hacked**.* |
-| **get banned / blocked** | ban, prohibit, restrict | bị cấm / bị chặn | *His account **got banned**.* |
-| **get kicked out** | expel, eject, evict | bị đuổi ra | *They **got kicked out** of the bar.* |
-| **get out of the way** | step aside, yield | tránh đường | ***Get out of the way**!* |
-| **get down** (write) | record, jot, note | ghi chép lại | *Did you **get that down**?* |
-| **get down** (swallow) | swallow, consume | nuốt xuống | *I couldn't **get the pill down**.* |
-| **get in** (harvest/submit) | submit, file, deliver | nộp vào (hồ sơ/bài) | ***Get your application in** by Friday.* |
-| **get out** (publish/reveal) | leak, release, spread | lộ ra, phát hành | *The news **got out** fast.* |
-| **get through** (finish food/money) | consume, spend, deplete | dùng hết, tiêu hết | *We **got through** all the snacks.* |
-| **get over it** | move on, accept, forget | quên đi, cho qua đi | *Come on, **get over it**!* |
-| **get real** | wake up, face reality | tỉnh táo lại đi, thực tế đi | ***Get real**, that won't work.* |
-| **get a grip** | calm down, control | bình tĩnh lại | ***Get a grip** on yourself.* |
-| **get the picture** | understand, see | hiểu tình hình rồi | *Okay, I **get the picture**.* |
+| **get dressed** | dress, clothe | mặc quần áo | *Hurry up and **get dressed**.* (Nhanh tay mặc quần áo vào đi.) |
+| **get undressed** | undress, strip | cởi quần áo | *Go **get undressed** for bed.* (Thay/cởi đồ đi ngủ đi.) |
+| **get changed** | change clothes | thay đồ | *I need to **get changed** first.* (Tôi cần thay đồ trước đã.) |
+| **get washed** | wash, bathe | rửa ráy, tắm rửa | *Go **get washed** before dinner.* (Đi rửa tay mặt trước bữa tối đi.) |
+| **get hurt / injured** | injure, wound, harm | bị thương | *Be careful or you'll **get hurt**.* (Cẩn thận kẻo bị thương đấy.) |
+| **get sick / ill** | sicken, fall ill | bị ốm | *Dress warm so you don't **get sick**.* (Mặc ấm vào kẻo bị ốm.) |
+| **get drunk** | intoxicate | say rượu | *He **got drunk** at the party.* (Anh ấy say rượu ở bữa tiệc.) |
+| **get pregnant** | conceive | mang thai | *She **got pregnant** last year.* (Cô ấy mang thai năm ngoái.) |
+| **get wet** | soak, drench | bị ướt | *Bring an umbrella or you'll **get wet**.* (Mang ô theo kẻo bị ướt.) |
+| **get burned** | burn, scald | bị bỏng | *Watch out, you'll **get burned**.* (Coi chừng kẻo bị bỏng đấy.) |
+| **get fixed** | repair, mend | được sửa chữa | *I need to **get my phone fixed**.* (Tôi cần đi sửa điện thoại.) |
+| **get checked** | inspect, examine | đi kiểm tra | *You should **get that checked**.* (Bạn nên đi kiểm tra cái đó đi.) |
+| **get tested** | test, screen | đi xét nghiệm/kiểm tra | *I'm going to **get tested**.* (Tôi định đi xét nghiệm.) |
+| **get pulled over** | stop (by police) | bị cảnh sát tuýt còi | *He **got pulled over** for speeding.* (Anh ấy bị cảnh sát dừng xe vì chạy quá tốc độ.) |
+| **get ripped off** | overcharge, scam, cheat | bị chặt chém, lừa tiền | *We **got ripped off** at that shop.* (Bọn mình bị chặt chém ở cửa hàng đó.) |
+| **get scammed** | defraud, trick | bị lừa đảo | *Be careful not to **get scammed**.* (Cẩn thận kẻo bị lừa đảo.) |
+| **get hacked** | breach, compromise | bị hack | *My account **got hacked**.* (Tài khoản của tôi bị hack rồi.) |
+| **get banned / blocked** | ban, prohibit, restrict | bị cấm / bị chặn | *His account **got banned**.* (Tài khoản của anh ấy bị khóa/cấm rồi.) |
+| **get kicked out** | expel, eject, evict | bị đuổi ra | *They **got kicked out** of the bar.* (Họ bị đuổi ra khỏi quán bar.) |
+| **get out of the way** | step aside, yield | tránh đường | ***Get out of the way**!* (Tránh đường ra nào!) |
+| **get down** (write) | record, jot, note | ghi chép lại | *Did you **get that down**?* (Bạn ghi lại được chưa?) |
+| **get down** (swallow) | swallow, consume | nuốt xuống | *I couldn't **get the pill down**.* (Tôi không nuốt trôi viên thuốc.) |
+| **get in** (harvest/submit) | submit, file, deliver | nộp vào (hồ sơ/bài) | ***Get your application in** by Friday.* (Nộp đơn trước thứ Sáu nhé.) |
+| **get out** (publish/reveal) | leak, release, spread | lộ ra, phát hành | *The news **got out** fast.* (Tin tức lan ra rất nhanh.) |
+| **get through** (finish food/money) | consume, spend, deplete | dùng hết, tiêu hết | *We **got through** all the snacks.* (Bọn mình ăn hết sạch đồ ăn vặt rồi.) |
+| **get over it** | move on, accept, forget | quên đi, cho qua đi | *Come on, **get over it**!* (Thôi nào, cho qua đi!) |
+| **get real** | wake up, face reality | tỉnh táo lại đi, thực tế đi | ***Get real**, that won't work.* (Thực tế chút đi, cách đó không ăn thua đâu.) |
+| **get a grip** | calm down, control | bình tĩnh lại | ***Get a grip** on yourself.* (Bình tĩnh lại đi nào.) |
+| **get the picture** | understand, see | hiểu tình hình rồi | *Okay, I **get the picture**.* (Được rồi, tôi hiểu tình hình rồi.) |
 
 ---
 
 ## Phần 3 — Biến Âm Văn Nói Với `get` (Nghe Người Bản Xứ)
 
-- **`have got to` → `gotta` (/ˈɡɑːtə/):** *phải làm gì* → *I **gotta** go.* (= I have to go.)
-- **`got you` → `gotcha` (/ˈɡɑːtʃə/):** *hiểu rồi / bắt bài được rồi* → *Oh, **gotcha**!*
-- **`get you` → `getcha`:** *lấy/giúp bạn* → *Let me **getcha** a drink.*
-- **`I've got` → `I got`:** bỏ luôn *have* khi nói nhanh → ***Got** a minute?* / *I **got** no idea.*
+- **`have got to` → `gotta` (/ˈɡɑːtə/):** *phải làm gì* → *I **gotta** go.* (Tôi phải đi rồi. = I have to go.)
+- **`got you` → `gotcha` (/ˈɡɑːtʃə/):** *hiểu rồi / bắt bài được rồi* → *Oh, **gotcha**!* (À, hiểu rồi!)
+- **`get you` → `getcha`:** *lấy/giúp bạn* → *Let me **getcha** a drink.* (Để tôi lấy cho bạn ly nước nhé.)
+- **`I've got` → `I got`:** bỏ luôn *have* khi nói nhanh → ***Got** a minute?* (Có rảnh một phút không?) / *I **got** no idea.* (Tôi không biết đâu.)
 - **`Get out of here!`**: thường dùng kiểu ngạc nhiên/đùa (*"Thật á?! Xạo quá!"*), không chỉ nghĩa đen *"ra ngoài"*.
 
 ---

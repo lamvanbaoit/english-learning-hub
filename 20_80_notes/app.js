@@ -88,13 +88,25 @@
     } catch {}
     const rawDone = LS.get("notes_done", []);
     const rawFavs = LS.get("notes_favs", []);
+    const rawTyped = LS.get("notes_typed", {});
+    const typedMap = new Map();
+    if (rawTyped && typeof rawTyped === "object" && !Array.isArray(rawTyped)) {
+      Object.entries(rawTyped).forEach(([docId, arr]) => {
+        if (Array.isArray(arr) && arr.length) typedMap.set(docId, new Set(arr.map(String)));
+      });
+    }
     const doneArr = Array.isArray(rawDone) ? rawDone.filter((id) => byId.has(id)) : [];
     const favsArr = Array.isArray(rawFavs) ? rawFavs.filter((id) => byId.has(id)) : [];
     return {
       done: new Set(doneArr),
       favs: new Set(favsArr),
+      typedMap,
       tier: LS.get("notes_tier", "all"),
       cur: LS.get("notes_cur", ROADMAP_ID),
+      hideEn: LS.get("notes_hide_en", true),
+      practice: LS.get("notes_practice", true),
+      practiceView: LS.get("notes_practice_view", "table"),
+      practiceAudio: LS.get("notes_practice_audio", true),
     };
   }
 
@@ -106,7 +118,637 @@
     current: init.cur === ROADMAP_ID || byId.has(init.cur) ? init.cur : ROADMAP_ID,
     done: init.done,
     favs: init.favs,
+    typedMap: init.typedMap,
+    hideEn: init.hideEn !== false,
+    practice: init.practice !== false,
+    practiceView: init.practiceView === "card" ? "card" : "table",
+    practiceAudio: init.practiceAudio !== false,
+    practiceTodoOnly: false,
+    practiceShowCues: false,
+    cardScope: "p1p2",
+    cardShuffle: false,
+    cardIdx: 0,
+    cardOrder: [],
+    cardJustSolved: false,
+    drillCtx: null,
   };
+
+  function saveTypedMap() {
+    const obj = {};
+    state.typedMap.forEach((set, docId) => {
+      if (set && set.size) obj[docId] = [...set];
+    });
+    LS.set("notes_typed", obj);
+  }
+
+  function getDocSolvedSet(docId, create = false) {
+    let s = state.typedMap.get(docId);
+    if (!s && create) {
+      s = new Set();
+      state.typedMap.set(docId, s);
+    }
+    return s || new Set();
+  }
+
+  function syncHideEnUi() {
+    document.body.classList.toggle("hide-en", state.hideEn || state.practice);
+    document.body.classList.toggle("practice-mode", state.practice && state.current !== ROADMAP_ID);
+    document.body.classList.toggle(
+      "practice-card-only",
+      state.practice && state.practiceView === "card" && state.current !== ROADMAP_ID
+    );
+    document.body.classList.toggle("show-en-cues", state.practiceShowCues);
+
+    const pBtn = $("practiceBtn");
+    if (pBtn) {
+      pBtn.textContent = state.practice ? "✍️ Đang luyện gõ" : "✍️ Luyện gõ EN";
+      pBtn.classList.toggle("on", state.practice);
+    }
+    const btn = $("hideEnBtn");
+    if (!btn) return;
+    btn.textContent = state.hideEn ? "🙈 Ẩn câu EN" : "👁 Hiện câu EN";
+    btn.classList.toggle("on", state.hideEn);
+  }
+
+  function enhanceEnExamples(container) {
+    container.querySelectorAll("tbody tr td:last-child em, ul li em").forEach((em) => {
+      if (em.closest("em em") || em.closest(".drill-item")) return;
+      em.classList.add("en-blur");
+      em.setAttribute("role", "button");
+      em.setAttribute("tabindex", "0");
+      em.title = "Bấm để xem / ẩn tiếng Anh";
+    });
+  }
+
+  // ---------- Bộ chấm điểm & luyện gõ Tiếng Việt -> Tiếng Anh ----------
+  function hashEn(s) {
+    const clean = String(s || "").trim().toLowerCase().replace(/\s+/g, " ");
+    let h = 2166136261;
+    for (let i = 0; i < clean.length; i++) {
+      h ^= clean.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return (h >>> 0).toString(36);
+  }
+
+  const NUM_WORD_MAP = {
+    zero: "0", one: "1", two: "2", three: "3", four: "4", five: "5",
+    six: "6", seven: "7", eight: "8", nine: "9", ten: "10",
+    first: "1st", second: "2nd", third: "3rd", fourth: "4th", fifth: "5th",
+    sixth: "6th", seventh: "7th", eighth: "8th", ninth: "9th", tenth: "10th",
+  };
+
+  function normalizeEnTokens(raw) {
+    let s = String(raw || "")
+      .replace(/[\u2018\u2019\u2032`]/g, "'")
+      .replace(/[\u201C\u201D]/g, '"')
+      .replace(/(\d)\.(\d{2})\b/g, "$1:$2");
+    s = s.replace(/([a-zA-Z0-9])[-–—]([a-zA-Z0-9])/g, "$1 $2");
+    s = s.replace(/([a-zA-Z0-9])[-–—]([a-zA-Z0-9])/g, "$1 $2");
+
+    // Mở rộng dạng viết tắt phổ biến để "I'll" == "I will", "I've" == "I have", "don't" == "do not"...
+    s = s
+      .replace(/\bcan't\b/gi, "can not")
+      .replace(/\bcannot\b/gi, "can not")
+      .replace(/\bwon't\b/gi, "will not")
+      .replace(/\bshan't\b/gi, "shall not")
+      .replace(/\blet's\b/gi, "let us")
+      .replace(/\bi'm\b/gi, "I am")
+      .replace(/\b(you|we|they)'re\b/gi, "$1 are")
+      .replace(/\b(i|you|we|they)'ve\b/gi, "$1 have")
+      .replace(/\b(i|you|he|she|it|we|they)'ll\b/gi, "$1 will")
+      .replace(/\b(i|you|he|she|we|they)'d\b/gi, "$1 would")
+      .replace(/\b(is|are|was|were|do|does|did|have|has|had|could|would|should|must|need)n't\b/gi, "$1 not")
+      .replace(/\b(it|he|she|that|there|here|what|who|where|when|how)'s\s+(got|gotten|been)\b/gi, "$1 has $2")
+      .replace(/\b(it|he|she|that|there|here|what|who|where|when|how)'s\b/gi, "$1 is");
+
+    s = s.replace(/[^a-zA-Z0-9:'\s]/g, " ");
+    const parts = s.split(/\s+/).map((w) => w.replace(/^[':]+|[':]+$/g, "")).filter(Boolean);
+    return parts.map((w) => {
+      const low = w.toLowerCase().replace(/'/g, "");
+      return { raw: w, key: NUM_WORD_MAP[low] || low };
+    });
+  }
+
+  function buildWordDiff(userStr, targetTokens, doc) {
+    const u = normalizeEnTokens(userStr);
+    const t = targetTokens;
+    const m = u.length;
+    const n = t.length;
+
+    if (m === n && u.every((tok, idx) => tok.key === t[idx].key)) {
+      return { ok: true, html: "", matched: n, total: n };
+    }
+
+    // LCS alignment để không báo sai dây chuyền khi thiếu/thừa 1 từ
+    const dp = Array.from({ length: m + 1 }, () => new Uint16Array(n + 1));
+    for (let i = m - 1; i >= 0; i--) {
+      for (let j = n - 1; j >= 0; j--) {
+        dp[i][j] = u[i].key === t[j].key ? 1 + dp[i + 1][j + 1] : Math.max(dp[i + 1][j], dp[i][j + 1]);
+      }
+    }
+    const anchors = [];
+    let i = 0;
+    let j = 0;
+    while (i < m && j < n) {
+      if (u[i].key === t[j].key) {
+        anchors.push([i, j]);
+        i++;
+        j++;
+      } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+        i++;
+      } else {
+        j++;
+      }
+    }
+    anchors.push([m, n]);
+
+    const chunks = [];
+    let pi = 0;
+    let pj = 0;
+    for (const [ai, aj] of anchors) {
+      const uGap = u.slice(pi, ai);
+      const tGap = t.slice(pj, aj);
+      const pairLen = Math.min(uGap.length, tGap.length);
+      for (let k = 0; k < pairLen; k++) {
+        chunks.push(`<span class="w-err" title="Từ này chưa đúng">${esc(uGap[k].raw)}</span>`);
+      }
+      for (let k = pairLen; k < uGap.length; k++) {
+        chunks.push(`<span class="w-extra" title="Từ thừa">${esc(uGap[k].raw)}</span>`);
+      }
+      for (let k = pairLen; k < tGap.length; k++) {
+        chunks.push(`<span class="w-miss" title="Còn thiếu 1 từ">___</span>`);
+      }
+      if (ai < m && aj < n) {
+        chunks.push(`<span class="w-ok">${esc(u[ai].raw)}</span>`);
+      }
+      pi = ai + 1;
+      pj = aj + 1;
+    }
+
+    const matched = dp[0][0];
+    let tip = `💡 Đúng ${matched}/${n} từ — sửa chỗ đánh dấu hoặc bấm "💡 Gợi ý".`;
+    if (doc && doc.verb) {
+      const base = doc.verb.toLowerCase();
+      const extraForms = (doc.forms || "")
+        .toLowerCase()
+        .replace(/[()\/,]/g, " ")
+        .split(/\s+/)
+        .filter(Boolean);
+      const verbForms = new Set([base, ...extraForms, base + "s", base + "es", base + "ed", base + "ing", base + "t"]);
+      if (base === "get") ["gets", "got", "gotten", "getting"].forEach((f) => verbForms.add(f));
+      const displayForms = [...new Set([base, ...extraForms, base === "get" ? "getting" : ""].filter(Boolean))].slice(0, 4);
+      const tVerb = t.find((x) => verbForms.has(x.key));
+      if (tVerb) {
+        const uVerb = u.find((x) => verbForms.has(x.key));
+        if (!uVerb) {
+          tip = `💡 Nhớ dùng động từ "${doc.verb}" (hoặc dạng chia thì của nó) trong câu nhé!`;
+        } else if (uVerb.key !== tVerb.key) {
+          tip = `💡 Gần đúng rồi! Kiểm tra lại thì/dạng của "${doc.verb}" (ví dụ: ${displayForms.join(" / ")}).`;
+        }
+      }
+    }
+
+    return {
+      ok: false,
+      matched,
+      total: n,
+      html: `<div class="drill-diff">${chunks.join("")}</div><div class="drill-tip">${esc(tip)}</div>`,
+    };
+  }
+
+  function buildProgressiveHint(enPlain, level) {
+    const words = String(enPlain || "").trim().split(/\s+/).filter(Boolean);
+    const revealCount = Math.max(0, level - 1);
+    let revealedSoFar = 0;
+    const masked = words.map((w) => {
+      const m = w.match(/^([^a-zA-Z0-9]*)([a-zA-Z0-9':.-]+)([^a-zA-Z0-9]*)$/);
+      if (!m) return w;
+      const [, lead, core, trail] = m;
+      if (core.length <= 1) return w;
+      if (revealedSoFar < revealCount) {
+        revealedSoFar++;
+        return w;
+      }
+      const first = core[0];
+      const rest = core.slice(1).replace(/[a-zA-Z0-9]/g, "_");
+      return `${lead}${first}${rest}${trail}`;
+    });
+    return masked.join(" ");
+  }
+
+  function renderDrillItemHtml(item, isSolved) {
+    return `<div class="drill-item ${isSolved ? "solved" : ""}" data-drill-uid="${esc(item.uid)}">
+      <div class="drill-vi">
+        <span class="drill-vi-text">🇻🇳 ${esc(item.viPlain)}</span>
+        <span class="drill-meta-tag">${item.wordCount} từ</span>
+      </div>
+      <div class="drill-form" ${isSolved ? "hidden" : ""}>
+        <input type="text" class="drill-input" value="" placeholder="Gõ tiếng Anh (${item.wordCount} từ)… Enter để kiểm tra" autocomplete="off" autocapitalize="sentences" spellcheck="false" aria-label="Gõ tiếng Anh cho câu: ${esc(item.viPlain)}" />
+        <div class="drill-actions">
+          <button type="button" class="drill-btn primary" data-drill-act="check">Kiểm tra</button>
+          <button type="button" class="drill-btn" data-drill-act="hint" title="Gợi ý chữ cái đầu / mở dần từng từ">💡 Gợi ý</button>
+          <button type="button" class="drill-btn" data-drill-act="listen" title="Nghe phát âm tiếng Anh">🔊</button>
+          <button type="button" class="drill-btn" data-drill-act="reveal" title="Xem đáp án để gõ theo">👁 Đáp án</button>
+        </div>
+      </div>
+      <div class="drill-feedback" hidden></div>
+      <div class="drill-ans" ${isSolved ? "" : "hidden"}>
+        <span>✅</span>
+        <em class="drill-en-html">${item.enInnerHtml}</em>
+        <button type="button" class="drill-icon-btn" data-drill-act="listen" title="Nghe phát âm">🔊</button>
+        <button type="button" class="drill-icon-btn" data-drill-act="retry" title="Ẩn đi để tự gõ lại">↺ Gõ lại</button>
+      </div>
+    </div>`;
+  }
+
+  function setupPracticeInDoc(docBody, doc) {
+    const items = [];
+    const byUid = new Map();
+    const sections = [];
+    const secMap = new Map();
+    const solvedSet = getDocSolvedSet(doc.id, false);
+    const decoder = document.createElement("div");
+
+    let curH2 = "";
+    let curH2Id = "";
+    let curH3 = "";
+
+    Array.from(docBody.children).forEach((el) => {
+      if (el.tagName === "H2") {
+        curH2 = el.textContent.trim();
+        curH2Id = el.id || "";
+        curH3 = "";
+        return;
+      }
+      if (el.tagName === "H3") {
+        curH3 = el.textContent.trim();
+        return;
+      }
+      if (!el.classList.contains("tbl-wrap")) return;
+      const table = el.querySelector("table");
+      if (!table) return;
+
+      const partKey = /^Phần\s*1\b/i.test(curH2) ? "p1" : /^Phần\s*2\b/i.test(curH2) ? "p2" : "tips";
+      const secCode = curH3 ? curH3.split(/\s+/)[0] : partKey;
+      const secId = `${partKey}:${secCode}`;
+      const secLabel = curH3 || curH2 || "Mẹo nhận diện";
+
+      table.querySelectorAll("tbody tr").forEach((tr) => {
+        const tds = tr.querySelectorAll("td");
+        if (tds.length < 3) return;
+        const lastTd = tds[tds.length - 1];
+        const pairRe = /(<strong>\s*<em>[\s\S]*?<\/em>\s*<\/strong>|<em>[\s\S]*?<\/em>)\s*\(([^()]+)\)/g;
+        const matches = [...lastTd.innerHTML.matchAll(pairRe)];
+        if (!matches.length) return;
+
+        let targetPhrase = "";
+        let cueEn = "";
+        let meaningVi = "";
+        if (partKey === "p1" && tds.length >= 4) {
+          tds[1].classList.add("en-mask-cell", "en-cue-cell");
+          tds[1].title = "Bấm để xem/ẩn động từ gốc";
+          cueEn = tds[1].textContent.trim();
+          meaningVi = tds[2].textContent.trim();
+        } else if (partKey === "p2" && tds.length >= 4) {
+          tds[0].classList.add("en-mask-cell", "en-target-cell");
+          tds[0].title = "Bấm để xem/ẩn cụm tiếng Anh";
+          tds[1].classList.add("en-mask-cell", "en-cue-cell");
+          tds[1].title = "Bấm để xem/ẩn động từ thay thế";
+          targetPhrase = tds[0].textContent.trim();
+          cueEn = tds[1].textContent.trim();
+          meaningVi = tds[2].textContent.trim();
+        } else {
+          cueEn = tds[0].textContent.trim();
+          meaningVi = tds[1].textContent.trim();
+        }
+
+        const rowItems = matches.map((m) => {
+          decoder.innerHTML = m[1];
+          const enPlain = decoder.textContent.trim();
+          const emNode = decoder.querySelector("em");
+          const enInnerHtml = emNode ? emNode.innerHTML : m[1];
+          decoder.innerHTML = m[2];
+          const viPlain = decoder.textContent.trim();
+          const hash = hashEn(enPlain);
+          const uid = `dr-${items.length}`;
+          const item = {
+            uid,
+            idx: items.length,
+            hash,
+            enPlain,
+            enInnerHtml,
+            viPlain,
+            tokens: normalizeEnTokens(enPlain),
+            wordCount: enPlain.split(/\s+/).filter(Boolean).length,
+            partKey,
+            h2Id: curH2Id,
+            secId,
+            secLabel,
+            targetPhrase,
+            cueEn,
+            meaningVi,
+            hintLevel: 0,
+            tr,
+          };
+          items.push(item);
+          byUid.set(uid, item);
+          if (!secMap.has(secId)) {
+            const sObj = { id: secId, partKey, label: secLabel, count: 0 };
+            secMap.set(secId, sObj);
+            sections.push(sObj);
+          }
+          secMap.get(secId).count++;
+          return item;
+        });
+
+        tr._drillItems = rowItems;
+        if (state.practice) {
+          lastTd.innerHTML = `<div class="drill-cell-list">${rowItems
+            .map((it) => renderDrillItemHtml(it, solvedSet.has(it.hash)))
+            .join("")}</div>`;
+          const allSolved = rowItems.every((it) => solvedSet.has(it.hash));
+          tr.classList.toggle("row-solved", allSolved);
+          tr.classList.toggle("row-hidden-todo", state.practiceTodoOnly && allSolved);
+        }
+      });
+    });
+
+    state.drillCtx = { doc, items, byUid, sections };
+
+    if (!items.length) {
+      $("practiceBtn").hidden = true;
+      return;
+    }
+    $("practiceBtn").hidden = false;
+
+    if (!state.practice) return;
+
+    const panel = document.createElement("div");
+    panel.className = "practice-panel";
+    panel.id = "practicePanel";
+    docBody.prepend(panel);
+
+    if (state.practiceView === "card") {
+      const stage = document.createElement("div");
+      stage.className = "flashcard-stage";
+      stage.id = "flashcardStage";
+      panel.after(stage);
+      rebuildCardDeck(false);
+    }
+    refreshPracticeHeader();
+    if (state.practiceView === "card") renderFlashcardStage();
+  }
+
+  function countPracticeStats() {
+    const ctx = state.drillCtx;
+    if (!ctx) return { total: 0, solved: 0, p1: 0, p2: 0, tips: 0 };
+    const solvedSet = getDocSolvedSet(ctx.doc.id, false);
+    let solved = 0;
+    let p1 = 0;
+    let p2 = 0;
+    let tips = 0;
+    ctx.items.forEach((it) => {
+      if (solvedSet.has(it.hash)) solved++;
+      if (it.partKey === "p1") p1++;
+      else if (it.partKey === "p2") p2++;
+      else tips++;
+    });
+    return { total: ctx.items.length, solved, p1, p2, tips };
+  }
+
+  function refreshPracticeHeader() {
+    const panel = $("practicePanel");
+    const ctx = state.drillCtx;
+    if (!panel || !ctx) return;
+    const stats = countPracticeStats();
+    const pct = stats.total ? (stats.solved / stats.total) * 100 : 0;
+    const remaining = stats.total - stats.solved;
+    const isCard = state.practiceView === "card";
+
+    let subControls = "";
+    if (!isCard) {
+      subControls = `<div class="pp-controls">
+        <div class="pp-ctrl-group">
+          <button type="button" class="pp-chip ${!state.practiceTodoOnly ? "on" : ""}" data-pp-act="filter-all">Tất cả (${stats.total})</button>
+          <button type="button" class="pp-chip ${state.practiceTodoOnly ? "on" : ""}" data-pp-act="filter-todo">Chưa gõ (${remaining})</button>
+          ${stats.p1 ? `<button type="button" class="pp-chip" data-pp-jump="p1">↓ Phần 1 (${stats.p1})</button>` : ""}
+          ${stats.p2 ? `<button type="button" class="pp-chip" data-pp-jump="p2">↓ Phần 2 (${stats.p2})</button>` : ""}
+        </div>
+        <div class="pp-ctrl-group">
+          <button type="button" class="pp-chip ${state.practiceShowCues ? "on" : ""}" data-pp-act="toggle-cues" title="Hiện hoặc ẩn cột động từ gốc tiếng Anh">${
+            state.practiceShowCues ? "👁 Đang hiện từ gốc" : "🙈 Đang ẩn hết tiếng Anh"
+          }</button>
+          <button type="button" class="pp-chip ${state.practiceAudio ? "on" : ""}" data-pp-act="toggle-audio">${
+            state.practiceAudio ? "🔊 Tự đọc khi đúng" : "🔇 Tắt tự đọc"
+          }</button>
+          ${stats.solved > 0 ? `<button type="button" class="pp-chip danger" data-pp-act="reset-doc">↺ Làm lại từ đầu</button>` : ""}
+        </div>
+      </div>`;
+    } else {
+      const hasP1P2 = stats.p1 + stats.p2 > 0;
+      const scopeOpts = [
+        hasP1P2 ? `<option value="p1p2" ${state.cardScope === "p1p2" ? "selected" : ""}>Phần 1 + Phần 2 (${stats.p1 + stats.p2} câu)</option>` : "",
+        `<option value="all" ${state.cardScope === "all" ? "selected" : ""}>Tất cả kèm Mẹo (${stats.total} mục)</option>`,
+        stats.p1 ? `<option value="p1" ${state.cardScope === "p1" ? "selected" : ""}>Phần 1 — ${esc(ctx.doc.verb)} đơn (${stats.p1} câu)</option>` : "",
+        stats.p2 ? `<option value="p2" ${state.cardScope === "p2" ? "selected" : ""}>Phần 2 — Cụm ${esc(ctx.doc.verb)} (${stats.p2} câu)</option>` : "",
+        ...ctx.sections.map(
+          (s) => `<option value="${esc(s.id)}" ${state.cardScope === s.id ? "selected" : ""}>${esc(s.label)} (${s.count})</option>`
+        ),
+      ].join("");
+
+      subControls = `<div class="pp-controls">
+        <div class="pp-ctrl-group">
+          <select class="pp-select" id="cardScopeSelect" aria-label="Chọn phạm vi câu luyện gõ">${scopeOpts}</select>
+          <button type="button" class="pp-chip ${state.practiceTodoOnly ? "on" : ""}" data-pp-act="card-todo">Chỉ câu chưa thuộc</button>
+          <button type="button" class="pp-chip ${state.cardShuffle ? "on" : ""}" data-pp-act="card-shuffle">🔀 Trộn ngẫu nhiên</button>
+        </div>
+        <div class="pp-ctrl-group">
+          <button type="button" class="pp-chip ${state.practiceAudio ? "on" : ""}" data-pp-act="toggle-audio">${
+            state.practiceAudio ? "🔊 Tự đọc khi đúng" : "🔇 Tắt tự đọc"
+          }</button>
+          ${stats.solved > 0 ? `<button type="button" class="pp-chip danger" data-pp-act="reset-doc">↺ Làm lại từ đầu</button>` : ""}
+        </div>
+      </div>`;
+    }
+
+    panel.innerHTML = `<div class="pp-top">
+      <div class="pp-title-wrap">
+        <span class="pp-title">✍️ Nhìn Tiếng Việt → Gõ Tiếng Anh (<code>${esc(ctx.doc.verb || ctx.doc.shortTitle)}</code>)</span>
+        <span class="pp-score ${stats.solved === stats.total ? "all-done" : ""}">✅ Đã thuộc ${stats.solved} / ${stats.total}</span>
+      </div>
+      <div class="pp-modes" role="tablist">
+        <button type="button" class="pp-mode-btn ${!isCard ? "active" : ""}" data-pp-view="table">📋 Gõ trong bảng</button>
+        <button type="button" class="pp-mode-btn ${isCard ? "active" : ""}" data-pp-view="card">🎯 Từng câu một</button>
+        <button type="button" class="pp-mode-btn" data-pp-act="exit-practice" title="Quay về chế độ đọc tài liệu">📖 Xem bài gốc</button>
+      </div>
+    </div>
+    <div class="pp-prog-bar"><div class="pp-prog-fill" style="width:${pct}%"></div></div>
+    ${subControls}`;
+
+    const sel = $("cardScopeSelect");
+    if (sel) {
+      sel.onchange = () => {
+        state.cardScope = sel.value;
+        rebuildCardDeck(true);
+        renderFlashcardStage(true);
+      };
+    }
+  }
+
+  function rebuildCardDeck(resetIdx = true) {
+    const ctx = state.drillCtx;
+    if (!ctx) return;
+    const solvedSet = getDocSolvedSet(ctx.doc.id, false);
+    let pool = ctx.items.filter((it) => {
+      if (state.cardScope === "p1p2") return it.partKey === "p1" || it.partKey === "p2";
+      if (state.cardScope === "p1") return it.partKey === "p1";
+      if (state.cardScope === "p2") return it.partKey === "p2";
+      if (state.cardScope === "all") return true;
+      return it.secId === state.cardScope;
+    });
+    if (!pool.length) pool = ctx.items.slice();
+    if (state.practiceTodoOnly) {
+      pool = pool.filter((it) => !solvedSet.has(it.hash));
+    }
+    const order = pool.map((it) => it.uid);
+    if (state.cardShuffle) {
+      for (let i = order.length - 1; i > 0; i--) {
+        const r = Math.floor(Math.random() * (i + 1));
+        [order[i], order[r]] = [order[r], order[i]];
+      }
+    }
+    state.cardOrder = order;
+    if (resetIdx || state.cardIdx >= order.length) state.cardIdx = 0;
+    state.cardJustSolved = false;
+  }
+
+  function renderFlashcardStage(autoFocus = false) {
+    const stage = $("flashcardStage");
+    const ctx = state.drillCtx;
+    if (!stage || !ctx) return;
+
+    if (!state.cardOrder.length) {
+      stage.innerHTML = `<div class="fc-prompt-box" style="text-align:center">
+        <div class="fc-vi-main">🎉 Bạn đã gõ đúng hết toàn bộ câu trong mục này!</div>
+        <div class="fc-meaning-sub">Bấm tắt lọc "Chỉ câu chưa thuộc" hoặc chọn mục khác để ôn lại nhé.</div>
+      </div>`;
+      return;
+    }
+
+    if (state.cardIdx < 0) state.cardIdx = 0;
+    if (state.cardIdx >= state.cardOrder.length) state.cardIdx = 0;
+    const uid = state.cardOrder[state.cardIdx];
+    const item = ctx.byUid.get(uid);
+    if (!item) return;
+
+    const solvedSet = getDocSolvedSet(ctx.doc.id, false);
+    const isSolved = solvedSet.has(item.hash);
+
+    stage.innerHTML = `<div class="fc-head">
+      <div class="fc-badges">
+        <span class="fc-badge">Câu ${state.cardIdx + 1} / ${state.cardOrder.length}</span>
+        <span class="fc-badge">${esc(item.secLabel)}</span>
+        <span class="fc-badge">${item.wordCount} từ</span>
+        ${isSolved ? `<span class="fc-badge" style="color:var(--green)">✅ Đã thuộc</span>` : ""}
+      </div>
+      <div>Phím tắt: <b>Enter</b> kiểm tra / qua câu</div>
+    </div>
+    <div class="fc-prompt-box">
+      <div class="fc-vi-label">🇻🇳 Dịch câu sau sang tiếng Anh (dùng "${esc(ctx.doc.verb)}"):</div>
+      <div class="fc-vi-main">${esc(item.viPlain)}</div>
+      ${item.meaningVi ? `<div class="fc-meaning-sub">Nghĩa cụm / động từ: <strong>${esc(item.meaningVi)}</strong></div>` : ""}
+    </div>
+    <div class="fc-input-row">
+      <input type="text" class="fc-input" id="fcInput" value="" placeholder="Gõ câu tiếng Anh (${item.wordCount} từ) rồi nhấn Enter…" autocomplete="off" autocapitalize="sentences" spellcheck="false" />
+      <button type="button" class="drill-btn primary" style="height:44px;padding:0 16px" data-fc-act="check">↵ Kiểm tra</button>
+    </div>
+    <div class="drill-feedback" id="fcFeedback" hidden></div>
+    <div class="fc-foot">
+      <div class="drill-actions">
+        <button type="button" class="drill-btn" data-fc-act="hint">💡 Gợi ý từ</button>
+        <button type="button" class="drill-btn" data-fc-act="listen">🔊 Nghe câu</button>
+        <button type="button" class="drill-btn" data-fc-act="reveal">👁 Xem đáp án</button>
+      </div>
+      <div class="drill-actions">
+        <button type="button" class="drill-btn" data-fc-act="prev">← Câu trước</button>
+        <button type="button" class="drill-btn" data-fc-act="next">Câu tiếp →</button>
+      </div>
+    </div>`;
+
+    if (autoFocus) {
+      const inp = $("fcInput");
+      if (inp) inp.focus();
+    }
+  }
+
+  function markItemSolved(item, isSolved) {
+    const ctx = state.drillCtx;
+    if (!ctx) return;
+    const solvedSet = getDocSolvedSet(ctx.doc.id, true);
+    if (isSolved) solvedSet.add(item.hash);
+    else solvedSet.delete(item.hash);
+    saveTypedMap();
+
+    // Đồng bộ trạng thái trên dòng bảng (ngay cả khi đang ở chế độ Thẻ từng câu)
+    const box = content.querySelector(`.drill-item[data-drill-uid="${item.uid}"]`);
+    if (box) {
+      box.classList.toggle("solved", isSolved);
+      const form = box.querySelector(".drill-form");
+      const fb = box.querySelector(".drill-feedback");
+      const ans = box.querySelector(".drill-ans");
+      if (form) form.hidden = isSolved;
+      if (fb) {
+        fb.hidden = true;
+        fb.innerHTML = "";
+      }
+      if (ans) ans.hidden = !isSolved;
+    }
+    if (item.tr && item.tr._drillItems) {
+      const allRowSolved = item.tr._drillItems.every((it) => solvedSet.has(it.hash));
+      item.tr.classList.toggle("row-solved", allRowSolved);
+      item.tr.classList.toggle("row-hidden-todo", state.practiceTodoOnly && allRowSolved);
+    }
+    refreshPracticeHeader();
+  }
+
+  function checkTableDrillItem(box, item) {
+    const input = box.querySelector(".drill-input");
+    const fb = box.querySelector(".drill-feedback");
+    if (!input || !fb) return;
+    const val = input.value.trim();
+    if (!val) {
+      item.hintLevel = Math.max(1, item.hintLevel + 1);
+      fb.hidden = false;
+      fb.innerHTML = `<div>💡 Gợi ý: <span class="drill-hint-code">${esc(buildProgressiveHint(item.enPlain, item.hintLevel))}</span></div>`;
+      input.focus();
+      return;
+    }
+    const res = buildWordDiff(val, item.tokens, state.drillCtx?.doc);
+    if (res.ok) {
+      input.classList.remove("err");
+      item.hintLevel = 0;
+      markItemSolved(item, true);
+      if (state.practiceAudio) say(item.enPlain);
+      // Tự động chuyển con trỏ sang ô chưa gõ kế tiếp trong bảng
+      const allInputs = Array.from(content.querySelectorAll(".drill-item:not(.solved) .drill-input")).filter(
+        (el) => el.offsetParent !== null
+      );
+      const nextInput = allInputs.find((el) => {
+        const uid = el.closest(".drill-item")?.dataset.drillUid;
+        const it = state.drillCtx?.byUid.get(uid);
+        return it && it.idx > item.idx;
+      }) || allInputs[0];
+      if (nextInput) {
+        nextInput.focus({ preventScroll: true });
+        nextInput.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    } else {
+      input.classList.add("err");
+      fb.hidden = false;
+      fb.innerHTML = res.html;
+    }
+  }
 
   function setCurrentSaved(val) {
     if (LS.get("notes_cur", null) !== val) LS.set("notes_cur", val);
@@ -343,6 +985,7 @@
       acceptNode(node) {
         const p = node.parentElement;
         if (!p || ["SCRIPT", "STYLE", "MARK"].includes(p.tagName)) return NodeFilter.FILTER_REJECT;
+        if (p.closest(".drill-item, .practice-panel, .flashcard-stage")) return NodeFilter.FILTER_REJECT;
         return norm(node.nodeValue).includes(q) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       },
     });
@@ -569,10 +1212,13 @@
 
       $("tocSelect").hidden = true;
       $("tocSelect").innerHTML = "";
+      $("practiceBtn").hidden = true;
+      $("hideEnBtn").hidden = true;
       $("speakBtn").hidden = true;
       $("doneBtn").hidden = true;
       $("favBtn").hidden = true;
       $("roadmapBtn").classList.add("active");
+      syncHideEnUi();
       if (opts.scrollTier) {
         const sec = content.querySelector(`.rm-section.${opts.scrollTier}`);
         if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -590,6 +1236,9 @@
 
     $("doneBtn").hidden = false;
     $("favBtn").hidden = false;
+    $("practiceBtn").hidden = false;
+    $("hideEnBtn").hidden = state.practice;
+    syncHideEnUi();
     $("roadmapBtn").classList.remove("active");
 
     const headings = [];
@@ -641,6 +1290,9 @@
     content.scrollTop = keepScroll ? prevScroll : 0;
 
     const docBody = $("docBody");
+    setupPracticeInDoc(docBody, doc);
+    enhanceEnExamples(docBody);
+    $("hideEnBtn").hidden = state.practice;
 
     // Highlight nếu đang có từ khóa tìm kiếm
     const q = state.query.trim();
@@ -776,7 +1428,206 @@
     openDoc(btn.dataset.id);
   });
 
+  function handleFlashcardAction(act) {
+    const ctx = state.drillCtx;
+    if (!ctx || !state.cardOrder.length) return;
+    const item = ctx.byUid.get(state.cardOrder[state.cardIdx]);
+    if (!item) return;
+    const input = $("fcInput");
+    const fb = $("fcFeedback");
+
+    if (act === "prev") {
+      state.cardIdx = (state.cardIdx - 1 + state.cardOrder.length) % state.cardOrder.length;
+      state.cardJustSolved = false;
+      item.hintLevel = 0;
+      renderFlashcardStage(true);
+      return;
+    }
+    if (act === "next") {
+      if (state.practiceTodoOnly) {
+        rebuildCardDeck(false);
+      } else {
+        state.cardIdx = (state.cardIdx + 1) % state.cardOrder.length;
+      }
+      state.cardJustSolved = false;
+      item.hintLevel = 0;
+      renderFlashcardStage(true);
+      return;
+    }
+    if (act === "listen") {
+      say(item.enPlain);
+      if (input) input.focus();
+      return;
+    }
+    if (act === "hint") {
+      item.hintLevel++;
+      if (fb) {
+        fb.hidden = false;
+        fb.innerHTML = `<div>💡 Gợi ý: <span class="drill-hint-code">${esc(buildProgressiveHint(item.enPlain, item.hintLevel))}</span></div>`;
+      }
+      if (input) input.focus();
+      return;
+    }
+    if (act === "reveal") {
+      if (fb) {
+        fb.hidden = false;
+        fb.innerHTML = `<div>👁 Đáp án: <em class="drill-en-html">${item.enInnerHtml}</em> — Gõ lại vào ô trên rồi nhấn Enter để ghi nhớ!</div>`;
+      }
+      if (input) input.focus();
+      return;
+    }
+    if (act === "check") {
+      if (state.cardJustSolved) {
+        handleFlashcardAction("next");
+        return;
+      }
+      if (!input || !fb) return;
+      const val = input.value.trim();
+      if (!val) {
+        handleFlashcardAction("hint");
+        return;
+      }
+      const res = buildWordDiff(val, item.tokens, ctx.doc);
+      if (res.ok) {
+        item.hintLevel = 0;
+        state.cardJustSolved = true;
+        input.classList.remove("err");
+        input.classList.add("ok");
+        markItemSolved(item, true);
+        if (state.practiceAudio) say(item.enPlain);
+        fb.hidden = false;
+        fb.innerHTML = `<div>✅ <strong>Chính xác!</strong> <em class="drill-en-html">${item.enInnerHtml}</em> — <span class="drill-tip">Nhấn <b>Enter</b> lần nữa để sang câu tiếp theo →</span></div>`;
+        const chkBtn = content.querySelector('[data-fc-act="check"]');
+        if (chkBtn) chkBtn.textContent = "Câu tiếp → (Enter)";
+      } else {
+        input.classList.add("err");
+        fb.hidden = false;
+        fb.innerHTML = res.html;
+      }
+    }
+  }
+
   content.addEventListener("click", (e) => {
+    const ppViewBtn = e.target.closest("[data-pp-view]");
+    if (ppViewBtn) {
+      const nextView = ppViewBtn.dataset.ppView === "card" ? "card" : "table";
+      if (state.practiceView !== nextView) {
+        state.practiceView = nextView;
+        LS.set("notes_practice_view", nextView);
+        syncHideEnUi();
+        renderDoc();
+      }
+      return;
+    }
+
+    const ppJumpBtn = e.target.closest("[data-pp-jump]");
+    if (ppJumpBtn && state.drillCtx) {
+      const pk = ppJumpBtn.dataset.ppJump;
+      const targetItem = state.drillCtx.items.find((it) => it.partKey === pk && it.h2Id);
+      const secEl = targetItem ? document.getElementById(targetItem.h2Id) : null;
+      if (secEl) secEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+
+    const ppActBtn = e.target.closest("[data-pp-act]");
+    if (ppActBtn) {
+      const act = ppActBtn.dataset.ppAct;
+      if (act === "exit-practice") {
+        state.practice = false;
+        LS.set("notes_practice", false);
+        syncHideEnUi();
+        renderDoc({ keepScroll: true });
+        toast("Đã chuyển về chế độ đọc bài 📖");
+      } else if (act === "filter-all" || act === "filter-todo") {
+        state.practiceTodoOnly = act === "filter-todo";
+        const solvedSet = state.drillCtx ? getDocSolvedSet(state.drillCtx.doc.id, false) : new Set();
+        content.querySelectorAll("tbody tr").forEach((tr) => {
+          if (!tr._drillItems) return;
+          const allSolved = tr._drillItems.every((it) => solvedSet.has(it.hash));
+          tr.classList.toggle("row-hidden-todo", state.practiceTodoOnly && allSolved);
+        });
+        refreshPracticeHeader();
+      } else if (act === "toggle-cues") {
+        state.practiceShowCues = !state.practiceShowCues;
+        syncHideEnUi();
+        refreshPracticeHeader();
+      } else if (act === "toggle-audio") {
+        state.practiceAudio = !state.practiceAudio;
+        LS.set("notes_practice_audio", state.practiceAudio);
+        refreshPracticeHeader();
+      } else if (act === "reset-doc" && state.drillCtx) {
+        const doc = state.drillCtx.doc;
+        if (confirm(`Xóa tiến độ đã gõ của bài "${doc.shortTitle}" để luyện lại từ đầu?`)) {
+          state.typedMap.delete(doc.id);
+          saveTypedMap();
+          renderDoc({ keepScroll: true });
+          toast(`Đã đặt lại tiến độ luyện gõ "${doc.shortTitle}" ↺`);
+        }
+      } else if (act === "card-todo") {
+        state.practiceTodoOnly = !state.practiceTodoOnly;
+        rebuildCardDeck(true);
+        refreshPracticeHeader();
+        renderFlashcardStage(true);
+      } else if (act === "card-shuffle") {
+        state.cardShuffle = !state.cardShuffle;
+        rebuildCardDeck(true);
+        refreshPracticeHeader();
+        renderFlashcardStage(true);
+      }
+      return;
+    }
+
+    const drillBtn = e.target.closest("[data-drill-act]");
+    if (drillBtn && state.drillCtx) {
+      const box = drillBtn.closest(".drill-item");
+      const item = box ? state.drillCtx.byUid.get(box.dataset.drillUid) : null;
+      if (!box || !item) return;
+      const act = drillBtn.dataset.drillAct;
+      const input = box.querySelector(".drill-input");
+      const fb = box.querySelector(".drill-feedback");
+      if (act === "check") {
+        checkTableDrillItem(box, item);
+      } else if (act === "hint" && fb) {
+        item.hintLevel++;
+        fb.hidden = false;
+        fb.innerHTML = `<div>💡 Gợi ý: <span class="drill-hint-code">${esc(buildProgressiveHint(item.enPlain, item.hintLevel))}</span></div>`;
+        if (input) input.focus();
+      } else if (act === "listen") {
+        say(item.enPlain);
+        if (input && !box.classList.contains("solved")) input.focus();
+      } else if (act === "reveal" && fb) {
+        fb.hidden = false;
+        fb.innerHTML = `<div>👁 Đáp án: <em class="drill-en-html">${item.enInnerHtml}</em> — Gõ lại vào ô trên rồi nhấn Enter nhé!</div>`;
+        if (input) input.focus();
+      } else if (act === "retry") {
+        item.hintLevel = 0;
+        markItemSolved(item, false);
+        if (input) {
+          input.value = "";
+          input.classList.remove("err");
+          input.focus();
+        }
+      }
+      return;
+    }
+
+    const fcBtn = e.target.closest("[data-fc-act]");
+    if (fcBtn) {
+      handleFlashcardAction(fcBtn.dataset.fcAct);
+      return;
+    }
+
+    const maskCell = e.target.closest("td.en-mask-cell");
+    if (maskCell && state.practice && !maskCell.closest("tr.row-solved")) {
+      maskCell.classList.toggle("peek");
+      return;
+    }
+
+    const enBlur = e.target.closest(".en-blur");
+    if (enBlur && (state.hideEn || state.practice)) {
+      enBlur.classList.toggle("shown");
+      return;
+    }
     const rmBtn = e.target.closest("[data-open-roadmap]");
     if (rmBtn) {
       e.preventDefault();
@@ -793,6 +1644,71 @@
     if (!nav) return;
     e.preventDefault();
     openDoc(nav.dataset.navDoc, true);
+  });
+
+  content.addEventListener("keydown", (e) => {
+    if (e.target.classList?.contains("drill-input")) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        const box = e.target.closest(".drill-item");
+        const item = box && state.drillCtx ? state.drillCtx.byUid.get(box.dataset.drillUid) : null;
+        if (box && item) checkTableDrillItem(box, item);
+      } else if (e.key === " " && e.ctrlKey) {
+        e.preventDefault();
+        e.target.closest(".drill-item")?.querySelector('[data-drill-act="hint"]')?.click();
+      }
+      return;
+    }
+    if (e.target.id === "fcInput") {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        handleFlashcardAction("check");
+      } else if (e.key === " " && e.ctrlKey) {
+        e.preventDefault();
+        handleFlashcardAction("hint");
+      }
+      return;
+    }
+    if ((e.key === "Enter" || e.key === " ") && e.target.classList?.contains("en-blur") && (state.hideEn || state.practice)) {
+      e.preventDefault();
+      e.target.classList.toggle("shown");
+    }
+  });
+
+  content.addEventListener("input", (e) => {
+    if (e.target.classList?.contains("drill-input")) {
+      e.target.classList.remove("err");
+    } else if (e.target.id === "fcInput") {
+      e.target.classList.remove("err");
+      if (state.cardJustSolved) {
+        state.cardJustSolved = false;
+        e.target.classList.remove("ok");
+        const chkBtn = content.querySelector('[data-fc-act="check"]');
+        if (chkBtn) chkBtn.textContent = "↵ Kiểm tra";
+      }
+    }
+  });
+
+  $("practiceBtn").addEventListener("click", () => {
+    state.practice = !state.practice;
+    LS.set("notes_practice", state.practice);
+    syncHideEnUi();
+    renderDoc({ keepScroll: true });
+    toast(
+      state.practice
+        ? "Đã bật Luyện gõ Tiếng Việt → Tiếng Anh ✍️"
+        : "Đã tắt Luyện gõ — quay về chế độ đọc bài 📖"
+    );
+  });
+
+  $("hideEnBtn").addEventListener("click", () => {
+    state.hideEn = !state.hideEn;
+    LS.set("notes_hide_en", state.hideEn);
+    if (state.hideEn) {
+      content.querySelectorAll(".en-blur.shown").forEach((el) => el.classList.remove("shown"));
+    }
+    syncHideEnUi();
+    toast(state.hideEn ? "Đã ẩn ví dụ tiếng Anh — bấm vào câu để xem 🙈" : "Đã hiện toàn bộ ví dụ tiếng Anh 👁");
   });
 
   $("roadmapBtn").addEventListener("click", () => {
@@ -905,8 +1821,14 @@
     const fresh = loadPersisted();
     state.done = fresh.done;
     state.favs = fresh.favs;
+    state.typedMap = fresh.typedMap;
     if (["all", "t1", "t2", "t3"].includes(fresh.tier)) state.tier = fresh.tier;
     if (fresh.cur === ROADMAP_ID || byId.has(fresh.cur)) state.current = fresh.cur;
+    state.hideEn = fresh.hideEn !== false;
+    state.practice = fresh.practice !== false;
+    state.practiceView = fresh.practiceView === "card" ? "card" : "table";
+    state.practiceAudio = fresh.practiceAudio !== false;
+    syncHideEnUi();
     const t = LS.get("theme", null);
     if (t) root.dataset.theme = t;
     else delete root.dataset.theme;
@@ -916,6 +1838,7 @@
   });
 
   // ---------- Init ----------
+  syncHideEnUi();
   const initHash = safeDecode(location.hash.replace(/^#/, "")).toLowerCase();
   renderDoc({ scrollTier: ["t1", "t2", "t3"].includes(initHash) ? initHash : null });
   renderList();
