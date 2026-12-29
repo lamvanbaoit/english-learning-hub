@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `believe` / believed / believed *(có quy tắc)*
 > - **Nghĩa cốt lõi:** tin tưởng, tin lời ai là thật, tin vào giá trị/sự tồn tại, hoặc giữ một quan điểm.
+> - **Người bản xứ hiểu sao:** **đặt trọn niềm tin bên trong và coi một điều là thật dù chưa cần bằng chứng bày ra trước mắt** (tin lời ai nói, tin vào giá trị sống hay giữ vững một quan điểm).
 > - **Dùng 1 mình (`believe` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và thảo luận công việc.
 > - **Giới từ & cụm cố định:** **26 cụm** (tổng **48+** cách diễn đạt) *(không có phrasal verb đổi nghĩa riêng, chủ yếu là giới từ `in`, bị động và thành ngữ)*.
 > - **Lưu ý văn phong:** `believe` là *stative verb* (động từ trạng thái) nên **không chia V-ing** (*I am believing* là **SAI**). Trong văn viết trang trọng/học thuật, thay bằng *maintain, assert, contend, hold, be convinced*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `deploy` / `deployed` / `deployed` (động từ có quy tắc; trọng âm rơi vào âm 2: `/dɪˈplɔɪ/`, `/dɪˈplɔɪd/`)
 > - **Nghĩa cốt lõi:** triển khai phần mềm lên môi trường chạy thật, cài đặt/vận hành hạ tầng, điều động nhân sự/thiết bị hoặc vận dụng chiến lược/nguồn lực.
+> - **Người bản xứ hiểu sao:** **tung lực lượng, công cụ hoặc bản phần mềm đã sẵn sàng ra "trận địa thật" để bắt đầu vận hành** (đưa code lên production, điều động nhân sự hay bung chiến lược ra thực chiến).
 > - **Dùng 1 mình (`deploy` đơn):** thay thế khoảng **22 động từ thông dụng** trong phát triển phần mềm, vận hành hệ thống & quản trị.
 > - **Cụm giới từ & cụm cố định:** **30 cụm** (tổng **52+** cách diễn đạt). *(Lưu ý: `deploy` không có phrasal verb đổi nghĩa riêng — khi cần sắc thái phrasal verb tương đương, dân kỹ thuật dùng **`roll out`**, **`spin up`** hoặc **`push out`**.)*
 > - **Lưu ý văn phong:** `deploy` rất chuẩn mực, sắc gọn trong Slack kỹ thuật, DevOps, báo cáo triển khai lẫn văn nói công sở. Trong ngữ cảnh không phải IT, có thể đổi sang *station, dispatch, utilize, mobilize, launch*.

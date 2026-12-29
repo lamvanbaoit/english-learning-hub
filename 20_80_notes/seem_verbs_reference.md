@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `seem` / **seemed / seemed** (Động từ liên kết — *linking verb* — **không dùng** ở thì tiếp diễn *~~is seeming~~* và **không dùng** ở bị động.)
 > - **Nghĩa cốt lõi:** tạo ấn tượng, có vẻ, dường như, khiến người nói nhận định thận trọng dựa trên dấu hiệu gián tiếp (trực giác, ngữ cảnh, hành vi).
+> - **Người bản xứ hiểu sao:** **cảm giác bề ngoài hay ấn tượng thoáng qua khiến người nói đoán chừng mọi thứ có vẻ là như vậy** (nhận định mềm mỏng dựa trên trực giác và dấu hiệu thay vì khẳng định chắc nịch).
 > - **Dùng 1 mình (`seem` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **38 cụm** (tổng **64+** cách diễn đạt — lưu ý `seem` **không có *phrasal verb* thực thụ** như `get up` hay `cut off`, mà hoạt động qua mẫu cấu trúc, giới từ và cụm nói giảm).
 > - **Lưu ý văn phong:** `seem` cực hữu ích để **nói giảm, tránh khẳng định quá cứng** (hedging) trong cả giao tiếp lẫn email/báo cáo/IELTS Writing. Khi cần khách quan hơn về mặt thị giác/bằng chứng, đổi sang *appear, look, indicate, suggest*.

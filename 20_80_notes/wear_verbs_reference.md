@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `wear` / **`wore`** / **`worn`** (động từ bất quy tắc; `/wer/ – /wɔːr/ – /wɔːrn/`)
 > - **Nghĩa cốt lõi:** **mang/phủ trên người** (quần áo, nét mặt, kiểu tóc) hoặc **bị bào mòn dần theo thời gian**.
+> - **Người bản xứ hiểu sao:** **mang thứ gì đó áp sát lên người trong thời gian dài, hoặc bị ma sát bào mòn dần theo năm tháng** (mặc áo, giữ nụ cười, lốp xe mòn dần, hay sức lực cạn kiệt).
 > - **Dùng 1 mình (`wear` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `wear` rất tự nhiên và giàu sắc thái cả trong văn nói lẫn văn viết. Trong bối cảnh kỹ thuật/báo cáo, có thể thay bằng *erode, deteriorate, exhaust, fade, subside, sport, display, withstand*.

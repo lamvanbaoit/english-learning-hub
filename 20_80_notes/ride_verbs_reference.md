@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `ride` / **rode / ridden**
 > - **Nghĩa cốt lõi:** đi/lái xe máy, xe đạp, cưỡi ngựa; ngồi xe công cộng/đi nhờ; lướt sóng, trụ qua khó khăn và phụ thuộc vào yếu tố then chốt.
+> - **Người bản xứ hiểu sao:** **ngồi lên trên một vật đang di chuyển và để nó đưa mình lướt theo đà** (đạp xe, cưỡi ngựa, đi tàu xe, lướt con sóng hay bám trụ vượt qua cơn bão khó khăn).
 > - **Dùng 1 mình (`ride` đơn):** thay thế **37 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **63+** cách diễn đạt).
 > - **Lưu ý văn phong:** Người bản xứ dùng `ride` cho mọi xe 2 bánh lẫn việc làm hành khách (*ride the bus, ride the elevator*). Trong văn viết trang trọng, nên đổi sang *cycle, commute, travel as a passenger, rely on, endure, capitalize on...*.

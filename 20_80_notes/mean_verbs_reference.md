@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `mean` / **meant / meant** *(chú ý phát âm quá khứ/V3 là **`/ment/`** — âm `e` ngắn giống `went`, KHÔNG đọc `/miːnt/`)*
 > - **Nghĩa cốt lõi:** có nghĩa là, ám chỉ, cố ý/dự định, dẫn tới, quan trọng với
+> - **Người bản xứ hiểu sao:** **chỉ ra lõi thông điệp, chủ ý thật sự hay hệ quả nằm ẩn đằng sau bề mặt** (từ này có nghĩa gì, người nói thật sự muốn ý gì, hay điều đó quan trọng ra sao).
 > - **Dùng 1 mình (`mean` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **28 cụm** (0 phrasal verb đổi nghĩa; tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `mean` cực hữu ích để giải thích và làm rõ ý khi nói. Trong văn viết học thuật/báo cáo, nên đổi sang *signify, denote, imply, indicate, intend, entail, result in*. Đừng nhầm động từ `mean` với **tính từ `mean`** (= *xấu tính, keo kiệt*, ví dụ: *Don't be mean*).

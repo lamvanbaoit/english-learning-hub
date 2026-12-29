@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `set` / **set / set** (3 dạng giống hệt nhau — không bao giờ viết *setted*!)
 > - **Nghĩa cốt lõi:** đặt, thiết lập, cài đặt, cấu hình, ấn định, làm mẫu, đông cứng, mặt trời lặn
+> - **Người bản xứ hiểu sao:** **đặt thứ gì vào đúng vị trí, tư thế hoặc thông số cố định để nó sẵn sàng hoạt động và giữ yên ở đó** (bày bàn ăn, cài báo thức, cấu hình hệ thống, đặt luật chơi hay mặt trời hạ xuống chân trời).
 > - **Dùng 1 mình (`set` đơn):** thay thế khoảng **36 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **43 cụm** (tổng **79+** cách diễn đạt).
 > - **Lưu ý văn phong:** `set` cực phổ biến trong **công việc, kỹ thuật/IT & đời sống**. Trong văn viết trang trọng, có thể đổi sang động từ cụ thể (*configure, establish, schedule, determine, define, trigger, delay, reserve, distinguish...*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `talk` / talked / talked *(động từ có quy tắc; lưu ý **âm `l` câm**: `/tɔːk/` — không đọc `/tɔːlk/`)*
 > - **Nghĩa cốt lõi:** nói chuyện, trò chuyện qua lại (thân mật hơn `speak`, nhấn mạnh tính **hai chiều**)
+> - **Người bản xứ hiểu sao:** **mở lời trao đổi qua lại tự nhiên giữa người với người** (nhấn mạnh dòng trò chuyện hai chiều gần gũi, khác với `speak` thiên về phát ngôn hay trình bày trang trọng).
 > - **Dùng 1 mình (`talk` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `talk` cực tự nhiên trong đời sống, họp nhanh và nhắn tin nhóm. Trong email trang trọng hoặc bài thi viết IELTS Writing, đổi sang *discuss, negotiate, consult, persuade, dissuade, address, confer...*.

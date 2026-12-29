@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `open` / opened / opened
 > - **Nghĩa cốt lõi:** mở ra (cửa/gói/file), mở khóa, khai trương/khởi tạo mới, mở rộng cơ hội và cởi mở đón nhận.
+> - **Người bản xứ hiểu sao:** **gỡ bỏ rào chắn để chuyển từ trạng thái đóng kín sang thông thoáng, sẵn sàng đón nhận** (mở cửa phòng, mở file, khai trương cửa hàng hay cởi mở chia sẻ suy nghĩ).
 > - **Dùng 1 mình (`open` đơn):** thay thế **24 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `open` cực gọn khi nói chuyện & thao tác máy tính. Trong email hoặc văn viết trang trọng, nên đổi ngược về động từ gốc cụ thể (*unlock, launch, inaugurate, initiate, disclose, commence, access...*).

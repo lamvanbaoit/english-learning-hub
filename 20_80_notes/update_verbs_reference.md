@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `update` / updated / updated *(IPA: /ˌʌpˈdeɪt/ hoặc /ˈʌpdeɪt/ – /ˈʌpdeɪtɪd/ – /ˈʌpdeɪtɪd/; **động từ** thường nhấn âm 2 hoặc đều hai âm, **danh từ** nhấn âm 1 **UP-date**)*
 > - **Nghĩa cốt lõi:** cập nhật lên bản mới nhất, bổ sung thông tin mới, hoặc thông báo tiến độ cho ai.
+> - **Người bản xứ hiểu sao:** **kéo một thứ cũ lên ngang bằng với thời điểm hiện tại bằng phiên bản hoặc thông tin mới nhất** (nâng cấp phần mềm, sửa lại hồ sơ, hay báo tình hình mới nhất cho sếp).
 > - **Dùng 1 mình (`update` đơn):** thay thế khoảng **21 động từ thông dụng** trong IT, quản lý dự án và giao tiếp công sở.
 > - **Giới từ & cụm cố định:** **26 cụm** *(lưu ý: `update` không có phrasal verb thuần túy; toàn bộ là cấu trúc `update (sb) on / (sth) to / (sth) with` và collocation công sở/kỹ thuật)* (tổng **47+** cách diễn đạt).
 > - **Lưu ý văn phong:** `update` chuẩn và rõ nghĩa ở mọi cấp độ. Trong email trang trọng, bạn có thể thay bằng *inform, notify, brief, modernize, revise, upgrade*.

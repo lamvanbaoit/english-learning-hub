@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `spend` / **`spent`** / **`spent`** (bất quy tắc — đổi **`d` → `t`**).
 > - **Nghĩa cốt lõi:** **dành ra / tiêu tốn** một nguồn lực hữu hạn (**tiền bạc, thời gian, năng lượng, công sức**) — chủ ngữ thường là **người**.
+> - **Người bản xứ hiểu sao:** **rút ra và tiêu hao một phần nguồn lực hữu hạn mình đang có để đổi lấy điều gì đó** (chi tiền mua sắm, bỏ thời gian bên gia đình hay dồn công sức vào dự án).
 > - **Dùng 1 mình (`spend` đơn):** thay thế khoảng **22 động từ thông dụng** về chi tiêu, dùng thời gian và tiêu hao.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `spend` dùng tự nhiên mọi nơi. Trong báo cáo tài chính/IELTS Writing, có thể đổi sang *allocate, invest, expend, devote, dedicate, exhaust*.

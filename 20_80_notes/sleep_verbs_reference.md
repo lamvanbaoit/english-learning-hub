@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `sleep` / **slept / slept**
 > - **Nghĩa cốt lõi:** ngủ, chợp mắt, nghỉ ngơi; ở qua đêm, có sức chứa chỗ ngủ; tạm dừng/ngủ đông.
+> - **Người bản xứ hiểu sao:** **tạm tắt mọi hoạt động tỉnh táo để rơi vào trạng thái nghỉ ngơi sâu và phục hồi năng lượng** (người chìm vào giấc ngủ, ở lại qua đêm hay thiết bị tạm chuyển sang chế độ ngủ đông).
 > - **Dùng 1 mình (`sleep` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `sleep` ngắn gọn và tự nhiên trong mọi cuộc hội thoại. Trong văn viết miêu tả, học thuật hoặc khách sạn, có thể đổi sang *slumber, doze, rest, stay overnight, accommodate, hibernate, suspend...*.

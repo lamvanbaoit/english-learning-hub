@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `pay` / **paid / paid** (bất quy tắc chính tả! Đọc `/peɪd/`, tuyệt đối không viết `payed` khi nói chuyện trả tiền)
 > - **Nghĩa cốt lõi:** trả tiền/thanh toán, đền đáp xứng đáng, sinh lợi, gánh hậu quả hoặc dành sự chú ý/tôn trọng.
+> - **Người bản xứ hiểu sao:** **trao đi một phần giá trị tương xứng để đổi lấy, bù đắp hoặc ghi nhận điều gì đó** (trả tiền mua hàng, dành sự chú ý, gánh hậu quả hay công sức được đền đáp xứng đáng).
 > - **Dùng 1 mình (`pay` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **64+** cách diễn đạt).
 > - **Lưu ý văn phong:** `pay` rất gọn và tự nhiên trong đời sống lẫn công sở. Trong hợp đồng, kế toán hoặc báo cáo tài chính, nên đổi sang *settle, compensate, reimburse, disburse, remunerate, fund*.

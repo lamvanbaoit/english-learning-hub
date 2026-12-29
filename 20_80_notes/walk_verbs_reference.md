@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `walk` / walked / walked (động từ có quy tắc; chữ `l` **câm**, phát âm `/wɔːk/` và V2/V3 `/wɔːkt/`)
 > - **Nghĩa cốt lõi:** đi bộ, dạo bước; dắt thú cưng, tiễn/hộ tống ai; hướng dẫn từng bước và bỏ việc rút lui.
+> - **Người bản xứ hiểu sao:** **tiến lên từng bước chậm rãi, đều đặn bằng đôi chân theo một lộ trình rõ ràng** (đi dạo, dắt chó, tiễn ai về, dẫn dắt từng bước quy trình, hay tự mình bước ra bỏ việc).
 > - **Dùng 1 mình (`walk` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `walk` rất gọn và tự nhiên trong giao tiếp hằng ngày. Trong văn viết miêu tả, học thuật hoặc báo cáo, nên đổi ngược về động từ cụ thể (*stroll, hike, march, escort, accompany, resign, withdraw...*).

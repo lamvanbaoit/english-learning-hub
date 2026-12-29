@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `fly` / **flew / flown**
 > - **Nghĩa cốt lõi:** bay, đi máy bay, lái (máy bay), lao đi rất nhanh, trôi qua vèo vèo hoặc lan truyền chóng mặt.
+> - **Người bản xứ hiểu sao:** **lướt đi vút trong không trung, nhẹ bẫng và nhanh như cắt** (chim hay máy bay bay lên, thời gian trôi vèo vèo, tin đồn lan chóng mặt hay lao đi cực nhanh).
 > - **Dùng 1 mình (`fly` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `fly` rất sống động trong văn nói (*Time flies!*, *That won't fly.*). Khi viết email công việc, báo cáo hoặc bài thi viết trang trọng (IELTS/TOEIC Writing), nên đổi ngược về động từ gốc cụ thể (*travel by air, pilot, expedite, circulate, succeed, pass rapidly*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `learn` / learned (learnt) / learned (learnt) *(Mỹ ưu tiên `learned`; Anh–Anh dùng song song cả `learned` lẫn `learnt`)*
 > - **Nghĩa cốt lõi:** học được, tiếp thu kỹ năng, phát hiện ra, biết tin hoặc rút ra bài học kinh nghiệm.
+> - **Người bản xứ hiểu sao:** **nạp thêm điều mới từ bên ngoài vào để biến thành hiểu biết của riêng mình** (học kỹ năng, mới nghe được một tin tức hay rút ra bài học sau vấp ngã).
 > - **Dùng 1 mình (`learn` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **26 cụm** (tổng **52+** cách diễn đạt; `learn` **không có *phrasal verb* đổi nghĩa** như `get`/`go`, mà kết hợp với giới từ `about / of / from` và collocations).
 > - **Lưu ý văn phong:** `learn` chuẩn xác ở cả văn nói lẫn văn viết. Trong CV, báo cáo hoặc IELTS Writing, nên nâng cấp sang *acquire, master, cultivate, gain proficiency in, ascertain, discover*.

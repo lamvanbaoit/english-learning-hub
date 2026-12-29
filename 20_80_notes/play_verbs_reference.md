@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `play / played / played` (động từ có quy tắc; `-ed` phát âm `/d/` → `/pleɪd/`)
 > - **Nghĩa cốt lõi:** tham gia hoạt động giải trí/thi đấu, **vận hành/phát (nhạc/video)**, hoặc **đóng một vai trò / thao túng cách ứng xử**.
+> - **Người bản xứ hiểu sao:** **bước vào một cuộc chơi, kích hoạt cho thứ gì vận hành hoặc nhập vai tương tác linh hoạt** (chơi thể thao, bấm phát nhạc, đóng vai trên sân khấu hay khéo léo xử lý tình huống).
 > - **Dùng 1 mình (`play` đơn):** thay thế khoảng **28 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **44 cụm** (tổng **72+** cách diễn đạt).
 > - **Lưu ý văn phong:** `play` cực linh hoạt khi nói chuyện và viết bài blog/kinh doanh. Trong báo cáo trang trọng hoặc IELTS Writing, hãy chọn động từ chính xác hơn như *perform, participate, fulfill, portray, minimize, exploit, unfold*.

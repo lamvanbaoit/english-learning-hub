@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `sit` / **sat / sat**
 > - **Nghĩa cốt lõi:** ngồi, nằm yên ở đâu (người/đồ vật), dự thi/dự họp, giữ ghế thành viên hoặc lắng xuống.
+> - **Người bản xứ hiểu sao:** **hạ trọng tâm xuống và giữ nguyên trạng thái yên vị, ổn định tại một chỗ** (người ngồi trên ghế, đồ vật nằm yên trên kệ, dự phiên họp hay để nước lắng cặn).
 > - **Dùng 1 mình (`sit` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** Ngoài nghĩa ngồi, `sit` cực tự nhiên cho đồ vật/hồ sơ nằm chờ xử lý (*That PR has sat open all week*). Khi viết email công việc hay báo cáo học thuật, đổi sang *be seated, remain, reside, be located, serve on, endure, withhold*. **Lưu ý:** để nói *"bàn đủ chỗ ngồi cho 6 người"*, động từ chuẩn là **`seat`** (*This table **seats** six*), không dùng `sit`.

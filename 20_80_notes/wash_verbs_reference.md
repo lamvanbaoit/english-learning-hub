@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `wash` / washed / washed (động từ có quy tắc; đuôi `-ed` phát âm là `/t/`: `/wɑːʃt/` hoặc `/wɒʃt/`)
 > - **Nghĩa cốt lõi:** rửa, giặt, tắm rửa bằng nước; cuốn trôi, đánh dạt và làm sạch bóng.
+> - **Người bản xứ hiểu sao:** **cho dòng nước lướt qua để cuốn trôi bụi bẩn, dấu vết hoặc cảm xúc cũ đi sạch sẽ** (rửa tay, giặt đồ, sóng đánh dạt bờ, hay xóa sạch nỗi lo trong lòng).
 > - **Dùng 1 mình (`wash` đơn):** thay thế khoảng **29 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **57+** cách diễn đạt).
 > - **Lưu ý văn phong:** `wash` là từ đa năng nhất cho mọi hoạt động làm sạch bằng nước. Trong văn viết chuyên biệt, hợp đồng dịch vụ hoặc báo cáo kỹ thuật, nên đổi sang *rinse, launder, bathe, scrub, cleanse, erode, disinfect...*.

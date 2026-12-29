@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `buy` / **bought / bought** (bất quy tắc; đọc `/bɔːt/`, âm `gh` câm — đừng nhầm với `bring` → *brought* `/brɔːt/` có âm `/r/`)
 > - **Nghĩa cốt lõi:** mua sắm, thâu tóm, đầu tư, bao ai món gì, mua lấy thời gian hoặc tin tưởng lời giải thích.
+> - **Người bản xứ hiểu sao:** **bỏ giá trị ra đổi lấy quyền sở hữu — hoặc "chấp nhận mua lấy" một câu chuyện là thật** (mua hàng, mua thêm thời gian, hay tin vào lời giải thích của ai đó).
 > - **Dùng 1 mình (`buy` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `buy` cực tự nhiên trong đời sống hằng ngày. Trong văn viết kinh doanh, mua sắm doanh nghiệp hoặc pháp lý, nên đổi sang *purchase, acquire, procure, invest, accept, bribe*.

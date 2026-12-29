@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `delete` / `deleted` / `deleted`
 > - **Nghĩa cốt lõi:** xóa bỏ tệp tin, dữ liệu, nội dung số, bản ghi cơ sở dữ liệu, tin nhắn hoặc tài khoản.
+> - **Người bản xứ hiểu sao:** **gỡ bỏ hoàn toàn một mẩu dữ liệu khỏi bộ nhớ hoặc danh sách cho biến mất không dấu vết** (xóa tệp, xóa tin nhắn, gỡ tài khoản hay bỏ hẳn một dòng trong hệ thống).
 > - **Dùng 1 mình (`delete` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp & công việc số.
 > - **Giới từ & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt). *(Lưu ý: `delete` không có phrasal verb đổi nghĩa riêng.)*
 > - **Lưu ý văn phong:** `delete` rõ ràng và chuẩn xác ở cả văn nói lẫn kỹ thuật. Khi cần phân biệt mức độ hoặc ngữ cảnh pháp lý/hệ thống, hãy đổi sang *remove, erase, wipe, purge, revoke, redact, deprecate...*.

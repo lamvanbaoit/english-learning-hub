@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `arrive` / arrived / arrived (động từ có quy tắc; đuôi `-ed` phát âm **/d/**)
 > - **Nghĩa cốt lõi:** đến nơi, hạ cánh/cập bến, được giao tới, xuất hiện (thời điểm/dịp) hoặc đi tới kết luận.
+> - **Người bản xứ hiểu sao:** **chạm vạch đích và chính thức có mặt sau cả một chặng đường hay khoảng chờ đợi** (chuyến bay hạ cánh, gói hàng tới tay, mùa xuân sang, hay cuối cùng đi tới một kết luận).
 > - **Dùng 1 mình (`arrive` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt; `arrive` **không có *phrasal verb* đổi nghĩa** như `get`/`go`, mà ăn điểm ở **giới từ `at / in / on`** và collocations).
 > - **Lưu ý văn phong:** `arrive` trang trọng và rõ nghĩa hơn `get (to)`, rất chuẩn trong email công việc, thông báo chuyến bay và IELTS Writing. Trong văn nói thân mật, người bản xứ thường thay `arrive` bằng **`get`** (*get home, get here, get to work*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `change` / changed / changed
 > - **Nghĩa cốt lõi:** thay đổi, chỉnh sửa, đổi chỗ/tiền/đồ, chuyển tuyến, chuyển đổi hệ thống hoặc biến đổi trạng thái.
+> - **Người bản xứ hiểu sao:** **gỡ bỏ phiên bản cũ để thay vào một trạng thái, vị trí hoặc hình dạng khác** (thay áo, đổi tiền, chuyển tuyến tàu, sửa kế hoạch hay thời tiết đột ngột đổi chiều).
 > - **Dùng 1 mình (`change` đơn):** thay thế **24 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `change` chuẩn mực và tự nhiên ở cả văn nói lẫn văn viết. Khi viết báo cáo, CV, email công việc hoặc bài thi (IELTS/TOEIC Writing), nên chọn động từ gốc chính xác sắc thái hơn (*modify, adjust, switch, replace, transform, migrate, convert...*).

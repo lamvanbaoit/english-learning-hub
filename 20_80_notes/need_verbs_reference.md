@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `need` / needed / needed *(phát âm quá khứ `/ˈniːdɪd/`)*
 > - **Nghĩa cốt lõi:** cần, đòi hỏi, bắt buộc phải, thiếu vắng
+> - **Người bản xứ hiểu sao:** **cảm giác thiếu hụt một thứ thiết yếu mà không có nó thì mọi việc khó lòng ổn thỏa** (cơ thể cần nước, dự án cần thêm người hay một việc bắt buộc phải làm ngay).
 > - **Dùng 1 mình (`need` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **28 cụm** (0 phrasal verb đổi nghĩa; tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `need` dùng gọn cả khi nói lẫn viết. Trong văn bản trang trọng, báo cáo hoặc IELTS Writing, nên nâng cấp sang *require, necessitate, demand, call for, warrant, rely on*. Mẹo ngữ pháp cực tiện: cấu trúc bị động gọn **`need + V-ing`** = `need to be + V3` (*My phone needs charging*).

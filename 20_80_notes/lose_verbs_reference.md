@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `lose` / **lost / lost**
 > - **Nghĩa cốt lõi:** làm mất, thua cuộc, vuột mất cơ hội, giảm bớt (cân/tiền/điểm), mất tín hiệu hoặc đánh mất trạng thái tinh thần.
+> - **Người bản xứ hiểu sao:** **tuột khỏi tay hoặc hụt mất thứ mình từng nắm giữ trong tầm kiểm soát** (làm rơi ví, thua trận đấu, giảm cân, mất sóng hay mất bình tĩnh).
 > - **Dùng 1 mình (`lose` đơn):** thay thế khoảng **32 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **62+** cách diễn đạt; `lose out (on/to)` là *phrasal verb* phổ biến nhất, đi kèm hàng loạt idioms cốt lõi).
 > - **Lưu ý văn phong:** `lose` cực gọn và tự nhiên trong văn nói. Khi viết email công việc, báo cáo tài chính hoặc IELTS Writing, nên đổi ngược về động từ gốc chính xác (*misplace, forfeit, squander, shed, decline, suffer a loss, miss out on, lose contact with*).

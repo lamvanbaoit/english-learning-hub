@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `pick / picked / picked` (động từ có quy tắc; `-ed` phát âm `/t/` → `/pɪkt/`)
 > - **Nghĩa cốt lõi:** dùng tay (hoặc mắt/não) **chọn tách một thứ ra** khỏi một tập hợp.
+> - **Người bản xứ hiểu sao:** **đưa tay hoặc ánh mắt nhặt tách chính xác một thứ ra khỏi cả một tập hợp** (chọn món trong thực đơn, hái quả, đón ai đó trên đường hay nhặt nhạnh chi tiết nhỏ).
 > - **Dùng 1 mình (`pick` đơn):** thay thế khoảng **25 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **42 cụm** (tổng **67+** cách diễn đạt).
 > - **Lưu ý văn phong:** `pick` rất tự nhiên trong văn nói và trao đổi hằng ngày. Khi viết email trang trọng hoặc IELTS Writing, ưu tiên đổi sang *select, choose, collect, criticize, acquire, detect*.

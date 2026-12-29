@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `use` / used / used *(phát âm động từ **`/juːz/`** — đuôi `/z/`, quá khứ `/juːzd/`)*
 > - **Nghĩa cốt lõi:** sử dụng, áp dụng, tiêu thụ, tận dụng, lợi dụng
+> - **Người bản xứ hiểu sao:** **đưa một vật, nguồn lực hay kỹ năng vào phục vụ cho một mục đích cụ thể** (cầm công cụ làm việc, tiêu thụ nguyên liệu, tận dụng thời gian, hay lợi dụng người khác).
 > - **Dùng 1 mình (`use` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `use` ngắn gọn, rõ ràng nhất khi nói chuyện. Trong báo cáo kỹ thuật, email trang trọng hoặc IELTS Writing, nên nâng cấp sang *utilize, employ, apply, operate, consume, leverage, adopt*. Đặc biệt tách bạch: **`used to + V`** (đã từng) vs **`be/get used to + V-ing`** (quen với).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `move` / **moved / moved** (có quy tắc; âm cuối `/v/` + `-ed` đọc là `/d/`, gọn thành `/muːvd/`)
 > - **Nghĩa cốt lõi:** dịch chuyển vị trí, chuyển nhà/việc, dời lịch, hành động tiến lên hoặc làm ai xúc động.
+> - **Người bản xứ hiểu sao:** **đẩy ai đó hoặc thứ gì dịch chuyển khỏi vị trí, lịch trình hay trạng thái cảm xúc hiện tại** (dời bàn ghế, chuyển nhà, dời lịch họp hay khiến người nghe xúc động).
 > - **Dùng 1 mình (`move` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `move` siêu linh hoạt trong nói chuyện, Slack và quản lý lịch họp (*move the meeting*). Trong email trang trọng, báo cáo hoặc bài thi viết, nên đổi ngược sang *relocate, transfer, reschedule, motivate, propose, advance...*.

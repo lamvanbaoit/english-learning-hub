@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `watch / watched / watched` (có quy tắc — V2/V3 tận cùng bằng âm `/t/`: `/wɑːtʃt/`).
 > - **Nghĩa cốt lõi:** **chủ động** nhìn và theo dõi thứ gì đó đang **chuyển động, thay đổi hoặc diễn ra** theo thời gian (khác `look at` = nhìn vật tĩnh, `see` = thấy tự nhiên).
+> - **Người bản xứ hiểu sao:** **giữ ánh mắt bám theo một thứ đang chuyển động hoặc diễn biến theo thời gian** (xem phim, theo dõi trận đấu, canh chừng trẻ nhỏ, hay cảnh giác chờ xem chuyện gì xảy ra).
 > - **Dùng 1 mình (`watch` đơn):** thay thế **30 động từ thông dụng** về xem, trông chừng, giám sát và cẩn trọng.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `watch` rất đa năng khi nói. Trong báo cáo công việc, email trang trọng hoặc IELTS Writing, nên đổi sang *observe, monitor, supervise, oversee, guard, exercise caution*.

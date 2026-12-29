@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `stand` / **stood / stood**
 > - **Nghĩa cốt lõi:** đứng, dựng đứng, giữ nguyên hiệu lực, chịu đựng hoặc đại diện cho điều gì.
+> - **Người bản xứ hiểu sao:** **đứng thẳng vững chãi trên đôi chân, giữ nguyên lập trường hoặc trụ vững trước áp lực mà không gục ngã** (đứng dậy, tòa nhà sừng sững, luật vẫn giữ hiệu lực hay chịu đựng được chuyện khó chịu).
 > - **Dùng 1 mình (`stand` đơn):** thay thế khoảng **23 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **53+** cách diễn đạt).
 > - **Lưu ý văn phong:** Ngoài nghĩa vật lý, `stand` cực phổ biến trong văn nói với nghĩa *chịu đựng* (*can't stand*) và *viết tắt/đại diện* (*stand for*). Trong email công việc hay bài thi viết trang trọng, nên đổi sang *tolerate, endure, represent, substitute, defend, maintain, remain valid*.

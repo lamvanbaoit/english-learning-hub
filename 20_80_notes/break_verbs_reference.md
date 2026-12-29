@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `break` / **broke / broken**
 > - **Nghĩa cốt lõi:** làm vỡ, làm hỏng, gãy/đứt, phá vỡ quy tắc hoặc kỷ lục, ngắt quãng, tạm nghỉ và tạo đột phá.
+> - **Người bản xứ hiểu sao:** **làm đứt gãy một thể liền mạch đang nguyên vẹn** (cốc vỡ, máy hỏng, phá vỡ kỷ lục hay luật lệ, ngắt nhịp làm việc để nghỉ giải lao, hay bình minh phá tan màn đêm).
 > - **Dùng 1 mình (`break` đơn):** thay thế **41 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **79+** cách diễn đạt).
 > - **Lưu ý văn phong:** `break` cực tự nhiên trong **văn nói, phim ảnh & họp team IT**. Khi viết báo cáo, email trang trọng hoặc bài thi viết (IELTS/TOEIC Writing), nên đổi ngược về động từ gốc cụ thể (*violate, malfunction, shatter, interrupt, surpass, announce, terminate...*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `sell` / **sold / sold**
 > - **Nghĩa cốt lõi:** chuyển giao hàng hóa/dịch vụ để đổi lấy tiền, thuyết phục ai chấp nhận một ý tưởng, hoặc bán rẻ/đánh đổi giá trị.
+> - **Người bản xứ hiểu sao:** **trao đi một món hàng hoặc ý tưởng để đổi lấy tiền bạc hay sự gật đầu chấp nhận từ phía bên kia** (bán sản phẩm, thuyết phục sếp duyệt kế hoạch hay bán rẻ nguyên tắc).
 > - **Dùng 1 mình (`sell` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao dịch, marketing và giao tiếp hằng ngày.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `sell` dùng tốt trong cả văn nói lẫn kinh doanh. Tuy nhiên, trong báo cáo tài chính, hợp đồng hoặc email trang trọng, nên chọn động từ chính xác hơn như *retail, distribute, liquidate, pitch, endorse, monetize*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `leave` / **`left`** / **`left`** (động từ bất quy tắc; quá khứ/V3 đọc `/left/`)
 > - **Nghĩa cốt lõi:** rời khỏi một nơi/người, hoặc **bỏ lại / giữ nguyên** thứ gì ở phía sau.
+> - **Người bản xứ hiểu sao:** **tách mình rời đi và để lại phía sau một người, một vật hay một trạng thái nguyên vẹn** (rời khỏi phòng, bỏ quên chìa khóa, chia tay hay để cửa mở nguyên như vậy).
 > - **Dùng 1 mình (`leave` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **40 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `leave` rõ ràng và dùng được cả trong văn nói lẫn email công việc. Khi viết trang trọng hoặc học thuật, hãy cân nhắc đổi sang *depart, omit, retain, entrust, abandon, resign* cho chính xác sắc thái.

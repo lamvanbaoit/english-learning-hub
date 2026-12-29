@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `solve` / solved / solved *(IPA: /sɑːlv/ – /sɑːlvd/ – /sɑːlvd/; âm `/l/` rất rõ, không nuốt âm)*
 > - **Nghĩa cốt lõi:** tìm ra lời giải, cách tháo gỡ hoặc đáp án đúng cho một vấn đề, bài toán, bí ẩn hay điểm nghẽn.
+> - **Người bản xứ hiểu sao:** **gỡ bỏ nút thắt đang làm tắc nghẽn để tìm ra lối thoát rõ ràng cho một bài toán hay rắc rối** (tìm đáp án phép tính, vá lỗi hệ thống hay phá giải một vụ án bí ẩn).
 > - **Dùng 1 mình (`solve` đơn):** thay thế khoảng **20 động từ thông dụng** trong tư duy sản phẩm, kỹ thuật và đời sống.
 > - **Giới từ & cụm cố định:** **26 cụm** *(lưu ý: `solve` không có phrasal verb thuần túy; cụm giới từ đáng nhớ nhất là `solve for` trong toán học và tư duy sản phẩm)* (tổng **46+** cách diễn đạt).
 > - **Lưu ý văn phong:** rất chuẩn trong cả giao tiếp lẫn viết chuyên môn. Hãy nhớ chọn đúng động từ giữa **`solve`** (tìm lời giải), **`resolve`** (chấm dứt xung đột/ticket) và **`fix`** (sửa đồ/lỗi cụ thể).

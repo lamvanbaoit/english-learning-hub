@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `hang` / **hung / hung** (Bất quy tắc dạng ABB cho nghĩa *treo, mắc, tụ tập*. **Lưu ý sống còn:** khi mang nghĩa *treo cổ tử hình*, dùng dạng có quy tắc **`hanged / hanged`**!)
 > - **Nghĩa cốt lõi:** treo lơ lửng, giữ gắn trên cao, nghiêng/cúi xuống, nán lại/đi chơi không mục đích gấp gáp, cúp máy, chờ đợi hoặc kiên trì.
+> - **Người bản xứ hiểu sao:** **treo lơ lửng trên một điểm tựa, thả lỏng hoặc nán lại chưa vội rời đi** (treo áo lên móc, tụ tập chơi bời không vội vã, nán chờ máy hay kẹt đứng trên màn hình).
 > - **Dùng 1 mình (`hang` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **64+** cách diễn đạt).
 > - **Lưu ý văn phong:** `hang` rất đời thường và mang vibe thoải mái (*hang out, hang tight*). Trong email/báo cáo trang trọng, đổi ngược sang *suspend, display, mount, socialize, wait, persist, freeze (IT)*.

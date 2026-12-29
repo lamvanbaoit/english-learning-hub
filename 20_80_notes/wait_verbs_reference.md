@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `wait` / **waited / waited** (có quy tắc; âm cuối `/t/` nên `-ed` đọc `/ɪd/`, Anh–Mỹ vỗ lưỡi thành `/ˈweɪɾɪd/`)
 > - **Nghĩa cốt lõi:** chờ đợi, dừng tay khoan đã, nán lại, hoãn quyết định, háo hức mong chờ hoặc phục vụ bàn ăn.
+> - **Người bản xứ hiểu sao:** **tạm giữ mình đứng yên tại chỗ để thời gian trôi tới đúng khoảnh khắc hoặc sự kiện kế tiếp** (đứng chờ xe, hoãn quyết định, nín thở trông ngóng, hay túc trực phục vụ bàn).
 > - **Dùng 1 mình (`wait` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** Người Việt rất hay nói sai *"wait me"* — nhớ quy tắc vàng: luôn là **`wait for sb/sth`** (chỉ có động từ trang trọng *await* mới không có `for`). Trong email lịch sự, có thể đổi sang *hold, pause, await, defer, anticipate*.

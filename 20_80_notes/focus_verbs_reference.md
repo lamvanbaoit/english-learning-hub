@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `focus` / `focused` / `focused` (động từ có quy tắc; GenAm: `/ˈfoʊkəs/`, `/ˈfoʊkəst/`; Anh–Anh có thể viết `focussed`)
 > - **Nghĩa cốt lõi:** dồn sự chú ý/ưu tiên, gom nguồn lực, hướng vào một mục tiêu hoặc lấy nét hình ảnh/vấn đề.
+> - **Người bản xứ hiểu sao:** **gom mọi tia sáng hay sự chú ý đang tản mác hội tụ về đúng một điểm sắc nét** (ống kính lấy nét, tập trung đầu óc làm việc hay dồn nguồn lực vào một mục tiêu).
 > - **Dùng 1 mình (`focus` đơn):** thay thế khoảng **22 động từ thông dụng** trong quản lý thời gian, họp nhóm & kỹ thuật.
 > - **Phrasal verbs & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt). *(Gồm cụm động từ–giới từ `focus on`, `focus in on` và loạt collocation/thành ngữ cốt lõi.)*
 > - **Lưu ý văn phong:** `focus` dùng cực tự nhiên cả trong văn nói lẫn báo cáo công việc, OKR và IELTS Writing. Khi viết nâng cao, có thể đổi sang *concentrate, prioritize, center, target, narrow down, consolidate*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `teach` / **taught / taught**
 > - **Nghĩa cốt lõi:** dạy, hướng dẫn, đào tạo, rèn giũa, làm mẫu hoặc truyền đạt một bài học kinh nghiệm.
+> - **Người bản xứ hiểu sao:** **truyền lại kỹ năng, hiểu biết hoặc bài học để người khác tự biết cách làm** (giảng trên lớp, chỉ việc tay nghề, hay một vấp ngã ngoài đời giúp ta khôn ra).
 > - **Dùng 1 mình (`teach` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt; `teach` **không có *phrasal verb* đổi nghĩa** như `get`/`go`, mà dùng mẫu câu hai tân ngữ `teach sb sth / how to V` và collocations).
 > - **Lưu ý văn phong:** `teach` tự nhiên và rõ nghĩa trong mọi hoàn cảnh. Trong CV, email chuyên nghiệp hoặc bài thi viết học thuật, nên chọn từ cụ thể hơn như *instruct, train, coach, mentor, educate, tutor, facilitate, instill*.

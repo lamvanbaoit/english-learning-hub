@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `find` / **found / found** *(đừng nhầm V2/V3 `found` với động từ nguyên mẫu `found` = thành lập, quá khứ là `founded`)*
 > - **Nghĩa cốt lõi:** tìm thấy, phát hiện ra, nhận thấy, cảm thấy/cho rằng, tình cờ rơi vào
+> - **Người bản xứ hiểu sao:** **bắt gặp hoặc phát hiện ra thứ vốn đang ẩn giấu để nó hiện rõ trước mắt/trong đầu** (tìm ra chìa khóa, tình cờ gặp, hay trải nghiệm rồi nhận ra điều gì hay/dở).
 > - **Dùng 1 mình (`find` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `find` cực linh hoạt ở cả văn nói lẫn văn viết. Trong báo cáo kỹ thuật, email trang trọng hoặc IELTS Writing, nên nâng cấp sang *locate, discover, identify, determine, consider, observe, uncover, conclude*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `join` / joined / joined *(có quy tắc)*
 > - **Nghĩa cốt lõi:** tham gia hoạt động/cuộc họp, gia nhập nhóm/tổ chức, đi cùng ai, hoặc nối liền hai phần lại với nhau.
+> - **Người bản xứ hiểu sao:** **nhập vào thành một khối chung hoặc nối liền hai phần rời rạc lại với nhau** (vào cuộc họp, gia nhập công ty, đi chung nhóm hay ghép hai đoạn dây).
 > - **Dùng 1 mình (`join` đơn):** thay thế **30 động từ thông dụng** trong giao tiếp hằng ngày và công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **27 cụm** (tổng **57+** cách diễn đạt).
 > - **Lưu ý văn phong:** `join` là động từ gọn và tự nhiên nhất để nói *vào công ty / vào cuộc gọi / đi cùng nhóm*. Tuyệt đối không dùng `join to` khi nói tham gia tổ chức (phải nói `join a team`, `join a club`, `join the call`).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `stay / stayed / stayed` (có quy tắc — V2/V3 đọc là `/steɪd/`).
 > - **Nghĩa cốt lõi:** **giữ nguyên** ở một vị trí, địa điểm hoặc trạng thái nhất định (không rời đi, không thay đổi).
+> - **Người bản xứ hiểu sao:** **neo lại và giữ nguyên vẹn vị trí hoặc trạng thái hiện tại, không rời đi cũng không đổi khác** (ở lại khách sạn, giữ bình tĩnh, tiếp tục tỉnh táo hay giữ liên lạc).
 > - **Dùng 1 mình (`stay` đơn):** thay thế khoảng **22 động từ thông dụng** về ở lại, lưu trú và duy trì trạng thái.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `stay` rất thân thiện trong giao tiếp. Trong email công việc, báo cáo hoặc IELTS Writing, nên nâng cấp thành *remain, reside, maintain, persevere, refrain from*.

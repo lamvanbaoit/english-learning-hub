@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `win` / **won / won** (chú ý: *won* đọc giống *one* `/wʌn/`, không đọc `/wɑːn/`)
 > - **Nghĩa cốt lõi:** chiến thắng cuộc thi/xung đột, giành được thứ giá trị (hợp đồng, phần thưởng, lòng tin) hoặc thuyết phục người khác về phía mình.
+> - **Người bản xứ hiểu sao:** **vượt lên trên đối thủ hoặc thử thách để mang phần thưởng giá trị về tay mình** (thắng trận đấu, chốt được hợp đồng, giành được lòng tin, hay thuyết phục ai về phe mình).
 > - **Dùng 1 mình (`win` đơn):** thay thế khoảng **24 động từ thông dụng** trong thể thao, công việc và thuyết phục.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `win` rất rõ nghĩa và dùng được trong cả văn nói lẫn email công việc. Trong báo cáo trang trọng hoặc IELTS Writing, nên nâng cấp bằng *secure, prevail, triumph, clinch, outperform, earn*.

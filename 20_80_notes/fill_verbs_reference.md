@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `fill` / filled / filled *(động từ có quy tắc; lưu ý phân biệt âm `/ɪ/` ngắn của `fill` `/fɪl/` với âm `/iː/` dài của `feel` `/fiːl/`!)*
 > - **Nghĩa cốt lõi:** làm đầy/đổ đầy, điền thông tin vào biểu mẫu, đảm nhiệm một vai trò/vị trí, lấp khoảng trống, làm tràn ngập cảm xúc hoặc làm thay tạm thời.
+> - **Người bản xứ hiểu sao:** **lấp kín một khoảng trống cho đến khi đầy ắp, không còn khe hở** (rót đầy ly nước, điền kín ô trống trên đơn, lắp người vào vị trí trống hay cảm xúc ngập tràn).
 > - **Dùng 1 mình (`fill` đơn):** thay thế khoảng **37 động từ thông dụng** trong đời sống, nhân sự và kỹ thuật.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **67+** cách diễn đạt).
 > - **Lưu ý văn phong:** `fill` vừa tự nhiên trong **văn nói**, vừa dùng chuẩn trong **biểu mẫu, HR & kỹ thuật** (*fill a vacancy, fill a buffer*). Ở bài viết trang trọng có thể đổi sang *complete (a form), occupy, replenish, satisfy, substitute for*.

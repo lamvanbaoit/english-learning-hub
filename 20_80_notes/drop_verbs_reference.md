@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `drop` / dropped / dropped *(gấp đôi phụ âm `p`: `dropped`, `dropping`)*
 > - **Nghĩa cốt lõi:** để rơi, giảm xuống, bỏ ngang/từ bỏ, ghé nhanh qua, thả xuống hoặc cắt bỏ khỏi hệ thống.
+> - **Người bản xứ hiểu sao:** **buông tay để thứ gì rơi xuống, tụt xuống hoặc tách hẳn ra khỏi quỹ đạo** (rơi đồ, giá giảm mạnh, bỏ ngang lớp học, thả ai xuống lề đường hay ghé tạt qua).
 > - **Dùng 1 mình (`drop` đơn):** thay thế **38 động từ thông dụng** trong giao tiếp, tài chính và IT.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **72+** cách diễn đạt).
 > - **Lưu ý văn phong:** `drop` rất linh hoạt và ngắn gọn trong **văn nói & Slack công việc** (*drop a message, drop the price, drop a table*). Trong báo cáo chính thức, nên đổi sang *decrease, discontinue, omit, cancel, deliver, delete*.

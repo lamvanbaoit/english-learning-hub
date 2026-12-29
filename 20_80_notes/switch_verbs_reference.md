@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `switch` / `switched` / `switched` (động từ có quy tắc; GenAm: `/swɪtʃ/`, `/swɪtʃt/`)
 > - **Nghĩa cốt lõi:** chuyển đổi lựa chọn/công cụ, hoán đổi vị trí, bật/tắt công tắc (`switch on/off`), chuyển mạch kỹ thuật hoặc thay đổi đột ngột trạng thái/chủ đề.
+> - **Người bản xứ hiểu sao:** **gạt lẫy đổi phắt từ lựa chọn hoặc trạng thái A sang B trong một nhịp dứt khoát** (bật/tắt công tắc, đổi công cụ, đổi chỗ cho nhau, hay bất ngờ đổi chủ đề).
 > - **Dùng 1 mình (`switch` đơn):** thay thế khoảng **24 động từ thông dụng** trong đời sống, giao tiếp công sở & kỹ thuật phần mềm.
 > - **Phrasal verbs & cụm cố định:** **32 cụm** (tổng **56+** cách diễn đạt). *(Gồm loạt phrasal verb cực giàu sắc thái: **`switch on`, `switch off`, `switch over`, `switch back`, `switch up`, `switch out`, `switch around`, `switch to`**.)*
 > - **Lưu ý văn phong:** `switch` cực tự nhiên, nhanh gọn và hiện đại trong cả văn nói lẫn Slack/email kỹ thuật. Trong báo cáo trang trọng có thể đổi sang *transition, migrate, convert, substitute, alternate, redirect*.

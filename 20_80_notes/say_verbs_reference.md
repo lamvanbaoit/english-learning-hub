@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `say` / **said / said** *(phát âm V2/V3: `/sed/`, không đọc `/seɪd/`)*
 > - **Nghĩa cốt lõi:** nói (nhấn mạnh **nội dung** lời nói, câu chữ, thông tin hiển thị trên biển báo/tài liệu/màn hình)
+> - **Người bản xứ hiểu sao:** **phát ra hoặc thể hiện một nội dung câu chữ cụ thể, tập trung vào chính điều được nói ra** (lời thốt ra từ miệng ai đó, hay dòng chữ mà biển báo và màn hình đang báo hiệu).
 > - **Dùng 1 mình (`say` đơn):** thay thế khoảng **34 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **32 cụm** (0 phrasal verb đổi nghĩa; tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `say` rất gọn khi kể lại lời người khác hoặc trích dẫn thông tin. Trong email công việc, báo cáo hoặc bài thi viết IELTS Writing, nên đổi sang động từ cụ thể (*state, declare, report, indicate, assert, respond, estimate...*).

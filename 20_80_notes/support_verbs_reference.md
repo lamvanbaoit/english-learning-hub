@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `support` / `supported` / `supported` (động từ có quy tắc; trọng âm rơi vào âm 2: `/səˈpɔːrt/`, `/səˈpɔːrtɪd/`)
 > - **Nghĩa cốt lõi:** hỗ trợ/giúp đỡ, ủng hộ/chứng minh, nuôi sống/tài trợ, chống đỡ vật lý hoặc tương thích kỹ thuật.
+> - **Người bản xứ hiểu sao:** **làm điểm tựa vững chắc nâng đỡ từ bên dưới để thứ gì đó đứng vững và tiếp tục vận hành** (chống đỡ vật lý, nuôi sống, ủng hộ tinh thần, hay hệ thống tương thích).
 > - **Dùng 1 mình (`support` đơn):** thay thế khoảng **24 động từ thông dụng** trong đời sống, tranh luận & kỹ thuật phần mềm.
 > - **Cụm giới từ & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt). *(Lưu ý: `support` không có phrasal verb đổi nghĩa riêng — khi cần sắc thái phrasal verb tương đương, người bản xứ dùng **`back up`** hoặc **`stand by`**.)*
 > - **Lưu ý văn phong:** `support` là động từ chuẩn mực, chuyên nghiệp ở cả văn nói lẫn báo cáo, tài liệu kỹ thuật, email và IELTS Writing. Khi viết nâng cao, có thể đổi sang *endorse, substantiate, uphold, sustain, accommodate* tùy ngữ cảnh.

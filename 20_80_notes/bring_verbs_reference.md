@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `bring` / **`brought`** / **`brought`** (động từ bất quy tắc; phát âm `/brɔːt/`)
 > - **Nghĩa cốt lõi:** mang, dẫn, kéo thứ gì hoặc ai đó **tiến về phía người nói / đích đến** (ngược hướng với `take`).
+> - **Người bản xứ hiểu sao:** **mang thứ gì đó tiến lại gần phía người nói hoặc nơi cuộc hội thoại đang diễn ra** (ngược hướng với `take` là mang rời đi).
 > - **Dùng 1 mình (`bring` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **44 cụm** (tổng **70+** cách diễn đạt).
 > - **Lưu ý văn phong:** `bring` dùng tốt cả nói lẫn viết. Tuy nhiên trong báo cáo hoặc email trang trọng, nên thay các cụm như *bring up, bring about, bring in* bằng *raise, cause, introduce/generate*.

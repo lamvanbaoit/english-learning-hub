@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `answer` / answered / answered *(chữ `w` câm hoàn toàn: `/ˈænsər/`)*
 > - **Nghĩa cốt lõi:** trả lời câu hỏi/tin nhắn, nghe điện thoại, mở cửa, giải quyết/giải đáp thắc mắc, đáp ứng nhu cầu và giải trình trách nhiệm.
+> - **Người bản xứ hiểu sao:** **phản hồi lại một tín hiệu đang chờ được đáp lời để khép vòng giao tiếp** (trả lời câu hỏi, nhấc máy khi chuông reo, ra mở cửa khi có tiếng gõ, hay đứng ra giải trình).
 > - **Dùng 1 mình (`answer` đơn):** thay thế **24 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt; trong đó `answer back` là *phrasal verb* thực sự, còn `answer for` và `answer to` là động từ giới từ).
 > - **Lưu ý văn phong:** `answer` rất tự nhiên trong giao tiếp hằng ngày. Trong văn viết trang trọng, hãy đổi về từ gốc chính xác hơn (*reply, respond, resolve, address, fulfill, satisfy, account for...*).

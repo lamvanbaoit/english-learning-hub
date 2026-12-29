@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `know` / **knew / known** *(âm `k` câm: `/noʊ/` – `/nuː/` – `/noʊn/`)*
 > - **Nghĩa cốt lõi:** biết, nắm rõ, nhận ra, quen thuộc, từng trải qua
+> - **Người bản xứ hiểu sao:** **đã có sẵn thông tin, hình ảnh hoặc sự quen thuộc nằm gọn trong đầu mình** (biết sự thật, nhận ra gương mặt, quen thân ai đó hay nắm vững một kỹ năng).
 > - **Dùng 1 mình (`know` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **32 cụm** (0 phrasal verb đổi nghĩa; tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `know` cực tự nhiên khi nói chuyện và nhắn tin. Trong báo cáo, email công việc hoặc bài viết học thuật (IELTS/TOEIC Writing), nên đổi sang động từ cụ thể hơn (*recognize, realize, comprehend, master, distinguish, recall, acknowledge...*). Lưu ý: `know` là động từ trạng thái (*stative verb*), **không** chia thì tiếp diễn (`*I am knowing` → sai).

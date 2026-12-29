@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `read` / **read / read** (chính tả giống hệt nhau nhưng **khác phát âm**: V1 là `/riːd/` âm dài, V2/V3 là `/red/` đọc hệt màu đỏ *red*!)
 > - **Nghĩa cốt lõi:** đọc chữ, rà soát/nghiên cứu, hiểu ẩn ý/tâm lý người khác, giải mã chữ viết hoặc hiển thị số đo.
+> - **Người bản xứ hiểu sao:** **thu nhận và giải mã các dấu hiệu hiện ra trước mắt thành ý nghĩa trong đầu** (đọc trang sách, đọc vị tâm lý người khác, hay nhìn đồng hồ đo xem nó báo số bao nhiêu).
 > - **Dùng 1 mình (`read` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `read` tự nhiên trong cả đời sống lẫn công việc. Khi viết báo cáo hoặc học thuật, hãy thay bằng động từ chính xác hơn (*examine, peruse, proofread, interpret, decipher, display*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `prefer` / preferred / preferred (gấp đôi chữ `r` trước `-ed`/`-ing`; trọng âm ở âm tiết **2**: `/prɪˈfɜːr/`, `/prɪˈfɜːrd/`)
 > - **Nghĩa cốt lõi:** thích cái này hơn cái kia, ưu tiên lựa chọn một phương án (hoặc đệ trình chính thức trong văn phong pháp lý).
+> - **Người bản xứ hiểu sao:** **đặt hai lựa chọn lên bàn cân và tự nhiên nghiêng hẳn cán cân về phía mình ưng hơn** (thích trà hơn cà phê, chọn làm việc từ xa hay ưu tiên phương án gọn nhẹ hơn).
 > - **Dùng 1 mình (`prefer` đơn):** thay thế khoảng **22 động từ thông dụng** xoay quanh lựa chọn, ưu tiên và sở thích.
 > - **Giới từ & cụm cố định (0 *phrasal verb* thực thụ):** **26 cụm** (tổng **48+** cách diễn đạt).
 > - **Lưu ý văn phong:** `prefer` lịch sự và chuẩn mực hơn `like ... better`, dùng rất đẹp trong email công việc và IELTS Writing/Speaking. **Không** có *phrasal verb* nào với `prefer`, chỉ có các cấu trúc so sánh cố định (*prefer A to B*, *prefer V-ing to V-ing*, *prefer to V rather than V*).

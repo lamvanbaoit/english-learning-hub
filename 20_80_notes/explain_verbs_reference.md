@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `explain` / explained / explained
 > - **Nghĩa cốt lõi:** giải thích cách làm/nguyên nhân, làm rõ ý nghĩa, mô tả từng bước và biện minh/giải trình.
+> - **Người bản xứ hiểu sao:** **trải phẳng một thứ đang rối rắm ra cho người nghe nhìn thấy rõ từng lớp** (từ giải thích nguyên nhân, chỉ từng bước cho đến giải trình lý do của bản thân).
 > - **Dùng 1 mình (`explain` đơn):** thay thế **24 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt; lưu ý `explain away` là *phrasal verb* thực sự duy nhất phổ biến — phần còn lại là cấu trúc ngữ pháp & collocation cố định).
 > - **Lưu ý văn phong:** `explain` rõ ràng, lịch sự và dùng tốt cả văn nói lẫn văn viết. Trong bài thi hoặc báo cáo chuyên sâu, có thể đa dạng hóa bằng *clarify, elaborate, illustrate, justify, account for, outline, demonstrate...*.

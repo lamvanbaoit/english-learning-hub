@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `handle` / handled / handled *(IPA: /ˈhændəl/ – /ˈhændəld/ – /ˈhændəld/)*
 > - **Nghĩa cốt lõi:** xử lý, điều khiển, giải quyết, chịu đựng nổi, cầm/nắm hoặc giao tiếp khéo léo với ai.
+> - **Người bản xứ hiểu sao:** **nắm đúng "tay cầm" để kiểm soát, xoay xở và chịu tải được thứ trước mặt** (cầm đồ dễ vỡ, xử lý sự cố, chịu nổi áp lực hay ứng xử khéo với khách hàng khó tính).
 > - **Dùng 1 mình (`handle` đơn):** thay thế khoảng **32 động từ thông dụng** trong công việc, kỹ thuật (error handling) và giao tiếp hằng ngày.
 > - **Giới từ & cụm cố định:** **26 cụm** *(lưu ý: `handle` không có phrasal verb thật kiểu đổi nghĩa theo tiểu từ — toàn bộ là collocation động từ + tân ngữ, cụm giới từ và thành ngữ)* (tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `handle` cực gọn và chuyên nghiệp vừa đủ cho Slack, cuộc họp và tài liệu kỹ thuật. Trong hợp đồng hoặc báo cáo cấp cao, có thể thay bằng *manage, administer, process, mitigate, address*.

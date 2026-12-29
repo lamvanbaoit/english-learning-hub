@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `check / checked / checked` (động từ có quy tắc; `-ed` phát âm `/t/` → `/tʃekt/`)
 > - **Nghĩa cốt lõi:** rà soát để xác nhận **đúng/an toàn/còn hoạt động**, hoặc hãm/kiềm chế lại.
+> - **Người bản xứ hiểu sao:** **liếc qua rà soát nhanh để yên tâm mọi thứ vẫn ổn — hoặc ghìm lại cho khỏi quá đà** (kiểm tra tin nhắn, soi lại số liệu, gửi hành lý, hay tự kìm cảm xúc lại).
 > - **Dùng 1 mình (`check` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **42 cụm** (tổng **68+** cách diễn đạt).
 > - **Lưu ý văn phong:** `check` cực kỳ phổ biến trong văn nói và công sở/IT. Trong báo cáo kiểm toán, pháp lý hoặc IELTS Writing, nên đổi sang *verify, inspect, examine, confirm, validate, restrain, monitor*.

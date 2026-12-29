@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `upload` / `uploaded` / `uploaded`
 > - **Nghĩa cốt lõi:** tải dữ liệu/tệp tin từ thiết bị cá nhân lên máy chủ, đám mây, website hoặc nền tảng trực tuyến.
+> - **Người bản xứ hiểu sao:** **đẩy dữ liệu từ máy của mình ngược lên một không gian trực tuyến cao hơn để lưu trữ hoặc chia sẻ** (đăng ảnh lên mạng, gửi tệp lên đám mây, ngược hướng với `download`).
 > - **Dùng 1 mình (`upload` đơn):** thay thế khoảng **22 động từ thông dụng** trong công việc số, lập trình & giao tiếp hằng ngày.
 > - **Giới từ & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt). *(Lưu ý: `upload` không có phrasal verb đổi nghĩa riêng.)*
 > - **Lưu ý văn phong:** `upload` chuẩn và tự nhiên ở cả văn nói lẫn tài liệu kỹ thuật. Trong đặc tả phần mềm, email trang trọng hoặc báo cáo, bạn có thể đổi sang động từ chính xác hơn (*submit, deploy, push, ingest, publish, synchronize...*).

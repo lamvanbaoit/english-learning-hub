@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `reply` / `replied` / `replied`
 > - **Nghĩa cốt lõi:** phản hồi, trả lời (email, tin nhắn, bình luận, câu hỏi, lời mời hoặc yêu cầu HTTP/hệ thống).
+> - **Người bản xứ hiểu sao:** **gửi lại một lời đáp trực tiếp hướng ngược về phía người vừa liên hệ hoặc đặt câu hỏi** (trả lời tin nhắn, hồi âm email hay phản hồi tín hiệu từ hệ thống).
 > - **Dùng 1 mình (`reply` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp & công việc.
 > - **Giới từ & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt). *(Lưu ý: `reply` không có phrasal verb đổi nghĩa riêng, và **bắt buộc dùng giới từ `to`** khi đi kèm tân ngữ.)*
 > - **Lưu ý văn phong:** `reply` tự nhiên cả trong văn nói lẫn email hằng ngày. Trong văn bản trang trọng, báo cáo hoặc IELTS Writing, nên đổi sang *respond, acknowledge, confirm, clarify, address, counter...*.

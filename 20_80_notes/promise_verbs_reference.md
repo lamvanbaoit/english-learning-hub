@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `promise` / **promised / promised** (có quy tắc; đuôi `-ed` bật âm `/t/`)
 > - **Nghĩa cốt lõi:** hứa, cam kết, trấn an, báo hiệu triển vọng (hoặc thời tiết sắp xảy ra).
+> - **Người bản xứ hiểu sao:** **đặt lời bảo đảm chắc chắn cho một điều sẽ xảy ra trong tương lai** (tự mình cam kết giữ lời với ai, hay dấu hiệu hiện tại báo trước một kết quả đầy triển vọng).
 > - **Dùng 1 mình (`promise` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
 > - **Giới từ & cụm cố định:** **24 cụm** *(0 phrasal verb đổi nghĩa; tổng **46+** cách diễn đạt)*.
 > - **Lưu ý văn phong:** `promise` tự nhiên khi cam kết cá nhân hoặc báo trước diễn biến. Trong hợp đồng, báo cáo hoặc văn bản pháp lý, nên đổi sang *pledge, commit, guarantee, undertake, warrant*.

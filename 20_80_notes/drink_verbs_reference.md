@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `drink` / **drank / drunk** (lưu ý `drunk` vừa là V3, vừa là tính từ *"say rượu"*)
 > - **Nghĩa cốt lõi:** uống, tiêu thụ chất lỏng; uống rượu bia; hấp thụ và tận hưởng.
+> - **Người bản xứ hiểu sao:** **đưa chất lỏng vào người hoặc thấm hút trọn vẹn như giải khát** (từ uống nước, nâng ly rượu bia cho đến đắm mình tận hưởng khung cảnh, âm nhạc).
 > - **Dùng 1 mình (`drink` đơn):** thay thế **30 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **56+** cách diễn đạt).
 > - **Lưu ý văn phong:** `drink` tự nhiên trong mọi tình huống nói chuyện. Khi viết bài đánh giá ẩm thực, báo cáo y tế hoặc IELTS Writing, nên đổi sang động từ cụ thể hơn (*consume, sip, hydrate, toast, absorb, imbibe...*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `clean` / cleaned / cleaned (động từ có quy tắc; đuôi `-ed` phát âm nhẹ là `/d/`: `/kliːnd/`)
 > - **Nghĩa cốt lõi:** dọn dẹp, làm sạch, lau chùi; dọn gọn đồ thừa, xóa dữ liệu và chấn chỉnh hành vi.
+> - **Người bản xứ hiểu sao:** **gột sạch vết bẩn và sự bừa bộn để trả lại bề mặt gọn gàng, tinh tươm** (lau nhà, dọn sạch dữ liệu rác, hay gột rửa lỗi lầm và chấn chỉnh lại nề nếp).
 > - **Dùng 1 mình (`clean` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `clean` cực gọn và tự nhiên khi nói về mọi việc dọn dẹp. Trong văn viết dịch vụ, tài liệu kỹ thuật hoặc IELTS Writing, nên đổi sang *tidy, scrub, mop, vacuum, sanitize, declutter, purge, purify...*.

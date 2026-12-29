@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `download` / `downloaded` / `downloaded`
 > - **Nghĩa cốt lõi:** tải dữ liệu, tệp tin, ứng dụng hoặc bản cập nhật từ mạng/máy chủ về thiết bị cá nhân.
+> - **Người bản xứ hiểu sao:** **kéo dữ liệu từ "trên mạng/mây" đổ xuống máy của mình** (trong đầu họ luôn có chiều không gian: máy chủ ở *trên*, thiết bị cá nhân ở *dưới*, ngược hẳn với `upload`).
 > - **Dùng 1 mình (`download` đơn):** thay thế khoảng **22 động từ thông dụng** trong công việc số, phần mềm & đời sống hằng ngày.
 > - **Giới từ & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt). *(Lưu ý: `download` không có phrasal verb đổi nghĩa riêng.)*
 > - **Lưu ý văn phong:** `download` dùng tự nhiên ở cả văn nói lẫn tài liệu công nghệ. Trong tài liệu kỹ thuật hoặc báo cáo trang trọng, nên đổi sang động từ cụ thể (*retrieve, fetch, pull, export, cache, install...*).

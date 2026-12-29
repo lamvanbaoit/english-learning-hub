@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `be` / **was, were / been** (hiện tại: `am / is / are`)
 > - **Nghĩa cốt lõi:** tồn tại, ở trạng thái, mang tính chất, hoặc định danh một người/vật/sự việc.
+> - **Người bản xứ hiểu sao:** **dấu bằng (`=`) đặt một chủ thể đứng yên trong trạng thái, bản chất hoặc vị trí của nó** (chỉ trạng thái tồn tại thuần túy, không hàm ý hành động hay chuyển động).
 > - **Dùng 1 mình (`be` đơn):** thay thế khoảng **42 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **60 cụm** (tổng **102+** cách diễn đạt).
 > - **Lưu ý văn phong:** `be` là xương sống của cả văn nói lẫn văn viết, nhưng khi viết email công việc, báo cáo hoặc IELTS/TOEIC Writing, hãy thay các câu dùng `be` quá chung chung (*is at, is about, is for, is like*) bằng động từ cụ thể (*locate, cost, represent, attend, consist of, equal...*) để câu văn sắc nét và học thuật hơn.

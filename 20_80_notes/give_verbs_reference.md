@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `give` / **gave / given**
 > - **Nghĩa cốt lõi:** đưa ra, trao tặng, cung cấp, gây ra, phát ra, nhượng bộ
+> - **Người bản xứ hiểu sao:** **đẩy hoặc trao thứ gì từ phía mình sang tay người khác hay ra bên ngoài** (tặng quà, đưa thông tin, phát ra âm thanh, nhượng bộ hay "truyền" cho ai một cảm giác).
 > - **Dùng 1 mình (`give` đơn):** thay thế khoảng **38 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **46 cụm** (tổng **84+** cách diễn đạt).
 > - **Lưu ý văn phong:** `give` cực tự nhiên trong **giao tiếp & công sở hàng ngày**. Trong email trang trọng, báo cáo hoặc bài thi IELTS/TOEIC Writing, nên đổi sang động từ cụ thể (*provide, offer, grant, donate, emit, deliver, yield, surrender, distribute...*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `choose` / **chose / chosen** *(bất quy tắc — nhớ 1 chữ `o` ở V2/V3)*
 > - **Nghĩa cốt lõi:** chọn lựa, nhặt ra hoặc ưu tiên một phương án trong nhiều lựa chọn có sẵn.
+> - **Người bản xứ hiểu sao:** **đứng trước nhiều phương án mở sẵn rồi chủ động nhặt ra một cái mình muốn nhất** (chọn món ăn, chọn hướng đi, hay cố ý chọn cách cư xử nào đó).
 > - **Dùng 1 mình (`choose` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
 > - **Giới từ & cụm cố định:** **25 cụm** (tổng **47+** cách diễn đạt) *(không có phrasal verb đổi nghĩa riêng, chủ yếu dùng giới từ & collocation)*.
 > - **Lưu ý văn phong:** `choose` tự nhiên, rõ ý trong cả văn nói lẫn văn viết. Trong email điều hành, báo cáo hoặc văn học thuật, có thể thay bằng sắc thái trang trọng hơn (*select, elect, opt for, designate, appoint*).

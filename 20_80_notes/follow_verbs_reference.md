@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `follow` / followed / followed (âm cuối `-ed` đọc là `/d/`: `/ˈfɑːloʊd/`)
 > - **Nghĩa cốt lõi:** đi phía sau, làm theo quy tắc/hướng dẫn, nắm bắt diễn biến, hoặc xảy ra ngay sau một sự việc khác.
+> - **Người bản xứ hiểu sao:** **bám sát phía sau một dấu vết hay lộ trình để không bị lạc nhịp** (đi sau ai đó, làm theo hướng dẫn, theo kịp mạch câu chuyện hay sự việc nối tiếp nhau xảy ra).
 > - **Dùng 1 mình (`follow` đơn):** thay thế khoảng **24 động từ thông dụng** trong sinh hoạt, công việc, pháp lý và công nghệ.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **29 cụm** (tổng **53+** cách diễn đạt).
 > - **Lưu ý văn phong:** `follow` rõ ràng, trung tính và rất chuyên nghiệp. Khi viết tài liệu kỹ thuật hoặc báo cáo IELTS, có thể linh hoạt thay bằng *comply with, adhere to, track, monitor, succeed, ensue*.

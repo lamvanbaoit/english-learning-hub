@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `worry` / worried / worried (đuôi `-ed` đọc là `/d/`: **`worried`** `/ˈwɜːrid/`)
 > - **Nghĩa cốt lõi:** lo lắng, bồn chồn về điều chưa xảy ra; làm ai lo âu/bận tâm; hoặc gặm nhấm, day dứt mãi một vấn đề.
+> - **Người bản xứ hiểu sao:** **để một mối lo cứ quay vòng gặm nhấm tâm trí không yên về chuyện xấu có thể xảy ra** (bồn chồn lo lắng, làm ai thấp thỏm, hay day dứt bám riết mãi một vấn đề).
 > - **Dùng 1 mình (`worry` đơn):** thay thế khoảng **22 động từ thông dụng** về tâm lý, nỗi lo và tác động gây phiền toái.
 > - **Giới từ & cụm cố định (0 *phrasal verb* tách rời thực thụ):** **26 cụm** (tổng **48+** cách diễn đạt).
 > - **Lưu ý văn phong:** `worry` rất gần gũi trong giao tiếp và tin nhắn. Trong email trang trọng hoặc bài luận IELTS, nên thay bằng *be concerned about, fret over, trouble, unsettle, alarm*.

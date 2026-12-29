@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `happen / happened / happened` (có quy tắc — V2/V3 đọc là `/ˈhæp.ənd/`).
 > - **Nghĩa cốt lõi:** sự việc **xảy ra, diễn ra** (thường mang sắc thái **ngẫu nhiên, bất ngờ**), và đặc biệt có nghĩa **"tình cờ"** khi đi với `to V`.
+> - **Người bản xứ hiểu sao:** **một sự việc tự nhiên nảy ra theo dòng tình cờ, không có bàn tay chủ đích sắp đặt** (tai nạn bất ngờ xảy ra, chuyện gì đang diễn ra, hay tình cờ gặp nhau với `happen to`).
 > - **Dùng 1 mình (`happen` đơn):** thay thế khoảng **22 động từ thông dụng** về diễn ra, phát sinh, tình cờ và kết quả.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `happen` là nội động từ (**không bao giờ chia bị động** *was happened* ❌!). Trong văn viết học thuật/báo cáo trang trọng, nên thay bằng *occur, take place, arise, transpire, unfold, coincide*.

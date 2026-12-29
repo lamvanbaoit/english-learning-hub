@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `think` / **thought / thought** *(chú ý âm `/θ/` và `ought` đọc `/ɔːt/`)*
 > - **Nghĩa cốt lõi:** nghĩ, cho rằng, tin, cân nhắc, tưởng tượng, dự định
+> - **Người bản xứ hiểu sao:** **để tâm trí xoay vần, xử lý hoặc giữ sẵn một hình ảnh/quan điểm ở trong đầu** (suy nghĩ cân nhắc, tin rằng điều gì đúng, nhớ tới ai, hay tính trước dự định).
 > - **Dùng 1 mình (`think` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **60+** cách diễn đạt).
 > - **Lưu ý văn phong:** `think` cực tự nhiên khi nói. Trong email công việc, báo cáo hoặc IELTS Writing, nên nâng cấp sang *believe, consider, assume, evaluate, ponder, anticipate, contend*. Mẹo ngữ pháp: chỉ **ý kiến/quan điểm** không dùng tiếp diễn (*I think so*), còn chỉ **hoạt động đang suy nghĩ** thì dùng được (*I'm thinking about switching jobs*).

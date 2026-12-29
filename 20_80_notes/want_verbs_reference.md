@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `want` / wanted / wanted *(phát âm quá khứ `/ˈwɑːntɪd/` hoặc nói nhanh kiểu Mỹ `/ˈwɑːnɪd/`)*
 > - **Nghĩa cốt lõi:** muốn, khao khát, cần đến, đòi hỏi, tìm kiếm
+> - **Người bản xứ hiểu sao:** **cảm thấy trong mình đang thiếu một thứ gì đó nên sinh ra lực hút kéo về phía nó** (mong muốn, khao khát, cần được sửa chữa, hay đang tìm kiếm người phù hợp).
 > - **Dùng 1 mình (`want` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `want` thẳng thắn và tự nhiên khi nói thân mật. Khi nhờ vả, gọi món hoặc gửi email công việc, nên làm mềm bằng **`would like`** (*I'd like a coffee*), **`could I`**, hoặc động từ trang trọng hơn (*wish, desire, require, request, seek*).

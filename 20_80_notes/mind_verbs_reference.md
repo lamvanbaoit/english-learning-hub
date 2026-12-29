@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `mind` / minded / minded *(động từ có quy tắc; còn dùng như danh từ nghĩa "tâm trí, lý trí, ý định")*
 > - **Nghĩa cốt lõi:** bận tâm/phiền lòng, coi chừng/để ý, trông nom, tuân theo, ghi nhớ trong đầu hoặc quyết định bằng lý trí.
+> - **Người bản xứ hiểu sao:** **để tâm trí bận lòng, chú ý canh chừng hoặc coi một chuyện là vấn đề cần cân nhắc** (phiền lòng khi bị làm phiền, để ý bậc thềm, hay trông coi đồ đạc).
 > - **Dùng 1 mình (`mind` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `mind` cực kỳ tự nhiên để hỏi ý kiến lịch sự (*Do you mind...? / Would you mind...?*). Đặc biệt chú ý bẫy trả lời: **`No` / `Not at all`** nghĩa là *Không phiền, cứ làm đi* — còn **`Yes`** mới nghĩa là *Có, tôi phiền đấy*. Trong email trang trọng có thể thay bằng *object to, supervise, ensure, remember*.

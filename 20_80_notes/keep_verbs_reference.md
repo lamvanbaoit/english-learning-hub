@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `keep` / **kept / kept**
 > - **Nghĩa cốt lõi:** giữ lại, duy trì trạng thái, tiếp tục làm mãi, cất giữ, bảo quản, tuân thủ
+> - **Người bản xứ hiểu sao:** **giữ chặt thứ gì đó không để rơi rớt, trôi đi hay đổi sang trạng thái khác** (cất giữ đồ đạc, duy trì thói quen, tiếp tục làm mãi hay giữ đúng lời hứa).
 > - **Dùng 1 mình (`keep` đơn):** thay thế **65 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **44 cụm** (tổng **109+** cách diễn đạt).
 > - **Lưu ý văn phong:** `keep` cực tự nhiên trong **văn nói, email ngắn & chat công sở**. Trong báo cáo, hợp đồng hoặc bài viết IELTS Writing, nên đổi sang động từ cụ thể (*retain, maintain, preserve, continue, persist, monitor, comply with, prevent, withhold...*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `create` / **created / created** (có quy tắc; đuôi `-ed` bật `/ɪd/`)
 > - **Nghĩa cốt lõi:** tạo ra, sáng tạo, thiết lập mới, gây ra (tình huống/cảm xúc/giá trị).
+> - **Người bản xứ hiểu sao:** **khơi sinh ra một thứ hoàn toàn mới từ con số không bằng dấu ấn sáng tạo** (tạo tài khoản, sáng tác tác phẩm, hay vô tình tạo ra bầu không khí và tình huống mới).
 > - **Dùng 1 mình (`create` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp và công việc.
 > - **Giới từ & cụm cố định:** **24 cụm** *(0 phrasal verb đổi nghĩa; tổng **48+** cách diễn đạt)*.
 > - **Lưu ý văn phong:** `create` tự nhiên, lịch sự và chuyên nghiệp trong cả văn nói lẫn môi trường công sở/IT. Trong báo cáo kỹ thuật hoặc học thuật, có thể đổi ngược về *generate, establish, architect, produce, trigger, induce*.

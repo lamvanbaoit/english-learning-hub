@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `eat` / **ate / eaten** (Mỹ đọc `ate` là `/eɪt/` giống *eight* — đây là phát âm chuẩn Anh–Mỹ; Anh–Anh hay đọc `/et/`.)
 > - **Nghĩa cốt lõi:** ăn, dùng bữa; tiêu thụ, bào mòn, ngốn dần và chịu đựng thiệt hại.
+> - **Người bản xứ hiểu sao:** **nạp vào bụng hoặc gặm nhấm, bào mòn dần cho đến khi cạn kiệt** (ăn một bữa cơm, chi phí ngốn sạch ngân sách, gỉ sét ăn mòn kim loại hay gặm nhấm nỗi lo).
 > - **Dùng 1 mình (`eat` đơn):** thay thế **34 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `eat` rất tự nhiên trong giao tiếp hằng ngày và văn nói thân mật. Khi viết báo cáo sức khỏe, ẩm thực, tài chính hoặc IELTS Writing, nên đổi sang động từ cụ thể hơn (*consume, dine, devour, erode, deplete, absorb...*).

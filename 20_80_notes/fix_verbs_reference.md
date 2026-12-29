@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `fix` / **fixed / fixed** (có quy tắc; đuôi `-ed` bật âm `/t/`)
 > - **Nghĩa cốt lõi:** sửa chữa, khắc phục lỗi, thu xếp, ấn định/chốt, chuẩn bị nhanh (đồ ăn/tóc) và gắn chặt vào vị trí.
+> - **Người bản xứ hiểu sao:** **đưa thứ đang hỏng, lỏng lẻo hoặc lộn xộn trở về đúng vị trí vững chắc của nó** (sửa đồ/bug, chốt lịch cứng, gắn chặt lên tường hay chuẩn bị nhanh bữa ăn).
 > - **Dùng 1 mình (`fix` đơn):** thay thế khoảng **30 động từ thông dụng** trong đời sống và công việc kỹ thuật.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `fix` cực kỳ phổ biến trong văn nói Anh–Mỹ và môi trường IT. Khi viết báo cáo kỹ thuật, RCA hoặc email trang trọng, nên đổi ngược về động từ gốc cụ thể (*repair, resolve, rectify, patch, schedule, finalize, fasten*).

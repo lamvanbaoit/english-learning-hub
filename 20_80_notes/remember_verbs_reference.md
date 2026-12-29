@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `remember` / remembered / remembered (động từ có quy tắc; đuôi `-ed` phát âm **/d/**)
 > - **Nghĩa cốt lõi:** nhớ ra, ghi nhớ, hồi tưởng, tưởng nhớ, lưu ý hoặc gửi lời hỏi thăm.
+> - **Người bản xứ hiểu sao:** **lôi lại hình ảnh hoặc thông tin đã lưu trong ký ức để nó hiện rõ trở lại trong tâm trí** (nhớ ra chuyện cũ, giữ trong đầu không quên làm việc gì hay tưởng nhớ một người).
 > - **Dùng 1 mình (`remember` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cấu trúc & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt; `remember` **không có *phrasal verb* đổi nghĩa** như `get`/`go`, mà ăn điểm ở cặp cấu trúc `remember to V` vs `remember V-ing` và các cụm rào đón tự nhiên).
 > - **Lưu ý văn phong:** `remember` dùng chuẩn trong mọi tình huống. Trong văn viết học thuật/trang trọng, nên chọn từ chính xác hơn như *recall, recollect, retain, commemorate, bear in mind, note*.

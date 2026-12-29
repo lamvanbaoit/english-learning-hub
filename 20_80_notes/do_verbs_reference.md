@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `do` / **did / done** (ngôi thứ ba số ít hiện tại: `does`)
 > - **Nghĩa cốt lõi:** thực hiện một hành động, nhiệm vụ, công việc hoặc quá trình (thiên về **hành động**, khác với `make` thiên về **tạo ra sản phẩm**).
+> - **Người bản xứ hiểu sao:** **bắt tay thực hiện một hoạt động hay công việc cho chạy/cho xong** (động từ "khung hành động" đa năng — chỉ tập trung vào *việc làm*, khác với `make` là *tạo ra thứ mới*).
 > - **Dùng 1 mình (`do` đơn):** thay thế **63 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **55 cụm** (tổng **118+** cách diễn đạt).
 > - **Lưu ý văn phong:** `do` rất tự nhiên khi nói chuyện hằng ngày (*do the dishes, do lunch, do well*). Khi viết báo cáo, email công việc hoặc bài thi IELTS/TOEIC Writing, hãy thay bằng động từ chính xác hơn (*perform, complete, conduct, resolve, clean, suffice, achieve...*).

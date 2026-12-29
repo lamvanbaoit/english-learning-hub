@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `search` / `searched` / `searched`
 > - **Nghĩa cốt lõi:** tìm kiếm thứ bị mất/đang cần, lục soát nơi chốn/vật chứa, tra cứu dữ liệu hoặc dò tìm nguyên nhân.
+> - **Người bản xứ hiểu sao:** **chủ động sục sạo, quét kỹ khắp một không gian hoặc kho dữ liệu để lần ra thứ mình cần** (lục tìm chìa khóa, lục soát hành lý, tra cứu thông tin hay truy tìm nguyên nhân lỗi).
 > - **Dùng 1 mình (`search` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp, an ninh & công việc số.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt).
 > - **Lưu ý văn phong:** `search` tự nhiên ở cả văn nói lẫn tài liệu kỹ thuật/IT. Khi viết báo cáo, email trang trọng hoặc IELTS Writing, nên đổi sang động từ cụ thể hơn (*inspect, investigate, locate, query, scour, browse...*).

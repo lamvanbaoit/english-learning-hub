@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `plan` / **planned / planned** (có quy tắc; gấp đôi chữ `n` khi thêm `-ed` / `-ing`: `planned`, `planning`)
 > - **Nghĩa cốt lõi:** lên kế hoạch, sắp xếp trước, dự định, thiết kế lộ trình, dự trù thời gian hoặc ngân sách.
+> - **Người bản xứ hiểu sao:** **vẽ sẵn trong đầu một bản đồ các bước đi trước khi thật sự bắt tay vào hành động** (lên lịch du lịch, sắp xếp lộ trình dự án hay dự trù trước ngân sách).
 > - **Dùng 1 mình (`plan` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp và quản lý dự án.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `plan` dùng rất tự nhiên ở cả văn nói lẫn công việc hằng ngày. Khi viết tài liệu chiến lược hoặc báo cáo trang trọng, nên đổi sang *schedule, coordinate, strategize, architect, formulate, allocate*.

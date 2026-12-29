@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `turn / turned / turned` (động từ có quy tắc)
 > - **Nghĩa cốt lõi:** xoay, quay chuyển, đổi hướng hoặc chuyển đổi trạng thái (từ A sang B).
+> - **Người bản xứ hiểu sao:** **xoay trục đổi hướng hoặc lật sang một trạng thái hoàn toàn mới** (rẽ ngoặt trên đường, xoay núm vặn, đổi chiều tình thế, sang tuổi mới, hay lá chuyển màu vàng).
 > - **Dùng 1 mình (`turn` đơn):** thay thế khoảng **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **46 cụm** (tổng **72+** cách diễn đạt).
 > - **Lưu ý văn phong:** `turn` rất gọn và giàu hình ảnh trong văn nói. Khi viết email công việc, báo cáo kỹ thuật hoặc IELTS Writing, nên ưu tiên động từ gốc cụ thể (*convert, reject, appear, activate, submit, rotate...*).

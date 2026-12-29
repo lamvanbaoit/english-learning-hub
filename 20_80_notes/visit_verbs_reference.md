@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `visit` / visited / visited *(có quy tắc)*
 > - **Nghĩa cốt lõi:** ghé thăm người thân/bạn bè, tham quan địa điểm, truy cập trang web hoặc đến khám/kiểm tra.
+> - **Người bản xứ hiểu sao:** **chủ động tìm đến một nơi hoặc một người trong thời gian ngắn rồi lại rời đi** (ghé thăm họ hàng, đi du lịch, mở trang web, hay đến phòng khám kiểm tra).
 > - **Dùng 1 mình (`visit` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp hằng ngày và công việc.
 > - **Giới từ & cụm cố định:** **26 cụm** (tổng **48+** cách diễn đạt) *(không có phrasal verb phổ biến đổi nghĩa độc lập, chủ yếu dùng trực tiếp với tân ngữ, collocation với danh từ `visit`, và cách nói Anh–Mỹ `visit with`)*.
 > - **Lưu ý văn phong:** `visit` là ngoại động từ đi **trực tiếp với tân ngữ** (`visit sb / visit a place`). Tuyệt đối **không** nói `visit to Japan` khi nó là động từ — chỉ dùng `to` khi `visit` là danh từ (`a visit to Japan`).

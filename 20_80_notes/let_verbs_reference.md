@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `let` / **let / let** (3 dạng giống hệt nhau — không bao giờ viết *letted*!)
 > - **Nghĩa cốt lõi:** cho phép, để yên, đề nghị cùng làm, thả ra, buông bỏ, cho thuê
+> - **Người bản xứ hiểu sao:** **buông tay không cản trở để ai đó hoặc điều gì tự do diễn ra** (cho phép con đi chơi, mở cửa cho khí vào, thả lỏng cảm xúc hay để mặc mọi chuyện trôi đi).
 > - **Dùng 1 mình (`let` đơn):** thay thế **43 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **42 cụm** (tổng **85+** cách diễn đạt).
 > - **Lưu ý văn phong:** `let` cực tự nhiên trong **giao tiếp hằng ngày, họp nhóm & Slack/chat công sở**. Trong email trang trọng, hợp đồng hoặc bài viết học thuật (IELTS/TOEIC Writing), nên đổi sang động từ cụ thể (*allow, permit, enable, lease, release, overlook, inform...*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `show` / **showed / shown** (bất quy tắc ở V3; đôi khi dùng `showed` ở V3 trong khẩu ngữ nhưng `shown` luôn chuẩn nhất, nhất là câu bị động *is shown / has been shown*)
 > - **Nghĩa cốt lõi:** cho xem, chỉ dẫn, chứng minh, hiển thị, bộc lộ cảm xúc hoặc xuất hiện rõ rệt.
+> - **Người bản xứ hiểu sao:** **đưa thứ đang ẩn khuất ra trước ánh sáng để người khác nhìn thấy rõ ràng bằng mắt hoặc nhận ra bằng lý trí** (giơ đồ cho xem, chỉ đường, trưng bằng chứng hay bộc lộ cảm xúc).
 > - **Dùng 1 mình (`show` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **64+** cách diễn đạt).
 > - **Lưu ý văn phong:** `show` là "vua" trong văn nói, demo sản phẩm và thuyết trình ngắn gọn. Khi viết báo cáo công việc hoặc bài thi học thuật (IELTS Task 1/2), nên đổi sang *demonstrate, illustrate, indicate, reveal, display, exhibit*.

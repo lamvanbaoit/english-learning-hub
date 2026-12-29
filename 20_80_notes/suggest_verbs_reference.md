@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `suggest` / `suggested` / `suggested` (động từ có quy tắc; trọng âm rơi vào âm 2: `/səˈdʒest/`, `/səˈdʒestɪd/`)
 > - **Nghĩa cốt lõi:** đưa ra gợi ý/đề xuất, ám chỉ gián tiếp, cho thấy (bằng dữ liệu/dấu hiệu), hoặc khơi gợi một ý tưởng/cảm giác.
+> - **Người bản xứ hiểu sao:** **nhẹ nhàng đặt một ý tưởng hay manh mối ra trước mắt người khác để họ tự cân nhắc** (đề xuất phương án, bóng gió ám chỉ, hay dữ liệu ngầm cho thấy điều gì).
 > - **Dùng 1 mình (`suggest` đơn):** thay thế khoảng **22 động từ thông dụng** trong công việc, kỹ thuật & giao tiếp.
 > - **Cụm giới từ & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt). *(Lưu ý: `suggest` không có phrasal verb đổi nghĩa riêng — trọng tâm là mẫu ngữ pháp và cụm collocation chuẩn.)*
 > - **Lưu ý văn phong:** `suggest` lịch sự, trung tính, dùng cực tốt ở cả họp nhóm, Slack, review code lẫn email/IELTS Writing. **Bẫy ngữ pháp số 1 của người Việt:** KHÔNG dùng ~~`suggest someone to do something`~~! Phải dùng **`suggest doing something`** hoặc **`suggest (that) someone (should) do something`**.

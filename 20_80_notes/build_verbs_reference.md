@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `build` / **built / built** (bất quy tắc; kết thúc bằng âm `/t/`, không phải `/d/`)
 > - **Nghĩa cốt lõi:** xây dựng, lắp ráp, phát triển sản phẩm/tính năng, bồi đắp kỹ năng/quan hệ và tích lũy dần.
+> - **Người bản xứ hiểu sao:** **xếp chồng từng mảnh ghép từ nền móng lên để dựng thành một khối vững chắc** (xây nhà, lập trình ra sản phẩm, bồi đắp lòng tin, hay tích tụ áp lực dần tăng lên).
 > - **Dùng 1 mình (`build` đơn):** thay thế khoảng **28 động từ thông dụng** trong đời sống, kinh doanh và kỹ thuật.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `build` cực kỳ tự nhiên ở cả văn nói lẫn môi trường startup/công nghệ. Trong báo cáo học thuật hoặc hợp đồng trang trọng, nên đổi ngược về động từ gốc (*construct, develop, establish, cultivate, compile, accumulate*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `thank` / **thanked / thanked** (có quy tắc; đuôi `-ed` bật âm `/t/`)
 > - **Nghĩa cốt lõi:** cảm ơn, biết ơn, ghi nhận công lao, tri ân (và đôi khi mỉa mai "cũng nhờ/tại ai đó").
+> - **Người bản xứ hiểu sao:** **quay lại ghi nhận và đáp lời biết ơn trước điều tốt ai đó vừa mang lại cho mình** (cảm ơn chân thành, tri ân, hoặc đôi khi nói ngược mỉa mai khi bị hại).
 > - **Dùng 1 mình (`thank` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
 > - **Giới từ & cụm cố định:** **24 cụm** *(0 phrasal verb đổi nghĩa; tổng **46+** cách diễn đạt)*.
 > - **Lưu ý văn phong:** `thank sb for sth` rõ ràng, tự nhiên và chân thành trong cả văn nói lẫn email công việc. Khi viết báo cáo trang trọng hoặc cảm ơn đối tác lớn, có thể đổi sang *appreciate, express gratitude to, acknowledge, be indebted to*.

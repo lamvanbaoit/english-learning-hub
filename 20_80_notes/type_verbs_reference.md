@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `type` / `typed` / `typed`
 > - **Nghĩa cốt lõi:** gõ phím, nhập chữ/số vào máy, soạn văn bản bằng bàn phím hoặc đánh máy lại nội dung nói/viết tay.
+> - **Người bản xứ hiểu sao:** **nhấn từng phím để biến suy nghĩ thành dòng chữ hiện ra trên màn hình hoặc trang giấy** (gõ tin nhắn, nhập mật khẩu, soạn tài liệu, hay đánh máy lại lời nói).
 > - **Dùng 1 mình (`type` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp & công việc số.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt).
 > - **Lưu ý văn phong:** `type` cực gọn và tự nhiên khi nói về thao tác máy tính/điện thoại. Trong tài liệu kỹ thuật, PRD hoặc báo cáo chính thức, nên đổi sang động từ cụ thể (*enter, input, key in, transcribe, compose, draft...*).

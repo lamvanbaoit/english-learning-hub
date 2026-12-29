@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `live` / **lived / lived** (Động từ phát âm **/lɪv/**; phân biệt với tính từ/trạng từ `live` = *trực tiếp, còn sống* phát âm **/laɪv/**!)
 > - **Nghĩa cốt lõi:** cư trú, sinh tồn, trải nghiệm cuộc sống, duy trì thói quen/đời sống theo một cách cụ thể hoặc sống sót qua điều gì.
+> - **Người bản xứ hiểu sao:** **đang thực sự tồn tại, hít thở và trải qua dòng chảy cuộc sống ở một nơi hay theo một cách nào đó** (cư trú tại thành phố, sống sót qua biến cố hay sống hết mình với đam mê).
 > - **Dùng 1 mình (`live` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **40 cụm** (tổng **68+** cách diễn đạt).
 > - **Lưu ý văn phong:** `live` tự nhiên trong cả văn nói lẫn văn viết. Trong email trang trọng, báo cáo nhân khẩu học hoặc IELTS Writing, có thể nâng cấp thành *reside, inhabit, survive, endure, uphold, experience, rely on*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `try` / tried / tried *(động từ có quy tắc, đổi `y` → `ied`, V2/V3 đọc `/traɪd/`)*
 > - **Nghĩa cốt lõi:** thử, cố gắng, trải nghiệm, nếm thử, thử thách sự kiên nhẫn, xét xử (pháp lý)
+> - **Người bản xứ hiểu sao:** **đặt tay vào làm thử hoặc dồn sức đẩy tới để xem kết quả ra sao** (cố gắng hết sức, nếm/mặc thử cho biết, thử thách sức chịu đựng, hay đưa ra tòa xét xử).
 > - **Dùng 1 mình (`try` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `try` cực ngắn và tự nhiên trong hội thoại hằng ngày. Trong văn viết học thuật, báo cáo công việc hoặc IELTS Writing, nên đổi sang *attempt, endeavor, strive, test, sample, evaluate, strain, prosecute...*.

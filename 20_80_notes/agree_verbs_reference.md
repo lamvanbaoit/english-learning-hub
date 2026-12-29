@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `agree` / **agreed / agreed** (có quy tắc; đuôi `-ed` bật nhẹ âm `/d/`)
 > - **Nghĩa cốt lõi:** đồng ý, tán thành, thống nhất phương án, chấp thuận điều khoản, trùng khớp số liệu và hợp với cơ thể (thức ăn/khí hậu).
+> - **Người bản xứ hiểu sao:** **hai phía khớp nhịp và đi chung một hướng không còn lệch pha** (người với người đồng thuận, số liệu trùng khớp nhau, hay món ăn hợp bụng không gây khó chịu).
 > - **Dùng 1 mình (`agree` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
 > - **Giới từ & cụm cố định:** **24 cụm** *(0 phrasal verb đổi nghĩa; tổng **46+** cách diễn đạt)*.
 > - **Lưu ý văn phong:** **KHÔNG BAO GIỜ nói `I am agree`!** Vì `agree` là động từ thường, phải nói *I **agree*** hoặc *I don't **agree***. Khi viết báo cáo trang trọng, có thể đổi sang *concur, consent, endorse, align, correspond*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `take` / **took / taken**
 > - **Nghĩa cốt lõi:** cầm lấy, mang đi, tốn thời gian/công sức, đi phương tiện, chấp nhận, tiếp nhận
+> - **Người bản xứ hiểu sao:** **với tay cầm lấy, mang theo về phía mình hoặc tiếp nhận gánh vào người** (lấy đồ vật, nhận trách nhiệm, bắt chuyến xe, hay mất một khoảng thời gian).
 > - **Dùng 1 mình (`take` đơn):** thay thế **80 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **52 cụm** (tổng **132+** cách diễn đạt).
 > - **Lưu ý văn phong:** `take` cực linh hoạt trong **văn nói & giao tiếp công sở**. Trong báo cáo, email trang trọng hoặc IELTS/TOEIC Writing, hãy cân nhắc đổi sang động từ gốc chính xác (*require, assume, absorb, interpret, accept, occupy, conduct...*).

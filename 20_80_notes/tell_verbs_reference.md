@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `tell` / **told / told**
 > - **Nghĩa cốt lõi:** kể, báo cho ai biết, bảo ai làm gì, nhận ra và phân biệt
+> - **Người bản xứ hiểu sao:** **chuyển thẳng một thông tin hoặc mệnh lệnh từ mình sang thẳng đầu người nghe** (kể chuyện, báo tin, bảo ai làm gì, hay nhìn dấu hiệu mà "đọc" ra được sự thật).
 > - **Dùng 1 mình (`tell` đơn):** thay thế **36 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **70+** cách diễn đạt).
 > - **Lưu ý văn phong:** `tell` luôn cực tự nhiên trong văn nói và tin nhắn. Trong email công việc, báo cáo hoặc bài thi IELTS Writing, nên đổi sang động từ chính xác hơn (*inform, notify, instruct, disclose, distinguish, recognize, predict...*).

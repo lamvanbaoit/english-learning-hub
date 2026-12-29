@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `review` / reviewed / reviewed *(IPA: /rɪˈvjuː/ – /rɪˈvjuːd/ – /rɪˈvjuːd/; nhấn âm 2 **-VIEW**)*
 > - **Nghĩa cốt lõi:** xem xét kỹ lưỡng, rà soát, đánh giá chất lượng, kiểm điểm lại hoặc ôn tập trước kỳ thi/họp.
+> - **Người bản xứ hiểu sao:** **quay lại nhìn kỹ toàn bộ một thứ đã làm để soi xét, đánh giá và đảm bảo mọi thứ ổn thỏa** (rà soát code, xem lại hợp đồng, ôn lại bài hay viết nhận xét sản phẩm).
 > - **Dùng 1 mình (`review` đơn):** thay thế khoảng **22 động từ thông dụng** trong phát triển phần mềm, quản trị, học tập và đời sống.
 > - **Giới từ & cụm cố định:** **26 cụm** *(lưu ý: `review` không có phrasal verb thuần túy; toàn bộ là cụm giới từ trạng thái như `under review` và collocation chuyên môn/IT cực phổ biến)* (tổng **48+** cách diễn đạt).
 > - **Lưu ý văn phong:** `review` trang trọng vừa phải, dùng được từ Slack đến hợp đồng pháp lý. Trong văn nói thân mật hơn, người bản xứ hay đổi sang **`go over`** hoặc **`check out`**.

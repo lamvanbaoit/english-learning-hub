@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `speak` / **spoke / spoken**
 > - **Nghĩa cốt lõi:** nói (nhấn mạnh **khả năng ngôn ngữ**, phát biểu trang trọng, đại diện phát ngôn và giao tiếp lịch sự hơn `talk`)
+> - **Người bản xứ hiểu sao:** **cất tiếng dùng ngôn ngữ để truyền đạt suy nghĩ, nhấn mạnh vào hành động phát âm, khả năng nói thứ tiếng hay sự trang trọng** (nói tiếng Anh, đứng trước đám đông phát biểu hay trao đổi lịch sự).
 > - **Dùng 1 mình (`speak` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **56+** cách diễn đạt).
 > - **Lưu ý văn phong:** `speak` rất chuẩn mực trong email, cuộc gọi khách hàng, họp hành và thuyết trình. Trong bài viết học thuật hoặc báo cáo, nên đổi sang *address, converse, articulate, testify, represent, advocate, comment...*.

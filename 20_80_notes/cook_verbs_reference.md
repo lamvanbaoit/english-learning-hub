@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `cook` / cooked / cooked (động từ có quy tắc; đuôi `-ed` phát âm là `/t/`: `/kʊkt/`)
 > - **Nghĩa cốt lõi:** nấu ăn, chế biến bằng nhiệt; làm nóng, làm giả sổ sách và tạo ra kết quả.
+> - **Người bản xứ hiểu sao:** **dùng nhiệt biến nguyên liệu thô thành thành phẩm chín ngon — hoặc âm thầm "xào nấu" một thứ gì đó** (nấu bữa tối, trời nắng như rang, hay làm giả sổ sách và ấp ủ kế hoạch).
 > - **Dùng 1 mình (`cook` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **48+** cách diễn đạt).
 > - **Lưu ý văn phong:** `cook` là từ bao quát nhất khi nói chuyện bếp núc. Khi viết công thức ẩm thực, hướng dẫn kỹ thuật hoặc báo cáo, nên đổi sang từ cụ thể (*bake, fry, boil, simmer, roast, grill, fabricate, forge...*).

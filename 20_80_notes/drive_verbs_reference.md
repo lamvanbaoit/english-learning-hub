@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `drive` / **drove / driven** (lưu ý `driven` cũng hay dùng làm tính từ: *data-driven*, *a driven leader*)
 > - **Nghĩa cốt lõi:** lái ô tô, chở đi; thúc đẩy tăng trưởng/hành động; buộc/khiến ai rơi vào trạng thái.
+> - **Người bản xứ hiểu sao:** **tạo lực đẩy liên tục từ phía sau để điều hướng hoặc ép thứ gì tiến về phía trước** (lái xe lao đi, thúc tăng trưởng, hay dồn ai đó tới mức phát điên).
 > - **Dùng 1 mình (`drive` đơn):** thay thế **40 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **68+** cách diễn đạt).
 > - **Lưu ý văn phong:** Ngoài nghĩa lái xe, `drive` cực phổ biến trong kinh doanh/công nghệ (*drive growth, drive adoption, drive revenue*). Khi viết báo cáo học thuật hoặc IELTS Writing, có thể đổi sang *motivate, propel, compel, boost, generate, operate...*.

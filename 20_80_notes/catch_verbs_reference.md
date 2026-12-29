@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `catch` / **caught / caught** (Bất quy tắc dạng ABB — lưu ý phát âm `caught` là **/kɔːt/** hoặc **/kɑːt/**, giống hệt `cot` với nhiều người Mỹ!)
 > - **Nghĩa cốt lõi:** bắt lấy vật đang bay/chạy, đuổi kịp, bắt gặp, mắc bệnh, nghe/hiểu kịp, thu hút sự chú ý.
+> - **Người bản xứ hiểu sao:** **chộp lấy một thứ đang di chuyển hoặc thoáng qua ngay trước khi nó vuột mất** (bắt bóng, kịp chuyến tàu, bắt kịp lời ai nói, bắt gặp quả tang hay vô tình dính cảm lạnh).
 > - **Dùng 1 mình (`catch` đơn):** thay thế **38 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **76+** cách diễn đạt).
 > - **Lưu ý văn phong:** `catch` rất sống động trong văn nói và cả trong lập trình (*try/catch exceptions*). Khi viết báo cáo trang trọng/IELTS Writing, đổi ngược sang *capture, apprehend, contract, board, hear, detect, witness, notice*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `hit` / **hit / hit** *(động từ bất quy tắc dạng A–A–A; quá khứ và phân từ giữ nguyên)*
 > - **Nghĩa cốt lõi:** va chạm/đánh mạnh, đạt tới một mốc, tác động sâu sắc, tìm đến một nơi/người hoặc bấm phím/chọn nút.
+> - **Người bản xứ hiểu sao:** **một cú va chạm gọn, dứt khoát và trúng đích ngay lập tức** (đập trúng bóng, chạm mốc doanh thu, bấm phím, ập tới cảm xúc mạnh hay tạt thẳng tới một địa điểm).
 > - **Dùng 1 mình (`hit` đơn):** thay thế khoảng **24 động từ thông dụng** trong đời sống và công nghệ.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt).
 > - **Lưu ý văn phong:** `hit` giàu năng lượng, cực phổ biến trong **văn nói Mỹ, thể thao, nhạc, kinh doanh và IT** (*hit an endpoint, hit the cache, hit enter*). Trong báo cáo trang trọng, nên đổi về *reach, affect, press, encounter, contact*.

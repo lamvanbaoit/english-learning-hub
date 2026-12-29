@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `ask` / asked / asked *(động từ có quy tắc, V2/V3 đọc `/æskt/`)*
 > - **Nghĩa cốt lõi:** hỏi thông tin, nhờ vả, yêu cầu, mời mọc, rao giá
+> - **Người bản xứ hiểu sao:** **ngỏ lời hướng về phía ai đó với mong muốn nhận lại câu trả lời hoặc sự giúp đỡ** (hỏi thông tin, nhờ vả, xin phép, mời đi chơi hay đưa ra mức giá mong muốn).
 > - **Dùng 1 mình (`ask` đơn):** thay thế **30 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `ask` thân thiện và linh hoạt trong hội thoại lẫn Slack/Teams. Trong email công việc trang trọng hoặc IELTS Writing, ưu tiên đổi sang *inquire, request, consult, invite, demand, seek...*.

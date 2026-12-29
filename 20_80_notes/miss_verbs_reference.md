@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `miss` / missed / missed (đuôi `-ed` đọc là `/t/`: **`missed`** `/mɪst/`)
 > - **Nghĩa cốt lõi:** bỏ lỡ, đánh trượt, không kịp/không nghe thấy, hoặc cảm thấy nhớ nhung/thiếu vắng ai đó hay điều gì.
+> - **Người bản xứ hiểu sao:** **nhắm tới hoặc kỳ vọng chạm vào một thứ nhưng bị hụt, để lại khoảng trống phía sau** (lỡ chuyến xe, sút trượt bóng, bỏ qua chi tiết hay thấy trống vắng nhớ một người).
 > - **Dùng 1 mình (`miss` đơn):** thay thế khoảng **24 động từ thông dụng** (nhiều trường hợp thay cho cụm *không kịp / không để ý thấy*).
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **52+** cách diễn đạt; lưu ý `miss` chỉ có **2 *phrasal verb* thực thụ** là *miss out* và *miss out on*, phần còn lại là collocations & thành ngữ!).
 > - **Lưu ý văn phong:** `miss` cực ngắn gọn và tự nhiên ở mọi ngữ cảnh. Trong văn bản trang trọng/pháp lý/báo cáo kỹ thuật, có thể thay bằng *fail to meet, overlook, omit, evade, lament*.

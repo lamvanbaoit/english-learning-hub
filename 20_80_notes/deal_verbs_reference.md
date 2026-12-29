@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `deal` / **dealt / dealt** *(IPA: /diːl/ – /dɛlt/ – /dɛlt/; nhớ đổi sang nguyên âm ngắn `/ɛ/` ở V2/V3)*
 > - **Nghĩa cốt lõi:** xử lý, đối phó, thỏa thuận/giao dịch, kinh doanh buôn bán, hoặc phân phát/chia (bài, phần, đòn đánh).
+> - **Người bản xứ hiểu sao:** **chia phần ra bàn và trực tiếp ra tay xoay xở với những gì bày trước mặt** (chia bài, giao dịch làm ăn, hay đối mặt xử lý gọn một rắc rối đang tới).
 > - **Dùng 1 mình (`deal` đơn):** thay thế khoảng **22 động từ thông dụng** trong công việc, đàm phán và giao tiếp hằng ngày.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **50+** cách diễn đạt).
 > - **Lưu ý văn phong:** `deal with` cực tự nhiên trong họp hành và văn nói. Khi viết email trang trọng, báo cáo điều hành hoặc bài thi IELTS/TOEIC Writing, nên thay bằng động từ cụ thể hơn (*address, handle, resolve, negotiate, distribute, trade in...*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `pull` / pulled / pulled *(động từ có quy tắc)*
 > - **Nghĩa cốt lõi:** kéo về phía mình, lôi/rút ra, thu hút, xoay xở làm được việc khó, dừng xe vào lề hoặc kéo mã nguồn mới về máy (Git).
+> - **Người bản xứ hiểu sao:** **dùng lực kéo thứ gì tiến lại gần về phía mình hoặc lôi tách ra khỏi chỗ cũ** (mở cửa, rút đồ, hút ánh nhìn, kéo code về máy hay xoay xở giật lấy kết quả khó).
 > - **Dùng 1 mình (`pull` đơn):** thay thế **43 động từ thông dụng** trong giao tiếp, công sở và lập trình.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **77+** cách diễn đạt).
 > - **Lưu ý văn phong:** `pull` cực kỳ giàu hình ảnh trong **văn nói & IT** (*pull data, pull logs, pull a PR, git pull*). Trong văn viết học thuật/báo cáo chính thức, nên thay bằng *extract, retrieve, attract, withdraw, accomplish, cancel*.

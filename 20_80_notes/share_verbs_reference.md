@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `share` / shared / shared
 > - **Nghĩa cốt lõi:** chia sẻ (file, màn hình, thông tin), phân chia đều, dùng chung/ở ghép, tâm sự và cùng gánh vác/trải qua.
+> - **Người bản xứ hiểu sao:** **mở rộng một thứ vốn của riêng mình ra để nhiều người cùng nắm giữ, sử dụng hoặc cảm nhận chung** (chia sẻ tệp tin, dùng chung căn phòng, kể nỗi lòng hay cùng gánh trách nhiệm).
 > - **Dùng 1 mình (`share` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **62+** cách diễn đạt; lưu ý thẳng thắn: `share` hầu như chỉ có **1 *phrasal verb* thực sự** là `share out`, phần còn lại là kết hợp giới từ & collocation cố định).
 > - **Lưu ý văn phong:** `share` rất phổ biến trong giao tiếp công sở, họp online và đời sống. Khi viết trang trọng hơn, hãy đổi ngược sang *distribute, divide, allocate, disclose, publish, exchange, contribute, co-own...*.

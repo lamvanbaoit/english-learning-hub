@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `order` / ordered / ordered (đuôi `-ed` đọc là `/d/`: **`ordered`** `/ˈɔːrdərd/`)
 > - **Nghĩa cốt lõi:** gọi món/đặt mua hàng hóa, ra lệnh/yêu cầu ai làm gì, hoặc sắp xếp mọi thứ theo trật tự gọn gàng.
+> - **Người bản xứ hiểu sao:** **đặt ra một yêu cầu có chủ đích hoặc sắp đặt mọi thứ vào đúng hàng lối trật tự** (gọi món ở quán, đặt hàng online, ra lệnh cho cấp dưới hay xếp hồ sơ ngay ngắn).
 > - **Dùng 1 mình (`order` đơn):** thay thế khoảng **24 động từ thông dụng** trong ăn uống, mua sắm, quản lý và kỹ thuật.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **29 cụm** (tổng **53+** cách diễn đạt).
 > - **Lưu ý văn phong:** `order` ngắn gọn, rõ nghĩa. Trong giao tiếp lịch sự (nhất là với đồng nghiệp), tránh dùng `order` mang sắc thái ra lệnh gắt; thay bằng *ask, request, instruct, arrange, sort, purchase*.

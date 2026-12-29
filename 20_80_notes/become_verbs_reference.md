@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `become` / **`became`** / `become` (bất quy tắc — V1 và V3 **giống hệt nhau**, V2 đổi `o → a`!).
 > - **Nghĩa cốt lõi:** **trở thành, chuyển biến** sang một trạng thái, vai trò hoặc tính chất mới (**trung tính & trang trọng hơn** `get`).
+> - **Người bản xứ hiểu sao:** **biến hóa dần từ hình hài hay trạng thái cũ sang một diện mạo hoàn toàn mới** (tập trung vào quá trình *lột xác thành* một vai trò hay tính chất mới, trang trọng hơn `get`).
 > - **Dùng 1 mình (`become` đơn):** thay thế khoảng **24 động từ thông dụng** về biến đổi, nghề nghiệp và sự phù hợp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** văn nói thường ưu tiên `get` (*get tired, get angry*); email, báo cáo & IELTS Writing rất chuộng `become` (*become evident, become obsolete, become a priority*) hoặc *evolve, emerge, transform, turn into*.

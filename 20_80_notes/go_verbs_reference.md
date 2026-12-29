@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `go` / **went / gone**
 > - **Nghĩa cốt lõi:** di chuyển ra xa người nói, trở nên (thường theo chiều hướng xấu đi hoặc đột ngột), diễn ra hoặc biến mất.
+> - **Người bản xứ hiểu sao:** **tách khỏi điểm đứng hoặc trạng thái hiện tại để hướng ra xa và trôi sang một diễn biến khác** (dù là rời nhà đi làm, thời gian trôi đi, kế hoạch vận hành hay đồ ăn chuyển sang hỏng).
 > - **Dùng 1 mình (`go` đơn):** thay thế **66 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **82 cụm** (tổng **148+** cách diễn đạt).
 > - **Lưu ý văn phong:** `go` rất gọn và tự nhiên khi nói chuyện. Trong email công việc hoặc bài thi viết trang trọng, nên đổi ngược về động từ gốc cụ thể (*attend, proceed, deteriorate, review, continue...*).

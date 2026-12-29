@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `look` / **looked / looked** (động từ có quy tắc; đuôi `-ed` phát âm `/t/` → `/lʊkt/`)
 > - **Nghĩa cốt lõi:** **chủ ý hướng mắt** về phía ai/cái gì, hoặc biểu lộ **diện mạo/cảm giác bề ngoài** khi người khác nhìn vào.
+> - **Người bản xứ hiểu sao:** **chủ động hướng ánh mắt về một phía — hoặc chính là hình ảnh hiện ra trước mắt người nhìn** (nhìn vào màn hình, tìm kiếm đồ vật, hay trông có vẻ mệt mỏi).
 > - **Dùng 1 mình (`look` đơn):** thay thế khoảng **34 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **58 cụm** (tổng **92+** cách diễn đạt).
 > - **Lưu ý văn phong:** `look` đứng trong top động từ sinh ra nhiều *phrasal verbs* nhất tiếng Anh (*look for, look up, look after, look into, look forward to...*). Trong văn viết trang trọng, đổi ngược về động từ gốc (*search, investigate, care for, anticipate, resemble, appear, inspect...*).

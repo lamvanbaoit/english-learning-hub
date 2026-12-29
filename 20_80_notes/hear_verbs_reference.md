@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `hear` / **`heard`** / **`heard`** (bất quy tắc — V2 và V3 đọc là `/hɜːrd/`).
 > - **Nghĩa cốt lõi:** tiếp nhận âm thanh hoặc thông tin một cách **tự nhiên / bị động** (khác với `listen` = chủ động tập trung nghe).
+> - **Người bản xứ hiểu sao:** **âm thanh hoặc tin tức tự nhiên lọt vào tai mà không cần chủ động dỏng tai lên** (nghe tiếng động bất chợt, nghe tin từ ai đó — khác hẳn `listen` là chủ động tập trung nghe).
 > - **Dùng 1 mình (`hear` đơn):** thay thế **27 động từ thông dụng** trong giao tiếp và công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **28 cụm** (tổng **55+** cách diễn đạt).
 > - **Lưu ý văn phong:** `hear` dùng được ở cả văn nói lẫn văn viết. Trong email/báo cáo trang trọng hoặc IELTS Writing, nên thay bằng các động từ cụ thể hơn như *receive, learn, perceive, acknowledge, adjudicate*.

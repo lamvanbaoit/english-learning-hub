@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `guess` / guessed / guessed *(có quy tắc)*
 > - **Nghĩa cốt lõi:** đoán, phỏng đoán, ước lượng hoặc cho rằng (mức độ chắc chắn vừa/thấp).
+> - **Người bản xứ hiểu sao:** **tung ra một phán đoán gần đúng khi chưa nắm đủ bằng chứng chắc chắn** (đoán tuổi, ước lượng chi phí hay mở lời rào đón nhẹ kiểu "tôi nghĩ chắc là...").
 > - **Dùng 1 mình (`guess` đơn):** thay thế khoảng **21 động từ thông dụng** trong giao tiếp hằng ngày và công việc.
 > - **Giới từ & cụm cố định:** **25 cụm** (tổng **46+** cách diễn đạt) *(không có phrasal verb đổi nghĩa riêng, chủ yếu dùng giới từ `at` & mẫu câu giao tiếp)*.
 > - **Lưu ý văn phong:** `I guess` xuất hiện dày đặc trong văn nói Mỹ (nghe mềm mại, hơi ngập ngừng hoặc chấp nhận tình huống). Trong báo cáo kỹ thuật, email trang trọng hoặc bài thi viết học thuật, nên đổi sang *estimate, assume, forecast, hypothesize, deduce*.

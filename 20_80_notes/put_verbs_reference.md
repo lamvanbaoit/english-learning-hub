@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `put` / **put / put** (3 dạng giống hệt nhau — không bao giờ viết *putted*!)
 > - **Nghĩa cốt lõi:** đặt, để, gài, lưu trữ, diễn đạt, đưa vào một vị trí hoặc trạng thái cụ thể
+> - **Người bản xứ hiểu sao:** **đặt một thứ gì đó vào đúng một vị trí hoặc trạng thái mới rồi để yên ở đó** (đặt đồ lên bàn, gài vào hộp, đưa câu chữ vào lời nói hay đặt ai vào tình huống nào đó).
 > - **Dùng 1 mình (`put` đơn):** thay thế khoảng **75 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **48 cụm** (tổng **123+** cách diễn đạt).
 > - **Lưu ý văn phong:** `put` cực gọn trong giao tiếp, hướng dẫn thao tác & chat công sở. Trong văn viết trang trọng (báo cáo, email sếp/khách hàng, IELTS Writing), hãy đổi sang động từ cụ thể (*place, position, store, install, express, attribute, postpone, tolerate, propose...*).

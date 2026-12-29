@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `feel` / **felt / felt** *(âm nguyên âm ngắn `/felt/`, không đọc dài)*
 > - **Nghĩa cốt lõi:** cảm thấy, cảm nhận bằng giác quan, sờ/chạm, linh cảm, cho rằng
+> - **Người bản xứ hiểu sao:** **chạm vào để cảm nhận tín hiệu — từ đầu ngón tay cho đến rung động bên trong** (sờ chất vải, thấy lạnh, cảm nhận cảm xúc hay linh cảm một điều gì đó đúng/sai).
 > - **Dùng 1 mình (`feel` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `feel` rất tự nhiên khi nói chuyện và nhắn tin. Trong báo cáo, email trang trọng hoặc IELTS Writing, nên đổi sang *experience, perceive, sense, sympathize, believe, consider*. Mẹo ngữ pháp: sau `feel` dùng **tính từ** (`feel good/nervous`), **không** dùng trạng từ (ngoại trừ `feel well` = *khỏe mạnh về thể chất*).

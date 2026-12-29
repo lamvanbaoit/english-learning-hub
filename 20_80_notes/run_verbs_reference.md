@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `run` / **ran / run** (chú ý V3 quay về **run**, không phải *ran*!)
 > - **Nghĩa cốt lõi:** chạy, vận hành, thực thi, quản lý, chảy, diễn ra, kéo dài
+> - **Người bản xứ hiểu sao:** **chuyển động hoặc vận hành liên tục theo một dòng chảy mượt mà** (chân chạy nhanh, máy móc/code đang chạy, doanh nghiệp vận hành, hay nước chảy).
 > - **Dùng 1 mình (`run` đơn):** thay thế khoảng **36 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **45 cụm** (tổng **81+** cách diễn đạt).
 > - **Lưu ý văn phong:** `run` cực gọn trong **văn nói, email nhanh & môi trường IT**. Trong văn viết trang trọng hoặc IELTS/TOEIC Writing, nên đổi ngược về động từ gốc (*manage, operate, execute, conduct, publish, campaign, deplete, encounter...*).

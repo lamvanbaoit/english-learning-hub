@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `invite` / invited / invited *(có quy tắc)*
 > - **Nghĩa cốt lõi:** mời ai tham dự/làm gì, rủ đi cùng, chào đón ý kiến/hồ sơ, hoặc tự thu hút/chuốc lấy phản ứng.
+> - **Người bản xứ hiểu sao:** **mở rộng cửa chào đón ai đó hoặc điều gì bước vào không gian của mình** (từ mời bạn dự tiệc, mở kênh nhận góp ý cho đến tự "rước" rắc rối vào thân).
 > - **Dùng 1 mình (`invite` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp hằng ngày và công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **48+** cách diễn đạt).
 > - **Lưu ý văn phong:** `invite` dùng tốt cả cho lời mời thân mật (*invite friends*) lẫn trang trọng (*invite feedback, invite applications*). Trong văn nói còn rất hay dùng *invite* như **danh từ** rút gọn của *invitation* (*Thanks for the invite!*).

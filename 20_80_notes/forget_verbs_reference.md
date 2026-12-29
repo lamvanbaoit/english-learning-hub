@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `forget` / **forgot / forgotten** *(bất quy tắc; văn nói Mỹ đôi khi dùng V3 là `forgot`)*
 > - **Nghĩa cốt lõi:** quên, bỏ sót, để quên đồ, lỡ hẹn hoặc gạt một chuyện ra khỏi đầu.
+> - **Người bản xứ hiểu sao:** **để một thông tin hay ký ức tuột khỏi tầm nắm của trí nhớ** (quên tên, bỏ quên đồ ở nhà, lỡ việc cần làm hay chủ động gạt phăng chuyện cũ khỏi đầu).
 > - **Dùng 1 mình (`forget` đơn):** thay thế khoảng **23 động từ thông dụng** trong giao tiếp và công việc.
 > - **Giới từ & cụm cố định:** **26 cụm** (tổng **49+** cách diễn đạt) *(không có phrasal verb đổi nghĩa riêng, chủ yếu dùng giới từ `about`, cặp `to V / V-ing` & collocation)*.
 > - **Lưu ý văn phong:** Nắm chắc cặp cấu trúc vàng **`forget to V`** (quên **chưa** làm) ≠ **`forget V-ing`** (quên mất chuyện **đã** làm). Trong văn viết trang trọng, nên đổi sang *overlook, omit, neglect, disregard*.

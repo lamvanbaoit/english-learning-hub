@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `come` / **came / come** (chú ý V3 quay về **come**, không phải *came*!)
 > - **Nghĩa cốt lõi:** tiến lại gần người nói/nghe, đến nơi, xảy ra, xuất hiện, bắt nguồn, trở nên
+> - **Người bản xứ hiểu sao:** **di chuyển tiến lại gần phía người nói, người nghe hoặc tâm điểm của câu chuyện** (ngược hướng với `go`, nên dùng cả cho người tới nơi, ý tưởng nảy ra hay kết quả tìm đến).
 > - **Dùng 1 mình (`come` đơn):** thay thế khoảng **42 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **54 cụm** (tổng **96+** cách diễn đạt).
 > - **Lưu ý văn phong:** phân biệt nhanh với `go`: `go` = đi **xa** khỏi người nói; `come` = đi **lại gần** phía người nói/người nghe (*Are you coming?*). Trong email trang trọng hoặc bài viết IELTS, nên đổi sang *arrive, attend, arise, originate, emerge, amount to...*.

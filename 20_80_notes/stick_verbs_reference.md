@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `stick` / **stuck / stuck** *(động từ bất quy tắc dạng A–B–B; `stuck` còn dùng cực nhiều như tính từ nghĩa "bị kẹt, bế tắc")*
 > - **Nghĩa cốt lõi:** dán/dính vào, cắm/chọc/nhét vào, bị kẹt không thoát ra được, bám chặt/kiên trì giữ vững hoặc chịu đựng ai/cái gì.
+> - **Người bản xứ hiểu sao:** **gắn chặt, cắm sâu hoặc bám dính vào một chỗ khiến hai thứ khó lòng tách rời nhau ra** (dán nhãn, cắm que, bị kẹt xe, bám sát kế hoạch hay gắn bó trung thành với ai đó).
 > - **Dùng 1 mình (`stick` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp hằng ngày và IT.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `stick` rất sống động trong **văn nói & công việc thường ngày** (*stick to the plan, stick around, get stuck*). Trong báo cáo trang trọng, nên đổi về *adhere to, remain, insert, fasten, become stalled, defend*.

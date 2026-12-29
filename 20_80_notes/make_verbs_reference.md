@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `make` / **made / made**
 > - **Nghĩa cốt lõi:** tạo ra cái mới, chế tạo, khiến cho, kiếm được, đạt được, thực hiện hành động
+> - **Người bản xứ hiểu sao:** **tác động để tạo ra một thứ hoặc trạng thái mới trước đó chưa tồn tại** (pha ly cà phê, gây ra lỗi, kiếm ra tiền, hay khiến ai bật cười).
 > - **Dùng 1 mình (`make` đơn):** thay thế khoảng **45 động từ thông dụng**
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **50 cụm** (tổng **95+** cách diễn đạt).
 > - **Lưu ý văn phong:** phân biệt nhanh `make` vs `do`: `make` = **tạo ra sản phẩm/kết quả mới** (*make coffee, make a mistake*); `do` = **thực hiện nhiệm vụ/hoạt động** (*do homework, do laundry*). Trong email/báo cáo trang trọng hoặc IELTS Writing, nên đổi sang *create, produce, generate, earn, achieve, cause, ensure, compensate...*.

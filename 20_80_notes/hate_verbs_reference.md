@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `hate` / hated / hated (động từ có quy tắc; đuôi `-ed` phát âm **/ɪd/**)
 > - **Nghĩa cốt lõi:** ghét, cực kỳ không thích, khinh ghét hoặc ngại/tiếc khi phải làm điều khó nói.
+> - **Người bản xứ hiểu sao:** **phản ứng đẩy ra và khó chịu dữ dội trước thứ mình không muốn dính vào** (từ ghét cay ghét đắng ngoài đời cho đến cảm giác cực ngại khi phải nói điều khó nghe).
 > - **Dùng 1 mình (`hate` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt; `hate on` là *phrasal verb* khẩu ngữ chính).
 > - **Lưu ý văn phong:** `hate` mang sắc thái mạnh và cảm tính. Trong môi trường công sở, email khách hàng hoặc IELTS Writing, nên làm mềm bằng *dislike, prefer not to, object to, regret, hesitate to, be reluctant to*. Đặc biệt, cấu trúc `hate` + **to V** rất lịch sự khi **mào đầu một tin không vui hoặc lời nhờ vả** (*I hate to bother you, but...*).

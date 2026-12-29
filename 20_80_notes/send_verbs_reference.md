@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `send` / **sent / sent**
 > - **Nghĩa cốt lõi:** gửi đi (tin nhắn, email, hàng hóa, tiền), truyền dữ liệu, điều phái người hoặc khiến ai rơi vào trạng thái gì.
+> - **Người bản xứ hiểu sao:** **phóng đi hoặc chuyển giao thứ gì đó rời khỏi chỗ mình để hướng tới một đích đến ở xa** (gửi thư, chuyển tiền, bắn tín hiệu dữ liệu, cử người đi công tác hay đẩy ai vào một trạng thái).
 > - **Dùng 1 mình (`send` đơn):** thay thế **24 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **60+** cách diễn đạt).
 > - **Lưu ý văn phong:** `send` cực gọn và tự nhiên khi nói chuyện & chat công việc. Khi viết email trang trọng, báo cáo kỹ thuật hoặc thương mại, nên đổi ngược về động từ gốc cụ thể (*forward, transmit, dispatch, submit, deliver, remit, route...*).

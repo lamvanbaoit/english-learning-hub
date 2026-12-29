@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `log` / `logged` / `logged` (động từ có quy tắc; **gấp đôi chữ `g`** khi thêm `-ed`/`-ing` → `logged`, `logging`; GenAm: `/lɔːɡ/` hoặc `/lɑːɡ/`, `/lɔːɡd/`)
 > - **Nghĩa cốt lõi:** ghi chép/lưu vết sự kiện, tích lũy giờ làm/quãng đường, tạo ticket/báo cáo lỗi, đăng nhập/đăng xuất hệ thống (`log in/out`), hoặc đốn gỗ (nghĩa gốc).
+> - **Người bản xứ hiểu sao:** **chấm một dấu vết chính thức vào sổ theo dõi để hệ thống ghi nhận sự hiện diện hay hoạt động** (ghi nhận giờ làm, tạo báo cáo lỗi hay đăng nhập/đăng xuất tài khoản).
 > - **Dùng 1 mình (`log` đơn):** thay thế khoảng **22 động từ thông dụng** trong công việc, phần mềm & đời sống.
 > - **Phrasal verbs & cụm cố định:** **30 cụm** (tổng **52+** cách diễn đạt). *(Gồm 4 phrasal verb cực tần suất: **`log in`, `log out`, `log on`, `log off`**.)*
 > - **Lưu ý văn phong:** `log` cực ngắn gọn, tự nhiên và chuẩn mực trong môi trường IT, Jira/Slack, hàng không, vận tải lẫn sinh hoạt hằng ngày. Khi viết báo cáo trang trọng có thể đổi sang *record, document, register, submit, accumulate*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `throw` / **threw / thrown** *(động từ bất quy tắc dạng A–B–C; chú ý phát âm `threw` `/θruː/` giống hệt `through`!)*
 > - **Nghĩa cốt lõi:** ném/quăng mạnh, tổ chức (tiệc), gây bối rối/lệch nhịp, phát sinh lỗi (IT), mặc vội hoặc buông bỏ.
+> - **Người bản xứ hiểu sao:** **vung tay phóng mạnh một vật hay lực bung ra khỏi mình theo quán tính nhanh** (ném đồ, tung ra bữa tiệc tưng bừng, làm ai chới với bối rối, hay code ném lỗi).
 > - **Dùng 1 mình (`throw` đơn):** thay thế khoảng **39 động từ thông dụng** trong đời sống, thể thao và lập trình.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **73+** cách diễn đạt).
 > - **Lưu ý văn phong:** `throw` rất linh hoạt trong **văn nói & lập trình** (*throw an exception/error, throw a party, throw shade*). Trong văn viết học thuật/báo cáo trang trọng, nên đổi về *toss, host, confuse, discard, generate, raise (an error)*.

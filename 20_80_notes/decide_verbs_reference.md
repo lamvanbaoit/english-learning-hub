@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `decide` / decided / decided *(có quy tắc)*
 > - **Nghĩa cốt lõi:** quyết định, chốt phương án, phân định, kết luận sau khi cân nhắc.
+> - **Người bản xứ hiểu sao:** **cắt bỏ mọi phương án còn lại sau khi cân nhắc để chốt cứng một hướng đi duy nhất** (khác `choose` là chọn món, `decide` nhấn vào khoảnh khắc *chốt hạ* hết lưỡng lự).
 > - **Dùng 1 mình (`decide` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **48+** cách diễn đạt).
 > - **Lưu ý văn phong:** `decide` tự nhiên và rõ ràng trong cả nói lẫn viết. Khi viết báo cáo điều hành, email trang trọng, pháp lý hoặc bài thi viết học thuật, nên nâng cấp bằng động từ cụ thể hơn (*determine, resolve, conclude, adjudicate, finalize, elect*).

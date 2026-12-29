@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `stop` / **stopped / stopped** (gấp đôi phụ âm `p`; `-ed` đọc `/t/` thành `/stɑːpt/`)
 > - **Nghĩa cốt lõi:** dừng lại, ngừng hẳn một thói quen, tạm nghỉ, ngăn chặn ai/điều gì hoặc ghé qua chốc lát.
+> - **Người bản xứ hiểu sao:** **chặn đứng hoặc ngắt hẳn một chuyển động hay dòng chảy đang diễn ra** (xe phanh lại, bỏ một thói quen, cản ai làm gì, hay dừng chân ghé ngang qua một điểm).
 > - **Dùng 1 mình (`stop` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **64+** cách diễn đạt).
 > - **Lưu ý văn phong:** Bắt buộc nắm chắc khác biệt ngữ pháp: **`stop + V-ing`** (ngừng hẳn việc đang làm) ≠ **`stop + to V`** (dừng việc khác **để** làm việc này). Trong văn viết trang trọng, đổi ngược sang *cease, halt, prevent, suspend, terminate, discontinue*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `celebrate` / **celebrated / celebrated** (có quy tắc; nhấn âm 1)
 > - **Nghĩa cốt lõi:** ăn mừng, kỷ niệm, đánh dấu cột mốc, tôn vinh, ca ngợi.
+> - **Người bản xứ hiểu sao:** **dừng lại để nâng một khoảnh khắc đáng nhớ lên ánh đèn và tận hưởng niềm vui** (mở tiệc ăn mừng chiến thắng, kỷ niệm ngày đặc biệt hay tôn vinh thành tựu của ai đó).
 > - **Dùng 1 mình (`celebrate` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và văn viết.
 > - **Giới từ & cụm cố định:** **24 cụm** *(0 phrasal verb đổi nghĩa; tổng **46+** cách diễn đạt)*.
 > - **Lưu ý văn phong:** `celebrate` là ngoại động từ khi nói đến dịp ăn mừng (`celebrate a birthday`, `celebrate a win`) — **không** thêm `for` ngay sau `celebrate`. Trong bài viết trang trọng có thể đổi sang *commemorate, observe, honor, acclaim*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `start` / **started / started** (có quy tắc; `-ed` đọc `/ɪd/`, Anh–Mỹ hay đọc vỗ lưỡi `/ˈstɑːrɾɪd/`)
 > - **Nghĩa cốt lõi:** bắt đầu hành động/sự kiện, khởi động máy móc, thành lập dự án, khơi nguồn hoặc khởi hành.
+> - **Người bản xứ hiểu sao:** **bấm nút kích hoạt bước đầu tiên để đưa một thứ từ trạng thái đứng yên chuyển sang bắt đầu diễn ra** (đề máy xe, khởi động dự án, bắt đầu cuộc trò chuyện hay xuất phát lên đường).
 > - **Dùng 1 mình (`start` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `start` cực gọn và tự nhiên trong giao tiếp hằng ngày, stand-up và Slack công sở. Khi viết email trang trọng, báo cáo hoặc bài thi viết (IELTS/TOEIC Writing), nên đổi ngược về động từ gốc cụ thể (*commence, initiate, launch, establish, trigger, activate...*).

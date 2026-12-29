@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `meet` / **met / met** (bất quy tắc; đọc `/miːt/` → `/met/` → `/met/`, đừng kéo dài V2/V3!)
 > - **Nghĩa cốt lõi:** gặp gỡ/làm quen, đón tiếp, tụ họp, giao nhau, đáp ứng yêu cầu/hạn chót, chi trả hoặc đối mặt với khó khăn.
+> - **Người bản xứ hiểu sao:** **hai phía tiến lại chạm nhau đúng tại một điểm chung** (hai người gặp gỡ, hai con đường giao nhau, đáp ứng đúng tiêu chuẩn hay chạm trán một thử thách).
 > - **Dùng 1 mình (`meet` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `meet` cực đa năng cho cả *gặp người* lẫn *đạt tiêu chuẩn/hạn chót*. Trong email công việc, hợp đồng hoặc bài viết học thuật, nên đổi sang *encounter, convene, fulfill, satisfy, comply with, cover, confront*.

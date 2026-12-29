@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `sign` / `signed` / `signed` (động từ có quy tắc; **chữ `g` câm hoàn toàn** → GenAm: `/saɪn/`, `/saɪnd/`)
 > - **Nghĩa cốt lõi:** ký tên/phê duyệt hợp đồng, tuyển dụng/ký với ai, xác thực chữ ký số (IT/bảo mật), ra hiệu/ngôn ngữ ký hiệu, và hàng loạt cụm *phrasal verb* cực đa nghĩa (`sign in/out/up/off/on/over/away/for`).
+> - **Người bản xứ hiểu sao:** **đặt dấu ấn xác nhận chính thức của bản thân lên một cam kết hoặc phát ra ký hiệu để người khác hiểu ý** (ký hợp đồng, đăng nhập hệ thống, gia nhập đội bóng hay ra dấu bằng tay).
 > - **Dùng 1 mình (`sign` đơn):** thay thế khoảng **24 động từ thông dụng** trong pháp lý, tuyển dụng, bảo mật & giao tiếp.
 > - **Phrasal verbs & cụm cố định:** **32 cụm** (tổng **56+** cách diễn đạt).
 > - **Lưu ý văn phong:** `sign` rõ ràng, tự nhiên và thiết yếu ở mọi tình huống. Riêng **`sign up`** (đăng ký mới) và **`sign in`** (đăng nhập) rất hay bị người Việt nhầm — hãy nắm chắc ở bảng dưới!

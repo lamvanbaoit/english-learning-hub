@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `care` / cared / cared (đuôi `-ed` đọc là `/d/`: **`cared`** `/kɛrd/`)
 > - **Nghĩa cốt lõi:** quan tâm để tâm, yêu thương chăm sóc, hoặc thấy phiền lòng / muốn làm gì đó (thường trong câu hỏi hoặc phủ định).
+> - **Người bản xứ hiểu sao:** **đặt lòng và để tâm đến thứ gì đó vì nó thực sự có trọng lượng với mình** (lo lắng chăm sóc người thân, bận tâm đến kết quả, hay thấy phiền lòng nếu chuyện xảy ra).
 > - **Dùng 1 mình (`care` đơn):** thay thế khoảng **24 động từ thông dụng** xoay quanh cảm xúc, trách nhiệm và phép lịch sự.
 > - **Giới từ & cụm cố định (0 *phrasal verb* tách rời thực thụ):** **28 cụm** (tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `care` cực thân thiện trong giao tiếp hằng ngày. Trong văn viết trang trọng, tùy nghĩa nên đổi sang *be concerned about, value, nurture, tend to, prefer, wish*.

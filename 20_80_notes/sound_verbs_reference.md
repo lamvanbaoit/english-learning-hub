@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `sound` / **sounded / sounded** (Động từ có quy tắc; lưu ý: mang cả nghĩa **liên kết** = *nghe có vẻ* lẫn **ngoại động từ** = *phát tiếng, rung chuông, thăm dò*.)
 > - **Nghĩa cốt lõi:** phát ra âm thanh, tạo ấn tượng khi nghe (bằng tai hoặc qua lời kể/tin nhắn), báo hiệu, kiểm tra/thăm dò phản ứng.
+> - **Người bản xứ hiểu sao:** **âm thanh vọng tới tai hoặc ấn tượng bật ra trong đầu ngay khi vừa nghe thấy một lời đề nghị hay thông tin** (tiếng chuông reo, giọng nói nghe có vẻ mệt hay kế hoạch nghe rất hợp lý).
 > - **Dùng 1 mình (`sound` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `sound` là vũ khí giao tiếp cực mạnh trong văn nói (*Sounds good!*, *Sounds like a plan!*). Trong báo cáo, email trang trọng hoặc IELTS Writing, đổi ngược sang *appear, seem, ring, trigger, gauge, voice, resonate*.

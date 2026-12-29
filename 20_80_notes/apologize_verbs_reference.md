@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `apologize` / **apologized / apologized** (có quy tắc; Anh Anh viết `apologise`)
 > - **Nghĩa cốt lõi:** xin lỗi, nhận lỗi, tạ lỗi, bày tỏ sự hối tiếc.
+> - **Người bản xứ hiểu sao:** **chủ động bước ra thừa nhận phần sai về mình để xoa dịu vết rạn trong mối quan hệ** (lịch sự và có trọng lượng hơn `sorry`, như một lời nhận lỗi chính thức).
 > - **Dùng 1 mình (`apologize` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp và công việc.
 > - **Giới từ & cụm cố định:** **24 cụm** *(0 phrasal verb đổi nghĩa; tổng **46+** cách diễn đạt)*.
 > - **Lưu ý văn phong:** `apologize` lịch sự và trang trọng hơn `say sorry` — rất hợp khi viết email cho khách hàng, sếp hoặc thông báo sự cố. Trong văn nói thân mật, người bản xứ thường dùng *Sorry about that* hoặc *My bad*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `schedule` / scheduled / scheduled *(IPA GenAm: /ˈskɛdʒuːl/ – /ˈskɛdʒuːld/ – /ˈskɛdʒuːld/; Anh–Anh đọc `/ˈʃɛdjuːl/`)*
 > - **Nghĩa cốt lõi:** lên lịch, ấn định thời gian, sắp xếp khung giờ cho cuộc họp, công việc, phát hành hay tác vụ tự động.
+> - **Người bản xứ hiểu sao:** **đặt một sự kiện hay công việc vào đúng một ô thời gian cố định trên dòng lịch trình** (chốt giờ họp, hẹn lịch khám hay cài giờ để hệ thống tự động chạy tác vụ).
 > - **Dùng 1 mình (`schedule` đơn):** thay thế khoảng **20 động từ thông dụng** trong quản lý dự án, vận hành IT và giao tiếp hằng ngày.
 > - **Phrasal verbs, giới từ & cụm cố định:** **26 cụm** *(lưu ý: gồm 2 cụm mang tính phrasal `schedule in / out`, còn lại là cụm giới từ và collocation lịch trình công sở/IT)* (tổng **46+** cách diễn đạt).
 > - **Lưu ý văn phong:** `schedule` cực chuẩn trong cả nói lẫn viết công sở. Khi muốn tự nhiên hơn trong văn nói nhanh, người bản xứ hay dùng **`book`**, **`put on the calendar`** hoặc **`set up`**.

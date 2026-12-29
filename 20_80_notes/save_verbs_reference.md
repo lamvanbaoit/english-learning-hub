@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `save` / saved / saved
 > - **Nghĩa cốt lõi:** **cứu** (cứu mạng, cứu nguy, cứu vãn), **tiết kiệm** (tiền, thời gian, năng lượng), **giữ lại/để dành** và **lưu** (dữ liệu, tệp tin).
+> - **Người bản xứ hiểu sao:** **giữ cho thứ quý giá không bị mất đi, hư hại hay lãng phí** (cứu người khỏi nguy hiểm, để dành tiền bạc/thời gian hay bấm lưu dữ liệu để khỏi công cốc).
 > - **Dùng 1 mình (`save` đơn):** thay thế **24 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **58+** cách diễn đạt; lưu ý `save up` là *phrasal verb* thực sự, phần lớn cụm còn lại là kết hợp giới từ & collocation cố định).
 > - **Lưu ý văn phong:** `save` cực đa năng ở cả văn nói lẫn công việc hằng ngày. Khi viết báo cáo hoặc bài thi trang trọng, hãy đổi về động từ gốc cụ thể (*rescue, salvage, preserve, economize, conserve, store, reserve, spare...*).

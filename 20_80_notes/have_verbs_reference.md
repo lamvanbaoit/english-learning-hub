@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `have` / **had / had** (ngôi thứ ba số ít hiện tại: `has`)
 > - **Nghĩa cốt lõi:** nắm giữ, trải qua hoặc thực hiện một trạng thái/hành động liên quan đến danh từ đi kèm.
+> - **Người bản xứ hiểu sao:** **giữ thứ gì đó nằm trong "vòng sở hữu hoặc trải nghiệm" của mình tại thời điểm đó** (có đồ vật, có cuộc họp, ăn uống một bữa, mắc bệnh hay trải qua một khoảnh khắc).
 > - **Dùng 1 mình (`have` đơn):** thay thế **64 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **56 cụm** (tổng **120+** cách diễn đạt).
 > - **Lưu ý văn phong:** `have` cực tự nhiên trong cả văn nói lẫn văn viết thường ngày (nhất là *have coffee, have a meeting, have a problem*). Trong báo cáo, email trang trọng hoặc IELTS Writing, thay bằng động từ chính xác hơn (*consume, possess, experience, host, contain, require, instruct...*).

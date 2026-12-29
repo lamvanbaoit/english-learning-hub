@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `understand` / **understood / understood** *(`/ˌʌndərˈstænd/` – `/ˌʌndərˈstʊd/`)*
 > - **Nghĩa cốt lõi:** hiểu, nắm bắt, cảm thông, nghe rõ, nắm thông tin rằng
+> - **Người bản xứ hiểu sao:** **đứng sâu bên dưới vấn đề để nhìn thấu bản chất và thấy mọi mảnh ghép khớp vào nhau** (hiểu nghĩa lời nói, nắm rõ quy trình, hay đồng cảm với hoàn cảnh của ai).
 > - **Dùng 1 mình (`understand` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **28 cụm** (0 phrasal verb đổi nghĩa; tổng **52+** cách diễn đạt).
 > - **Lưu ý văn phong:** `understand` rõ ràng và chuẩn mực cho cả văn nói lẫn văn viết trang trọng. Trong giao tiếp thân mật, người bản xứ thường thay ngược bằng **`get`** (*I get it!*), **`see`** (*Oh, I see*), hoặc **`follow`** (*Are you following me?*). Trong bài viết học thuật/IELTS, nên đa dạng bằng *comprehend, grasp, interpret, perceive, appreciate, deduce*. Lưu ý: là động từ trạng thái, **không** chia thì tiếp diễn (`*I am understanding` → sai).

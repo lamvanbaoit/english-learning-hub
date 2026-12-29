@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `close` / closed / closed *(động từ phát âm `/kloʊz/` có âm `/z/` cuối)*
 > - **Nghĩa cốt lõi:** đóng lại, khóa/bịt kín, kết thúc/bế mạc, chốt giao dịch/ticket, đóng cửa kinh doanh và thu hẹp khoảng cách.
+> - **Người bản xứ hiểu sao:** **khép kín khoảng hở lại để chấm dứt trạng thái đang mở** (đóng cửa, khép lại cuộc họp, chốt gọn hợp đồng hay kéo gần khoảng cách giữa hai bên).
 > - **Dùng 1 mình (`close` đơn):** thay thế **32 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `close` rất gọn trong văn nói, kinh doanh và team IT. Trong văn viết trang trọng, nên đổi ngược về động từ gốc cụ thể (*conclude, finalize, terminate, seal, suspend, narrow, shut down...*).

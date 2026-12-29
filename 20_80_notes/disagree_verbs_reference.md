@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `disagree` / `disagreed` / `disagreed`
 > - **Nghĩa cốt lõi:** không đồng ý, bất đồng quan điểm, phản đối, trái ngược nhau hoặc không hợp cơ thể (đồ ăn, thuốc).
+> - **Người bản xứ hiểu sao:** **hai thứ lệch pha, không khớp nhau và đi ngược hướng nhau** (từ hai người bất đồng quan điểm, hai con số mâu thuẫn, đến món ăn không hợp bụng).
 > - **Dùng 1 mình (`disagree` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp, tranh luận & công việc.
 > - **Giới từ & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt). *(Lưu ý: `disagree` không có phrasal verb đổi nghĩa riêng.)*
 > - **Lưu ý văn phong:** Tuyệt đối **không nói** *I am disagree* — phải nói *I **disagree***. Trong email công việc, code review, họp dự án hoặc IELTS Writing, nên kết hợp trạng từ nhẹ (*respectfully, politely, slightly*) hoặc đổi sang động từ cụ thể (*oppose, dispute, challenge, contradict, diverge...*).

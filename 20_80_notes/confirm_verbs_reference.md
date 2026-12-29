@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `confirm` / confirmed / confirmed *(IPA: /kənˈfɜːrm/ – /kənˈfɜːrmd/ – /kənˈfɜːrmd/; nhấn âm 2 **-FIRM**)*
 > - **Nghĩa cốt lõi:** xác nhận chắc chắn, kiểm chứng là đúng, chốt lại lịch hẹn/giao dịch hoặc củng cố (niềm tin, nghi ngờ).
+> - **Người bản xứ hiểu sao:** **đóng dấu "chắc chắn rồi" lên một thông tin còn bỏ ngỏ để xóa tan mọi nghi ngờ** (chốt lịch hẹn, kiểm chứng tin đồn là thật, hay củng cố thêm điều mình từng đoán).
 > - **Dùng 1 mình (`confirm` đơn):** thay thế **30 động từ thông dụng** trong giao tiếp, QA/kỹ thuật và thủ tục hành chính.
 > - **Giới từ & cụm cố định:** **26 cụm** *(lưu ý: `confirm` không có phrasal verb thuần túy; toàn bộ là cụm giới từ như `confirm with / in writing`, collocation công sở/QA và cụm `to be confirmed`)* (tổng **56+** cách diễn đạt).
 > - **Lưu ý văn phong:** `confirm` chuẩn, lịch sự và rõ ràng trong mọi email/báo cáo. Trong văn nói thân mật, người bản xứ hay đổi sang **`double-check`**, **`make sure`** hoặc **`lock in`**.

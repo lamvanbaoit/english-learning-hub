@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `pass` / **passed / passed** (Động từ có quy tắc; lưu ý phân biệt **`passed`** = *động từ quá khứ/V3* với **`past`** = *danh từ/tính từ/giới từ = quá khứ, đi qua*!)
 > - **Nghĩa cốt lõi:** đi ngang qua, vượt qua (bài thi/kỳ vọng/thử thách), chuyền tay, trôi qua (thời gian), thông qua (luật/kiểm duyệt).
+> - **Người bản xứ hiểu sao:** **lướt ngang qua một cột mốc, chuyển tiếp sang tay khác hoặc vượt trót lọt qua một cửa ải** (đi ngang qua nhà, chuyền muối trên bàn, thời gian trôi đi hay đậu kỳ thi).
 > - **Dùng 1 mình (`pass` đơn):** thay thế **28 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **66+** cách diễn đạt).
 > - **Lưu ý văn phong:** `pass` cực rõ nghĩa và phổ biến cả trong giao tiếp lẫn công nghệ (*tests passed, pass the parameter*). Khi viết trang trọng hoặc học thuật, đổi ngược sang *exceed, overtake, approve, elapse, hand, convey, endure*.

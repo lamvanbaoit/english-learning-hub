@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `love` / loved / loved (động từ có quy tắc; đuôi `-ed` phát âm **/d/**)
 > - **Nghĩa cốt lõi:** yêu thương, rất thích, mê mẩn, trân trọng hoặc rất sẵn lòng làm gì.
+> - **Người bản xứ hiểu sao:** **tràn đầy cảm xúc gắn bó sâu đậm, say mê hoặc cực kỳ hào hứng với ai đó hay điều gì** (yêu thương gia đình, mê mẩn một bài hát hay rất sẵn lòng giúp đỡ).
 > - **Dùng 1 mình (`love` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cấu trúc & cụm cố định:** **26 cụm** (tổng **48+** cách diễn đạt; `love` hầu như **không có *phrasal verb* truyền thống** mà giàu sức biểu đạt qua *collocations* & thành ngữ).
 > - **Lưu ý văn phong:** `love` giàu cảm xúc và rất tự nhiên trong văn nói. Trong email công việc hoặc bài thi viết học thuật, nên chọn sắc thái tinh tế hơn như *appreciate, value, admire, cherish, be passionate about, welcome, relish*. Dùng `I'm loving it` (tiếp diễn) chỉ khi nhấn mạnh cảm xúc hào hứng ngay tại khoảnh khắc này.

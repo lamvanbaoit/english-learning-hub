@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `carry` / carried / carried *(đổi `y` → `i` + `ed`: `carried`; dạng V-ing giữ `y`: `carrying`)*
 > - **Nghĩa cốt lõi:** mang/vác/chở, duy trì/tiếp diễn, chứa đựng/có bán, lan truyền (giọng/tin), có sức nặng ảnh hưởng hoặc gánh vác trách nhiệm.
+> - **Người bản xứ hiểu sao:** **nâng đỡ một sức nặng và mang theo bên mình xuyên suốt một quãng đường** (vác đồ trên tay, gánh trách nhiệm trên vai, giữ nguyên quy định, hay âm thanh truyền đi xa).
 > - **Dùng 1 mình (`carry` đơn):** thay thế khoảng **41 động từ thông dụng** trong đời sống, thương mại và kỹ thuật.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **32 cụm** (tổng **73+** cách diễn đạt).
 > - **Lưu ý văn phong:** `carry` dùng tốt ở cả **văn nói lẫn văn viết trang trọng** (đặc biệt cụm *carry out* = *conduct/execute*). Tuy nhiên trong báo cáo khoa học/chính sách, có thể nâng cấp sang *transport, execute, persist, transmit, stock, bear*.

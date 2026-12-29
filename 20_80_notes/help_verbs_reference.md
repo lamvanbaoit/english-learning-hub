@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `help` / helped / helped *(động từ có quy tắc, V2/V3 đọc `/helpt/`)*
 > - **Nghĩa cốt lõi:** giúp đỡ, hỗ trợ, góp phần xây dựng, cải thiện, làm dịu bớt, không nhịn được (`can't help`)
+> - **Người bản xứ hiểu sao:** **ghé vai đỡ bớt gánh nặng hoặc góp một lực đẩy giúp mọi thứ dễ thở hơn** (giúp ai làm việc, thuốc làm dịu cơn đau, góp phần thành công hay không kìm được bản thân).
 > - **Dùng 1 mình (`help` đơn):** thay thế **38 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **30 cụm** (tổng **68+** cách diễn đạt).
 > - **Lưu ý văn phong:** `help` rất tự nhiên và lịch sự trong giao tiếp lẫn Slack/Teams. Khi viết email công việc trang trọng, báo cáo hoặc IELTS Writing, nên đổi sang *assist, aid, support, facilitate, alleviate, contribute, mitigate...*.

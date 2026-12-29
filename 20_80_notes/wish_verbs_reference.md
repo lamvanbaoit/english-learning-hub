@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `wish` / wished / wished *(có quy tắc)*
 > - **Nghĩa cốt lõi:** ước (thường là điều trái thực tế hoặc khó xảy ra), mong muốn lịch sự, hoặc gửi lời chúc tốt đẹp.
+> - **Người bản xứ hiểu sao:** **gửi một mong ước tốt đẹp vượt ngoài thực tại hiện có, dù chưa chắc tự tay làm được** (ước điều trái thực tế, gửi lời chúc may mắn, hay bày tỏ mong muốn thật lịch sự).
 > - **Dùng 1 mình (`wish` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp hằng ngày và thư từ trang trọng.
 > - **Giới từ & cụm cố định:** **26 cụm** (tổng **50+** cách diễn đạt) *(không có phrasal verb phổ biến đổi nghĩa độc lập, chủ yếu là mẫu câu lùi thì, lời chúc & collocation)*.
 > - **Lưu ý văn phong:** `wish` đảm nhận 3 vai rõ rệt: (1) **ước** (*wish + lùi thì*), (2) **chúc** (*wish sb luck/well*), và (3) **muốn** cực trang trọng (*I wish to speak...*).

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `test` / `tested` / `tested` (động từ có quy tắc; GenAm: `/test/`, `/ˈtestɪd/`)
 > - **Nghĩa cốt lõi:** kiểm tra, thử nghiệm, đánh giá độ bền/chất lượng, xét nghiệm hoặc thử thách khả năng.
+> - **Người bản xứ hiểu sao:** **đưa thứ gì đó vào bài thử dưới áp lực thực tế để xem nó có trụ vững hay đạt chuẩn không** (chạy thử phần mềm, xét nghiệm, thi cử, hay thử lòng kiên nhẫn).
 > - **Dùng 1 mình (`test` đơn):** thay thế khoảng **24 động từ thông dụng** trong kỹ thuật phần mềm, y tế, học tập & đời sống.
 > - **Phrasal verbs & cụm cố định:** **32 cụm** (tổng **56+** cách diễn đạt). *(Gồm phrasal verb **`test out`**, giới từ **`test for` / `test against` / `test with`** và loạt cụm QA/DevOps + thành ngữ.)*
 > - **Lưu ý văn phong:** `test` rất chuẩn xác, súc tích và phổ quát ở cả văn nói lẫn môi trường kỹ thuật/học thuật. Khi cần mô tả sâu hơn trong báo cáo, đổi sang *verify, validate, benchmark, evaluate, assess, audit*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `hope` / hoped / hoped *(có quy tắc)*
 > - **Nghĩa cốt lõi:** hy vọng, mong đợi một điều có khả năng xảy ra trong thực tế.
+> - **Người bản xứ hiểu sao:** **hướng lòng trông chờ một kết quả tốt đẹp vẫn còn cửa xảy ra trong thực tế** (khác với `wish` mang cảm giác tiếc nuối hay ước điều khó thành).
 > - **Dùng 1 mình (`hope` đơn):** thay thế khoảng **21 động từ thông dụng** trong giao tiếp hằng ngày và email công việc.
 > - **Giới từ & cụm cố định:** **26 cụm** (tổng **47+** cách diễn đạt) *(không có phrasal verb đổi nghĩa riêng, chủ yếu dùng giới từ & mẫu câu giao tiếp)*.
 > - **Lưu ý văn phong:** `hope` dùng cho điều **có thể xảy ra thật** (khác `wish` thường trái thực tế). Tuyệt đối không dùng `hope` + tân ngữ người + `to V` (*I hope you to come* là **SAI** — phải nói *I hope you can come*).

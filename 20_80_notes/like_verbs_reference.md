@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `like` / liked / liked *(phát âm quá khứ `/laɪkt/` — đuôi `/t/`)*
 > - **Nghĩa cốt lõi:** thích, ưa chuộng, đánh giá cao, muốn (lịch sự với `would like`)
+> - **Người bản xứ hiểu sao:** **cảm thấy hợp gu, dễ chịu và có thiện cảm nghiêng về phía ai đó hay thứ gì** (thích một món ăn, quý một đồng nghiệp hay muốn chọn một phương án nhẹ nhàng).
 > - **Dùng 1 mình (`like` đơn):** thay thế khoảng **24 động từ thông dụng** trong giao tiếp.
 > - **Giới từ & cụm cố định:** **30 cụm** (0 phrasal verb đổi nghĩa; tổng **54+** cách diễn đạt).
 > - **Lưu ý văn phong:** `like` cực phổ biến nhưng rất dễ bị lặp trong bài viết. Khi viết IELTS, báo cáo hoặc email chuyên nghiệp, nên nâng cấp sang *enjoy, prefer, appreciate, favor, approve of, admire, relish*. Ngoài ra, đừng nhầm động từ `like` (*thích*) với giới từ `like` (*giống như*, *ví dụ như*) hay từ đệm `like` trong văn nói Mỹ.

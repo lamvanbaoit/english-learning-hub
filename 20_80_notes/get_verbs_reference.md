@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `get` / **got / got (gotten)** (Anh–Mỹ hay dùng `gotten` ở V3 khi mang nghĩa *đạt được/trở nên*; `have got` mang nghĩa *có*)
 > - **Nghĩa cốt lõi:** tiếp nhận, mua/lấy, trở nên, đến nơi, hiểu ra, bị/được hoặc khiến ai làm gì.
+> - **Người bản xứ hiểu sao:** **bật công tắc chuyển từ "chưa có / chưa tới / chưa phải" → sang "đã có / đã tới / đã thành"** (một cú *chuyển trạng thái* hoặc *thu về tay* siêu gọn — chỉ cần nhìn từ đứng ngay sau `get` là não họ tự lấp nghĩa cụ thể).
 > - **Dùng 1 mình (`get` đơn):** thay thế khoảng **65 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **113 cụm** (tổng **178+** cách diễn đạt).
 > - **Lưu ý văn phong:** `get` cực tự nhiên trong **văn nói & giao tiếp thân mật**. Khi viết email công việc, báo cáo hoặc bài thi viết (IELTS/TOEIC Writing), nên đổi ngược về động từ gốc cụ thể.

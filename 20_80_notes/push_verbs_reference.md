@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `push` / pushed / pushed *(động từ có quy tắc; âm cuối `/t/` trong `pushed` → `/pʊʃt/`)*
 > - **Nghĩa cốt lõi:** đẩy ra xa, thúc giục/ép buộc, đẩy nhanh tiến độ, quảng bá/ưu tiên, lùi lịch, vượt giới hạn hoặc đẩy code lên kho chung (Git).
+> - **Người bản xứ hiểu sao:** **dùng lực tác động để đẩy thứ gì tiến lên phía trước hoặc dịch chuyển ra xa** (đẩy cửa, thúc ép người khác, đẩy tiến độ, dời lịch hay đẩy code lên kho chung).
 > - **Dùng 1 mình (`push` đơn):** thay thế **38 động từ thông dụng** trong đời sống, kinh doanh và IT.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **72+** cách diễn đạt).
 > - **Lưu ý văn phong:** `push` rất năng động trong **văn nói Mỹ, quản lý dự án & kỹ thuật** (*push to prod, push the deadline, push back*). Khi viết email trang trọng hoặc IELTS Writing, nên đổi sang *promote, encourage, pressure, postpone, deploy, advocate*.

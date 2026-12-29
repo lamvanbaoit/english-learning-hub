@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `fall` / **fell / fallen** (Bất quy tắc dạng ABC — nhớ phân biệt với `feel` / **felt / felt** = *cảm thấy* và `fill` / **filled / filled** = *làm đầy*!)
 > - **Nghĩa cốt lõi:** rơi xuống mất kiểm soát, sụt giảm, chuyển đột ngột sang một trạng thái (ốm, ngủ, yêu, im lặng), diễn ra vào một ngày/vị trí cụ thể hoặc đổ vỡ.
+> - **Người bản xứ hiểu sao:** **rơi xuống theo trọng lực mà không chủ động kiểm soát được** (ngã xuống đất, giá lao dốc, hay tự nhiên trôi tuột vào giấc ngủ, cơn ốm, lưới tình).
 > - **Dùng 1 mình (`fall` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **64+** cách diễn đạt).
 > - **Lưu ý văn phong:** `fall` vừa tự nhiên trong giao tiếp lẫn thông dụng trong báo cáo tài chính (*sales fell 12%*). Trong văn viết trang trọng/IELTS Writing, có thể đổi sang *drop, decline, plunge, collapse, deteriorate, occur, succumb, become*.

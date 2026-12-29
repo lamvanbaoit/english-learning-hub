@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `cut` / **cut / cut** (Bất quy tắc dạng AAA — 3 cột giống hệt nhau! Danh từ cũng là `cut` = *vết cắt, phần chia, sự cắt giảm*.)
 > - **Nghĩa cốt lõi:** dùng vật sắc tách rời, giảm bớt (chi phí/thời gian/số lượng), ngắt kết nối, rút ngắn, băng ngang hoặc loại bỏ.
+> - **Người bản xứ hiểu sao:** **vung một nhát sắc gọn để tách đôi, xén bớt hoặc cắt phăng mạch đang nối** (cắt giấy, cắt giảm chi phí, ngắt lời người khác, hay đi tắt băng ngang qua đường).
 > - **Dùng 1 mình (`cut` đơn):** thay thế **32 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **44 cụm** (tổng **76+** cách diễn đạt).
 > - **Lưu ý văn phong:** `cut` cực gọn, mạnh và phổ biến cả trong giao tiếp lẫn báo chí tài chính (*cut rates, cut jobs*). Trong báo cáo/IELTS Writing hoặc email lịch sự, đổi ngược sang *reduce, decrease, eliminate, trim, slice, sever, shorten, suspend*.

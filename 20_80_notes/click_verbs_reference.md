@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `click` / `clicked` / `clicked`
 > - **Nghĩa cốt lõi:** nhấp chuột/chạm nút UI; phát tiếng tách/cạch nhỏ; đột nhiên hiểu ra; hợp tính nhau ngay lập tức.
+> - **Người bản xứ hiểu sao:** **hai khớp nhỏ khớp vào nhau cái "tách" gọn gàng và ăn ý tức thì** (nhấn nút chuột, khóa cửa đóng sập, chợt lóe sáng hiểu ra vấn đề, hay hai người mới gặp đã hợp cạ).
 > - **Dùng 1 mình (`click` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp & đời sống số.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt).
 > - **Lưu ý văn phong:** `click` rất gọn và tự nhiên khi hướng dẫn thao tác UI hoặc trò chuyện hằng ngày. Trong tài liệu phần mềm, spec sản phẩm hoặc bài viết trang trọng, nên đổi sang *select, activate, trigger, confirm, realize, connect...*.

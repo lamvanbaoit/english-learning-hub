@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `see` / **saw / seen** (dạng quá khứ đơn V2 dễ nhầm với `saw` — động từ "cưa"; quá khứ phân từ V3 là `seen`)
 > - **Nghĩa cốt lõi:** tiếp nhận bằng **mắt** (thấy tự nhiên, không chủ ý) hoặc bằng **trí óc** (hiểu ra, nhận thức, gặp gỡ, trải qua).
+> - **Người bản xứ hiểu sao:** **hình ảnh hoặc ý nghĩa tự hiện ra rõ ràng trước mắt hay trong tâm trí mà không cần cố căng mắt tìm** (tự nhiên nhìn thấy cảnh vật, bỗng hiểu ra vấn đề hay gặp mặt ai đó).
 > - **Dùng 1 mình (`see` đơn):** thay thế khoảng **36 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **48 cụm** (tổng **84+** cách diễn đạt).
 > - **Lưu ý văn phong:** `see` rất gọn gàng khi giao tiếp và viết thường ngày. Trong email công việc hoặc IELTS/TOEIC Writing, hãy chọn động từ sắc nét hơn tùy nghĩa (*observe, recognize, comprehend, consult, ensure, witness, foresee...*).

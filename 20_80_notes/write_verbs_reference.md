@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `write` / **wrote / written** (bất quy tắc; âm `w` câm nên `write` đọc hệt `right` `/raɪt/`; `written` gấp đôi `t`, Anh–Mỹ đọc vỗ lưỡi `/ˈrɪɾən/`)
 > - **Nghĩa cốt lõi:** viết chữ, soạn thảo văn bản, sáng tác, ghi chép, nhắn tin/gửi thư hoặc lập trình.
+> - **Người bản xứ hiểu sao:** **khắc lại suy nghĩ thành ký tự hay dòng lệnh hữu hình để lưu giữ và truyền đạt cho người khác** (viết tay, soạn email, sáng tác sách, nhắn tin, hay viết code lập trình).
 > - **Dùng 1 mình (`write` đơn):** thay thế **26 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **36 cụm** (tổng **62+** cách diễn đạt).
 > - **Lưu ý văn phong:** `write` rất gọn và đa năng. Trong email công việc, tài liệu kỹ thuật hoặc bài thi viết, nên nâng cấp sang động từ sắc nét hơn (*compose, draft, author, document, transcribe, implement*).

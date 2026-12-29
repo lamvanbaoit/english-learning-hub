@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `hold` / **`held`** / **`held`** (động từ bất quy tắc; phát âm `/held/`)
 > - **Nghĩa cốt lõi:** **giữ chặt ở nguyên vị trí / trạng thái** — dù là cầm trên tay, giữ sức chứa, giữ ý kiến hay kìm lại cảm xúc.
+> - **Người bản xứ hiểu sao:** **giữ chặt và neo cứng một thứ đứng yên trong trạng thái hiện tại, không để tuột hay đổi** (cầm trên tay, chứa được sức tải, giữ vững quan điểm, tạm dừng máy hay kìm cảm xúc).
 > - **Dùng 1 mình (`hold` đơn):** thay thế khoảng **30 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **45 cụm** (tổng **75+** cách diễn đạt).
 > - **Lưu ý văn phong:** `hold` rất chuẩn mực cả trong văn nói lẫn báo cáo công việc (*hold a meeting, hold responsible, hold a position*). Khi cần sắc thái học thuật sắc hơn, đổi sang *conduct, contain, detain, restrain, maintain, deem, possess*.

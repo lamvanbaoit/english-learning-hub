@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `wake` / **woke / woken** (đừng nhầm với `walk` — đi bộ!)
 > - **Nghĩa cốt lõi:** tự thức dậy (*nội động từ*); đánh thức ai/vật khác (*ngoại động từ*); khơi dậy và thức tỉnh nhận thức.
+> - **Người bản xứ hiểu sao:** **kéo ý thức thoát khỏi trạng thái ngủ im để bật sáng và tỉnh táo trở lại** (tự mở mắt buổi sáng, gọi ai dậy, hay khơi dậy ký ức và thức tỉnh nhận thức).
 > - **Dùng 1 mình (`wake` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **48+** cách diễn đạt).
 > - **Lưu ý văn phong:** Trong giao tiếp hằng ngày, người bản xứ hầu như luôn dùng **`wake up`** (thức dậy) và **`wake someone up`** (đánh thức ai). Trong văn học, báo chí hoặc tài liệu kỹ thuật, có thể đổi sang *awaken, rouse, arise, stir, activate, realize...*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `listen / listened / listened` (có quy tắc — chữ **`t`** hoàn toàn câm, đọc là `/ˈlɪs.ən/`!).
 > - **Nghĩa cốt lõi:** **chủ động** hướng sự chú ý vào âm thanh hoặc lời nói (khác với `hear` = bị động tự nghe thấy).
+> - **Người bản xứ hiểu sao:** **chủ động dỏng tai hướng toàn bộ sự chú ý vào âm thanh hoặc lời ai đang nói** (khác với `hear` chỉ là âm thanh tự lọt vào tai mà không cần cố gắng).
 > - **Dùng 1 mình (`listen` đơn):** thay thế khoảng **20 động từ thông dụng** khi cần nói về lắng nghe, nghe lời, tiếp nhận.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **26 cụm** (tổng **46+** cách diễn đạt).
 > - **Lưu ý văn phong:** `listen` tự nhiên trong mọi ngữ cảnh. Trong email/báo cáo trang trọng hoặc IELTS Writing, có thể nâng cấp thành *attend to, heed, comply with, take into account, monitor*.

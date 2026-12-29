@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `grow` / **grew / grown** (lưu ý: *grew* đọc `/ɡruː/`, *grown* đọc `/ɡroʊn/`)
 > - **Nghĩa cốt lõi:** lớn lên, tăng kích thước/số lượng, trồng trọt nuôi dưỡng, hoặc dần chuyển sang một trạng thái mới.
+> - **Người bản xứ hiểu sao:** **nở lớn và phát triển dần dần từ bên trong theo thời gian** (cây cối lớn lên, doanh số tăng trưởng, nuôi trồng hay tâm trạng/thói quen dần chuyển sang một trạng thái mới).
 > - **Dùng 1 mình (`grow` đơn):** thay thế khoảng **24 động từ thông dụng** trong đời sống, kinh doanh, nông nghiệp và phát triển bản thân.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **29 cụm** (tổng **53+** cách diễn đạt).
 > - **Lưu ý văn phong:** `grow` rất tự nhiên và giàu hình ảnh trong giao tiếp lẫn bài thuyết trình startup. Trong báo cáo tài chính/học thuật (IELTS Writing Task 1), nên đa dạng bằng *expand, surge, rise, escalate, cultivate, mature*.

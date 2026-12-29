@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `call` / called / called *(động từ có quy tắc, V2/V3 đọc `/kɔːld/`)*
 > - **Nghĩa cốt lõi:** gọi điện, gọi tên, gọi to, triệu tập, đặt tên/đánh giá, hủy bỏ (`call off`)
+> - **Người bản xứ hiểu sao:** **phát ra tiếng gọi để kéo sự chú ý về phía mình hoặc gọi tên/định danh một thứ gì đó** (gọi điện, gọi to, đặt tên, triệu tập cuộc họp hay tuyên bố hủy kèo).
 > - **Dùng 1 mình (`call` đơn):** thay thế khoảng **38 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **76+** cách diễn đạt).
 > - **Lưu ý văn phong:** `call` cực kỳ đa năng trong cả giao tiếp lẫn công sở/IT. Trong văn bản trang trọng hoặc IELTS Writing, nên đổi sang *telephone, summon, convene, designate, classify, cancel, require, criticize...*.

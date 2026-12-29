@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `manage` / managed / managed *(IPA: /ˈmænɪdʒ/ – /ˈmænɪdʒd/ – /ˈmænɪdʒd/)*
 > - **Nghĩa cốt lõi:** quản lý, điều hành, kiểm soát, xoay xở đủ dùng hoặc **rốt cuộc cũng làm được** (việc khó).
+> - **Người bản xứ hiểu sao:** **cầm lái điều phối mọi thứ nằm trong tầm kiểm soát — kể cả khi phải xoay xở chật vật mới làm nổi** (quản lý đội nhóm, thu xếp thời gian hay rốt cuộc cũng kịp deadline).
 > - **Dùng 1 mình (`manage` đơn):** thay thế khoảng **22 động từ thông dụng** trong quản trị, vận hành và giao tiếp hằng ngày.
 > - **Giới từ & cụm cố định:** **26 cụm** *(lưu ý: `manage` không có phrasal verb thuần túy; các mẫu phổ biến là động từ + `to V`, giới từ `without/on` và collocation quản trị)* (tổng **48+** cách diễn đạt).
 > - **Lưu ý văn phong:** rất chuẩn trong cả văn nói lẫn văn viết công sở/IELTS. Phân biệt kỹ sắc thái **`manage to V`** (khó mà vẫn làm được) với **`succeed in V-ing`** (trang trọng hơn, nhấn mạnh thành công rõ rệt).

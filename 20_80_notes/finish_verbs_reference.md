@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `finish` / finished / finished
 > - **Nghĩa cốt lõi:** hoàn thành công việc, kết thúc/ngừng lại, ăn/uống/dùng hết sạch, về đích và hoàn thiện bề mặt.
+> - **Người bản xứ hiểu sao:** **đi tới vạch đích cuối cùng để không còn phần nào dang dở hay thừa lại** (làm xong việc, ăn uống sạch đĩa/ly, về đích cuộc đua hay trau chuốt lớp hoàn thiện cuối).
 > - **Dùng 1 mình (`finish` đơn):** thay thế **29 động từ thông dụng** trong giao tiếp & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **34 cụm** (tổng **63+** cách diễn đạt).
 > - **Lưu ý văn phong:** `finish` tự nhiên hơn *complete* trong văn nói. Khi viết báo cáo, CV, email trang trọng hoặc bài thi viết, nên đổi ngược về *complete, accomplish, finalize, conclude, graduate, consume...*.

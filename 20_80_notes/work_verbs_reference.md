@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `work` / worked / worked *(động từ có quy tắc, V2/V3 đọc `/wɜːrkt/` — có âm `/r/`, khác với `walked` `/wɔːkt/`)*
 > - **Nghĩa cốt lõi:** làm việc, vận hành/chạy ổn, có hiệu quả, phù hợp lịch trình, xoay xở xử lý
+> - **Người bản xứ hiểu sao:** **bỏ công sức hoặc năng lượng vào vận hành để tạo ra kết quả khớp đúng như mong đợi** (đi làm, máy móc chạy ổn, phương án có hiệu quả, hay lịch trình khớp với nhau).
 > - **Dùng 1 mình (`work` đơn):** thay thế **43 động từ thông dụng** trong giao tiếp.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **38 cụm** (tổng **81+** cách diễn đạt).
 > - **Lưu ý văn phong:** `work` là động từ trụ cột trong giao tiếp công sở & IT. Trong báo cáo, email trang trọng hoặc IELTS Writing, nên đổi sang *operate, function, collaborate, resolve, succeed, accommodate, manufacture...*.

@@ -3,6 +3,7 @@
 > **Tóm tắt nhanh:**
 > - **Dạng động từ:** `post` / `posted` / `posted`
 > - **Nghĩa cốt lõi:** đăng tải công khai, thông báo/niêm yết, gửi bưu điện (Anh–Anh), bố trí/điều động vị trí hoặc hạch toán giao dịch.
+> - **Người bản xứ hiểu sao:** **gắn công khai một thông tin lên "bảng tin" chung hoặc đưa thứ gì vào đúng vị trí chốt trực** (đăng bài mạng xã hội, niêm yết thông báo, gửi bưu điện hay bố trí nhân sự).
 > - **Dùng 1 mình (`post` đơn):** thay thế khoảng **22 động từ thông dụng** trong giao tiếp, mạng xã hội & công việc.
 > - **Cụm động từ (`phrasal verbs`) & cụm cố định:** **24 cụm** (tổng **46+** cách diễn đạt).
 > - **Lưu ý văn phong:** `post` cực tự nhiên trong mạng xã hội, Slack/Teams và giao tiếp hằng ngày. Trong email trang trọng, báo cáo tài chính hoặc IELTS Writing, nên đổi sang động từ cụ thể (*publish, announce, submit, disclose, assign, mail...*).
