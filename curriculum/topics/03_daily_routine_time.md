@@ -96,7 +96,7 @@
 - **B (James):** Spot on! Let's lock that in — Thursday the twenty-first at 9:30 a.m. BST. I'll send over the invite now. *(Chuẩn luôn! Chốt lịch đó nhé — thứ Năm ngày 21 lúc 9 giờ rưỡi sáng BST [giờ mùa hè Anh UTC+1, lệch Việt Nam 6 tiếng; mùa đông theo GMT lệch 7 tiếng]. Mình gửi lời mời lịch ngay đây.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Quarter past [Anh] / Quarter after [Mỹ] / Quarter to`** → nghe như **`/ˈkwɔːrɾər pæst/` ("kwar-der past") / `/ˈkwɔːrɾər ˈæftər/` ("kwar-der after") / `/ˈkwɔːrɾər tə/` ("kwar-der ta")** — *Tiếng Anh-Mỹ đọc `/t/` trong "quarter" thành flap T `/ɾ/` và "to" lướt thành `/tə/`.*
+- **`Quarter past [Anh/Mỹ] / Quarter after [Mỹ] / Quarter to`** → nghe như **`/ˈkwɔːtə pɑːst/` [Anh] hoặc `/ˈkwɔːrɾər pæst/` [Mỹ] / `/ˈkwɔːrɾər ˈæftər/` ("kwar-der after") / `/ˈkwɔːrɾər tə/` ("kwar-der ta")** — *Tiếng Anh-Mỹ đọc `/t/` trong "quarter" thành flap T `/ɾ/` và "to" lướt thành `/tə/`; giọng Anh-Anh không uốn lưỡi `/r/` và đọc `past` là `/pɑːst/`.*
 - **`End of day`** → nghe như **`/ɛndəv deɪ/` hoặc `/ɛndə deɪ/` ("en-da day")** — *"of" rút gọn cực nhẹ giữa "end" và "day".*
 - **`Let me check my calendar`** → nghe như **`/lɛmi tʃɛk maɪ ˈkæləndər/` ("lem-mee check my cal-en-der")** — *"let me" luôn nhập thành "lem-mee" trong lời nói tự nhiên.*
 - **`Lock that in`** → nghe như **`/lɑːk ðæɾɪn/` ("lock thad-in")** — *`/t/` của "that" biến thành flap T `/ɾ/` nối trực tiếp sang "in".*

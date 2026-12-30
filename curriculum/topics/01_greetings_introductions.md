@@ -290,5 +290,5 @@
   - [ ] Đã bỏ phản xạ *"I'm fine, thank you. And you?"* và thay được bằng ít nhất 3 cách đáp tự nhiên (*Pretty good / Can't complain / Doing well*)?
   - [ ] Tự giới thiệu bản thân trong 20 giây mà không khai tuổi, không nói *"My hobby is..."*?
   - [ ] Biết dùng công thức 3 bước để mở small talk (cảm xúc + chi tiết + hỏi ngược lại) và kết thúc cuộc trò chuyện mượt mà?
-  - [ ] Nghe nhận diện được ngay các cụm nối âm tốc độ thật như *"whaddaya do"*, *"how-zit goin'"*, *"hav-a good-wun"*?
+  - [ ] Nghe nhận diện được ngay các cụm nối âm tốc độ thật như *"whaddaya do"*, *"how-zi' goin'"*, *"hav-a good-wun"*?
 - **Thử thách Role-play 2 phút:** Bạn tham dự một buổi tiệc networking của công ty đối tác ở Singapore. Hãy đóng vai người chủ động bắt chuyện với một người lạ đứng gần quầy đồ uống: (1) Chào hỏi & giới thiệu bản thân ngắn gọn (tên, công việc, quê quán), (2) Mở small talk về thời tiết hoặc cuối tuần vừa rồi, (3) Khi đồng nghiệp của bạn bước tới, hãy giới thiệu hai người với nhau kèm 1 chi tiết kết nối, và (4) Khéo léo kết thúc cuộc trò chuyện để đi gặp thêm người khác mà vẫn giữ liên lạc.

@@ -98,7 +98,7 @@
 - **A (Mark):** Spot on, honestly. Your execution is rock-solid; sharpening that exec-level framing is basically the last piece for your next step. *(Chuẩn không cần chỉnh luôn. Khả năng thực thi của em rất chắc tay rồi; mài sắc cách đóng khung vấn đề ở tầm lãnh đạo gần như là mảnh ghép cuối cùng cho bước tiến tiếp theo của em đấy.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Putting together your self-review`** → nghe như **`/ˈpʊɾɪŋ təˈɡeðər jər self rɪˈvjuː/`** ("puddin' together yer...") — *`tt` đọc thành âm vỗ `/ɾ/` trong giọng Mỹ, `your` lướt thành `/jər/`*.
+- **`Putting together your self-review`** → nghe như **`/ˈpʊɾɪn təˈɡeðər jər sɛlf rɪˈvjuː/`** ("puddin' together yer...") — *`tt` đọc thành âm vỗ `/ɾ/`, đuôi `-ing` lướt thành `-in'` (`/ɪn/`), `your` lướt thành `/jər/`*.
 - **`Drove alignment across`** → nghe như **`/droʊv əˈlaɪnmənt əˈkrɑːs/`** — *`drove` nối thẳng sang `alignment` thành `dro-vuh-lignment`, `t` cuối `alignment` nối nhẹ sang `across`*.
 - **`Fly under the radar`** → nghe như **`/flaɪ ˈʌndər ðə ˈreɪɾər/`** — *cụm thành ngữ cực hay nghĩa là "bị bỏ sót / không ai để ý tới"*.
 - **`Line up with what you've seen`** → nghe như **`/laɪn ʌp wɪθ wʌtʃuːv siːn/`** ("line-up with whatchu've seen") — *`what you've` nối âm và đồng hóa `/t + j/` thành `/tʃ/`*.

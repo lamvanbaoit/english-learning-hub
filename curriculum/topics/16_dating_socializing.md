@@ -272,7 +272,7 @@
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Can I take a rain check?`** → nghe như **`K'n-I tay-kuh rain check?`** (`/kənaɪ ˈteɪkə ˈreɪn tʃɛk/`) — *`Can I` đọc nhẹ thành `/kənaɪ/`, `take a` nối âm `/ˈteɪkə/`.*
 - **`I'm gonna sit this one out`** → nghe như **`I'm gun-na si-this wu-nout`** (`/aɪm ˈɡʌnə ˈsɪʔ ðɪs wʌˈnaʊt/`) — *Âm `/t/` cuối `sit` chặn nhẹ (`/ʔ/`), `one out` nối âm mượt thành `/wʌˈnaʊt/`.*
-- **`Before I head out`** → nghe như **`B'fo-rI he-dout`** (`/bɪˈfɔːraɪ hɛˈɾaʊt/`) — *`before I` nối âm `/r/`, `head out` nối âm qua flap T (`/ɾ/`).*
+- **`Before I head out`** → nghe như **`B'fo-rI he-dout`** (`/bɪˈfɔːraɪ hɛˈɾaʊt/`) — *`before I` nối âm `/r/`, âm `/d/` của `head` nối sang `out` thành âm vỗ `/ɾ/` (flap D).*
 - **`We should definitely do this again`** → nghe như **`We should def-in-it-lee do thi-suh-gen`** (`/wi ʃʊd ˈdɛfɪnətli duː ðɪsəˈɡɛn/`) — *`this again` nối âm `/s/` sang `/ə/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
