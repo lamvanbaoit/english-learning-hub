@@ -340,6 +340,25 @@ select, .btn, .chip {
 }
 .say-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
 
+.dialogue-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px 12px;
+  margin: 8px 0 14px;
+}
+.dialogue-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 6px;
+}
+.play-dlg-btn { font-size: 0.78rem; padding: 4px 10px; border-radius: 999px; }
+.dialogue-list ul { margin: 0 0 0 18px; }
+.dialogue-list li { padding: 4px 6px; border-radius: 8px; transition: background 0.15s; }
+.dialogue-list li.speaking { background: var(--primary-soft); }
+.chk-box { color: var(--primary); font-weight: 700; margin-right: 2px; }
+
 .drill-section ol {
   list-style: none;
   margin-left: 0;

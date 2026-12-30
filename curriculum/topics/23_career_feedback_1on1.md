@@ -15,7 +15,7 @@
 |---|---|---|
 | Today I finished A, B, and C. Now I am doing D. | I dropped the status updates in the doc—mind if we use this time to align on Q3 priorities? | 1-on-1 không dùng để đọc báo cáo (cái đó gửi async qua Slack/doc); bản xứ tiết kiệm thời gian trực tiếp để bàn ưu tiên và gỡ vướng. |
 | I have a problem with the Design team. Please help me. | I'm a bit blocked on the Design handoff—could you help unblock that on your end? | `Blocked on` và `unblock` là ngôn ngữ công sở hiện đại chuẩn xác, tập trung vào điểm nghẽn thay vì nghe như đi mách tội team khác. |
-| Which task should I do first? Both are urgent. | If everything's a priority, nothing is—where would you rather I focus first? | Cách đặt câu hỏi chủ động kiểu senior: buộc sếp cùng chốt trade-off thay vì bị động chờ giao việc. |
+| Which task should I do first? Both are urgent. | Both feel high-priority, and I want to make sure I'm focusing on the right one first—which should take precedence? | Cách đặt câu hỏi chủ động nhưng mềm mại kiểu senior: kéo sếp cùng chốt trade-off thay vì bị động chờ giao việc hay nghe quá cứng. |
 | Do you have any advice for me? | Is there anything I could be doing differently to have more impact this quarter? | Hỏi chung chung "any advice" rất khó trả lời; hỏi cụ thể vào `doing differently` và `impact` giúp sếp cho feedback cực chất lượng. |
 
 ### Cụm câu bản xứ cốt lõi
@@ -44,7 +44,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Anything top of mind`** → nghe như **`/ˈeniθɪŋ tɑːp ə maɪnd/`** ("top-uh-mind") — *`of` giảm âm cực nhẹ thành `/ə/`, cả cụm đọc liền một nhịp nghĩa là "điều gì đang cần bàn nhất"*.
-- **`If it's cool with you`** → nghe như **`/ɪf ɪts kuːl wɪð-juː/`** ("fits cool with-ya") — *`If it's` nuốt nhẹ đầu thành `/fɪts/`, `you` giảm thành `/jə/`*.
+- **`If it's cool with you`** → nghe như **`/fɪts kuːl wɪðjə/`** ("fits cool with-ya") — *`If it's` nuốt nhẹ đầu thành `/fɪts/`, `you` giảm thành `/jə/`*.
 - **`I'd love to use today to...`** → nghe như **`/aɪd lʌv tə juːz təˈdeɪ tə/`** ("I'd luv-tuh use...") — *cả hai từ `to` đều giảm âm thành `/tə/`, đọc lướt nhanh để nhấn vào `love` và `use`*.
 - **`Could you maybe nudge them`** → nghe như **`/kʊdʒə ˈmeɪbi nʌdʒ-əm/`** ("couldja maybe nudg-em") — *`Could you` đồng hóa thành `/kʊdʒə/`, `them` nuốt âm `/ð/` thành `/əm/`*.
 
@@ -99,7 +99,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Putting together your self-review`** → nghe như **`/ˈpʊɾɪŋ təˈɡeðər jər self rɪˈvjuː/`** ("puddin' together yer...") — *`tt` đọc thành âm vỗ `/ɾ/` trong giọng Mỹ, `your` lướt thành `/jər/`*.
-- **`Driven alignment across`** → nghe như **`/droʊv əˈlaɪnmənt əˈkrɑːs/`** — *`drove` nối thẳng sang `alignment` thành `dro-vuh-lignment`, `t` cuối `alignment` nối nhẹ sang `across`*.
+- **`Drove alignment across`** → nghe như **`/droʊv əˈlaɪnmənt əˈkrɑːs/`** — *`drove` nối thẳng sang `alignment` thành `dro-vuh-lignment`, `t` cuối `alignment` nối nhẹ sang `across`*.
 - **`Fly under the radar`** → nghe như **`/flaɪ ˈʌndər ðə ˈreɪɾər/`** — *cụm thành ngữ cực hay nghĩa là "bị bỏ sót / không ai để ý tới"*.
 - **`Line up with what you've seen`** → nghe như **`/laɪn ʌp wɪθ wʌtʃuːv siːn/`** ("line-up with whatchu've seen") — *`what you've` nối âm và đồng hóa `/t + j/` thành `/tʃ/`*.
 
@@ -155,7 +155,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Work toward a Lead role`** → nghe như **`/wɜːrk təˈwɔːrd-ə liːd roʊl/`** ("work t'ward-uh") — *`toward a` nối liền thành một nhịp, âm `/tə/` đầu `toward` đọc rất nhẹ*.
-- **`What would it take`** → nghe như **`/wʌɾəd-ɪt teɪk/`** ("whaddud-it take") — *`What would it` đọc cực nhanh trong giọng Mỹ, cả hai âm `t/d` giữa nguyên âm đều chuyển thành âm vỗ `/ɾ/`*.
+- **`What would it take`** → nghe như **`/wʌɾəɾɪt teɪk/`** ("whaddud-it take") — *`What would it` đọc cực nhanh trong giọng Mỹ, cả hai âm `t/d` giữa nguyên âm đều chuyển thành âm vỗ `/ɾ/`*.
 - **`Map out a couple of`** → nghe như **`/mæp aʊɾ-ə ˈkʌpəl-ə/`** ("map oud-uh cuppl-uh") — *`out a` nối thành `/aʊɾə/`, `couple of` rút gọn thành `/ˈkʌpələ/`*.
 - **`What kind of adjustment`** → nghe như **`/wʌt ˈkaɪndəv əˈdʒʌstmənt/`** ("what kinda-vuh-justment") — *`kind of` lướt thành `kinda`, nối trực tiếp sang nguyên âm `/ə/` của `adjustment`*.
 
@@ -221,7 +221,7 @@
 2. Bạn dẫn mình đi qua lập luận chỗ này chút được không? Mình băn khoăn không biết cách kia có gọn hơn không. → **Could you walk me through the reasoning here? I'm wondering if the other approach might be cleaner.**
 3. Mình muốn chia sẻ nhanh một góp ý thẳng thắn khi buổi họp còn mới nhé. → **I wanted to share a quick piece of candid feedback while the meeting's still fresh.**
 4. Mình biết bạn không cố ý vậy đâu, mình chỉ nhắc để tụi mình phối hợp nhịp nhàng hơn ở lần tới. → **I know you didn't mean it that way—I'm just bringing it up so we stay in sync next time.**
-5. Lần sau có yêu cầu phát sinh, mình cứ hẹn trao đổi riêng rồi phản hồi trong 24 giờ được không? → **Next time an ad-hoc ask comes up, could we take it offline and circle back within 24 hours?**
+5. Lần sau có yêu cầu phát sinh, mình cứ hẹn trao đổi riêng rồi phản hồi trong 24 giờ được không? → **Next time a custom / last-minute ask comes up, could we take it offline and circle back within 24 hours?**
 
 ---
 
@@ -251,7 +251,7 @@
 
 ### Hội thoại mẫu sát đời thật
 - **A (Claire - VP of Engineering):** Hey Tuan, got a sec? I wanted to circle back on the incident report from yesterday's outage. *(Chào Tuấn, rảnh một giây không? Chị muốn trao đổi lại về bản báo cáo sự cố vụ sập hệ thống hôm qua.)*
-- **B (Tuan - Backend Engineer):** Yeah, of course. Come on in—or we can hop on Zoom right now. *(Dạ được chứ. Chị nói đi—hoặc mình lên Zoom ngay bây giờ cũng được.)*
+- **B (Tuan - Backend Engineer):** Yeah, of course—want me to send a Zoom link right now? *(Dạ được chứ—chị muốn em gửi link Zoom ngay bây giờ không ạ?)*
 - **A (Claire):** Look, I'm not here to point fingers—bugs happen. What concerned me more was that we didn't hear about the degraded performance until a customer tweeted about it two hours later. *(Nghe này, chị không đến để đổ lỗi—lỗi phần mềm là chuyện bình thường. Điều làm chị lo hơn là tụi mình chẳng nghe báo cáo gì về việc hệ thống chạy chậm mãi cho đến khi khách hàng đăng Twitter hai tiếng sau đó.)*
 - **B (Tuan):** Honestly, Claire, that's completely on me. I saw the latency spike around 2 PM and thought I could hotfix it quietly before anyone noticed. Looking back, I totally dropped the ball on comms. *(Thật lòng thì chị Claire, vụ đó hoàn toàn là lỗi của em. Em thấy độ trễ vọt lên lúc khoảng 2 giờ chiều và nghĩ mình có thể vá nóng âm thầm trước khi ai kịp để ý. Nhìn lại thì em đã hoàn toàn sơ suất ở khâu truyền thông.)*
 - **A (Claire):** I really appreciate you owning that straight up. In those moments, over-communicating early is way better than trying to be a hero quietly. *(Chị rất đánh giá cao việc em nhận trách nhiệm thẳng thắn như vậy. Trong những lúc đó, báo sớm và báo kỹ còn tốt hơn nhiều so với việc âm thầm tự làm anh hùng.)*

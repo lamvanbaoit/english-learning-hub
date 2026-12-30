@@ -36,7 +36,7 @@
 ### Hội thoại mẫu sát đời thật
 - **A (Minh - tại quán cà phê đông khách):** Hey, sorry—is anyone sitting here? *(Chào bạn, xin lỗi chút—ghế này có ai ngồi chưa nhỉ?)*
 - **B (Chloe - đang đọc sách):** Oh, no, go right ahead! I'll just move my bag. *(Ồ không đâu, bạn cứ ngồi tự nhiên nhé! Để mình dời túi sang bên.)*
-- **A (Minh):** Thanks! By the way, I couldn't help noticing you're reading *Atomic Habits*. Are you liking it so far? *(Cảm ơn nhé! À tiện thể, mình lỡ liếc thấy bạn đang đọc cuốn Atomic Habits. Bạn thấy cuốn đó hay không?)*
+- **A (Minh):** Thanks! By the way, I couldn't help noticing you're reading *Atomic Habits*. How are you liking it so far? *(Cảm ơn nhé! À tiện thể, mình lỡ liếc thấy bạn đang đọc cuốn Atomic Habits. Bạn thấy cuốn đó hay không?)*
 - **B (Chloe):** Yeah, actually! I'm usually not big on self-help books, but this one's super practical. Have you read it? *(Ừ, hay thật đấy! Bình thường mình không mê sách kỹ năng lắm, nhưng cuốn này siêu thực tế. Bạn đọc rồi à?)*
 - **A (Minh):** I did, last year—it's actually the only reason I still go to the gym. I'm Minh, by the way. *(Đọc rồi, năm ngoái—nó thực sự là lý do duy nhất khiến mình vẫn còn đi tập gym đấy. À, mình là Minh.)*
 - **B (Chloe):** Haha, fair enough! I'm Chloe. Do you come to this café a lot, or just trying it out? *(Haha, hợp lý ghê! Mình là Chloe. Bạn hay ra quán này lắm à, hay mới ghé thử thôi?)*
@@ -44,10 +44,10 @@
 - **B (Chloe):** Good to know! I'll definitely try that next time. *(Biết thêm một món ngon rồi! Lần sau nhất định mình sẽ thử.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What did you get?`** → nghe như **`wʌdʒə ɡet`** — *"whadja get?"* (`did + you` hợp nhất thành âm `/dʒə/` rất nhanh).
-- **`Mind if I join you?`** → nghe như **`maɪn-dɪ-faɪ dʒɔɪn-jə`** — *âm `/d/` của `mind` nối mượt sang `if I`, còn `you` giảm âm nhẹ thành `/jə/`*.
-- **`I'm kind of a regular`** → nghe như **`aɪm kaɪn-də-və reɡ-jə-lər`** — *`kind of a` đọc dính thành 3 âm tiết lướt `kinda-va`*.
-- **`Are you liking it so far?`** → nghe như **`ər-jə laɪ-kɪŋ-ɪt soʊ fɑːr`** — *`Are you` giảm tối đa thành `/ərjə/`, `liking it` nối âm `/ŋɪt/`*.
+- **`What did you get?`** → nghe như **`Whad-ja get?`** (`/ˈwʌdʒə ɡɛt/`) — *`did + you` hợp nhất thành âm `/dʒə/` rất nhanh.*
+- **`Mind if I join you?`** → nghe như **`Mine-dif-I join-yuh?`** (`/maɪnˈdɪfaɪ ˈdʒɔɪnjə/`) — *Âm `/d/` của `mind` nối mượt sang `if I`, còn `you` giảm âm nhẹ thành `/jə/`.*
+- **`I'm kind of a regular`** → nghe như **`I'm kin-da-vuh reg-yuh-ler`** (`/aɪm ˈkaɪndəvə ˈrɛɡjələr/`) — *`kind of a` đọc dính thành 3 âm tiết lướt `kinda-va`.*
+- **`How are you liking it so far?`** → nghe như **`How-er-yuh li-kin-it so far?`** (`/haʊərjə ˈlaɪkɪnɪt soʊ fɑːr/`) — *`are you` giảm tối đa thành `/ərjə/`, đuôi `-ing` rút `/ɪŋ/` thành `/ɪn/` và nối sang `it`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Hỏi tuổi, tình trạng hôn nhân hoặc mức lương ngay lần đầu gặp** (`How old are you? Are you married?`) → ✅ **Hỏi về sở thích, công việc chung hoặc bối cảnh hiện tại** (`So what do you do?` / `How are you finding the city?`) — *Với người phương Tây, hỏi tuổi hay chuyện lập gia đình ngay lần đầu là xâm phạm đời tư nghiêm trọng.*
@@ -102,10 +102,10 @@
 - **A (Minh):** Yeah, sounds good—I'll text you the address later. Looking forward to it! *(Ừ, hợp lý đấy—lát mình nhắn địa chỉ qua nha. Mong tới thứ Sáu ghê!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Would you wanna grab a drink?`** → nghe như **`wʊdʒə wɑːnə ɡræ-bə drɪŋk`** — *`Would you` dính thành `/wʊdʒə/`, `want to` thành `/wɑːnə/`, `grab a` nối âm `/ɡræbə/`*.
-- **`What does your week look like?`** → nghe như **`wʌts-jər wiːk lʊk laɪk`** — *`What does` thường nuốt gọn gần như `What's` khi nói nhanh*.
-- **`Sounds like a plan`** → nghe như **`saʊnz laɪ-kə plæn`** — *`like a` nối âm thành `/laɪkə/`*.
-- **`Looking forward to it`** → nghe như **`lʊ-kɪn fɔːr-wərd tuː-wɪt`** — *đuôi `-ing` hay đọc nhẹ thành `-in`, `to it` có âm lướt `/w/` ở giữa*.
+- **`Would you wanna grab a drink?`** → nghe như **`Wou-ja wan-na gra-buh drink?`** (`/ˈwʊdʒə ˈwɑːnə ˈɡræbə drɪŋk/`) — *`Would you` dính thành `/ˈwʊdʒə/`, `want to` thành `/ˈwɑːnə/`, `grab a` nối âm `/ˈɡræbə/`.*
+- **`What does your week look like?`** → nghe như **`Wha-duz-yer week look like?`** (`/ˈwʌɾəzjər wiːk lʊk laɪk/` hoặc `/ˈwʌtsjər wiːk lʊk laɪk/`) — *`What does` nối flap T thành `/ˈwʌɾəz/` (khi nói rất nhanh có thể nuốt gần như `What's` `/ˈwʌts/`), `your` giảm nhẹ thành `/jər/`.*
+- **`Sounds like a plan`** → nghe như **`Sounz like-uh plan`** (`/saʊnz ˈlaɪkə plæn/`) — *Âm `/d/` trong `sounds` bị nuốt giữa `/n/` và `/z/`, `like a` nối âm thành `/ˈlaɪkə/`.*
+- **`Looking forward to it`** → nghe như **`Loo-kin for-werd too-wit`** (`/ˈlʊkɪn ˈfɔːrwərd ˈtuːwɪt/`) — *Đuôi `-ing` rút `/ɪŋ/` thành `/ɪn/`, `to it` có âm lướt `/w/` nối mượt ở giữa.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "I want to ask you go out"** → ✅ **Nói "Would you like to go out sometime?" hoặc "I'd love to take you out"** — *Sai cấu trúc `ask someone TO do something` và nghe thiếu tự nhiên nếu tự nói "I want to ask you out".*
@@ -135,7 +135,7 @@
 
 ### Cụm câu bản xứ cốt lõi
 - **Khen phong cách, diện mạo (an toàn & tinh tế):**
-  - **`I love your [jacket / glasses / vibe]! Where'd you get it?`** `[Thân mật / Bản xứ hay dùng]` — *Mình mê [cái áo khoác / cặp kính / năng lượng] của bạn quá! Bạn mua ở đâu thế?* *(Kèm câu hỏi nhỏ biến lời khen thành câu chuyện)*
+  - **`I love your [jacket / bag / watch]! Where'd you get it?`** `[Thân mật / Bản xứ hay dùng]` — *Mình mê [cái áo khoác / cái túi / chiếc đồng hồ] của bạn quá! Bạn mua ở đâu thế?* *(Với đồ số nhiều như `glasses / shoes` dùng `Where'd you get them?`; nếu khen năng lượng chỉ nói `I love your vibe!`)*
   - **`That color looks really great on you.`** `[Trung tính / Duyên dáng]` — *Màu đó hợp với bạn lắm luôn.* *(Cực kỳ lịch sự và dễ làm người nghe vui)*
   - **`You look great tonight!`** `[Thân mật / Hẹn hò]` — *Tối nay trông bạn rạng rỡ/đỉnh lắm đấy!* *(Câu mở đầu hoàn hảo khi gặp mặt buổi hẹn)*
 - **Khen tính cách, năng lực & cảm giác khi ở bên:**
@@ -157,10 +157,10 @@
 - **B (Minh):** Haha, I try! Good to know my terrible jokes are actually landing. *(Haha, mình cũng cố gắng lắm! Biết mấy câu đùa nhạt của mình vẫn có người cười là mừng rồi.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Where'd you get it?`** → nghe như **`werdʒə ɡe-dɪt`** — *`Where did you` rút gọn thành `/werdʒə/`, `get it` có âm `t` biến thành flap-t `/d/` kiểu Mỹ*.
-- **`That's so sweet of you to say`** → nghe như **`ðæts soʊ swiː-dəv-jə tə seɪ`** — *`sweet of you` nối mượt `/swiːdəvjə/`, `to` giảm thành `/tə/`*.
-- **`You're gonna make me blush`** → nghe như **`jər ɡʌnə meɪk mi blʌʃ`** — *`You're` đọc lướt `/jər/`, `going to` thành `/ɡʌnə/`*.
-- **`Right back at you`** → nghe như **`raɪt bæ-kætʃə`** — *`back at you` dính liền, `t + y` chuyển thành `/tʃ/` nghe như "ba-katcha"*.
+- **`Where'd you get it?`** → nghe như **`Wher-ja ge-dit?`** (`/ˈwɛrdʒə ˈɡɛɾɪt/`) — *`Where did you` rút gọn thành `/ˈwɛrdʒə/`, âm `/t/` trong `get it` biến thành flap T (`/ɾ/`) kiểu Mỹ.*
+- **`That's so sweet of you to say`** → nghe như **`That's so swee-duv-yuh tuh say`** (`/ðæts soʊ ˈswiːɾəvjə tə seɪ/`) — *`sweet of you` nối mượt qua flap T thành `/ˈswiːɾəvjə/`, `to` giảm thành `/tə/`.*
+- **`You're gonna make me blush`** → nghe như **`Yer gun-na make me blush`** (`/jər ˈɡʌnə meɪk mi blʌʃ/`) — *`You're` đọc lướt `/jər/`, `going to` thành `/ˈɡʌnə/`.*
+- **`Right back at you`** → nghe như **`Righ-ba-katcha`** (`/raɪʔ ˈbækætʃə/`) — *Âm `/t/` cuối `right` chặn nhẹ (`/ʔ/`), `back at you` dính liền, `/t/ + /j/` đồng hóa thành `/tʃ/` nghe như "ba-katcha".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Phản xạ từ chối lời khen kiểu Á Đông: "No, no, I'm so ugly / It's very cheap"** → ✅ **Mỉm cười nói "Thank you, I appreciate that!" trước, rồi mới kể thêm chi tiết nếu muốn** — *Trong văn hóa Anh-Mỹ, bác bỏ lời khen có thể khiến đối phương cảm thấy bị phũ hoặc đánh giá thấp gu thẩm mỹ của họ.*
@@ -213,10 +213,10 @@
 - **A (Minh):** Oh, you're gonna love it. If you ever want food recommendations, I've got a whole list saved on my phone. *(Ồ, bạn sẽ mê tít cho xem. Nếu lúc nào cần gợi ý quán ăn, mình có nguyên một danh sách lưu sẵn trong điện thoại luôn.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What do you usually get up to?`** → nghe như **`wʌ-də-jə juːʒ-li ɡe-dʌp tuː`** — *`What do you` rút còn `/wʌdəjə/`, `usually` hay lướt còn 2 âm tiết `/juːʒli/`, `get up` nối âm flap-t `/ɡedʌp/`*.
-- **`I'm more of a city explorer`** → nghe như **`aɪm mɔː-rə-və sɪ-di ɪk-splɔː-rər`** — *`more of a` nối liền `/mɔːrəvə/`, `city` đọc âm `t` nhẹ như `d`*.
-- **`Anything fun coming up?`** → nghe như **`e-ni-θɪŋ fʌn kʌ-mɪ-ŋʌp`** — *`coming up` nối âm `/ŋʌp/` rất mượt*.
-- **`Kind of thing`** → nghe như **`kaɪn-də θɪŋ`** — *chữ `f` trong `of` biến mất hoàn toàn khi đứng trước phụ âm `th`*.
+- **`What do you usually get up to?`** → nghe như **`Wha-da-yuh yoo-zhuh-lee ge-dup too?`** (`/ˈwʌɾəjə ˈjuːʒəli ɡɛˈɾʌp tuː/`) — *`What do you` rút còn `/ˈwʌɾəjə/`, `usually` đọc lướt thành `/ˈjuːʒəli/`, `get up` nối âm flap T (`/ɾ/`) thành `/ɡɛˈɾʌp/`.*
+- **`I'm more of a city explorer`** → nghe như **`I'm mo-ruv-uh si-dee explorer`** (`/aɪm ˈmɔːrəvə ˈsɪɾi ɪkˈsplɔːrər/`) — *`more of a` nối liền `/ˈmɔːrəvə/`, `city` đọc âm `/t/` thành flap T (`/ɾ/`).*
+- **`Anything fun coming up?`** → nghe như **`En-ee-thing fun cu-ming-up?`** (`/ˈɛniθɪŋ fʌn ˈkʌmɪŋʌp/`) — *`coming up` nối âm `/ŋʌp/` rất mượt.*
+- **`Kind of thing`** → nghe như **`Kin-da thing`** (`/ˈkaɪndə θɪŋ/`) — *Âm `/v/` trong `of` biến mất hoàn toàn khi đứng trước phụ âm `/θ/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Hỏi dồn như phỏng vấn mà không chia sẻ lại về bản thân** → ✅ **Dùng quy tắc "bóng bàn": nghe, phản hồi ngắn, chia sẻ một mẩu chuyện của mình rồi mới hỏi tiếp** — *Cuộc trò chuyện tốt là hai chiều; chỉ hỏi mà không kể khiến đối phương thấy như đang bị thẩm vấn.*
@@ -224,7 +224,7 @@
 - ❌ **Hỏi "Why are you still single?"** → ✅ **Tránh hỏi câu này; nếu muốn biết đối phương đang tìm gì trong mối quan hệ, đợi khi đủ thân hãy hỏi nhẹ** (`What are you looking for right now?`) — *"Why are you still single?" dễ tạo cảm giác bị phán xét như thể họ có khuyết điểm.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
-1. Cuối tuần bạn thường làm gì để thư giãn? → **What do you usually get up to on the weekends?**
+1. Cuối tuần bạn thường làm gì để thư giãn? → **What do you usually do to unwind on the weekends?**
 2. Dạo này bạn đang mê thứ gì thế? → **What are you really into these days?**
 3. Bạn là kiểu lên kế hoạch trước hay kiểu tùy cơ ứng biến? → **Are you more of a planner, or do you just go with the flow?**
 4. Sắp tới bạn có kế hoạch gì vui không? → **Do you have anything fun coming up?**
@@ -270,10 +270,10 @@
   - **C (Người quen):** Totally get it! Here, let me pull up my profile. *(Quá hiểu luôn! Đây, để mình mở trang cá nhân ra.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Can I take a rain check?`** → nghe như **`kə-naɪ teɪ-kə reɪn tʃek`** — *`Can I` đọc nhẹ thành `/kənaɪ/`, `take a` nối âm `/teɪkə/`*.
-- **`I'm gonna sit this one out`** → nghe như **`aɪm ɡʌnə sɪt ðɪs wʌ-naʊt`** — *`one out` nối âm mượt thành `/wʌnaʊt/`*.
-- **`Before I head out`** → nghe như **`bɪ-fɔː-raɪ he-daʊt`** — *`before I` nối âm `/r/`, `head out` nối âm `/d/`*.
-- **`We should definitely do this again`** → nghe như **`wi ʃʊd de-fɪ-nət-li duː ðɪ-sə-ɡen`** — *`this again` nối âm `/s/` sang `/ə/`*.
+- **`Can I take a rain check?`** → nghe như **`K'n-I tay-kuh rain check?`** (`/kənaɪ ˈteɪkə ˈreɪn tʃɛk/`) — *`Can I` đọc nhẹ thành `/kənaɪ/`, `take a` nối âm `/ˈteɪkə/`.*
+- **`I'm gonna sit this one out`** → nghe như **`I'm gun-na si-this wu-nout`** (`/aɪm ˈɡʌnə ˈsɪʔ ðɪs wʌˈnaʊt/`) — *Âm `/t/` cuối `sit` chặn nhẹ (`/ʔ/`), `one out` nối âm mượt thành `/wʌˈnaʊt/`.*
+- **`Before I head out`** → nghe như **`B'fo-rI he-dout`** (`/bɪˈfɔːraɪ hɛˈɾaʊt/`) — *`before I` nối âm `/r/`, `head out` nối âm qua flap T (`/ɾ/`).*
+- **`We should definitely do this again`** → nghe như **`We should def-in-it-lee do thi-suh-gen`** (`/wi ʃʊd ˈdɛfɪnətli duː ðɪsəˈɡɛn/`) — *`this again` nối âm `/s/` sang `/ə/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "Maybe next time" khi thật ra không muốn đi, hoặc giữ im lặng hoàn toàn ("ghosting")** → ✅ **Nếu bận thật hãy đề xuất lịch mới; nếu không muốn hẹn hò nữa hãy nói nhẹ nhàng nhưng dứt khoát** (`I didn't feel a spark, wishing you the best!`) — *Sự chân thành lịch sự luôn được tôn trọng hơn việc để đối phương đoán già đoán non.*
@@ -292,8 +292,8 @@
 ## Tổng kết & Thử thách thực chiến Chủ đề 16
 
 - **Checklist tự kiểm tra:**
-  - Biết mở lời tự nhiên từ bối cảnh xung quanh thay vì hỏi dồn tên, tuổi, quê quán.
-  - Biết rủ đi cà phê/ăn tối không áp lực và chốt ngày giờ bằng cụm `What does your ... look like?`, `Does ... work for you?`.
-  - Biết khen ngợi tinh tế và tự tin đáp lại lời khen bằng `Thank you` thay vì chối phắt.
-  - Biết từ chối khéo (`rain check`, `sit this one out`, `didn't feel a spark`) hoặc đề nghị giữ liên lạc gọn gàng.
+  - [ ] Biết mở lời tự nhiên từ bối cảnh xung quanh thay vì hỏi dồn tên, tuổi, quê quán.
+  - [ ] Biết rủ đi cà phê/ăn tối không áp lực và chốt ngày giờ bằng cụm `What does your ... look like?`, `Does ... work for you?`.
+  - [ ] Biết khen ngợi tinh tế và tự tin đáp lại lời khen bằng `Thank you` thay vì chối phắt.
+  - [ ] Biết từ chối khéo (`rain check`, `sit this one out`, `didn't feel a spark`) hoặc đề nghị giữ liên lạc gọn gàng.
 - **Thử thách Role-play 2 phút:** Bạn đang đứng xếp hàng mua cà phê tại một hội chợ cuối tuần ở London và thấy người đứng trước mang một chiếc máy ảnh phim cực đẹp. Hãy: (1) bắt chuyện bằng lời khen tự nhiên về chiếc máy ảnh, (2) giới thiệu bản thân và hỏi sở thích cuối tuần của họ, (3) rủ họ hôm nào đi cà phê hoặc dạo phố chụp ảnh chung, và (4) xin Instagram để giữ liên lạc trước khi tách ra.

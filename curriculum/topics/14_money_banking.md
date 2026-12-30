@@ -39,7 +39,7 @@
 - **A:** Yep, I brought my passport, my lease agreement, and my job offer letter. *(Có chứ, mình mang theo hộ chiếu, hợp đồng thuê nhà với thư mời nhận việc đây.)*
 - **B:** Perfect, that's everything we need. We have an Everyday Checking account that comes with a debit card and free ATM withdrawals. *(Tuyệt, thế là đủ hết rồi. Bên mình có tài khoản Everyday Checking đi kèm thẻ ghi nợ và rút tiền ATM miễn phí.)*
 - **A:** Sounds good! Quick question — is there a monthly maintenance fee on that? *(Nghe ổn đấy! Cho mình hỏi nhanh — tài khoản đó có phí duy trì hàng tháng không?)*
-- **B:** Normally it's $10 a month, but it's waived as long as you have direct deposit from your employer or keep a $1,500 minimum balance. *(Bình thường là 10 đô mỗi tháng, nhưng sẽ được miễn miễn là bạn nhận lương chuyển khoản trực tiếp từ công ty hoặc giữ số dư tối thiểu 1.500 đô.)*
+- **B:** Normally it's $10 a month, but it's waived as long as you have direct deposit from your employer or keep a $1,500 minimum balance. *(Bình thường là 10 đô mỗi tháng, nhưng sẽ được miễn phí nếu bạn nhận lương chuyển khoản trực tiếp từ công ty hoặc giữ số dư tối thiểu 1.500 đô.)*
 - **A:** Oh, nice, my salary will be direct deposit anyway. And how long will it take for the physical card to arrive? *(Ồ, hay quá, đằng nào lương mình cũng nhận chuyển khoản trực tiếp. Với mất bao lâu thì thẻ cứng giao tới nơi ạ?)*
 - **B:** Usually five to seven business days, though you can add the digital card to Apple Pay right away. *(Thường là 5 đến 7 ngày làm việc, nhưng bạn có thể thêm thẻ ảo vào Apple Pay dùng ngay lập tức luôn.)*
 
@@ -47,7 +47,7 @@
 - **`I'd like to open`** → nghe như **`I'd like-tuh open`** (`/aɪd laɪktə ˈoʊpən/`) — *`to` giảm âm thành /tə/, nối nhanh sau `like`.*
 - **`proof of address`** → nghe như **`proo-fuv address`** (`/pruːfəv ˈædrɛs/`) — *Âm /f/ của `proof` nối thẳng sang `of` (/əv/). Lưu ý: người Mỹ hay nhấn âm 1 (`Á-dress`), người Anh nhấn âm 2 (`a-DRÉSS`).*
 - **`as long as you have`** → nghe như **`uz long-uz ya have`** (`/əz lɔːŋəz jə hæv/`) — *Cả hai chữ `as` đều giảm mạnh thành /əz/, nối liền với `long`.*
-- **`five to seven business days`** → nghe như **`five-da seven biz-ness days`** (`/faɪvɾə ˈsɛvən ˈbɪznəs deɪz/`) — *`business` chỉ có 2 âm tiết (`biz-ness`), tuyệt đối không đọc 3 âm "bu-si-ness".*
+- **`five to seven business days`** → nghe như **`five-tuh seven biz-ness days`** (`/faɪvtə ˈsɛvən ˈbɪznəs deɪz/`) — *`to` giảm âm thành `/tə/` sau phụ âm `/v/` (không có flap T sau phụ âm); `business` chỉ có 2 âm tiết (`biz-ness`), tuyệt đối không đọc 3 âm "bu-si-ness".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **I want to make an ATM card.** → ✅ **I'd like to apply for a debit card.** — *Người Việt hay gọi chung là "thẻ ATM", nhưng bản xứ phân biệt rất rạch ròi: `debit card` (thẻ ghi nợ trừ tiền trực tiếp trong tài khoản) và `credit card` (thẻ tín dụng).*
@@ -102,8 +102,8 @@
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`take out`** → nghe như **`tay-kout`** (`/teɪˈkaʊt/`) — *Âm /k/ nối sang `out`, nhấn trọng âm ở `out`.*
 - **`on top of that`** → nghe như **`on tah-puv that`** (`/ɑːn ˈtɑːpəv ðæt/`) — *`top` nối thẳng sang `of` (/əv/).*
-- **`count that out for you`** → nghe như **`coun-tha-dout fer yuh`** (`/kaʊnt ðæɾaʊt fərjə/`) — *`that out` nối bằng flap T thành `thadout`, `for you` giảm thành `fer yuh`.*
-- **`Could I get that`** → nghe như **`Coo-dai ge-that`** (`/kʊɾaɪ ˈɡɛt ðæt/`) — *Âm /d/ của `could` nối thành flap nhẹ với `I`.*
+- **`count that out for you`** → nghe như **`coun-tha-dout fer yuh`** (`/kaʊnʔ ðæɾaʊt fərjə/`) — *Âm `/t/` cuối `count` bị chặn (`/ʔ/`) trước `/ð/`, `that out` nối bằng flap T thành `thadout`, `for you` giảm thành `fer yuh`.*
+- **`Could I get that`** → nghe như **`Coo-dai ge-that`** (`/kʊɾaɪ ˈɡɛʔ ðæt/`) — *Âm `/d/` của `could` nối thành flap nhẹ với `I`, âm `/t/` cuối `get` chặn nhẹ (`/ʔ/`) trước `that`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Can you give me small money?** → ✅ **Could I get smaller bills / some change?** — *Tiếng Anh không nói `small money`. Dùng `smaller bills/notes` (tiền giấy mệnh giá nhỏ) hoặc `change / coins` (tiền lẻ, tiền xu).*
@@ -111,7 +111,7 @@
 - ❌ **When will the money come?** → ✅ **How long will it take for the transfer to go through?** — *Khi nói về giao dịch ngân hàng, dùng `go through` (hoàn tất) hoặc `hit my account` (tiền về tài khoản: "Has the money hit your account yet?").*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
-1. Mình muốn rút 200 đô tiền mặt, lấy chủ yếu tờ 20 đô nhé. → **I'd like to take out $200 in cash, mostly in twenties please.**
+1. Mình muốn rút 200 đô tiền mặt, lấy chủ yếu tờ 20 đô nhé. → **I'd like to take out $200 in cash, mostly in twenties, please.**
 2. Bạn có phiền đổi lẻ tờ 100 đô này giúp mình không? → **Would you mind breaking this hundred for me?**
 3. Tỷ giá hôm nay từ đô Mỹ sang Euro là bao nhiêu, và có tính thêm phí hoa hồng không? → **What's today's exchange rate from USD to Euros, and do you charge a commission?**
 4. Mất bao lâu thì lệnh chuyển khoản quốc tế này sẽ xử lý xong ạ? → **How long will it take for this wire transfer to go through?**
@@ -213,10 +213,10 @@
 - **A:** Now you're talking! I'll bring the coffee and pastries. *(Thế mới đúng ý chứ! Để tớ mang cà phê với bánh ngọt qua.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`cut back on eating out`** → nghe như **`cu-back on ea-ding out`** (`/kʌt ˈbæk ɑːn ˈiːɾɪŋ aʊt/`) — *`cut` chặn âm /t/, `eating` đọc với flap T thành `eading`.*
+- **`cut back on eating out`** → nghe như **`cu-back on ea-ding out`** (`/kʌʔ ˈbæk ɑːn ˈiːɾɪŋ aʊt/`) — *`cut` chặn âm `/t/` (`/ʔ/`), `eating` đọc với flap T thành `eading`.*
 - **`Tell me about it!`** → nghe như **`Tell me-uh-bou-dit!`** (`/ˈtɛlmi əˈbaʊɾɪt/`) — *Thành ngữ cực phổ biến nghĩa là "Khỏi phải nói / Tôi quá hiểu cảnh đó rồi!", nối `about` + `it` qua flap T.*
 - **`Tell you what`** → nghe như **`Tell-ya what`** (`/ˈtɛljə wʌt/`) — *Cụm dẫn chuyện rất tự nhiên trước khi đưa ra đề xuất mới.*
-- **`sixty bucks`** → nghe như **`six-tee bucks`** (`/ˈsɪksti bʌks/`) — *Trong đời sống ở Mỹ/Canada/Úc, bản xứ dùng **`bucks`** (đô) nhiều gấp nhiều lần `dollars`; ở Anh dùng **`quid`** (bảng).*
+- **`come over to my place`** → nghe như **`cu-mover tuh my place`** (`/kʌˈmoʊvər tə maɪ pleɪs/`) — *Âm `/m/` cuối `come` nối thẳng sang nguyên âm `/oʊ/` của `over`, còn `to` giảm nhẹ thành `/tə/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **I'm saving money to buy a new laptop.** *(Đúng ngữ pháp nhưng hơi sách giáo khoa)* → ✅ **I'm saving up for a new laptop.** — *Thêm `up for` ngay lập tức biến câu nói thành tiếng Anh bản xứ 100%.*

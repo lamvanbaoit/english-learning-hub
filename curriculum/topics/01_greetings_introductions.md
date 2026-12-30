@@ -45,22 +45,22 @@
 - **A (Minh):** For sure! I'll shoot you a text later today. *(Chắc chắn rồi! Lát nữa trong ngày mình nhắn tin cho cậu nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`How's it going?`** → nghe như **`/haʊzɪt ɡoʊɪn/` ("how-zit goin'?")** — *Âm `/z/` của "how's" nối thẳng sang "it", còn đuôi `-ing` thường nuốt âm `/ŋ/` thành `/n/`.*
-- **`What are you doing?`** → nghe như **`/wʌdəjə duːɪn/` ("whaddaya doin'?")** — *Cụm "what are you" bị nén cực nhanh thành 3 âm tiết lướt, âm `/t/` biến thành flap `/d/`.*
+- **`How's it going?`** → nghe như **`/haʊzɪʔ ɡoʊɪn/` ("how-zi' goin'?")** — *Âm `/z/` của "how's" nối thẳng sang "it" (chặn âm `/t/` bằng glottal stop `/ʔ/` trước `/ɡ/`), còn đuôi `-ing` thường nuốt âm `/ŋ/` thành `/n/`.*
+- **`What are you doing?`** → nghe như **`/wʌɾəjə duːɪn/` ("whaddaya doin'?")** — *Cụm "what are you" bị nén cực nhanh thành 3 âm tiết lướt, âm `/t/` biến thành flap T `/ɾ/`.*
 - **`How have you been?`** → nghe như **`/haʊvjə bɪn/` ("howv-ya bin?")** — *"have" rút gọn còn `/v/`, "you" lướt thành `/jə/`, còn "been" ở tiếng Anh-Mỹ đọc ngắn là `/bɪn/`.*
 - **`Good to see you`** → nghe như **`/ɡʊtə siːjə/` ("good-ta see-ya")** — *Âm `/d/` của "good" nuốt gọn vào âm `/t/` của "to", "you" hạ giọng thành `/jə/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Đáp "I'm fine" bằng giọng đều đều khi được hỏi "How are you?"** → ✅ **Đáp "Pretty good, thanks! And you?" hoặc "Doing well, how about you?"** — *Với người bản xứ, chỉ trả lời cộc lốc "I'm fine" nghe có vẻ đang bực bội, chán nản hoặc không muốn nói chuyện.*
 - ❌ **Hỏi "Have you eaten yet?" (Bạn ăn cơm chưa?) để chào** → ✅ **Dùng "Hey, how's it going?" hoặc "How's your day going?"** — *Nếu hỏi "Have you eaten yet?" với người bản xứ, họ sẽ tưởng bạn đang định mời họ đi ăn!*
-- ❌ **Trả lời "I'm good" khi được hỏi "What's up?"** → ✅ **Trả lời "Not much, just [đang làm gì đó]. What about you?"** — *"What's up?" có nghĩa là "Có chuyện gì đang diễn ra?", không phải "Bạn khỏe không?".*
+- ❌ **Trả lời "I'm good" khi được hỏi "What's up?"** → ✅ **Trả lời "Not much, just [đang làm gì đó]. What about you?"** — *"What's up?" có nghĩa là "Có chuyện gì đang diễn ra?" chứ không phải "Bạn khỏe không?". Dù ngoài đời người Mỹ đôi khi vẫn buột miệng đáp nhanh "Good, you?", cách đáp chuẩn nghĩa và tự nhiên nhất vẫn là "Not much, you?".*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Dạo này cậu thế nào rồi? Lâu lắm không gặp! → **How've you been? It's been ages!**
 2. Cũng ổn lắm, không có gì phàn nàn! Còn bạn thì sao? → **Can't complain! How about yourself?**
 3. Chào buổi sáng, hôm nay của bạn tới giờ ổn chứ? → **Morning! How's your day going so far?**
 4. Chẳng có gì mới cả, vẫn vậy thôi. Còn cậu? → **Not much, same old, same old. You?**
-5. Chào anh, rất vui cuối cùng cũng được gặp anh trực tiếp. → **Hi there, great to finally meet you in person.**
+5. Chào anh, rất vui cuối cùng cũng được gặp anh trực tiếp. → **Hi [Name], great to finally meet you in person.**
 
 ---
 
@@ -103,15 +103,15 @@
 - **B (Liam):** Honestly, loving the food scene here — though the traffic still catches me off guard! *(Thật lòng là mê đồ ăn ở đây lắm — dù kẹt xe vẫn làm mình giật mình hoài!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I don't think we've met`** → nghe như **`/aɪ doʊn θɪŋk wiːv mɛt/` ("I doan think weev met")** — *Âm `/t/` cuối "don't" bị chặn/nuốt trước phụ âm `/θ/`, còn "we have" rút gọn thành `/wiːv/`.*
-- **`What do you do?`** → nghe như **`/wʌdəjə duː/` ("whaddaya do?")** — *Người bản xứ hiếm khi tách từng chữ "what - do - you"; cả cụm nhập thành một nhịp nhanh.*
+- **`I don't think we've met`** → nghe như **`/aɪ doʊnʔ θɪŋk wiːv mɛt/` ("I doan' think weev met")** — *Âm `/t/` cuối "don't" bị chặn hơi (glottal stop `/ʔ/`) trước phụ âm `/θ/`, còn "we have" rút gọn thành `/wiːv/`.*
+- **`What do you do?`** → nghe như **`/wʌɾəjə duː/` ("whaddaya do?")** — *Người bản xứ hiếm khi tách từng chữ "what - do - you"; cả cụm nhập thành một nhịp nhanh với âm flap `/ɾ/`.*
 - **`I'm originally from`** → nghe như **`/aɪm əˈrɪdʒnəli frəm/` ("I'm uh-rij-nuh-lee frum")** — *Âm tiết giữa của "originally" bị nuốt từ 5 âm tiết xuống còn 4 âm tiết, "from" giảm thành `/frəm/`.*
 - **`Nice to meet you`** → nghe như **`/naɪstə miːtʃə/` ("nice-ta mee-cha")** — *Âm `/t/` của "meet" gặp `/j/` của "you" tạo thành âm `/tʃ/` ("cha").*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Tự khai tuổi, tình trạng hôn nhân ngay lần đầu gặp ("I'm 30 and I'm married")** → ✅ **Chỉ nêu tên, lĩnh vực công việc hoặc lý do có mặt ở sự kiện** — *Trong văn hóa phương Tây, tuổi tác và hôn nhân là thông tin riêng tư; chỉ chia sẻ khi câu chuyện tự nhiên dẫn tới.*
 - ❌ **Nói "I work in a company" (quá chung chung)** → ✅ **Nói "I work in [ngành nghề]" hoặc "I work for a [loại công ty]"** — *"I work in a company" không cung cấp thông tin gì và nghe rất dịch word-by-word từ "Mình làm ở công ty".*
-- ❌ **Đọc sai giới từ "I'm a staff of..."** → ✅ **Nói "I'm on the [marketing] team at..." hoặc "I work at..."** — *"Staff" là danh từ tập hợp không đếm được, không bao giờ nói "a staff".*
+- ❌ **Dùng sai danh từ không đếm được "I'm a staff of..."** → ✅ **Nói "I'm on the [marketing] team at..." hoặc "I work at..."** — *"Staff" là danh từ tập hợp không đếm được, không bao giờ nói "a staff".*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Mình nghĩ tụi mình chưa gặp nhau nhỉ — mình là Huy. → **I don't think we've met yet — I'm Huy.**
@@ -154,12 +154,12 @@
 - **C (Linh):** Likewise, Rachel! Khánh's told me a lot about the redesign project you're running. *(Em cũng vậy, chị Rachel! Khánh kể em nghe nhiều về dự án thiết kế lại mà chị đang dẫn dắt lắm.)*
 - **B (Rachel):** All good things, I hope! Haha. How's your first week been treating you? *(Hy vọng toàn chuyện tốt nhé! Haha. Tuần đầu tiên của em thấy sao rồi?)*
 - **C (Linh):** Honestly, a bit of information overload, as expected, but everyone's been super welcoming. *(Thật ra hơi quá tải thông tin một chút, đúng như dự đoán, nhưng mọi người cực kỳ nhiệt tình chào đón ạ.)*
-- **A (Khánh):** Alright, I'll let you two chat — I gotta grab my laptop before the 10 o'clock stand-up. *(Thôi để hai chị em nói chuyện nhé — mình phải lấy laptop trước buổi họp ngắn lúc 10 giờ.)*
+- **A (Khánh):** Alright, I'll let you two chat — I gotta grab my laptop before the 10 o'clock stand-up. *(Thôi để hai chị em nói chuyện nhé — em phải lấy laptop trước buổi họp ngắn lúc 10 giờ.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`I'd love for you to meet`** → nghe như **`/aɪd lʌv fərjə tə miːt/` ("I'd love fer-ya ta meet")** — *"for you to" rút gọn liên hoàn thành âm lướt nhẹ, trọng âm rơi vào "love" và "meet".*
 - **`Have you met...?`** → nghe như **`/hævjə mɛt/` ("hav-ya met?")** — *"have" giữ nhẹ, "you" giảm thành `/jə/`.*
-- **`Put a face to the name`** → nghe như **`/pʊdə feɪs tə ðə neɪm/` ("pood-a face ta the name")** — *Âm `/t/` của "put" nằm giữa hai nguyên âm nên biến thành flap `/d/` trong tiếng Anh-Mỹ.*
+- **`Put a face to the name`** → nghe như **`/pʊɾə feɪs tə ðə neɪm/` ("puh-da face ta the name")** — *Âm `/t/` của "put" nằm giữa hai nguyên âm nên biến thành flap T `/ɾ/` trong tiếng Anh-Mỹ.*
 - **`I'll let you two chat`** → nghe như **`/aɪl lɛtʃə tuː tʃæt/` ("I'll let-cha two chat")** — *`/t/` + `/j/` ở "let you" đồng hóa thành âm `/tʃ/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -210,10 +210,10 @@
 - **B (Emily):** Yeah, sounds good. *(Ừ, hợp lý đấy.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Get up to anything fun?`** → nghe như **`/ɡɛdʌp tuː ˈɛniθɪŋ fʌn/` ("ged-up too anything fun?")** — *Âm `/t/` của "get" nối sang "up" thành flap `/d/`, nghe thành "ged-up".*
-- **`Got any plans?`** → nghe như **`/ɡɑːdɛni plænz/` ("god-eny plans?")** — *"got" + "any" nối mượt thành một cụm, người bản xứ lược hẳn "Have you" ở đầu câu.*
+- **`Get up to anything fun?`** → nghe như **`/ɡɛɾʌp tu ˈɛniθɪŋ fʌn/` ("ged-up tu anything fun?")** — *Âm `/t/` của "get" nối sang "up" thành flap T `/ɾ/` ("ged-up"), còn "to" đứng trước nguyên âm đọc lướt ngắn thành `/tu/`.*
+- **`Got any plans?`** → nghe như **`/ɡɑːɾɛni plænz/` ("god-eny plans?")** — *"got" + "any" nối mượt bằng flap T `/ɾ/` thành một cụm, người bản xứ lược hẳn "Have you" ở đầu câu.*
 - **`How about you?`** → nghe như **`/haʊ baʊtʃuː/` ("how-bow-choo?")** — *Âm `/ə/` đầu của "about" gần như biến mất, `/t/` + `/j/` thành `/tʃ/`.*
-- **`Out of nowhere`** → nghe như **`/aʊdə ˈnoʊwɛr/` ("ouda nowhere")** — *"out of" luôn rút gọn thành `/aʊdə/` trong khẩu ngữ nhanh.*
+- **`Out of nowhere`** → nghe như **`/aʊɾə ˈnoʊwɛr/` ("ouda nowhere")** — *"out of" luôn rút gọn thành `/aʊɾə/` với flap T `/ɾ/` trong khẩu ngữ nhanh.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nghe "How was your weekend?" rồi chỉ đáp "Good." rồi im bặt** → ✅ **Dùng công thức 3 bước: Cảm xúc ngắn + 1 chi tiết nhỏ + Hỏi ngược lại** *(VD: "Pretty good, just caught up with some friends. How about yours?")* — *Trả lời một từ làm "chết" cuộc trò chuyện (conversation killer).*
@@ -261,14 +261,14 @@
 - **A (Nam):** Same here! Hey, are you on LinkedIn? Would love to stay in touch. *(Mình cũng vậy! Này, bạn có dùng LinkedIn không? Rất muốn giữ liên lạc đấy.)*
 - **B (Chloe):** Yeah, for sure! Here, let me pull up my QR code real quick. *(Có chứ, chắc chắn rồi! Đây, để mình mở mã QR nhanh nhé.)*
 - **A (Nam):** Awesome, just sent you a request. Well, enjoy the rest of the evening, Chloe! *(Tuyệt, mình vừa gửi lời mời rồi. Thôi, chúc bạn tận hưởng nốt buổi tối vui vẻ nhé, Chloe!)*
-- **B (Chloe):** Thanks, Nam! Lovely meeting you — have a good one! *(Cảm ơn Nam! Rất vui được gặp bạn — về cẩn thận nhé!)*
-- **A (Nam):** You too! Take care! *(Bạn cũng vậy! Bảo trọng nhé!)*
+- **B (Chloe):** Thanks, Nam! Lovely meeting you — have a good one! *(Cảm ơn Nam! Rất vui được gặp bạn — chúc buổi tối vui vẻ nhé!)*
+- **A (Nam):** You too! Take care! *(Bạn cũng vậy! Giữ gìn sức khỏe nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I should probably get going`** → nghe như **`/aɪ ʃəd ˈprɑːbli ɡɛt ɡoʊɪn/` ("I shud prob-lee get goin'")** — *"probably" nói nhanh thường rơi âm giữa thành "prob-lee" hoặc "prolly".*
+- **`I should probably get going`** → nghe như **`/aɪ ʃəd ˈprɑːbli ɡɛʔ ɡoʊɪn/` ("I shud prob-lee ge' goin'")** — *"probably" nói nhanh thường rơi âm giữa thành "prob-lee" hoặc "prolly"; âm `/t/` cuối "get" bị chặn hơi (glottal stop `/ʔ/`) trước `/ɡ/`.*
 - **`Have a good one`** → nghe như **`/hævə ɡʊdwʌn/` ("hav-a good-wun")** — *"have" nối sang "a", cụm "good one" dính liền không bật rõ âm `/d/`.*
-- **`I don't want to keep you`** → nghe như **`/aɪ doʊn wɑːnə kiːpjuː/` ("I doan wanna keep-yoo")** — *"want to" luôn rút thành "wanna" trong giao tiếp nói tự nhiên.*
-- **`Catch you later`** → nghe như **`/kætʃə ˈleɪdər/` ("kat-cha lay-der")** — *`/tʃ/` của "catch" nuốt luôn `/j/` của "you" thành "cha", còn `/t/` trong "later" đọc mềm thành flap `/d/`.*
+- **`I don't want to keep you`** → nghe như **`/aɪ doʊnʔ wɑːnə kiːpjə/` ("I doan' wanna keep-ya")** — *"don't" chặn âm `/t/` thành `/ʔ/`, "want to" rút thành "wanna", còn "you" lướt nhẹ thành `/jə/` ("keep-ya").*
+- **`Catch you later`** → nghe như **`/kætʃə ˈleɪɾər/` ("kat-cha lay-der")** — *`/tʃ/` của "catch" nuốt luôn `/j/` của "you" thành "cha", còn `/t/` trong "later" đọc mềm thành flap T `/ɾ/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Đang nói chuyện bỗng dưng chốt "Okay, bye!" không báo trước** → ✅ **Luôn dùng công thức 3 bước: Từ nối (*Anyway / Well*) + Lý do nhẹ + Lời chúc (*Have a good one!*)** — *Cắt lời đột ngột khiến người bản xứ tưởng bạn đang giận hoặc có chuyện khẩn cấp.*
@@ -280,7 +280,7 @@
 2. Tiếc quá phải ngắt ngang, nhưng mình có cuộc họp lúc 2 giờ. → **Hate to cut this short, but I've got a 2 o'clock meeting.**
 3. Hôm nay hàn huyên với cậu vui lắm! Giữ liên lạc nhé! → **It was really great catching up! Let's stay in touch!**
 4. Chúc bạn mấy ngày còn lại của tuần thật suôn sẻ nhé! → **Have a great rest of your week!**
-5. Thôi mình không giữ chân bạn thêm nữa đâu — về cẩn thận nhé! → **Well, I don't want to keep you any longer — take care!**
+5. Thôi mình không giữ chân bạn thêm nữa đâu — giữ gìn sức khỏe / hẹn gặp lại nhé! → **Well, I don't want to keep you any longer — take care!**
 
 ---
 

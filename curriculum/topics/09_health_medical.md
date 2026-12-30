@@ -23,7 +23,7 @@
   - **`Hi, I'd like to schedule a check-up with Dr. Patel sometime next week.`** `[Lịch sự]` — *Chào bạn, tôi muốn đặt lịch khám tổng quát với bác sĩ Patel vào tuần sau.*
   - **`Are you accepting new patients at the moment?`** `[Lịch sự / Thực chiến]` — *Hiện tại phòng khám có đang nhận bệnh nhân mới không ạ?* *(Cực cần thiết khi bạn mới chuyển đến sống ở nước ngoài)*
   - **`What's the earliest opening you have?`** `[Trung tính / Bản xứ hay dùng]` — *Khung giờ trống sớm nhất bên bạn có là khi nào?*
-  - **`I'm having a really bad toothache—is there any way you could fit me in today?`** `[Khẩn thiết nhưng lịch sự]` — *Tôi bị đau răng dữ dội lắm — có cách nào xếp cho tôi một suất hôm nay được không?* *(fit someone in = squeeze someone in)*
+  - **`I have / I've got a really bad toothache—is there any way you could fit me in today?`** `[Khẩn thiết nhưng lịch sự]` — *Tôi bị đau răng dữ dội lắm — có cách nào xếp cho tôi một suất hôm nay được không?* *(fit someone in = squeeze someone in)*
 - **Hỏi về bảo hiểm, hủy & dời lịch:**
   - **`Do you take Bupa / Blue Cross insurance?`** `[Trung tính]` — *Phòng khám có nhận bảo hiểm Bupa / Blue Cross không?* *(Dùng "take" hoặc "accept" cho bảo hiểm)*
   - **`Something came up—would it be possible to push my appointment back to Thursday?`** `[Lịch sự]` — *Tôi có việc đột xuất — có thể dời lịch hẹn sang thứ Năm giúp tôi được không?*
@@ -41,15 +41,16 @@
 - **B (Bệnh nhân):** Awesome, thanks a ton, Hannah! *(Tuyệt vời, cảm ơn Hannah nhiều lắm!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`How can I help?`** → nghe như **`How kə-nai help?`** `/haʊ kənaɪ help/` — *"can" giảm âm thành /kən/ nối liền sang "I", nghe rất nhanh và nhẹ.*
-- **`We're pretty booked up today`** → nghe như **`Weer pri-dy book-tup təday`** `/wɪər ˈprɪɾi bʊktʌp təˈdeɪ/` — *"booked up" nối âm /t/ sang "up" (nghĩa là kín hết lịch); "pretty" kiểu Mỹ có âm /ɾ/.*
-- **`Works for me`** → nghe như **`Works fə me`** `/wɜːrks fə miː/` — *Cụm cực bản xứ để chốt giờ hẹn (= Giờ đó tiện cho tôi / Tôi đi được), "for" đọc siêu nhẹ.*
-- **`Pull up your file`** → nghe như **`Pu-lup yə file`** `/pʊlʌp jə faɪl/` — *"pull up" nối âm /l/ sang "up" (= mở hồ sơ trên máy tính).*
+- **`How can I help?`** → nghe như **`How kə-nai help?`** (`/haʊ kənaɪ hɛlp/`) — *"can" giảm âm thành /kən/ nối liền sang "I", nghe rất nhanh và nhẹ.*
+- **`We're pretty booked up today`** → nghe như **`Weer pri-dy book-tup təday`** (`/wɪr ˈprɪɾi bʊktʌp təˈdeɪ/`) — *"booked up" nối âm /t/ sang "up" (nghĩa là kín hết lịch); "pretty" kiểu Mỹ có âm /ɾ/.*
+- **`Works for me`** → nghe như **`Works fər me`** (`/wɜːrks fər miː/`) — *Cụm cực bản xứ để chốt giờ hẹn (= Giờ đó tiện cho tôi / Tôi đi được), "for" đọc siêu nhẹ thành /fər/.*
+- **`Pull up your file`** → nghe như **`Pu-lup yər file`** (`/pʊlʌp jər faɪl/`) — *"pull up" nối âm /l/ sang "up" (= mở hồ sơ trên máy tính), "your" giảm âm thành /jər/.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "I want to make an appointment to meet a doctor"** → ✅ **Nói `I'd like to make an appointment to see a doctor`** — *Với bác sĩ/nha sĩ luôn dùng động từ **`see`** (`see a doctor / see the dentist`), không bao giờ dùng `meet`.*
 - ❌ **Đến muộn hoặc bỏ hẹn không báo trước** → ✅ **Nếu không đi được, gọi hủy trước ít nhất 24 giờ (`I need to cancel / reschedule my appointment`)** — *Phòng khám ở Mỹ, Úc, Anh thường phạt phí không đến (*no-show fee / late cancellation fee*) từ $30–$100.*
 - ❌ **Đọc ngày sinh theo kiểu "12/10" mà không nói tên tháng** → ✅ **Đọc rõ tên tháng như `October 12th, 1995`** — *Vì Mỹ viết tháng/ngày (MM/DD) còn Anh/Úc/Việt viết ngày/tháng (DD/MM), đọc rõ tên tháng giúp lễ tân không tra nhầm hồ sơ!*
+- 💡 **Mẹo phân biệt nhanh nơi đi khám:** **`GP` (bác sĩ gia đình) / `Walk-in Clinic` / `Urgent Care`** (khám nhanh bệnh thường, cảm sốt, chấn thương nhẹ, không cần hẹn trước, chi phí thấp) **vs. `ER / Emergency Room`** (chỉ dùng cho cấp cứu nguy kịch như khó thở, đau ngực, tai nạn nặng — ở Mỹ viện phí ER rất cao, dễ lên tới hàng ngàn đô nếu đi nhầm cho bệnh nhẹ!).
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Chào bạn, tôi muốn đặt lịch khám tổng quát với bác sĩ Smith vào tuần sau. → **Hi, I'd like to book a check-up with Dr. Smith sometime next week.**
@@ -97,14 +98,15 @@
 - **B (Bệnh nhân):** None that I know of—just mild seasonal allergies to pollen. *(Theo tôi biết thì không có — chỉ hơi dị ứng phấn hoa theo mùa thôi ạ.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What brings you in today?`** → nghe như **`Whət brings-yoo-win təday?`** `/wʌt brɪŋzjuːwɪn təˈdeɪ/` — *Câu mở màn kinh điển của gần như mọi bác sĩ bản xứ (= Hôm nay bạn bị sao mà đi khám thế?); "you in" nối âm nhẹ /w/.*
-- **`Keeps me up at night`** → nghe như **`Keeps me-yup ət night`** `/kiːps miːjʌp ət naɪt/` — *Cụm cực hay (= khiến tôi thức trắng/không ngủ được); "me up" nối bằng âm lướt /j/.*
-- **`None that I know of`** → nghe như **`None tha-dai no-wəv`** `/nʌn ðæɾaɪ noʊwəv/` — *Câu trả lời siêu bản xứ (= Theo tôi biết thì không); "that I" hóa /ɾ/ thành "tha-dai".*
-- **`Coughing anything up`** → nghe như **`Coffin anything-up`** `/ˈkɒfɪn ˈeniθɪŋʌp/` — *"cough something up" = ho khạc ra đờm/dịch.*
+- **`What brings you in today?`** → nghe như **`Whət brings-yoo-win təday?`** (`/wʌt brɪŋzjuːwɪn təˈdeɪ/`) — *Câu mở màn kinh điển của gần như mọi bác sĩ bản xứ (= Hôm nay bạn bị sao mà đi khám thế?); "you in" nối âm nhẹ /w/.*
+- **`Keeps me up at night`** → nghe như **`Keeps me-yup ət night`** (`/kiːps miːjʌp ət naɪt/`) — *Cụm cực hay (= khiến tôi thức trắng/không ngủ được); "me up" nối bằng âm lướt /j/.*
+- **`None that I know of`** → nghe như **`None tha-dai no-wəv`** (`/nʌn ðæɾaɪ noʊwəv/`) — *Câu trả lời siêu bản xứ (= Theo tôi biết thì không); "that I" hóa /ɾ/ thành "tha-dai".*
+- **`Coughing anything up`** → nghe như **`Caw-fin anything-up`** (`/ˈkɔːfɪn ˈɛniθɪŋʌp/`) — *"cough something up" = ho khạc ra đờm/dịch.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "I am dizzy" hay "I have a headache" cho mọi kiểu mệt mà không phân biệt mức độ** → ✅ **Mô tả cụ thể theo thang đau 1–10 hoặc dùng tính từ chính xác: `dull ache` (âm ỉ), `sharp pain` (nhói), `lightheaded` (choáng nhẹ), `wiped out` (kiệt sức)** — *Bác sĩ phương Tây rất hay hỏi: "On a scale of 1 to 10, how bad is the pain?" (Đau mức mấy trên thang 10?).*
-- ❌ **Quên chuyển đổi độ C sang độ F khi khám ở Mỹ** → ✅ **Luôn nói rõ đơn vị `38 degrees Celsius` (khoảng 100.4°F)** — *Ở Mỹ dùng độ F (98.6°F là bình thường, trên 100.4°F mới là sốt). Nếu chỉ nói "38", y tá Mỹ sẽ ngớ người!*
+- ❌ **Quên chuyển đổi độ C sang độ F khi khám ở Mỹ** → ✅ **Luôn nói rõ đơn vị `38 degrees Celsius` (khoảng 100.4°F)** — *Ở Mỹ dùng độ F, nếu chỉ nói "38" y tá Mỹ sẽ ngớ người!*
+- 💡 **Mẹo quy đổi mốc nhiệt độ sốt nhanh (°C ↔ °F):** **`37°C = 98.6°F` bình thường · `38°C = 100.4°F` bắt đầu sốt · `39°C = 102.2°F` sốt cao** — *Nhớ nhanh 3 mốc này giúp bạn báo tình trạng sốt chuẩn xác ngay khi khám tại Mỹ.*
 - ❌ **Nói "I have a stomachache" khi thực chất là bị tiêu chảy hoặc ngộ độc thực phẩm** → ✅ **Nói rõ `stomach cramps` (đau quặn bụng), `diarrhea` (tiêu chảy), `food poisoning` (ngộ độc thực phẩm) hoặc `upset stomach` (khó chịu/rối loạn tiêu hóa)** — *Mô tả chuẩn giúp bác sĩ kê đúng thuốc ngay lần đầu.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
@@ -151,10 +153,10 @@
 - **B (Bệnh nhân):** Got it. Thanks so much, Doctor! *(Tôi rõ rồi. Cảm ơn bác sĩ nhiều lắm ạ!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Your best bet is...`** → nghe như **`Yə bes-be-dis...`** `/jə bes beɾɪz/` — *Cụm cực kỳ tự nhiên của người bản xứ (= Lựa chọn/cách tốt nhất của bạn là...); "best" mất âm /t/ trước "bet".*
-- **`Over-the-counter meds`** → nghe như **`O-və-thə-cou-nər meds`** `/ˌoʊvərðəˈkaʊnər medz/` — *"Over-the-counter (OTC)" = thuốc mua tự do không cần đơn bác sĩ; "counter" kiểu Mỹ đọc lướt chữ /t/ thành "cou-nər".*
-- **`Isn't letting up`** → nghe như **`I-zənt le-ding-up`** `/ˈɪzənt ˈleɾɪŋʌp/` — *"let up" = dịu xuống / giảm bớt (dùng cho cơn đau, cơn ho, hoặc cơn mưa).*
-- **`Come back for a follow-up`** → nghe như **`Come back fə-rə follo-wup`** `/kʌm bæk fərə ˈfɑːloʊʌp/` — *"for a" rút cực nhanh thành "fə-rə", "follow-up" nối âm /w/.*
+- **`Your best bet is...`** → nghe như **`Yər bes-be-dis...`** (`/jər bɛs bɛɾɪz/`) — *Cụm cực kỳ tự nhiên của người bản xứ (= Lựa chọn/cách tốt nhất của bạn là...); "best" mất âm /t/ trước "bet", "your" giảm còn /jər/.*
+- **`Over-the-counter meds`** → nghe như **`O-vər-thə-cou-nər meds`** (`/ˌoʊvərðəˈkaʊnər mɛdz/`) — *"Over-the-counter (OTC)" = thuốc mua tự do không cần đơn bác sĩ; "counter" kiểu Mỹ đọc lướt chữ /t/ thành "cou-nər".*
+- **`Isn't letting up`** → nghe như **`I-zən' le-ding-up`** (`/ˈɪzənʔ ˈlɛɾɪŋʌp/`) — *"let up" = dịu xuống / giảm bớt (dùng cho cơn đau, cơn ho, hoặc cơn mưa); âm /t/ cuối "isn't" chặn họng nhẹ `/ʔ/`.*
+- **`Come back for a follow-up`** → nghe như **`Come back fə-rə follo-wup`** (`/kʌm bæk fərə ˈfɑːloʊʌp/`) — *"for a" rút cực nhanh thành "fə-rə", "follow-up" nối âm /w/.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Đòi bác sĩ kê kháng sinh ("Please give me antibiotics") khi chỉ bị cảm cúm** → ✅ **Hiểu văn hóa y tế phương Tây: bác sĩ rất hạn chế kê kháng sinh nếu không phải nhiễm khuẩn, hãy hỏi nhẹ `Do I need any prescription medication, or is over-the-counter fine?`** — *Giúp bạn không bị sốc khi đi khám ở nước ngoài về mà bác sĩ chỉ khuyên "uống nhiều nước và nghỉ ngơi".*
@@ -207,10 +209,10 @@
 - **A (Dược sĩ):** Not really, just maybe a tiny bit of dry mouth—so stay hydrated! *(Không đáng kể đâu, có thể hơi khô miệng chút xíu — nhớ uống nhiều nước nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Get me through the workday`** → nghe như **`Ge-mi through thə workday`** `/ɡemi θruː ðə ˈwɜːrkdeɪ/` — *"get someone through something" = giúp ai trụ qua/vượt qua một giai đoạn khó khăn.*
-- **`Works wonders for...`** → nghe như **`Works wun-dərs fə...`** `/wɜːrks ˈwʌndərz fə/` — *Cụm bản xứ cực hay (= có tác dụng thần kỳ/rất hiệu nghiệm cho việc gì).*
-- **`Half the price`** → nghe như **`Haf thə price`** `/hæf ðə praɪs/` — *Chú ý âm /l/ trong "half" hoàn toàn câm.*
-- **`Easier on your stomach`** → nghe như **`Ea-zi-yər on yə stə-mək`** `/ˈiːziər ɑːn jə ˈstʌmək/` — *Cách diễn đạt tự nhiên thay cho "doesn't hurt your stomach" (= dịu/êm bụng hơn).*
+- **`Get me through the workday`** → nghe như **`Ge'-mi through thə workday`** (`/ɡɛʔmi θruː ðə ˈwɜːrkdeɪ/`) — *Âm /t/ cuối "get" chặn họng nhẹ `/ʔ/` trước /m/; "get someone through something" = giúp ai trụ qua/vượt qua một giai đoạn khó khăn.*
+- **`Works wonders for...`** → nghe như **`Works wun-dərz fər...`** (`/wɜːrks ˈwʌndərz fər/`) — *Cụm bản xứ cực hay (= có tác dụng thần kỳ/rất hiệu nghiệm cho việc gì), "for" giảm âm thành /fər/.*
+- **`Half the price`** → nghe như **`Haf thə price`** (`/hæf ðə praɪs/`) — *Chú ý âm /l/ trong "half" hoàn toàn câm.*
+- **`Easier on your stomach`** → nghe như **`Ea-zi-yər on yər stə-mək`** (`/ˈiːziər ɑːn jər ˈstʌmək/`) — *Cách diễn đạt tự nhiên thay cho "doesn't hurt your stomach" (= dịu/êm bụng hơn), "your" giảm thành /jər/.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "eat medicine" hoặc "drink medicine" cho thuốc viên** → ✅ **Luôn dùng `take medicine / take pills / take tablets`** — *Ngay cả thuốc siro dạng lỏng người bản xứ vẫn dùng `take cough syrup`, không nói `drink medicine`!*
@@ -254,16 +256,16 @@
 ### Hội thoại mẫu sát đời thật
 - **A (Nhân viên - gọi/nhắn thoại cho sếp buổi sáng):** Hey Rachel, sorry for the short notice—I woke up with a nasty fever and a splitting headache, so I won't be able to make it in today. *(Chào Rachel, xin lỗi vì báo hơi gấp — sáng nay tôi thức dậy bị sốt nặng với đau đầu như búa bổ nên hôm nay tôi không đi làm được.)*
 - **B (Quản lý):** Oh no, I'm so sorry to hear that! Definitely don't push yourself—just take the day off and rest up. *(Ôi không, tiếc quá! Tuyệt đối đừng cố làm gì nhé — cứ nghỉ hẳn hôm nay dưỡng sức đi.)*
-- **A (Nhân viên):** Thanks for understanding. I already messaged Alex to cover my 10 a.m. client call, and the slide deck is all uploaded in the shared drive. *(Cảm ơn chị đã thông cảm. Tôi đã nhắn Alex đứng lớp cuộc gọi khách hàng lúc 10 giờ giúp rồi, còn bộ slide tôi cũng tải hết lên thư mục chung rồi ạ.)*
+- **A (Nhân viên):** Thanks for understanding. I already messaged Alex to cover my 10 a.m. client call, and the slide deck is all uploaded in the shared drive. *(Cảm ơn chị đã thông cảm. Tôi đã nhắn Alex phụ trách thay tôi cuộc gọi với khách hàng lúc 10 giờ rồi, còn bộ slide tôi cũng tải hết lên thư mục chung rồi ạ.)*
 - **B (Quản lý):** Oh, you're a star—thank you for sorting that out before logging off! We've got everything covered here, so shut your laptop and don't even check Slack. *(Ồ, bạn chu đáo quá — cảm ơn đã sắp xếp gọn trước khi nghỉ nhé! Ở đây tụi mình lo được hết rồi, cứ gập laptop lại và đừng thèm mở Slack luôn nhé.)*
 - **A (Nhân viên):** Will do! I'll keep you posted tomorrow morning on how I'm feeling. *(Vâng ạ! Sáng mai tôi sẽ cập nhật cho chị xem tình hình sức khỏe thế nào.)*
 - **B (Quản lý):** Sounds like a plan. Drink plenty of fluids and feel better soon! *(Nhất trí. Uống nhiều nước vào và mau khỏe nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Sorry for the short notice`** → nghe như **`Sorry fə thə short no-dis`** `/ˈsɑːri fə ðə ʃɔːrt ˈnoʊɾɪs/` — *Câu xin lỗi cực chuẩn công sở khi phải báo gấp sát giờ ("short notice" = báo cận giờ).*
-- **`Won't be able to make it in`** → nghe như **`Won't be-yable-tə may-ki-din`** `/woʊnt biːˈjeɪbəltə ˈmeɪkɪɾɪn/` — *"make it in" = đến công ty/đến nơi làm việc được; nối liền thành "may-ki-din".*
-- **`Keep you posted`** → nghe như **`Keep yə pos-tid`** `/kiːp jə ˈpoʊstɪd/` — *Cụm công sở vàng (= sẽ cập nhật tình hình cho bạn biết).*
-- **`We've got everything covered`** → nghe như **`Weev go-dev-rything covered`** `/wiːv ɡɑːɾˈevriθɪŋ ˈkʌvərd/` — *"got everything" nối mượt âm /ɾ/ thành "go-dev-rything".*
+- **`Sorry for the short notice`** → nghe như **`Sorry fər thə short no-dis`** (`/ˈsɑːri fər ðə ʃɔːrt ˈnoʊɾɪs/`) — *Câu xin lỗi cực chuẩn công sở khi phải báo gấp sát giờ ("short notice" = báo cận giờ), "for" giảm âm thành /fər/.*
+- **`Won't be able to make it in`** → nghe như **`Won't be-yable-tə may-ki-din`** (`/woʊnʔ biːˈjeɪbəltə ˈmeɪkɪɾɪn/`) — *"make it in" = đến công ty/đến nơi làm việc được; nối liền thành "may-ki-din", âm /t/ cuối "won't" chặn họng nhẹ `/ʔ/`.*
+- **`Keep you posted`** → nghe như **`Keep yə pos-tid`** (`/kiːp jə ˈpoʊstɪd/`) — *Cụm công sở vàng (= sẽ cập nhật tình hình cho bạn biết).*
+- **`We've got everything covered`** → nghe như **`Weev go-dev-rything covered`** (`/wiːv ɡɑːɾˈɛvriθɪŋ ˈkʌvərd/`) — *"got everything" nối mượt âm /ɾ/ thành "go-dev-rything".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Cảm thấy tội lỗi nên xin nghỉ ốm theo kiểu "xin phép" nhún nhường ("Can I please have permission to be off?") hoặc kể lể quá chi tiết để chứng minh mình ốm thật** → ✅ **Thông báo lịch sự nhưng dứt khoát (`I'm not feeling well, so I need to take a sick day`), kèm phương án bàn giao ngắn gọn** — *Ở công ty quốc tế, nghỉ ốm là quyền lợi chính đáng để bảo vệ sức khỏe và tránh lây cho đồng nghiệp; báo sớm + bàn giao gọn mới là chuẩn chuyên nghiệp.*

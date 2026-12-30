@@ -46,7 +46,7 @@
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`What do you call...`** → nghe như **`/ˈwʌdəjə kɔːl/` ("whaddaya call")** — *`What do you` bị nuốt mạnh thành 3 âm tiết siêu nhanh `whaddaya`, nghe rất khác kiểu đọc tách từng chữ.*
 - **`kind of`** → nghe như **`/ˈkaɪndə/` ("kinda")** — *Âm `/v/` ở cuối `of` hầu như biến mất khi đứng trước phụ âm (`kinda round`, `kinda heavy`).*
-- **`one of those`** → nghe như **`/ˈwʌnə ðoʊz/` ("wanna those")** — *`of` giảm âm còn `/ə/` và nối liền vào `one`, tốc độ nhanh nghe như một từ duy nhất.*
+- **`one of those`** → nghe như **`/ˈwʌnə ðoʊz/` ("wunna those")** — *`of` giảm âm còn `/ə/` và nối liền vào `one`, tốc độ nhanh nghe như một từ duy nhất.*
 - **`get dust and pet hair off`** → nghe như **`/ɡɛt dʌstən pɛt hɛr ɔːf/` ("get dust'n pet hair-off")** — *`and` giảm còn `/ən/`, còn `hair off` nối phụ âm `/r/` sang nguyên âm `/ɔː/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -96,12 +96,12 @@
 - **A (Đồng nghiệp):** No worries! It's Bistro Marengo. M-A-R-E-N-G-O. *(Không sao đâu! Quán Bistro Marengo. M-A-R-E-N-G-O nhé.)*
 - **B (Bạn):** Got it, thanks. And sorry, you broke up for a sec on the last part—whose name is the reservation under? *(Ok rồi, cảm ơn bạn. À xin lỗi, đoạn cuối vừa bị giật tiếng một giây—bàn đặt dưới tên ai vậy?)*
 - **A (Đồng nghiệp):** Under Kowalski—K-O-W-A-L-S-K-I. Oh, and we bumped it from 12:30 to 12:15. *(Tên Kowalski—K-O-W-A-L-S-K-I. À, tụi mình cũng đẩy lịch từ 12:30 lên 12:15 nhé.)*
-- **B (Bạn):** Wait, did you say 12:15, one-two-one-five? *(Khoan, bạn bảo 12 giờ 15, một-hai-một-năm đúng không?)*
+- **B (Bạn):** Wait, did you say twelve-fifteen—one-five—or twelve-fifty? *(Khoan, bạn bảo mười hai giờ mười lăm—một-năm—hay mười hai giờ năm mươi vậy?)*
 - **A (Đồng nghiệp):** Yep, 12:15 sharp. See you there! *(Chuẩn luôn, đúng 12:15 nhé. Hẹn gặp ở đó!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`didn't quite catch that`** → nghe như **`/ˈdɪdn̩ kwaɪt kætʃ ðæt/` ("didn-quite catch that")** — *Âm `/t/` cuối `didn't` bị chặn hơi (glottal stop), không bật mạnh ra `đi-đừn-tờ`.*
-- **`did you say`** → nghe như **`/ˈdɪdʒə seɪ/` ("didja say")** — *Âm `/d/` gặp `/j/` biến thành âm `/dʒ/` ("chờ/giờ"), rất hay xuất hiện trong câu hỏi nhanh.*
+- **`did you say`** → nghe như **`/ˈdɪdʒə seɪ/` ("didja say")** — *Âm `/d/` gặp `/j/` biến thành âm `/dʒ/` ("giờ" nặng), rất hay xuất hiện trong câu hỏi nhanh.*
 - **`breaking up a bit`** → nghe như **`/ˈbreɪkɪŋ ʌpə bɪt/` ("breaking uppa bit")** — *`up` nối liền vào `a` thành `uppa`, âm `/t/` cuối `bit` chặn nhẹ.*
 - **`spell that out for me`** → nghe như **`/spɛl ðæɾaʊt fərmi/` ("spell tha-dout fer-me")** — *Trong tiếng Anh-Mỹ, âm `/t/` của `that` kẹp giữa hai nguyên âm biến thành âm đập lưỡi `/ɾ/` (nghe hơi giống chữ `đ` nhẹ) nối vào `out`, còn `for` giảm âm thành `/fər/`.*
 
@@ -155,7 +155,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Let me think for a sec`** → nghe như **`/ˈlɛmi θɪŋk fərə sɛk/` ("lemme think fer-a sec")** — *`Let me` rút gọn thành `lemme` (rất phổ biến trong văn nói tự nhiên), `for a` nối lướt thành `fer-a`.*
-- **`What I meant to say`** → nghe như **`/wʌɾaɪ mɛnə seɪ/` ("whadda-I menna say")** — *`meant to` nuốt âm `/t/` kép, nghe trơn tru như `menna`.*
+- **`What I meant to say`** → nghe như **`/wʌɾaɪ ˈmɛnə seɪ/` ("whud-I menna say")** — *`What I` nối vỗ lưỡi thành `whud-I`, còn `meant to` nuốt âm `/t/` kép nghe trơn tru như `menna`.*
 - **`Off the top of my head`** → nghe như **`/ɔːf ðə ˈtɑːpə maɪ hɛd/` ("off the toppa my head")** — *`top of` giảm âm `/v/` và nối thành `toppa`.*
 - **`the other way around`** → nghe như **`/ði ˈʌðər weɪ əˈraʊnd/` ("thee other way-yaround")** — *`the` đọc là `/ði/` trước nguyên âm `other`, còn `way around` nối bằng âm lướt `/j/`.*
 
@@ -193,7 +193,7 @@
   - **`As soon as you walk in, it's right there facing the window.`** `[Trung tính]` — *Bạn vừa bước vào là thấy ngay, nằm hướng ra cửa sổ ấy.* *(Dẫn hướng theo góc nhìn người đi vào)*
 - **Hỏi tìm đồ thất lạc tại quán / quầy Lost & Found:**
   - **`Hi, I think I might've left my [pouch] at your place earlier today.`** `[Lịch sự / Công sở]` — *Chào bạn, mình nghĩ ban nãy mình có lỡ để quên cái [túi nhỏ] ở quán bạn.* *(`might've left` nghe nhẹ nhàng, lịch sự)*
-  - **`Has anyone happened to turn in a [water bottle]?`** `[Lịch sự / Công sở]` — *Có ai nhặt được rồi gửi lại quầy một cái [bình nước] không nhỉ?* *(`turn in` = giao nộp đồ nhặt được)*
+  - **`Did anyone happen to turn in a [water bottle]?`** `[Lịch sự / Công sở]` — *Có ai nhặt được rồi gửi lại quầy một cái [bình nước] không nhỉ?* *(`turn in` = giao nộp đồ nhặt được)*
 - **Mô tả chi tiết nhận diện (chất liệu, vết trầy, đồ bên trong):**
   - **`It's a [navy blue canvas] pouch—kind of [rectangular], with a [silver zipper].`** `[Trung tính]` — *Nó là cái túi [vải bố xanh navy]—hơi [hình chữ nhật], có [khóa kéo bạc].* *(Công thức: màu + chất liệu + dáng + chi tiết phụ)*
   - **`You can tell it's mine because it's got a [yellow sticker] on the back.`** `[Bản xứ hay dùng]` — *Bạn nhận ra ngay là của mình vì mặt sau có dán một cái [sticker vàng].* *(Cực kỳ hữu ích để xác minh chính chủ)*
@@ -201,7 +201,7 @@
   - **`Inside there's a pair of [glasses] and a [white charging cable].`** `[Trung tính]` — *Bên trong có một cặp [kính] với một sợi [dây sạc trắng].* *(Liệt kê đồ bên trong để nhân viên đối chiếu)*
 
 ### Hội thoại mẫu sát đời thật
-- **A (Bạn - gọi điện cho quán cà phê):** Hi there! I was sitting in the back corner about an hour ago, and I think I might've left my tech pouch behind. Has anyone happened to turn one in? *(Chào bạn! Tầm một tiếng trước mình có ngồi ở góc trong cùng, hình như mình để quên cái túi đựng đồ công nghệ rồi. Có ai nhặt được gửi lại quầy không bạn nhỉ?)*
+- **A (Bạn - gọi điện cho quán cà phê):** Hi there! I was sitting in the back corner about an hour ago, and I think I might've left my tech pouch behind. Has anyone turned one in? *(Chào bạn! Tầm một tiếng trước mình có ngồi ở góc trong cùng, hình như mình để quên cái túi đựng đồ công nghệ rồi. Có ai nhặt được gửi lại quầy không bạn nhỉ?)*
 - **B (Nhân viên quán):** Let me check our lost-and-found box real quick... yeah, we actually have a couple of pouches here. What does yours look like? *(Để mình xem hộp đồ thất lạc xíu nhé... ừ, bên mình có mấy cái túi lận. Cái của bạn trông như nào?)*
 - **A (Bạn):** It's a dark gray nylon pouch, roughly the size of a paperback book, with an orange zipper pull. *(Nó là túi vải dù màu xám đậm, to cỡ quyển sách bỏ túi, có cái đầu kéo khóa màu cam ấy.)*
 - **B (Nhân viên):** Hmm, dark gray with an orange pull... yeah, I'm looking right at it! Just to verify, what's inside? *(Ừm, xám đậm với đầu khóa cam... đúng rồi, mình đang cầm nó đây! Để xác minh chút, bên trong có gì bạn nhỉ?)*
@@ -210,10 +210,10 @@
 - **A (Bạn):** You're a lifesaver! I'll swing by in about twenty minutes to grab it. *(Bạn đúng là cứu tinh! Tầm 20 phút nữa mình ghé qua lấy liền nha.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I might've left`** → nghe như **`/aɪ ˈmaɪɾəv lɛft/` ("I mighta left")** — *`might have` rút gọn thành `might've`, khi nói nhanh chữ `/v/` giảm nhẹ thành `mighta`.*
+- **`I might've left`** → nghe như **`/aɪ ˈmaɪɾə(v) lɛft/` ("I mighta left")** — *`might have` rút gọn thành `might've`, khi nói nhanh chữ `/v/` giảm nhẹ hoặc lược hẳn thành `mighta`.*
 - **`turn one in`** → nghe như **`/tɜːrn wʌnɪn/` ("turn one-nin")** — *`one` nối âm `/n/` thẳng sang `in` thành `one-nin`.*
 - **`real quick`** → nghe như **`/rɪəl kwɪk/` ("real quick")** — *Trong tiếng Anh-Mỹ, `real quick` (thay cho `really quickly`) cực kỳ phổ biến khi nhờ hoặc hứa làm gì đó nhanh.*
-- **`right behind the counter`** → nghe như **`/raɪʔ bɪˈhaɪnd ðə ˈkaʊnər/` ("rye behind the cowner")** — *Âm `/t/` của `right` bị chặn hơi, còn `counter` trong giọng Mỹ hay nuốt nhẹ âm `/t/` sau `/n/` thành `cowner`.*
+- **`right behind the counter`** → nghe như **`/raɪʔ bɪˈhaɪn ðə ˈkaʊnər/` ("rye behin' the cowner")** — *Âm `/t/` của `right` bị chặn hơi, âm `/d/` cuối `behind` lược nhẹ trước `the`, còn `counter` trong giọng Mỹ hay nuốt âm `/t/` sau `/n/` thành `cowner`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "cái túi màu xám" theo thứ tự tính từ sai (`a nylon dark gray small pouch`)** → ✅ **Giữ thứ tự tự nhiên: Kích cỡ → Màu sắc → Chất liệu (`a small dark gray nylon pouch`)** — *Người học hay xếp chất liệu trước màu sắc khiến câu nghe rất "lệch pha" với tai bản xứ.*
@@ -223,7 +223,7 @@
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Nó nằm ở kệ trên cùng, tít ngoài cùng bên trái ấy. → **It's on the top shelf, all the way to the left.**
 2. Bạn kiểm tra ngăn kéo thứ hai từ trên xuống xem, nó bị khuất sau xấp giấy ấy. → **Check the second drawer down—it's kind of tucked behind the stack of papers.**
-3. Chào bạn, ban nãy có ai nhặt được rồi gửi lại quầy một chiếc kính mát không nhỉ? → **Hi, has anyone happened to turn in a pair of sunglasses earlier today?**
+3. Chào bạn, ban nãy có ai nhặt được rồi gửi lại quầy một chiếc kính mát không nhỉ? → **Hi, did anyone happen to turn in a pair of sunglasses earlier today?**
 4. Nó là cái bình nước inox màu đen nhám, gần đáy có một vết móp nhỏ. → **It's a matte black stainless steel water bottle with a tiny dent near the bottom.**
 5. Bạn nhận ra ngay là của mình vì mặt sau có dán một cái sticker màu vàng. → **You can tell it's mine because it's got a yellow sticker on the back.**
 
@@ -262,12 +262,12 @@
 - **A (Đồng nghiệp):** Good question. Just the main banners for the landing page—the social media posts can still wait till Friday. Does that make sense? *(Hỏi chuẩn đấy. Chỉ cần mấy banner chính cho trang đích thôi—còn bài mạng xã hội vẫn để thứ Sáu được. Mình nói vậy rõ ý chưa nhỉ?)*
 - **B (Bạn):** Yeah, totally. So just to make sure we're on the same page: landing page banners by Wednesday at 5, and everything else stays on the original timeline, right? *(Ừ, rõ lắm. Vậy chốt lại cho khớp nhau nha: banner trang đích hạn 5 giờ chiều thứ Tư, còn lại giữ nguyên lịch cũ, đúng không?)*
 - **A (Đồng nghiệp):** Spot on. And hey, I hate to pile this on you last minute—let me know if you need me to take anything else off your plate. *(Chuẩn luôn. À mà mình cũng ngại quá tự nhiên dồn việc phút chót thế này—nếu bạn cần mình san sẻ bớt đầu việc nào thì cứ nói nha.)*
-- **B (Bạn):** Appreciate that! Actually, any chance you could review the copy by tomorrow morning so I'm not waiting on text? No pressure if you're swamped, though. *(Cảm ơn bạn nha! Thật ra bạn có thể duyệt giúp mình phần chữ vào sáng mai để mình đỡ phải chờ không? Nhưng nếu bạn bận túi bụi quá thì cũng không áp lực đâu.)*
+- **B (Bạn):** Appreciate that! Actually, any chance you could sign off on the draft by tomorrow morning so I'm not waiting on the copy? No pressure if you're swamped, though. *(Cảm ơn bạn nha! Thật ra bạn có thể duyệt giúp bản nháp vào sáng mai để mình đỡ phải chờ phần nội dung chữ không? Nhưng nếu bạn bận túi bụi quá thì cũng không áp lực đâu.)*
 - **A (Đồng nghiệp):** Consider it done. I'll send it over first thing tomorrow. *(Chốt đơn luôn. Sáng mai vào việc là mình gửi liền.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Does that make sense?`** → nghe như **`/dəz ðæt meɪk sɛns/` ("duz-that make sense?")** — *`Does` không nhấn mạnh nên giảm thành `/dəz/`, đọc nhanh dính liền vào `that`.*
-- **`on the same page`** → nghe như **`/ɑːn ðə seɪm peɪdʒ/` ("on-the same page")** — *Trọng âm rơi đều vào `same` và `page`, còn `on the` lướt siêu nhẹ.*
+- **`Hope that didn't come across`** → nghe như **`/hoʊp ðæʔ ˈdɪdn̩ kʌm əˈkrɔːs/` ("hope that didn come-across")** — *`didn't` nuốt âm `/t/` cuối, còn `come across` nối phụ âm `/m/` sang `/ə/` thành `come-across`.*
 - **`would you mind`** → nghe như **`/ˈwʊdʒə maɪnd/` ("wudja mind")** — *Âm `/d/` + `/j/` biến hóa thành `/dʒ/`, hầu như không bao giờ người bản xứ đọc tách `wút-diu`.*
 - **`just a heads-up`** → nghe như **`/ˈdʒʌstə ˈhɛdzʌp/` ("justa headz-up")** — *`just a` nối thành `justa`, còn `heads-up` nối âm `/z/` sang `up`.*
 
@@ -278,7 +278,7 @@
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Mình giải thích vậy nghe có dễ hiểu không nhỉ? → **Does that make sense?**
-2. Vậy để chắc chắn tụi mình hiểu khớp nhau, bạn sẽ lo phần báo cáo còn mình lo slide nhé? → **So just to make sure we're on the same page, you'll handle the report and I'll do the slides?**
+2. Nếu mình hiểu đúng ý bạn thì bạn sẽ lo phần báo cáo còn mình lo slide nhé? → **If I'm hearing you right, you'll handle the report and I'll do the slides?**
 3. Khoan—hỏi rõ lại chút, ý bạn là thứ Ba tuần này hay tuần sau? → **Wait—just to clarify, do you mean this Tuesday or next Tuesday?**
 4. Mình ngại làm phiền quá, nhưng lúc nào rảnh tay bạn xem giúp mình file này được không? → **I hate to bother you, but whenever you get a chance, could you take a look at this file?**
 5. Hy vọng câu vừa rồi không bị nghe thẳng thừng quá nhé. → **I hope that didn't come across too blunt.**

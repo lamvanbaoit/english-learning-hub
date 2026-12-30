@@ -39,12 +39,12 @@
 - **A:** Oh, nice! That sounds pretty intense. How are you finding it so far? *(Ồ, hay thế! Nghe có vẻ căng phết đấy. Tới giờ bạn thấy khóa đó sao?)*
 - **B:** Honestly, the first few weeks were rough 'cause my math was super rusty. But I'm finally starting to pick it up. *(Thật lòng thì mấy tuần đầu hơi đuối vì toán mình bị lụt lâu quá rồi. Nhưng giờ cũng bắt đầu bắt nhịp được.)*
 - **A:** Good for you! Is it an in-person class or all online? *(Giỏi thế! Lớp học trực tiếp hay online hoàn toàn?)*
-- **B:** It's hybrid, actually. We do live sessions twice a week, and the rest is self-paced. What about you? *(Học kết hợp ấy. Bọn mình học trực tiếp hai buổi một tuần, còn lại tự học theo tiến độ riêng. Còn bạn thì sao?)*
+- **B:** It's hybrid, actually. We do in-person sessions twice a week, and the rest is self-paced. What about you? *(Học kết hợp ấy. Bọn mình học trực tiếp hai buổi một tuần, còn lại tự học theo tiến độ riêng. Còn bạn thì sao?)*
 - **A:** I'm in my final year at State, majoring in finance. Just trying to survive my thesis right now! *(Mình đang năm cuối ở trường State, chuyên ngành tài chính. Giờ chỉ mong sống sót qua kỳ khóa luận thôi!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`A bit of both`** → nghe như **`uh bid-uv both`** (`/ə bɪɾəv boʊθ/`) — *Âm /t/ trong `bit` biến thành âm /d/ nhẹ (flap T) và nối thẳng sang `of` rút gọn thành /əv/.*
-- **`How are you finding it?`** → nghe như **`How-er-yuh findin-it?`** (`/haʊərjə ˈfaɪndɪnɪt/`) — *`are you` rút gọn dính liền, đuôi `-ing` thả /g/ nhẹ và nối sang `it`.*
+- **`How are you finding it?`** → nghe như **`How-er-yuh findin-it?`** (`/haʊərjə ˈfaɪndɪnɪt/`) — *`are you` rút gọn dính liền, đuôi `-ing` rút `/ɪŋ/` thành `/ɪn/` và nối sang `it`.*
 - **`What about you?`** → nghe như **`Whaddaboutcha?`** (`/ˌwʌɾəˈbaʊtʃə/`) — *`What about` nối bằng flap T, `t + y` đồng hóa thành âm /tʃ/ ("cha").*
 - **`trying to survive`** → nghe như **`tryna survive`** (`/ˈtraɪnə sərˈvaɪv/`) — *Trong văn nói tốc độ thật, `trying to` gần như luôn lướt thành `tryna`.*
 
@@ -55,7 +55,7 @@
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Mình đang học năm cuối chuyên ngành khoa học máy tính. → **I'm in my final year, majoring in Computer Science.**
-2. Dạo này mình đang học thêm một khóa buổi tối để ôn lại tiếng Anh giao tiếp. → **I'm taking an evening course to brush up on my spoken English lately.**
+2. Dạo này mình đang học thêm một khóa buổi tối để ôn lại tiếng Anh giao tiếp. → **I've been taking an evening course lately to brush up on my spoken English.**
 3. Bạn thấy chương trình học tới giờ ổn không? → **How are you finding the program so far?**
 4. Thực ra trước mình học tài chính, nhưng giờ lại làm bên công nghệ. → **I actually went to school for finance, but now I work in tech.**
 5. Đây là khóa học tự chủ tiến độ nên khá hợp với lịch làm việc của mình. → **It's a self-paced course, so it fits my work schedule pretty well.**
@@ -69,7 +69,7 @@
 ### Sách giáo khoa vs. Người bản xứ nói thật
 | ❌ Người học hay nói | ✅ Người bản xứ nói thật | 💡 Sắc thái & Lý do |
 |---|---|---|
-| Can you repeat again? | Sorry, could you say that again? / Catch that again? | `repeat` đã mang nghĩa "lặp lại", thêm `again` bị thừa (redundant). Bản xứ hiếm khi dùng `repeat` trong giao tiếp thường ngày. |
+| Can you repeat again? | Could you say that again? / Say that again? / Sorry, didn't catch that. | `repeat` đã mang nghĩa "lặp lại", thêm `again` bị thừa (redundant). Bản xứ hiếm khi dùng `repeat` trong giao tiếp thường ngày. |
 | I don't understand. | Sorry, you lost me there. / I didn't quite catch that. | Nói thẳng "I don't understand" đôi khi nghe cụt và hơi nặng nề. Dùng `didn't quite catch` (nghe chưa rõ) hoặc `lost me` (chưa theo kịp ý) tự nhiên hơn nhiều. |
 | Speak slowly, please. | Would you mind slowing down just a bit? | Dùng câu mệnh lệnh "Speak slowly" nghe như ra lệnh, dễ gây mất thiện cảm. Thêm `Would you mind...` + `just a bit` cực kỳ lịch sự. |
 | What? / Huh? | Sorry? / Pardon? / Come again? | Trong môi trường lớp học hoặc với người lạ, nói cộc lốc "What?" bị coi là thô lỗ. Nâng giọng cuối câu với "Sorry?" là chuẩn nhất. |
@@ -99,10 +99,10 @@
 - **A:** Spot on! You've got it. *(Chuẩn không cần chỉnh! Em nắm được rồi đấy.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I didn't quite catch that`** → nghe như **`I din-kwite catch-at`** (`/aɪ ˈdɪdn kwaɪt ˈkætʃæt/`) — *Âm /t/ ở `didn't` bị chặn (glottal stop), và âm /ð/ ở `that` lướt nhẹ sau âm /tʃ/ của `catch`.*
+- **`I didn't quite catch that`** → nghe như **`I din-kwite catch-at`** (`/aɪ ˈdɪdnʔ kwaɪt ˈkætʃæt/`) — *Âm /t/ ở `didn't` bị chặn (glottal stop), và âm /ð/ ở `that` lướt nhẹ sau âm /tʃ/ của `catch`.*
 - **`What do you mean by that?`** → nghe như **`Whaddaya mean by that?`** (`/ˌwʌɾəjə ˈmiːn baɪ ðæt/`) — *`What do you` gần như luôn nén thành `whaddaya` trong lời nói tự nhiên.*
 - **`got you`** → nghe như **`gotcha`** (`/ˈɡɑːtʃə/`) — *Đồng hóa âm /t/ + /j/ thành /tʃ/; bản xứ dùng `Gotcha!` cực nhiều để báo "hiểu rồi!".*
-- **`Sort of / kind of`** → nghe như **`sorta / kinda`** (`/ˈsɔːrɾə/`, `/ˈkaɪndə/`) — *Rất hay xuất hiện khi giảng viên hay bạn học giải thích mềm mại ý tưởng.*
+- **`Spot on! You've got it`** → nghe như **`Spah-don! Yoov gah-dit`** (`/spɑːˈɾɑːn juːv ˈɡɑːɾɪt/`) — *Cả `spot on` và `got it` đều có âm `/t/` kẹp giữa hai nguyên âm nên biến thành flap T (`/ɾ/`) nối mượt liền mạch.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Can you repeat again, please?** → ✅ **Could you say that again, please?** — *Lỗi lặp nghĩa kinh điển (`repeat` = say again). Ngoài ra, `Could you...` nghe mềm mại hơn `Can you...` nhiều khi nói với giảng viên.*
@@ -210,13 +210,13 @@
 - **C:** Works for me! Just ping the group chat if anyone gets stuck. *(Ổn áp luôn! Có ai bí chỗ nào thì cứ nhắn vào nhóm chat nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`How do we wanna split this up?`** → nghe như **`How-da-we wanna spli-this-up?`** (`/haʊdəwi ˈwɑːnə splɪðɪˈsʌp/`) — *`want to` thành `wanna`; `split this up` nối liền thành một khối âm thanh.*
+- **`How do we wanna split this up?`** → nghe như **`How-da-we wanna spli-this-up?`** (`/haʊdəwi ˈwɑːnə ˈsplɪʔ ðɪˈsʌp/`) — *`want to` thành `wanna`; âm `/t/` cuối `split` chặn nhẹ (`/ʔ/`), còn `this up` nối thẳng thành `this-up`.*
 - **`Sounds like a plan`** → nghe như **`Sounz like-uh plan`** (`/saʊnz laɪkə plæn/`) — *Âm /d/ trong `sounds` bị nuốt giữa /n/ và /z/, `like a` dính liền.*
 - **`shoot for Wednesday`** → nghe như **`shoot fer Wenz-day`** (`/ʃuːt fər ˈwɛnzdeɪ/`) — *Nhớ: `Wednesday` KHÔNG phát âm chữ `d` đầu tiên (đọc là `Wenz-day`, không phải "Wet-nét-đây").*
 - **`hand it over to`** → nghe như **`han-did-over-da`** (`/ˈhændɪɾoʊvərɾə/`) — *Nối âm liên hoàn qua flap T, rất hay nghe trong các buổi thuyết trình.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
-- ❌ **Today I will present about marketing strategies.** → ✅ **Today I'll be presenting on marketing strategies. / Today I'll walk you through our marketing strategy.** — *Không ghép `present + about`. Dùng `present [something]` (trực tiếp) hoặc `give a presentation on [topic]`.*
+- ❌ **Today I will present about marketing strategies.** → ✅ **Today I'll be presenting on marketing strategies. / Today I'll present our marketing strategy.** — *Không ghép `present + about`. Dùng `present [something]` (tân ngữ trực tiếp), `present on [topic]` (trình bày về một chủ đề), hoặc `give a presentation on [topic]`.*
 - ❌ **You do part 2, OK?** → ✅ **Would you be cool with taking part 2? / How do you feel about handling part 2?** — *Chỉ định thẳng tay kiểu "You do X" nghe độc đoán trong nhóm sinh viên/đồng nghiệp phương Tây. Luôn hỏi dưới dạng gợi mở hoặc để mọi người tự nhận phần mạnh nhất.*
 - ❌ **Kết thúc bài thuyết trình bằng "That's all. Thank you for listening." rồi im bặt.** → ✅ **That wraps up our presentation. Thanks so much for your time — we'd love to take any questions you have.** — *"That's all" nghe hơi cụt như học sinh trả bài; câu bản xứ khép lại gọn gàng và mời gọi phần Q&A tự nhiên.*
 
@@ -268,7 +268,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Are there still spots open?`** → nghe như **`Ar-ther still spot-sopen?`** (`/ɑːrðər stɪl spɑːtsˈoʊpən/`) — *`Are there` rút ngắn nhẹ, âm /s/ cuối `spots` nối sang nguyên âm /oʊ/ của `open`.*
-- **`Not really`** → nghe như **`Nah-ree-ly`** (`/nɑːˈrɪli/`) — *Âm /t/ cuối `not` chặn nhẹ (glottal stop), đọc rất nhanh để trả lời phủ định mềm.*
+- **`Not really`** → nghe như **`Nah-ree-ly`** (`/nɑːʔ ˈrɪli/`) — *Âm /t/ cuối `not` chặn nhẹ (glottal stop), đọc rất nhanh để trả lời phủ định mềm.*
 - **`if you'd rather not`** → nghe như **`if-yood rather not`** (`/ɪfjuːd ˈræðər nɑːt/`) — *`you would` luôn rút thành `you'd`, nối mượt sau `if`.*
 - **`Good to know`** → nghe như **`Goo-da know`** (`/ɡʊɾə noʊ/`) — *Âm /d/ và /t/ gộp lại thành một nhịp flap nhẹ trước `know`.*
 

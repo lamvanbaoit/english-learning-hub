@@ -44,10 +44,10 @@
 - **B (Minh):** Okay, I'll stay right here on the line. *(Vâng, tôi sẽ giữ máy ngay đây.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What's your emergency?`** → nghe như **`wʌts-jər ɪ-mɜːr-dʒən-si`** — *`What's your` đọc cực nhanh thành `/wʌtsjər/` hoặc `/wʌtʃər/`*.
-- **`Right away`** → nghe như **`raɪ-də-weɪ`** — *âm `t` giữa hai nguyên âm biến thành flap-t `/d/` kiểu Mỹ, nghe như "rai-đờ-uây"*.
-- **`They're on their way`** → nghe như **`ðer ɑːn ðer weɪ`** — *`They're` rút gọn ngắn ngủn thành `/ðer/`*.
-- **`Stay on the line`** → nghe như **`steɪ-jɑːn ðə laɪn`** — *`stay on` có âm lướt `/j/` nối mượt vào `on`*.
+- **`What's your emergency?`** → nghe như **`What's-yer emergency?`** (`/ˈwʌtsjər ɪˈmɜːrdʒənsi/` hoặc `/ˈwʌtʃər ɪˈmɜːrdʒənsi/`) — *`What's your` đọc cực nhanh thành `/ˈwʌtsjər/` hoặc đồng hóa thành `/ˈwʌtʃər/`.*
+- **`Right away`** → nghe như **`Ri-duh-way`** (`/ˌraɪɾəˈweɪ/`) — *Âm `/t/` giữa hai nguyên âm biến thành flap T (`/ɾ/`) kiểu Mỹ, nghe như "rai-đờ-uây".*
+- **`They're on their way`** → nghe như **`Ther on ther way`** (`/ðɛr ɑːn ðɛr weɪ/`) — *`They're` rút gọn ngắn gọn thành `/ðɛr/`.*
+- **`Stay on the line`** → nghe như **`Stay-yon the line`** (`/ˈsteɪjɑːn ðə laɪn/`) — *`stay on` có âm lướt `/j/` nối mượt vào `on`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Cúp máy ngay sau khi báo địa chỉ** → ✅ **Luôn giữ máy cho đến khi tổng đài viên bảo "You can hang up now"** — *Tổng đài thường cần hỏi thêm chi tiết hoặc hướng dẫn sơ cứu trực tiếp cho đội ngũ đang chạy tới.*
@@ -84,9 +84,10 @@
 - **Mô tả tài sản & giấy tờ bên trong:**
   - **`Inside, there was my passport, two credit cards, and about $200 in cash.`** `[Trung tính]` — *Bên trong có hộ chiếu của tôi, hai thẻ tín dụng và khoảng 200 đô tiền mặt.* *(Liệt kê mạch lạc để cảnh sát ghi biên bản)*
   - **`It's a navy blue iPhone in a clear case with a small crack on the corner.`** `[Thực chiến]` — *Đó là một chiếc iPhone xanh navy, ốp trong suốt và có vết nứt nhỏ ở góc.* *(Chi tiết nhận dạng riêng giúp dễ đối chiếu)*
-- **Xin biên bản & xử lý thẻ ngân hàng:**
+- **Xin biên bản, khóa điện thoại/SIM & xử lý thẻ ngân hàng:**
   - **`Could I get a written copy of the report and the reference number?`** `[Lịch sự / Rất quan trọng]` — *Tôi có thể xin một bản sao biên bản và mã số hồ sơ được không?* *(Cực cần để nộp đại sứ quán và bảo hiểm du lịch)*
-  - **`I need to freeze my debit card immediately—it's missing.`** `[Khẩn cấp / Ngân hàng]` — *Tôi cần khóa thẻ ghi nợ của mình ngay lập tức—nó bị mất rồi.* *(Gọi tổng đài ngân hàng càng sớm càng tốt)*
+  - **`I need to lock my phone remotely and suspend my SIM card right away.`** `[Khẩn cấp / Nhà mạng]` — *Tôi cần khóa điện thoại từ xa và tạm ngưng thẻ SIM ngay lập tức.* *(Gọi nhà mạng hoặc khóa từ xa càng sớm càng tốt)*
+  - **`I need to freeze my debit card immediately—it's missing.`** `[Khẩn cấp / Ngân hàng]` — *Tôi cần khóa thẻ ghi nợ của mình ngay lập tức—nó bị mất rồi.* *(Xem thêm xử lý thẻ ngân hàng ở Chủ đề 14.3)*
   - **`Can you check if there have been any unauthorized charges?`** `[Lịch sự / Ngân hàng]` — *Bạn có thể kiểm tra xem có giao dịch lạ nào chưa được phép không?* *(`unauthorized charges` = các khoản quẹt thẻ trái phép)*
 
 ### Hội thoại mẫu sát đời thật
@@ -94,16 +95,16 @@
 - **B (Police Officer):** I'm sorry to hear that. Are you okay? Were you hurt at all? *(Rất tiếc khi nghe điều đó. Bạn có ổn không? Có bị thương gì không?)*
 - **A (Minh):** I'm fine, thankfully—I didn't even notice until I went to pay for a ticket. *(May quá tôi không sao—tôi còn chẳng để ý cho tới lúc định trả tiền vé.)*
 - **B (Police Officer):** Alright, let's get a report started. What was inside the bag? *(Được rồi, để tôi lập biên bản. Trong túi có những gì?)*
-- **A (Minh):** My Vietnamese passport, a brown leather wallet with two bank cards, and my phone. I've already called my bank to cancel the cards. *(Hộ chiếu Việt Nam của tôi, một chiếc ví da màu nâu có hai thẻ ngân hàng, và điện thoại. Tôi đã gọi ngân hàng hủy thẻ rồi.)*
+- **A (Minh):** My Vietnamese passport, a brown leather wallet with two bank cards, and my phone. I've already called my bank from a friend's phone to cancel the cards and suspend my SIM. *(Hộ chiếu Việt Nam của tôi, một chiếc ví da màu nâu có hai thẻ ngân hàng, và điện thoại. Tôi đã mượn điện thoại bạn gọi ngân hàng hủy thẻ và khóa SIM rồi.)*
 - **B (Police Officer):** Smart move. Do you have a photo of your passport or the passport number on you? *(Xử lý rất nhanh đấy. Bạn có giữ ảnh chụp hộ chiếu hay số hộ chiếu không?)*
 - **A (Minh):** Yes, I have a scan saved in my email. Also, could I get a copy of the police report and the case number? I'll need it for my embassy and travel insurance. *(Có, tôi có lưu bản scan trong email. Với lại tôi có thể xin bản sao biên bản cảnh sát và mã hồ sơ không? Tôi sẽ cần nó để làm việc với đại sứ quán và bảo hiểm du lịch.)*
 - **B (Police Officer):** Absolutely. Give me ten minutes to type this up and print it out for you. *(Chắc chắn rồi. Cho tôi mười phút đánh máy và in ra cho bạn nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I'd like to file a report`** → nghe như **`aɪd laɪk tə faɪ-lə rɪ-pɔːrt`** — *`file a` nối âm mượt thành `/faɪlə/`, `to` giảm thành `/tə/`*.
-- **`Has anyone turned in a wallet?`** → nghe như **`hə-ze-ni-wʌn tɜːrn-dɪ-nə wɑː-lɪt`** — *`turned in a` đọc dính liền như một cụm 3 âm tiết `/tɜːrndɪnə/`*.
-- **`About half an hour ago`** → nghe như **`ə-baʊt hæ-fə-naʊə-rə-ɡoʊ`** — *`half an hour ago` nối âm toàn bộ từ đầu tới cuối*.
-- **`Print it out for you`** → nghe như **`prɪn-dɪ-daʊt fər-jə`** — *âm `t` trong `print it` và `it out` nối mượt thành flap-t kiểu Mỹ*.
+- **`I'd like to file a report`** → nghe như **`I'd like-tuh fi-luh report`** (`/aɪd ˈlaɪktə ˈfaɪlə rɪˈpɔːrt/`) — *`file a` nối âm mượt thành `/ˈfaɪlə/`, `to` giảm thành `/tə/`.*
+- **`Has anyone turned in a wallet?`** → nghe như **`Huz en-ee-one turn-din-uh wallet?`** (`/həz ˈɛniwʌn ˈtɜːrndɪnə ˈwɑːlɪt/`) — *`turned in a` đọc dính liền như một cụm 3 âm tiết `/ˈtɜːrndɪnə/`.*
+- **`About half an hour ago`** → nghe như **`Uh-bout ha-fuh-nou-ruh-go`** (`/əˈbaʊʔ ˈhæfənˌaʊərəˈɡoʊ/`) — *Âm `/t/` cuối `about` chặn nhẹ (`/ʔ/`), còn `half an hour ago` nối âm toàn bộ từ đầu tới cuối.*
+- **`Print it out for you`** → nghe như **`prin-id-out fer-yuh`** (`/ˈprɪnɪɾaʊt fərjə/` hoặc `/ˈprɪntɪɾaʊt fərjə/`) — *Âm `/t/` sau `/n/` trong `print` thường lược nhẹ (hoặc giữ `/t/` nhẹ), còn `/t/` cuối `it` biến thành flap T (`/ɾ/`) nối sang `out`, tránh nghe nhầm thành thì quá khứ `printed`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói nhầm "I was robbed" khi thật ra chỉ bị móc túi hoặc mất trộm không hay biết** → ✅ **Dùng "I got pickpocketed" (móc túi) hoặc "My bag was stolen" (bị lấy cắp)** — *Trong tiếng Anh pháp lý, `rob` có nghĩa là **cướp có vũ lực hoặc đe dọa trực tiếp**; dùng sai từ sẽ khiến cảnh sát hiểu sai tính chất vụ việc.*
@@ -151,15 +152,15 @@
 - **B (Minh - người chứng kiến):** Hi! She was crossing the street and got clipped by an e-scooter. She took a pretty hard fall onto the concrete. *(Chào anh! Cô ấy đang sang đường thì bị một chiếc xe điện quẹt trúng. Cô ấy ngã khá mạnh xuống nền bê tông.)*
 - **A (Paramedic):** Okay. Did she hit her head or lose consciousness at all? *(Được rồi. Cô ấy có bị đập đầu hay bất tỉnh lúc nào không?)*
 - **B (Minh):** No, she stayed conscious the whole time, and she didn't hit her head. She landed on her right arm—she says she can't move her wrist and it's already swelling up. *(Không, cô ấy tỉnh táo suốt và không bị đập đầu. Cô ấy chống tay phải xuống—cô ấy bảo không cử động được cổ tay và chỗ đó đang sưng lên rồi.)*
-- **A (Paramedic):** Alright, good catch keeping her still. Any heavy bleeding anywhere? *(Rồi, bạn giữ cô ấy ngồi yên vậy là rất chuẩn. Có chỗ nào chảy máu nhiều không?)*
+- **A (Paramedic):** Alright, good call keeping her still. Any heavy bleeding anywhere? *(Rồi, bạn giữ cô ấy ngồi yên vậy là rất chuẩn. Có chỗ nào chảy máu nhiều không?)*
 - **B (Minh):** Just a scraped knee, nothing too deep. She's a little shaken up and dizzy, though. *(Chỉ trầy đầu gối thôi, không sâu lắm. Nhưng cô ấy hơi hoảng và chóng mặt chút.)*
 - **A (Paramedic):** Got it, we'll take it from here. Thanks a ton for staying with her! *(Rõ rồi, để tụi tôi lo tiếp nhé. Cảm ơn bạn rất nhiều vì đã ở lại cùng cô ấy!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`She's in a lot of pain`** → nghe như **`ʃiː-zɪ-nə lɑː-də peɪn`** — *`She's in a` nối liền `/ʃiːzɪnə/`, `lot of` đọc lướt `/lɑːdə/`*.
-- **`It's already swelling up`** → nghe như **`ɪts ɔːl-re-di swe-lɪ-ŋʌp`** — *`swelling up` nối âm `/ŋʌp/`*.
-- **`A little shaken up`** → nghe như **`ə lɪ-dəl ʃeɪ-kə-nʌp`** — *`shaken up` nối âm `/nʌp/` (nghĩa là bị sốc nhẹ, hoảng hồn sau tai nạn)*.
-- **`We'll take it from here`** → nghe như **`wɪl teɪ-kɪt frəm hɪr`** — *`take it` nối mượt `/teɪkɪt/`, `from` giảm thành `/frəm/`*.
+- **`She's in a lot of pain`** → nghe như **`Shee-zin-uh la-duh pain`** (`/ʃiːzɪnə ˈlɑːɾə peɪn/`) — *`She's in a` nối liền `/ʃiːzɪnə/`, `lot of` đọc lướt qua flap T thành `/ˈlɑːɾə/`.*
+- **`It's already swelling up`** → nghe như **`It's already swe-ling-up`** (`/ɪts ɔːlˈrɛdi ˈswɛlɪŋʌp/`) — *`swelling up` nối âm `/ŋʌp/`.*
+- **`A little shaken up`** → nghe như **`Uh li-dle shay-kuh-nup`** (`/ə ˈlɪɾəl ˈʃeɪkənʌp/`) — *`little` đọc flap T (`/ɾ/`), `shaken up` nối âm `/nʌp/` (nghĩa là bị sốc nhẹ, hoảng hồn sau tai nạn).*
+- **`We'll take it from here`** → nghe như **`Wil tay-kit frum here`** (`/wɪl ˈteɪkɪʔ frəm hɪr/`) — *`take it` nối mượt và chặn nhẹ `/t/` cuối (`/ʔ/`), `from` giảm thành `/frəm/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nhầm `hurt`, `pain`, `ache` và `bleed`: "His leg is very pain" / "He is blooding"** → ✅ **Dùng "His leg really hurts", "He's in a lot of pain", "He's bleeding"** — *`Pain` là danh từ, `blood` là danh từ (động từ chảy máu là `bleed` -> `bleeding`).*
@@ -213,15 +214,15 @@
 - **A (Consular Officer):** As long as you're here by 9, we should be able to expedite it and have it ready by Wednesday afternoon. *(Miễn là bạn có mặt lúc 9 giờ, chúng tôi có thể xử lý gấp để chiều thứ Tư là có.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`A couple of hours ago`** → nghe như **`ə kʌ-pə-lə-vaʊə-zə-ɡoʊ`** — *`couple of` hay rút gọn thành `coupla` `/kʌpələ/`, nối thẳng sang `hours ago`*.
-- **`Trying to figure out`** → nghe như **`traɪ-nə fɪ-ɡjə-raʊt`** — *`trying to` đọc lướt `/traɪnə/`, `figure out` nối âm `/r/`*.
-- **`That's going to speed things up`** → nghe như **`ðæts ɡʌnə spiːd θɪŋ-zʌp`** — *`going to` thành `gonna`, `things up` nối âm `/zʌp/`*.
-- **`As long as you're here`** → nghe như **`əz lɔːŋ-əz jər hɪr`** — *`As` đầu câu đọc nhẹ `/əz/`, `long as` nối `/ŋəz/`*.
+- **`A couple of hours ago`** → nghe như **`Uh cup-luv ou-werz-uh-go`** (`/ə ˈkʌpləv ˈaʊərzəˌɡoʊ/`) — *`couple of` rút gọn thành `/ˈkʌpləv/`, nối thẳng sang `hours ago` theo giọng Anh-Mỹ có `/r/`.*
+- **`Trying to figure out`** → nghe như **`Try-nuh fig-yer-out`** (`/ˈtraɪnə ˈfɪɡjərˌaʊt/`) — *`trying to` đọc lướt `/ˈtraɪnə/`, `figure out` nối âm `/r/`.*
+- **`That's going to speed things up`** → nghe như **`That's gun-na speed thing-zup`** (`/ðæts ˈɡʌnə spiːd ˈθɪŋzʌp/`) — *`going to` thành `gonna`, `things up` nối âm `/zʌp/`.*
+- **`As long as you're here`** → nghe như **`Uz long-uz yer here`** (`/əz ˈlɔːŋəz jər hɪr/`) — *`As` đầu câu đọc nhẹ `/əz/`, `long as` nối `/ŋəz/`, `you're` giảm thành `/jər/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Gọi nhầm "embassy" trong khi ở thành phố đó chỉ có "consulate" (lãnh sự quán), hoặc không biết từ "consular services"** → ✅ **Biết rõ sự khác biệt: `Embassy` thường ở thủ đô, `Consulate` ở các thành phố lớn khác—cả hai đều xử lý giấy tờ công dân ở bộ phận `Consular Services`** — *Tìm đúng địa điểm và đúng bộ phận giúp bạn không bị mất nửa ngày chạy vòng vòng.*
 - ❌ **Hoảng loạn, nói quá nhanh hoặc kể lể dài dòng chuyện bị trộm như thế nào** → ✅ **Đi thẳng vào 3 dữ kiện: Quốc tịch + Mất gì + Ngày bay về** — *Cán bộ lãnh sự cần dữ kiện để xử lý hồ sơ nhanh, không cần nghe tường thuật chi tiết như cảnh sát.*
-- ❌ **Quên hỏi `passport-sized photos` và phương thức thanh toán (`Do you take card or cash only?`)** → ✅ **Luôn hỏi kỹ danh sách mang theo và lệ phí trước khi đến để không phải quay về làm lại** — *Nhiều lãnh sự quán chỉ nhận thẻ hoặc tiền mặt đúng mệnh giá.*
+- ❌ **Quên hỏi `passport-sized photos`, lệ phí (`Do you take card or cash only?`) và thời gian xác minh thực tế** → ✅ **Luôn hỏi kỹ danh sách mang theo, phương thức thanh toán và thời gian trả kết quả trước khi đến** — *Nhiều lãnh sự quán chỉ nhận thẻ hoặc tiền mặt đúng mệnh giá. Lưu ý thực tế: Giấy thông hành khẩn cấp của Đại sứ quán Việt Nam thường cần xác minh nhân thân mất vài ngày làm việc, nên hãy liên hệ ngay khi mất hộ chiếu và chủ động phương án đổi vé nếu cần.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Hộ chiếu của tôi vừa bị trộm và tôi cần xin giấy thông hành khẩn cấp. → **My passport was stolen and I need to apply for an emergency travel document.**
@@ -263,16 +264,16 @@
 ### Hội thoại mẫu sát đời thật
 - **A (Minh - thấy một cụ bà trượt chân gần bậc thềm ga tàu đang đông):** Watch out! Hey—are you okay? Don't try to stand up just yet! *(Coi chừng! Bác ơi—bác có sao không? Đừng cố đứng dậy vội nhé!)*
 - **B (Cụ bà):** Oh dear, I twisted my ankle... I think I'm alright, just dizzy. *(Ôi trời, tôi bị trẹo mắt cá rồi... chắc không sao đâu, chỉ hơi choáng thôi.)*
-- **A (Minh - quay sang hai người đứng gần đó):** Hey, you in the grey hoodie—could you grab a station attendant? And ma'am, could you help me keep people back so she doesn't get bumped? *(Này, bạn mặc áo hoodie xám ơi—bạn gọi giúp nhân viên nhà ga được không? Còn cô ơi, cô giúp cháu chặn mọi người lùi lại chút để bác ấy không bị va trúng nhé?)*
+- **A (Minh - quay sang hai người đứng gần đó):** Hey, you in the gray hoodie—could you grab a station attendant? And ma'am, could you help me keep people back so she doesn't get bumped? *(Này, bạn mặc áo hoodie xám ơi—bạn gọi giúp nhân viên nhà ga được không? Còn cô ơi, cô giúp cháu chặn mọi người lùi lại chút để bác ấy không bị va trúng nhé?)*
 - **C (Người mặc hoodie xám):** On it! I'll run to the booth right now. *(Để tôi lo! Tôi chạy qua quầy ngay đây.)*
 - **D (Người phụ nữ bên cạnh):** Sure thing. Step back, everyone, give her some room! Do you need water? *(Được ngay. Mọi người lùi lại chút, cho bác ấy khoảng trống nào! Bác có cần nước không?)*
 - **A (Minh):** Let's hold off on water just in case, until the staff checks on her. You're doing great, ma'am—help is right on the way. *(Khoan hãy uống nước để phòng hờ nha, đợi nhân viên kiểm tra trước đã. Bác cứ yên tâm nhé—người hỗ trợ đang tới ngay rồi.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Watch out!`** → nghe như **`wɑː-tʃaʊt`** — *nối âm `/tʃ/` sang `/aʊt/` cực gọn, nghe sắc và vang*.
-- **`Get out of the way`** → nghe như **`ɡe-daʊ-də ðə weɪ`** — *`Get out of` rút gọn cực nhanh thành `ged-outta` `/ɡedaʊdə/`*.
-- **`Hold off on water`** → nghe như **`hoʊl-dɔː-fɑːn wɔː-dər`** — *`hold off on` nối liền 3 từ không ngắt hơi (`hold off on` = khoan hãy làm gì)*.
-- **`On it!`** → nghe như **`ɑː-nɪt`** — *câu đáp siêu ngắn của người bản xứ nghĩa là "Để tôi làm ngay!"*.
+- **`Watch out!`** → nghe như **`Wah-chout!`** (`/wɑːˈtʃaʊt/`) — *Nối âm `/tʃ/` sang `/aʊt/` cực gọn, nghe sắc và vang.*
+- **`Get out of the way`** → nghe như **`Ge-dou-duh the way`** (`/ɡɛˈɾaʊɾə ðə weɪ/`) — *`Get out of` rút gọn cực nhanh qua hai nhịp flap T (`/ɾ/`) thành `ged-outta` `/ɡɛˈɾaʊɾə/`.*
+- **`Hold off on water`** → nghe như **`Hole-dah-fon wah-der`** (`/hoʊlˈdɔːfɑːn ˈwɔːɾər/`) — *`hold off on` nối liền 3 từ không ngắt hơi (`hold off on` = khoan hãy làm gì), `water` đọc flap T (`/ɾ/`).*
+- **`On it!`** → nghe như **`Ah-nit!`** (`/ˈɑːnɪt/`) — *Câu đáp siêu ngắn của người bản xứ nghĩa là "Để tôi làm ngay!".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "Be careful!" với giọng nhỏ nhẹ trong tình huống nguy hiểm khẩn cấp** → ✅ **Hô to, dứt khoát "Watch out!" / "Look out!" / "Stop!"** — *"Be careful" phù hợp để dặn dò trước khi đi chơi ("Be careful driving home"), không đủ mạnh để cảnh báo phản xạ tức thì.*
@@ -291,8 +292,8 @@
 ## Tổng kết & Thử thách thực chiến Chủ đề 17
 
 - **Checklist tự kiểm tra:**
-  - Biết nói ngay loại dịch vụ khẩn cấp và vị trí/giao lộ trong 5 giây đầu khi gọi tổng đài (`I need an ambulance`, `at the corner of...`, `stay on the line`).
-  - Phân biệt rõ `stolen` / `pickpocketed` / `left` / `robbed`, và nhớ xin `police report` + `reference number` cùng cách `freeze / cancel` thẻ.
-  - Mô tả được tình trạng người bị thương chính xác (`conscious`, `breathing`, `bleeding heavily`, `sprained`, `allergic reaction`).
-  - Biết xin `emergency travel document` với đại sứ quán và biết hô cảnh báo, chỉ đích danh người hỗ trợ khi có nguy hiểm tức thì.
+  - [ ] Biết nói ngay loại dịch vụ khẩn cấp và vị trí/giao lộ trong 5 giây đầu khi gọi tổng đài (`I need an ambulance`, `at the corner of...`, `stay on the line`).
+  - [ ] Phân biệt rõ `stolen` / `pickpocketed` / `left` / `robbed`, và nhớ xin `police report` + `reference number` cùng cách `freeze / cancel` thẻ, khóa điện thoại/SIM.
+  - [ ] Mô tả được tình trạng người bị thương chính xác (`conscious`, `breathing`, `bleeding heavily`, `sprained`, `allergic reaction`).
+  - [ ] Biết xin `emergency travel document` với đại sứ quán và biết hô cảnh báo, chỉ đích danh người hỗ trợ khi có nguy hiểm tức thì.
 - **Thử thách Role-play 2 phút:** Bạn đang đi du lịch một mình ở nước ngoài thì chứng kiến một người đi xe đạp bị ngã nặng ngay trước cửa ga tàu, đồng thời phát hiện túi đeo chéo của chính mình vừa bị móc mất ví và hộ chiếu. Hãy đóng vai xử lý liên hoàn: (1) chỉ đích danh một người đứng cạnh gọi cấp cứu và mô tả ngắn tình trạng người bị ngã, (2) trình báo nhanh với cảnh sát rằng bạn bị móc túi và xin biên bản + mã hồ sơ, và (3) gọi cho đường dây khẩn cấp đại sứ quán hỏi thủ tục làm giấy thông hành khẩn cấp trước chuyến bay ngày kia.

@@ -75,19 +75,93 @@
     toastTimer = setTimeout(() => t.classList.remove("show"), 1900);
   }
 
-  // ---------- Speech (TTS) ----------
-  function say(text) {
+  // ---------- Speech (TTS) & Full Dialogue Player ----------
+  let activePlayBtn = null;
+  let playCancelled = false;
+
+  function stopPlayback() {
+    playCancelled = true;
+    if ("speechSynthesis" in window) speechSynthesis.cancel();
+    if (activePlayBtn) {
+      activePlayBtn.textContent = "▶️ Nghe cả đoạn hội thoại";
+      activePlayBtn.classList.remove("on");
+      activePlayBtn = null;
+    }
+    document.querySelectorAll(".dialogue-list li.speaking").forEach((el) => el.classList.remove("speaking"));
+  }
+
+  function pickVoice(slot) {
+    if (!("speechSynthesis" in window)) return null;
+    const all = speechSynthesis.getVoices() || [];
+    const target = accent.toLowerCase();
+    const matched = all.filter((v) => (v.lang || "").toLowerCase().replace("_", "-").startsWith(target));
+    if (!matched.length) return null;
+    return matched[slot % matched.length];
+  }
+
+  function say(text, voiceSlot) {
     if (!("speechSynthesis" in window)) {
       toast("Trình duyệt không hỗ trợ đọc giọng nói.");
       return;
     }
+    stopPlayback();
     const clean = stripMd(text).replace(/\s*\/\s*/g, ", ").replace(/\[[^\]]+\]/g, "").trim();
     if (!clean) return;
-    speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(clean);
     u.lang = accent;
     u.rate = 0.94;
+    if (typeof voiceSlot === "number") {
+      const v = pickVoice(voiceSlot);
+      if (v) u.voice = v;
+    }
     speechSynthesis.speak(u);
+  }
+
+  function playDialogue(btn) {
+    if (!("speechSynthesis" in window)) {
+      toast("Trình duyệt không hỗ trợ đọc giọng nói.");
+      return;
+    }
+    if (activePlayBtn === btn) {
+      stopPlayback();
+      return;
+    }
+    stopPlayback();
+    const box = btn.closest(".dialogue-block");
+    if (!box) return;
+    const rows = [...box.querySelectorAll("li")].map((li, idx) => {
+      const b = li.querySelector("[data-say]");
+      return b ? { li, text: b.dataset.say, slot: idx % 2 } : null;
+    }).filter(Boolean);
+    if (!rows.length) return;
+
+    playCancelled = false;
+    activePlayBtn = btn;
+    btn.textContent = "⏹️ Dừng nghe";
+    btn.classList.add("on");
+
+    let idx = 0;
+    function next() {
+      if (playCancelled || idx >= rows.length) {
+        stopPlayback();
+        return;
+      }
+      const item = rows[idx++];
+      document.querySelectorAll(".dialogue-list li.speaking").forEach((el) => el.classList.remove("speaking"));
+      item.li.classList.add("speaking");
+      item.li.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      const u = new SpeechSynthesisUtterance(item.text);
+      u.lang = accent;
+      u.rate = 0.94;
+      const v = pickVoice(item.slot);
+      if (v) u.voice = v;
+      u.onend = () => {
+        if (!playCancelled) setTimeout(next, 500);
+      };
+      u.onerror = () => stopPlayback();
+      speechSynthesis.speak(u);
+    }
+    next();
   }
 
   function updateAccentBtn() {
@@ -109,11 +183,36 @@
     return s;
   }
 
+  const VN_CHAR_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
+
   function extractDialogueEnglish(raw) {
-    // Dạng: **A (vai):** English line *(Dịch tiếng Việt)*
-    const afterSpeaker = raw.replace(/^\*\*[^*]+:\*\*\s*/, "");
-    const enPart = afterSpeaker.replace(/\s*\*\([^)]*\)\*\s*$/, "").trim();
-    return stripMd(enPart);
+    // Bỏ tên người nói: **A (vai):**
+    let s = raw.replace(/^\*\*[^*]+:\*\*\s*/, "");
+    // Bỏ toàn bộ đoạn chú thích / bản dịch tiếng Việt nằm trong *(...)* (kể cả có ngoặc đơn lồng nhau bên trong)
+    let out = "";
+    let i = 0;
+    while (i < s.length) {
+      if (s[i] === "*" && s[i + 1] === "(") {
+        let depth = 1;
+        let j = i + 2;
+        while (j < s.length && depth > 0) {
+          if (s[j] === "(") depth++;
+          else if (s[j] === ")") depth--;
+          j++;
+        }
+        const closeStar = s[j] === "*" ? j + 1 : j;
+        const inner = s.slice(i + 2, j - 1);
+        // Nếu là chú thích diễn xuất hoặc bản dịch tiếng Việt -> lược bỏ khỏi lời đọc tiếng Anh
+        if (VN_CHAR_RE.test(inner) || closeStar >= s.trimEnd().length) {
+          i = closeStar;
+          continue;
+        }
+      }
+      out += s[i++];
+    }
+    // Dọn dấu gạch ngang thừa nếu trước đó có chú thích giữa câu (VD: "— *(tiếng rè)* ...")
+    out = out.replace(/\s+[—–-]\s+\.\.\./g, " ").replace(/\s{2,}/g, " ").trim();
+    return stripMd(out);
   }
 
   function renderDrillItem(raw) {
@@ -179,6 +278,8 @@
       let inner;
       if (mode === "drill") inner = renderDrillItem(it.h);
       else if (mode === "dialogue") inner = renderDialogueItem(it.h);
+      else if (/^\[ \]\s+/.test(it.h)) inner = `<span class="chk-box">☐</span> ` + inline(it.h.slice(4));
+      else if (/^\[x\]\s+/i.test(it.h)) inner = `<span class="chk-box">☑</span> ` + inline(it.h.slice(4));
       else inner = inline(it.h);
       html += "<li>" + inner;
       if (it.subs.length) {
@@ -194,6 +295,9 @@
     });
     html += `</${tag}>`;
     if (mode === "drill") html = `<div class="drill-section">${html}</div>`;
+    else if (mode === "dialogue") {
+      html = `<div class="dialogue-block"><div class="dialogue-bar"><button class="btn play-dlg-btn" type="button" data-play-dialogue="1">▶️ Nghe cả đoạn hội thoại</button></div><div class="dialogue-list">${html}</div></div>`;
+    }
     return { html, i };
   }
 
@@ -370,6 +474,7 @@
   }
 
   function renderRoadmap() {
+    stopPlayback();
     currentId = "roadmap";
     localStorage.setItem(LS_CUR, "roadmap");
     $("roadmapBtn").classList.add("active");
@@ -401,6 +506,7 @@
   }
 
   function renderTopic(id, jumpSitId) {
+    stopPlayback();
     const t = TOPICS.find((x) => x.id === id);
     if (!t) { renderRoadmap(); return; }
     currentId = t.id;
@@ -533,6 +639,9 @@
   });
 
   document.addEventListener("click", (e) => {
+    const playBtn = e.target.closest("[data-play-dialogue]");
+    if (playBtn) { playDialogue(playBtn); return; }
+
     const sayBtn = e.target.closest("[data-say]");
     if (sayBtn) { say(sayBtn.dataset.say); return; }
 

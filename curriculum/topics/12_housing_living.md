@@ -46,7 +46,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`showing me around`** → nghe như **`sho-wing-me-yə-round`** (`/ˈʃoʊɪŋmi jəˈraʊnd/`) — *Âm lướt `/j/` tự nhiên nối giữa `me` và `around`.*
-- **`come furnished`** → nghe như **`cʌm furnished`** (`/kʌm ˈfɜːrnɪʃt/`) — *Chú ý đuôi `-ed` của `furnished` đọc là `/t/` (vì sau âm `/ʃ/`), không đọc là `/ɪd/`.*
+- **`depending on`** → nghe như **`di-pen-ding-on`** (`/dɪˈpɛndɪŋɑːn/`) — *Âm mũi `/ŋ/` cuối `depending` nối mượt thẳng sang nguyên âm `/ɑː/` của `on`, nghe dính liền thành một nhịp nhanh.*
 - **`look it over`** → nghe như **`loo-ki-dover`** (`/ˈlʊkɪɾˈoʊvər/`) — *`look` nối `/k/` sang `it`, `/t/` của `it` thành `/ɾ/` nối sang `over` — nghe trơn tuột một nhịp.*
 - **`first of next month`** → nghe như **`firs-təv nex-month`** (`/ˈfɜːrstəv nɛks mʌnθ/`) — *`of` giảm còn `/əv/`; chữ `t` cuối `next` thường bị nuốt khi đứng trước phụ âm `/m/`.*
 
@@ -102,9 +102,9 @@
 - **B (Minh):** Haha, you'll have to swing by once I finish unpacking! I'm planning a small housewarming in a couple of weeks. *(Haha, lúc nào dỡ đồ xong nhớ ghé chơi nhé! Vài tuần nữa mình định làm bữa tân gia nho nhỏ.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`within walking distance`** → nghe như **`wi-thin walkin' distance`** (`/wɪˈðɪn ˈwɔːkɪn ˈdɪstəns/`) — *Đuôi `-ing` trong hội thoại tự nhiên thường giảm thành `-in'` (`walkin'`).*
+- **`move into your new place`** → nghe như **`moo-vin-tə yər new place`** (`/ˈmuːvɪntə jər nuː pleɪs/`) — *Âm `/v/` cuối `move` nối mượt sang `into`; `to` giảm thành `/tə/` và `your` giảm thành `/jər/`.*
 - **`tons of natural light`** → nghe như **`tun-zəv natural light`** (`/ˈtʌnzəv ˈnætʃrəl laɪt/`) — *`tons` nối âm `/z/` sang `of` (`/əv/`) thành `tunzəv`; `natural` đọc 2 âm tiết nhanh `nach-rəl`.*
-- **`right across the street`** → nghe như **`righ-də-cross the street`** (`/ˈraɪɾəˈkrɔːs ðə striːt/`) — *Âm `/t/` của `right` biến thành `/ɾ/` nối liền với `across`.*
+- **`cut in half`** → nghe như **`cu-din half`** (`/kʌɾɪn hæf/`) — *Âm `/t/` cuối `cut` biến thành âm vỗ lưỡi `/ɾ/` nối thẳng sang `in`; chú ý âm `/l/` trong `half` hoàn toàn câm.*
 - **`in a couple of weeks`** → nghe như **`i-nə cup-lə weeks`** (`/ɪnə ˈkʌplə wiːks/`) — *`couple of` rút cực gọn thành `cupla`, bỏ hẳn âm `f`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -158,15 +158,16 @@
 - **B (David):** Will do! We'll get both of those sorted out for you tomorrow. *(Ok luôn! Mai tụi mình sẽ xử lý gọn cả hai lỗi cho bạn.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`sorry to bother you`** → nghe như **`sorry-də bother ya`** (`/ˈsɔːriɾə ˈbɑːðər jə/`) — *`to` giảm cực nhẹ thành `/ɾə/`, `you` thành `ya`.*
+- **`sorry to bother you`** → nghe như **`sorry-də bother ya`** (`/ˈsɑːriɾə ˈbɑːðər jə/`) — *`to` giảm cực nhẹ thành `/ɾə/`, `you` thành `ya`.*
 - **`come take a look`** → nghe như **`come ta-kə look`** (`/kʌm ˈteɪkə lʊk/`) — *Âm `/k/` của `take` nối trực tiếp sang `a` thành `taka`.*
 - **`get it fixed / sorted out`** → nghe như **`ge-dit fixed / sor-di-dout`** (`/ˈɡɛɾɪt fɪkst/` / `/ˈsɔːrɾɪɾaʊt/`) — *Cả cụm `sorted out` chảy mượt với hai âm vỗ lưỡi `/ɾ/` liên tiếp.*
-- **`while I have you on the line`** → nghe như **`whi-laɪ hav-yu on the line`** (`/waɪlaɪ ˈhævju ɑːn ðə laɪn/`) — *Cụm cực hay dùng khi muốn tiện thể hỏi/báo thêm việc thứ hai trong cùng cuộc gọi.*
+- **`while I have you on the line`** → nghe như **`whi-lai hav-yu on the line`** (`/waɪlaɪ ˈhævju ɑːn ðə laɪn/`) — *Cụm cực hay dùng khi muốn tiện thể hỏi/báo thêm việc thứ hai trong cùng cuộc gọi.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "I want to fix my AC" (tự mình cầm cờ-lê sửa!) thay vì nhờ thợ sửa** → ✅ **Dùng cấu trúc bị động nhờ người khác làm: `get [something] fixed` — "Could we get the AC fixed?"** — *Nói *"I fixed the sink"* nghĩa là chính tay bạn sửa. Nhờ thợ/chủ nhà sửa luôn dùng `get it fixed / have someone look at it`.*
 - ❌ **Dùng "broken" cho mọi thứ dù chỉ bị rỉ nước, nghẹt cống hay yếu pin** → ✅ **Dùng đúng triệu chứng: `leaking` (rỉ nước), `clogged` (nghẹt), `spotty` (mạng chập chờn), `won't turn on` (không bật lên được), `acting up` (trục trặc lúc được lúc không)** — *Nói đúng triệu chứng giúp thợ mang đúng đồ nghề và xử lý ngay lập tức.*
 - ❌ **Nhắn tin cộc lốc "Wifi broke, fix it please"** → ✅ **Dùng tông hợp tác: "Hey [Name], quick heads-up — the Wi-Fi's been down since this morning. Could we get someone to check it out?"** — *Tông lịch sự nhưng rõ ràng giúp chủ nhà/ban quản lý ưu tiên xử lý cho bạn nhanh hơn nhiều.*
+- 💡 **Mẹo văn hóa về `24-hour notice` (quyền riêng tư người thuê nhà):** Ở phương Tây (Mỹ, Anh, Úc, Canada), chủ nhà hoặc thợ bảo trì **không được tự ý mở khóa vào phòng** nếu chưa báo trước (thường là 24 giờ — `24-hour notice`), trừ trường hợp khẩn cấp. Nếu muốn thợ vào sửa khi bạn đi vắng, hãy chủ động xác nhận: **`You have my permission to let maintenance in while I'm out.`**
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Xin lỗi làm phiền, nhưng ống nước dưới bồn rửa bếp đang bị rỉ khá nặng. → **Sorry to bother you, but the pipe under the kitchen sink is leaking pretty badly.**
@@ -213,7 +214,7 @@
 - **A (Khoa):** Thanks so much, have a great night! *(Cảm ơn nhiều, chúc tối vui vẻ nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`hate to be that neighbor`** → nghe như **`ha-tə be tha-neighbor`** (`/ˈheɪtə bi ðæt ˈneɪbər/`) — *`hate` + `to` nhập âm `/t/` thành `ha-tə`; `that` chặn hơi `/t/` trước `n`.*
+- **`hate to be that neighbor`** → nghe như **`hay-tə be tha'-neighbor`** (`/ˈheɪtə bi ðæʔ ˈneɪbər/`) — *`hate` + `to` nhập âm `/t/` thành `hay-tə`; `that` chặn hơi `/ʔ/` trước `n`.*
 - **`keeping it down`** → nghe như **`kee-pi-nit down`** (`/ˈkiːpɪnɪt daʊn/`) — *Đuôi `-ing` lướt thành `-in'` rồi nối trực tiếp sang `it` thành `keepinit`.*
 - **`turn it down a bit`** → nghe như **`tur-nit dow-nə bit`** (`/ˈtɜːrnɪt ˈdaʊnə bɪt/`) — *`turn` + `it` nối mượt; `down` + `a` nối thành `downa`.*
 - **`hold onto it`** → nghe như **`hol-don-tu-wit`** (`/hoʊld ˈɑːntuːwɪt/`) — *`hold` nối `/d/` sang `onto`; có âm lướt `/w/` giữa `to` và `it`.*
@@ -274,7 +275,7 @@
 - **`take an inch off`** → nghe như **`ta-kə-nin-choff`** (`/ˈteɪkən ˈɪntʃɔːf/`) — *`take` + `an` + `inch` + `off` nối liên hoàn không một khoảng hở.*
 - **`get it dry-cleaned`** → nghe như **`ge-dit dry-cleaned`** (`/ˈɡɛɾɪt draɪ kliːnd/`) — *`get` nối sang `it` với âm vỗ lưỡi `/ɾ/`.*
 - **`ready for pickup`** → nghe như **`ready fer pi-kup`** (`/ˈrɛdi fər ˈpɪkʌp/`) — *`for` giảm âm thành `/fər/`; `pick` nối `/k/` sang `up`.*
-- **`What are we doing today?`** → nghe như **`wha-də-we doing today?`** (`/ˈwʌɾəwi ˈduːɪŋ təˈdeɪ/`) — *Câu mở lời siêu quen miệng của thợ cắt tóc, nhân viên pha chế, nhân viên tiệm dịch vụ.*
+- **`What are we doing today?`** → nghe như **`wha-dər-we doing today?`** (`/ˈwʌɾərwi ˈduːɪŋ təˈdeɪ/`) — *Câu mở lời siêu quen miệng của thợ cắt tóc, nhân viên pha chế, nhân viên tiệm dịch vụ.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "I cut my hair yesterday" khi ý là bạn ra tiệm cắt** → ✅ **Nói "I got my hair cut yesterday" hoặc "I got a haircut yesterday"** — *Nói *"I cut my hair"* nghĩa là bạn tự cầm kéo đứng trước gương cắt tóc mình! Luôn dùng `get [something] + V3` (`get my hair cut`, `get my coat dry-cleaned`, `get my phone fixed`) khi thuê dịch vụ.*

@@ -20,14 +20,14 @@
 
 ### Cụm câu bản xứ cốt lõi
 - **Nói về đam mê & sở thích đang theo đuổi:**
-  - **`I'm really into [X] lately.`** `[Trung tính]` — *Gần đây mình đang rất mê [X].* *(Cách nói phổ biến nhất, thay hoàn toàn cho "My hobby is")*
+  - **`I've been really into [X] lately.`** `[Trung tính]` — *Gần đây mình đang rất mê [X].* *(Cách nói phổ biến nhất, thay hoàn toàn cho "My hobby is"; lưu ý `lately` đi với thì hiện tại hoàn thành)*
   - **`I've been getting into [X] over the past few months.`** `[Trung tính]` — *Mấy tháng nay mình bắt đầu tìm hiểu / mê [X].* *(Chỉ sở thích mới nhen nhóm)*
   - **`I'm a huge fan of [X]. / I'm a total [X] nerd.`** `[Thân mật]` — *Mình là fan cứng của [X] / Mình là dân nghiện [X] chính hiệu.* *(Dùng `nerd` hoặc `geek` theo nghĩa tích cực, tự trào)*
   - **`I do a bit of [cooking / sketching] on the side.`** `[Trung tính]` — *Mình cũng hay [nấu nướng / vẽ vời] chút đỉnh lúc rảnh.* *(Khiêm tốn, không khoe khoang)*
 - **Nói về cách xả hơi, thư giãn lúc rảnh:**
   - **`I just like to unwind with a good podcast.`** `[Trung tính]` — *Mình chỉ thích xả hơi bằng một tập podcast hay.* *(`unwind` = thả lỏng sau giờ làm)*
   - **`On weekends, I mostly just chill and catch up on some sleep.`** `[Thân mật]` — *Cuối tuần mình chủ yếu thư giãn và ngủ bù thôi.* *(`catch up on` = làm bù thứ bị thiếu)*
-  - **`I've been binge-watching this Korean drama nonstop.`** `[Bản xứ hay dùng]` — *Mình đang cày xuyên màn đêm bộ phim Hàn này.* *(`binge-watch` = cày nhiều tập liền)*
+  - **`I've been binge-watching this Korean drama nonstop.`** `[Bản xứ hay dùng]` — *Mình đang cày liền tù tì / không ngừng nghỉ bộ phim Hàn này.* *(`binge-watch` = cày nhiều tập liền)*
   - **`It's a great way to take my mind off work.`** `[Lịch sự / Công sở]` — *Đó là cách tuyệt vời để quên chuyện công việc đi.* *(Rất hay dùng khi nói chuyện với đồng nghiệp/sếp)*
 - **Hỏi lại sở thích người khác cho tự nhiên:**
   - **`What do you do to unwind after work?`** `[Trung tính]` — *Sau giờ làm bạn hay làm gì để xả hơi?* *(Hay hơn hẳn "What is your hobby?")*
@@ -44,7 +44,7 @@
 - **B (Minh):** Nice! Sounds like a solid Sunday routine. *(Đã ghê! Nghe đúng kiểu lịch trình Chủ nhật chất lượng luôn.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What do you usually...`** → nghe như **`whaddaya usually`** (`/wʌdəjə ˈjuːʒəli/`) — *`What do you` bị nén lại thành 3 âm tiết siêu nhanh `whaddaya`, gần như không nghe thấy chữ `t` và `d` tách rời.*
+- **`What do you usually...`** → nghe như **`whaddaya usually`** (`/wʌɾəjə ˈjuːʒəli/`) — *`What do you` bị nén lại thành 3 âm tiết siêu nhanh `whaddaya`, âm `/t/` biến thành flap `/ɾ/` gần như không nghe tách rời.*
 - **`get up to`** → nghe như **`ge-dup-tə`** (`/ɡɛɾʌptə/`) — *Âm `/t/` trong `get` kẹp giữa hai nguyên âm biến thành âm vỗ lưỡi `/ɾ/` (nghe giống chữ `d` nhẹ trong Anh-Mỹ), nối sang `up`; `to` giảm còn `/tə/`.*
 - **`kind of / sort of`** → nghe như **`kinda / sorta`** (`/ˈkaɪndə/` / `/ˈsɔːrtə/`) — *Âm `f` trong `of` biến mất hoàn toàn khi nói nhanh, dùng làm từ đệm giảm sắc thái.*
 - **`What about you?`** → nghe như **`whaddabou-choo?`** (`/wʌɾəˈbaʊtʃuː/`) — *`t` nối với `y` của `you` tạo thành âm `/tʃ/` (chờ), nghe cực nhanh khi hỏi ngược lại.*
@@ -57,7 +57,7 @@
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Gần đây mình đang rất mê chụp ảnh máy phim. → **I've been really into film photography lately.**
 2. Sau giờ làm mình chỉ thích nằm ườn xả hơi trên ghế sofa thôi. → **After work, I just like to veg out on the couch.**
-3. Mình đang cày xuyên đêm một bộ phim tài liệu trên Netflix. → **I've been binge-watching this documentary series on Netflix.**
+3. Mình đang cày liền tù tì một bộ phim tài liệu trên Netflix. → **I've been binge-watching this documentary series on Netflix.**
 4. Nấu ăn là cách tuyệt vời để mình quên hết chuyện công việc. → **Cooking is a great way to take my mind off work.**
 5. Ngoài giờ làm bạn hay làm gì để thư giãn? → **What do you usually do to unwind outside of work?**
 
@@ -134,7 +134,7 @@
 
 ### Cụm câu bản xứ cốt lõi
 - **Khen cực chất (Phim / Sách / Nhạc / Game):**
-  - **`I couldn't put it down!`** `[Bản xứ hay dùng]` — *Mình đọc/chơi mà không dứt ra nổi!* *(Dùng cho sách hoặc game cuốn hút)*
+  - **`I couldn't put it down!`** `[Bản xứ hay dùng]` — *Mình đọc mà không đặt xuống nổi!* *(Chuyên dùng cho sách/truyện cuốn hút; còn với game thì dùng `I couldn't stop playing it!` hoặc `I'm totally hooked on it!`)*
   - **`It totally lived up to the hype.`** `[Trung tính]` — *Nó hoàn toàn xứng đáng với lời đồn / độ hot.* *(Ngược lại: `It didn't live up to the hype`)*
   - **`The plot twist completely caught me off guard.`** `[Trung tính]` — *Cú bẻ lái cốt truyện làm mình bất ngờ muốn xỉu.*
   - **`I've had this album on repeat nonstop.`** `[Thân mật]` — *Mình mở nghe đi nghe lại album này suốt không ngừng.*
@@ -161,7 +161,7 @@
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Did you end up...`** → nghe như **`dija end-up`** (`/ˈdɪdʒə ɛndʌp/`) — *`Did you` biến âm thành `dija` (hoặc `didja`); `end` nối âm `/d/` sang `up`.*
 - **`a bit of a slow burn`** → nghe như **`a bi-də-və slow burn`** (`/ə ˈbɪɾəvə sloʊ bɜːrn/`) — *Cả cụm `bit of a` trôi mượt như một từ duy nhất nhờ flap `/ɾ/` và giảm âm `of` → `/əv/`.*
-- **`I didn't see that coming`** → nghe như **`I di'n see tha-coming`** (`/aɪ ˈdɪʔn siː ðæt ˈkʌmɪŋ/`) — *Âm `d` thứ hai và `t` cuối trong `didn't` bị nuốt thành âm tắc thanh hầu (glottal stop); `that` bỏ bật hơi `/t/` trước `/k/`.*
+- **`I didn't see that coming`** → nghe như **`I di'n see tha'-coming`** (`/aɪ ˈdɪʔn siː ðæʔ ˈkʌmɪŋ/`) — *Âm `d` thứ hai và `t` cuối trong `didn't` bị nuốt thành âm tắc thanh hầu `/ʔ/` (glottal stop); `that` bỏ bật hơi `/t/` thành `/ʔ/` trước `/k/`.*
 - **`What did you think?`** → nghe như **`whadja think?`** (`/ˈwʌdʒə θɪŋk/`) — *`What did you` rút gọn cực mạnh chỉ còn 2 âm tiết `whadja`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -223,7 +223,7 @@
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng sai 3 động từ "play / do / go" với môn thể thao** → ✅ **Quy tắc vàng: `PLAY` + môn có bóng/thi đấu (`play soccer, badminton, tennis`); `GO` + hoạt động đuôi `-ing` (`go running, swimming, hiking`); `DO` + môn tập cá nhân/võ thuật (`do yoga, pilates, martial arts`)** — *Nói *"play yoga"* hay *"play swimming"* sẽ làm người bản xứ bật cười hoặc khựng lại mất 1 giây.*
 - ❌ **Nói "I am very painful" khi đau cơ** → ✅ **Nói "I'm super sore" / "My quads are killing me"** — *`painful` không dùng cho người (chỉ dùng cho bộ phận hoặc cảm giác), và đau cơ do tập luyện luôn là `sore`.*
-- ❌ **Gọi "football" mà không phân biệt ngữ cảnh Anh vs. Mỹ** → ✅ **Ở Mỹ: `soccer` = bóng đá, `football` = bóng bầu dục Mỹ; Ở Anh/Úc: `football` = bóng đá** — *Nếu nói chuyện với người Mỹ mà bảo *"I play football"*, họ sẽ tưởng bạn mặc giáp chơi bóng bầu dục!*
+- ❌ **Gọi "football" mà không phân biệt ngữ cảnh Anh vs. Mỹ/Úc** → ✅ **Ở Mỹ/Úc/Canada: `soccer` = bóng đá (`football` ở Mỹ là bóng bầu dục Mỹ, ở Úc là AFL/Rugby); Ở Anh: `football` = bóng đá** — *Nếu nói chuyện với người Mỹ hay Úc mà bảo *"I play football"*, họ sẽ tưởng bạn chơi bóng bầu dục!*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Mình cố gắng đi tập gym ít nhất ba buổi một tuần. → **I try to hit the gym at least three times a week.**
@@ -275,7 +275,7 @@
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Got any plans...`** → nghe như **`go-denny plans`** (`/ˈɡɑːɾɛni plænz/`) — *Âm `/t/` của `got` nối sang `any` thành âm vỗ lưỡi `/ɾ/`, nghe cực mượt.*
 - **`a bunch of us`** → nghe như **`a bun-chə-vəs`** (`/ə ˈbʌntʃəvəs/`) — *`bunch` nối sang `of` (giảm còn `/əv/`), rồi nối sang `us` (`/əs/`), trôi tuột thành một cụm nhịp nhanh.*
-- **`haven't played in ages`** → nghe như **`haven' play-di-nages`** (`/ˈhævənt pleɪd ɪn ˈeɪdʒɪz/`) — *`t` cuối `haven't` gần như nuốt; `played` nối sang `in`, `in` nối sang `ages`.*
+- **`haven't played in ages`** → nghe như **`haven' play-di-nages`** (`/ˈhævən pleɪdɪnˈeɪdʒɪz/`) — *`t` cuối `haven't` bị nuốt; `played` nối sang `in`, `in` nối sang `ages`.*
 - **`What time do you guys...`** → nghe như **`wha-time d'ya guys`** (`/wʌt taɪm djə ɡaɪz/`) — *`do you` nén thành `d'ya`, tốc độ rất nhanh.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp

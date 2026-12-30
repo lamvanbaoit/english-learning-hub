@@ -45,7 +45,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Let me check real quick`** → nghe như **`/lɛmi tʃɛk riːl kwɪk/` — "lemme check real quick"** — *`Let me` rút gọn thành "lemme"; `real quick` là cụm khẩu ngữ Mỹ thay cho `very quickly`.*
-- **`I'll note that down`** → nghe như **`/aɪl noʊt ðæt daʊn/` — "I'll no' that down"** — *Âm `/t/` cuối `note` và `that` thường bị chặn hơi (glottal stop) chứ không bật mạnh ra.*
+- **`I'll note that down`** → nghe như **`/aɪl noʊʔ ðæʔ daʊn/` — "I'll no' tha' down"** — *Âm `/t/` cuối `note` và `that` thường bị chặn hơi (glottal stop `/ʔ/`) chứ không bật mạnh ra.*
 - **`Can I get a name`** → nghe như **`/kənaɪ gɛɾə neɪm/` — "k'n-I gedda name"** — *`Can` không nhấn giảm thành `/kən/` nối sang `I`; `get a` biến thành "gedda" với âm flap T `/ɾ/`.*
 - **`You're all set`** → nghe như **`/jər ɔːl sɛt/` — "yer all set"** — *`You're` đọc lướt thành "yer"; `all set` là cụm người bản xứ dùng suốt nghĩa là "xong xuôi hết rồi nhé".*
 
@@ -101,9 +101,9 @@
 - **B (Khoa):** Just tap water for me, and could I get a sparkling water with lime for her? *(Mình uống nước lọc thôi, còn bạn nữ cho một chai nước có ga kèm chanh nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Have you had a chance`** → nghe như **`/hævjə hæɾə tʃæns/` — "hav-ya hadda chance"** — *`Have you` nối thành "hav-ya"; `had a` lướt thành "hadda" với âm flap T `/ɾ/`.*
-- **`you can't go wrong with`** → nghe như **`/jə kænt goʊ rɔːŋ wɪθ/` — "ya can' go wrong with"** — *`you` giảm thành "ya"; âm `/t/` cuối `can't` bị chặn hơi nên gần như không bật ra trước `/g/`.*
-- **`dial it down`** → nghe như **`/daɪəlɪt daʊn/` — "dial-it down"** — *Âm `/l/` nối liền sang `it`, `t` cuối `it` nuốt nhẹ trước `down`.*
+- **`Have you had a chance`** → nghe như **`/hævjə hæɾə tʃæns/` — "hav-ya hadda chance"** — *`Have you` nối thành "hav-ya"; `had a` lướt thành "hadda" với âm **flap D `/ɾ/`**.*
+- **`you can't go wrong with`** → nghe như **`/jə kænʔ goʊ rɔːŋ wɪθ/` — "ya can' go wrong with"** — *`you` giảm thành "ya"; âm `/t/` cuối `can't` bị chặn hơi (glottal stop `/ʔ/`) nên gần như không bật ra trước `/g/`.*
+- **`dial it down`** → nghe như **`/daɪəlɪʔ daʊn/` — "dial-i' down"** — *Âm `/l/` nối liền sang `it`, `/t/` cuối `it` bị chặn hơi (glottal stop `/ʔ/`) trước `down`.*
 - **`Anything to drink`** → nghe như **`/ɛniθɪŋ tə drɪŋk/` — "anything ta drink"** — *Trong thực tế phục vụ nói cực nhanh, `to` luôn giảm thành `/tə/` ("ta").*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -194,7 +194,7 @@
   - **`I'm a big fan of savory food, though I do have a sweet tooth.`** `[Bản xứ hay dùng]` — *Mình mê đồ mặn đậm đà lắm, dù cũng khá hảo ngọt đấy.* *(`savory` = vị mặn đậm đà, khác với `salty` = bị mặn chát)*
   - **`I'm trying to cut back on sugar / carbs lately.`** `[Trung tính]` — *Gần đây mình đang cố cắt giảm đường / tinh bột.*
   - **`I'm pretty adventurous when it comes to food.`** `[Bản xứ hay dùng]` — *Về chuyện ăn uống thì mình khá chịu khó thử món mới đấy.*
-  - **`I'm not much of a morning person, so I usually just grab a quick coffee.`** `[Thân mật]` — *Mình không hợp dậy sớm lắm nên sáng thường chỉ làm vội ly cà phê.*
+  - **`I'm not a big breakfast person, so I usually just grab a quick coffee.`** `[Thân mật]` — *Mình không hay ăn sáng nhiều nên sáng thường chỉ làm vội ly cà phê.*
 - **Khen món ăn "đỉnh" như người bản xứ:**
   - **`Oh wow, this really hits the spot!`** `[Bản xứ hay dùng]` — *Ôi chao, món này ăn đúng đã / đúng thứ mình đang thèm luôn!*
   - **`The texture is amazing — crispy on the outside and tender inside.`** `[Trung tính]` — *Kết cấu đỉnh thật — ngoài giòn rụm mà bên trong mềm mọng.*
@@ -268,7 +268,7 @@
 - **C (Khách 2 - Alex):** We can just split it down the middle, right Duy? *(Tụi mình cứ chia đôi thôi ha Duy?)*
 - **B (Duy):** Actually, put your card away, Alex — this one's on me! You showed me around the whole city today. *(Thôi cất thẻ đi Alex — bữa này để mình mời! Hôm nay bạn dẫn mình đi chơi khắp thành phố rồi.)*
 - **C (Alex):** Are you sure? At least let me get the tip! *(Bạn chắc không đấy? Ít nhất để mình lo phần tiền boa nhé!)*
-- **B (Duy):** Deal! Wait — let me check if service charge is already included... Nope, it's not. Here's my card, thanks! *(Chốt luôn! Khoan — để mình xem phí dịch vụ đã tính sẵn chưa... Chưa tính. Thẻ của mình đây nhé, cảm ơn bạn!)*
+- **B (Duy):** Deal! Wait — let me check if a service charge is already included... Nope, it's not. Here's my card, thanks! *(Chốt luôn! Khoan — để mình xem phí dịch vụ đã tính sẵn chưa... Chưa tính. Thẻ của mình đây nhé, cảm ơn bạn!)*
 - **C (Alex):** Awesome, I'll leave twenty percent in cash on the table. Next time we're in Saigon, dinner's on me — no arguing! *(Ok, để mình để lại 20% tiền mặt trên bàn. Lần tới sang Sài Gòn là bữa tối mình bao, cấm cãi nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
@@ -280,7 +280,7 @@
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Let's go Dutch! (nói trong bữa ăn hiện đại)** → ✅ **Should we split it evenly? / Wanna go halves?** — *Cụm `go Dutch` trong sách giáo khoa đã khá lỗi thời (và hơi nhạy cảm về văn hóa với người Hà Lan); người bản xứ hiện đại gần như chỉ dùng **`split the bill`**, **`split it evenly`**, hoặc **`pay separately`**.*
 - ❌ **Tranh giành giật hóa đơn quá gay gắt trước mặt phục vụ.** → ✅ **Tell you what — I'll grab this one, and you can get the next round.** — *Người phương Tây thường ngại cảnh giằng co hóa đơn quá đà; chỉ cần nhã nhặn đề nghị 1–2 lần, nếu đối phương khăng khăng muốn chia thì hãy tôn trọng hoặc hẹn lần sau đổi lượt.*
-- ❌ **Quên tiền boa (tip) ở Mỹ/Canada.** → ✅ **Kiểm tra hóa đơn xem có dòng `Gratuity / Service charge` chưa; nếu chưa, mức chuẩn ở Mỹ hiện nay là 15%–20% (trước thuế) cho nhà hàng có phục vụ tại bàn.** — *Ở Mỹ, thu nhập chính của phục vụ đến từ tiền tip nên không tip bị xem là thái độ chê dịch vụ tệ. Ngược lại, ở Úc/Nhật/nhiều nước châu Âu, tiền boa là tùy tâm hoặc đã gộp sẵn.*
+- ❌ **Quên tiền boa (tip) ở Mỹ/Canada.** → ✅ **Kiểm tra hóa đơn xem có dòng `Gratuity / Service charge` chưa; nếu chưa, mức chuẩn ở Mỹ hiện nay là 18%–20% (tối thiểu 15%, tính trước thuế) cho nhà hàng có phục vụ tại bàn.** — *Ở Mỹ, thu nhập chính của phục vụ đến từ tiền tip nên không tip bị xem là thái độ chê dịch vụ tệ. Ngược lại, ở Úc/Nhật/nhiều nước châu Âu, tiền boa là tùy tâm hoặc đã gộp sẵn.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Đồ ăn ngon lắm, nhưng tụi mình no căng rồi — lúc nào tiện cho tụi mình xin hóa đơn nhé. → **Everything was amazing, I'm stuffed — could we grab the check whenever you're ready?**

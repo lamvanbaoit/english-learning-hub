@@ -28,7 +28,7 @@
   - **`I try to step away from my desk for lunch.`** `[Trung tính]` — *Mình cố rời khỏi bàn làm việc vào giờ ăn trưa.* *(Rất sát thực tế dân văn phòng)*
   - **`I usually hit a bit of an afternoon slump around three.`** `[Bản xứ hay dùng]` — *Tầm 3 giờ chiều mình hay bị tụt năng lượng/buồn ngủ.*
 - **Buổi tối & thư giãn trước khi ngủ:**
-  - **`I clock off around six, then hit the gym on my way home.`** `[Thân mật]` — *Mình tan làm tầm 6 giờ, rồi ghé phòng gym trên đường về.*
+  - **`I clock off around six [Anh/Úc] / I log off (wrap up) around six [Mỹ], then hit the gym on my way home.`** `[Thân mật]` — *Mình tan làm tầm 6 giờ, rồi ghé phòng gym trên đường về.*
   - **`Once I get home, I whip up something quick for dinner.`** `[Bản xứ hay dùng]` — *Về tới nhà là mình nấu nhanh món gì đó ăn tối.* *(`whip up` = làm nhanh gọn một bữa ăn)*
   - **`I like to wind down with a book before calling it a night.`** `[Trung tính]` — *Mình thích thư giãn đọc sách một chút rồi mới đi ngủ.*
   - **`On weekends, I love to sleep in.`** `[Thân mật]` — *Cuối tuần mình chỉ thích ngủ nướng thôi.*
@@ -43,15 +43,15 @@
 - **A (Olivia):** Usually just whip up some pasta, catch up on a show, and call it a night by 11. Nothing too wild! *(Thường chỉ làm nhanh đĩa mì Ý, xem nốt tập phim rồi tầm 11 giờ đi ngủ thôi. Không có gì quá đặc sắc cả!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What does a typical day look like?`** → nghe như **`/wʌdəzə ˈtɪpɪkəl deɪ lʊklaɪk/` ("wud-uz-a typical day look-like?")** — *"what does a" nối liền thành 3 âm lướt cực nhanh.*
-- **`Out the door`** → nghe như **`/aʊt ðə dɔːr/` hoặc `/aʊðə dɔːr/` ("ow-tha door")** — *Âm `/t/` cuối "out" bị chặn/nuốt khi gặp âm `/ð/` của "the".*
-- **`Call it a night`** → nghe như **`/ˈkɔːlɪdə naɪt/` ("call-id-a night")** — *"call" nối sang "it", `/t/` biến thành flap `/d/` nối tiếp sang "a".*
+- **`What does a typical day look like?`** → nghe như **`/wʌɾəzə ˈtɪpɪkəl deɪ lʊklaɪk/` ("wud-uz-a typical day look-like?")** — *"what does a" nối liền thành 3 âm lướt cực nhanh với âm flap `/ɾ/`.*
+- **`Out the door`** → nghe như **`/aʊʔ ðə dɔːr/` hoặc `/aʊðə dɔːr/` ("ow'-tha door")** — *Âm `/t/` cuối "out" bị chặn hơi (glottal stop `/ʔ/`) khi gặp âm `/ð/` của "the".*
+- **`Call it a night`** → nghe như **`/ˈkɔːlɪɾə naɪt/` ("call-id-a night")** — *"call" nối sang "it", `/t/` biến thành flap T `/ɾ/` nối tiếp sang "a".*
 - **`Wake back up`** → nghe như **`/weɪk bækʌp/` ("wake back-up")** — *"back" nối chặt sang "up" như một từ ghép.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "I go to bed" nhầm với "I go to sleep" hoặc dùng lặp lại "Then I... Then I... Then I..."** → ✅ **Phân biệt `go to bed` (lên giường) vs `fall asleep` (thiếp đi), và nối câu bằng `Once I...`, `After that...`, `By the time...`** — *Tránh lặp "Then I" làm câu chuyện nghe như đọc thời khóa biểu.*
-- ❌ **Dịch "ngủ nướng" thành "bake sleep" hay "sleep late"** → ✅ **Dùng `sleep in` (ngủ nướng buổi sáng); còn `stay up late` là thức khuya** — *Rất nhiều người Việt nhầm `sleep late` với `stay up late`!*
-- ❌ **Dùng "I go home at 6" khi ý là rời văn phòng lúc 6 giờ** → ✅ **Nói "I leave work / head home / clock off around six"** — *`get home` là về TỚI nhà, còn `head home` là bắt đầu đi về nhà.*
+- ❌ **Dùng "sleep late" khi muốn nói "đi ngủ muộn / thức khuya"** → ✅ **Thức khuya = "stay up late" / "go to bed late"; còn ngủ nướng buổi sáng = "sleep in" (hoặc "sleep late").** — *Rất nhiều người Việt dịch từng từ "ngủ muộn = sleep late", nhưng trong tiếng Anh "sleep late" lại có nghĩa là ngủ dậy trễ vào buổi sáng!*
+- ❌ **Dùng "I go home at 6" khi ý là rời văn phòng lúc 6 giờ** → ✅ **Nói "I leave work / head home / log off [Mỹ] / clock off [Anh/Úc] around six"** — *`get home` là về TỚI nhà, còn `head home` là bắt đầu đi về nhà.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Mình không phải kiểu người dậy sớm tốt, nên việc đầu tiên phải là cà phê. → **I'm not much of a morning person, so I need coffee first thing.**
@@ -70,7 +70,7 @@
 | ❌ Người học hay nói | ✅ Người bản xứ nói thật | 💡 Sắc thái & Lý do |
 |---|---|---|
 | What time is it now? (hỏi người lạ) | Excuse me, do you have the time? / What time do you have? | *What time is it?* hơi thẳng; thêm *Do you have the time?* (lưu ý CÓ chữ `the`) lịch sự và bản xứ hơn hẳn. |
-| It is seven fifteen / seven thirty-five. | It's a quarter past seven / It's around seven-thirty / It's almost twenty to eight. | Trong văn nói, người bản xứ hay dùng mốc tròn hoặc ước lượng (*around, just past, almost, -ish*). |
+| It is seven fifteen / seven thirty-five. | It's a quarter past seven [Anh] / a quarter after seven [Mỹ] / It's around seven-thirty / It's almost twenty to eight. | Trong văn nói, người bản xứ hay dùng mốc tròn hoặc ước lượng (*around, just past, almost, -ish*). |
 | The meeting is on 25 December. | The meeting's on December twenty-fifth (Mỹ) / the twenty-fifth of December (Anh). | Nhớ luôn đọc ngày bằng **số thứ tự** (*first, second, third, twenty-fifth*), KHÔNG đọc số đếm (*twenty-five*). |
 | Next Friday (khi hôm nay là thứ Ba — dễ gây hiểu lầm) | This coming Friday vs. Friday next week (the 18th). | Bản xứ luôn chốt thêm **ngày dương lịch cụ thể** (*Friday the 18th*) để hai bên không bao giờ nhầm "thứ Sáu tuần này" hay "tuần sau". |
 
@@ -93,13 +93,13 @@
 - **A (Hưng):** Friday the twenty-second works! Should we hop on a quick call Thursday afternoon to review everything first? *(Thứ Sáu ngày 22 ổn đấy! Hay chiều thứ Năm tụi mình gọi nhanh một cuộc để duyệt lại mọi thứ trước nhé?)*
 - **B (James):** Let me check my calendar real quick... Hmm, I'm pretty packed Thursday morning, but I've got a slot open at 3 p.m. — wait, that's 3 p.m. my time, so... 9 p.m. yours? That's way too late for you! *(Để mình xem lịch nhanh nhé... Ừm, sáng thứ Năm mình khá kín, nhưng trống một khung lúc 3 giờ chiều — khoan, đó là 3 giờ chiều giờ bên mình, vậy là... 9 giờ tối giờ bên bạn hả? Muộn cho bạn quá!)*
 - **A (Hưng):** Haha, good catch! How about 9:30 a.m. London time? That'd be 3:30 in the afternoon for me. *(Haha, may mà bạn phát hiện ra! Thế 9 giờ rưỡi sáng giờ London thì sao? Bên mình lúc đó là 3 giờ rưỡi chiều.)*
-- **B (James):** Spot on! Let's lock that in — Thursday the twenty-first at 9:30 a.m. GMT. I'll send over the invite now. *(Chuẩn luôn! Chốt lịch đó nhé — thứ Năm ngày 21 lúc 9 giờ rưỡi sáng GMT. Mình gửi lời mời lịch ngay đây.)*
+- **B (James):** Spot on! Let's lock that in — Thursday the twenty-first at 9:30 a.m. BST. I'll send over the invite now. *(Chuẩn luôn! Chốt lịch đó nhé — thứ Năm ngày 21 lúc 9 giờ rưỡi sáng BST [giờ mùa hè Anh UTC+1, lệch Việt Nam 6 tiếng; mùa đông theo GMT lệch 7 tiếng]. Mình gửi lời mời lịch ngay đây.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Quarter past / Quarter to`** → nghe như **`/ˈkwɔːrdər pæst/` ("kwar-der past") / `/ˈkwɔːrdər tə/` ("kwar-der ta")** — *Tiếng Anh-Mỹ đọc `/t/` thành flap `/d/` và "to" lướt thành `/tə/`.*
+- **`Quarter past [Anh] / Quarter after [Mỹ] / Quarter to`** → nghe như **`/ˈkwɔːrɾər pæst/` ("kwar-der past") / `/ˈkwɔːrɾər ˈæftər/` ("kwar-der after") / `/ˈkwɔːrɾər tə/` ("kwar-der ta")** — *Tiếng Anh-Mỹ đọc `/t/` trong "quarter" thành flap T `/ɾ/` và "to" lướt thành `/tə/`.*
 - **`End of day`** → nghe như **`/ɛndəv deɪ/` hoặc `/ɛndə deɪ/` ("en-da day")** — *"of" rút gọn cực nhẹ giữa "end" và "day".*
 - **`Let me check my calendar`** → nghe như **`/lɛmi tʃɛk maɪ ˈkæləndər/` ("lem-mee check my cal-en-der")** — *"let me" luôn nhập thành "lem-mee" trong lời nói tự nhiên.*
-- **`Lock that in`** → nghe như **`/lɑːk ðædɪn/` ("lock thad-in")** — *`/t/` của "that" biến thành `/d/` nối trực tiếp sang "in".*
+- **`Lock that in`** → nghe như **`/lɑːk ðæɾɪn/` ("lock thad-in")** — *`/t/` của "that" biến thành flap T `/ɾ/` nối trực tiếp sang "in".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Hỏi "Do you have time?" khi ý là hỏi mấy giờ** → ✅ **Phải có chữ `the`: "Do you have THE time?"** — *`Do you have time?` nghĩa là "Bạn có thời gian rảnh không?", còn `Do you have THE time?` mới là "Mấy giờ rồi?".*
@@ -153,9 +153,9 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Something came up`** → nghe như **`/ˈsʌmθɪŋ keɪmʌp/` ("something came-up")** — *"came" nối liền sang "up", cụm rất hay dùng khi có việc đột xuất.*
-- **`Push it back`** → nghe như **`/pʊʃɪt bæk/` ("push-it back")** — *"push" nối mượt sang "it", âm `/t/` bị chặn trước `/b/`.*
+- **`Push it back`** → nghe như **`/pʊʃɪʔ bæk/` ("push-i' back")** — *"push" nối mượt sang "it", âm `/t/` bị chặn hơi (glottal stop `/ʔ/`) trước `/b/`.*
 - **`Are we still on for...?`** → nghe như **`/ɑːr wiː stɪl ɑːn fər/` ("are we still-on fer...")** — *"still" nối thẳng sang "on", "for" giảm nhẹ thành `/fər/`.*
-- **`Running a bit behind`** → nghe như **`/ˈrʌnɪn ə bɪt bɪˈhaɪnd/` ("runnin' a bit behind")** — *Đuôi `-ing` nuốt nhẹ thành `-in'`, "a bit" đọc lướt rất nhanh.*
+- **`Running a bit behind`** → nghe như **`/ˈrʌnɪn ə bɪʔ bɪˈhaɪnd/` ("runnin' a bi' behind")** — *Đuôi `-ing` nuốt nhẹ thành `-in'`, "a bit" đọc lướt và chặn âm `/t/` bằng `/ʔ/` trước `/b/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Hủy hẹn sát giờ mà không đề xuất khung giờ thay thế** → ✅ **Luôn kẹp 2 việc: Xin lỗi báo gấp + Đề xuất ngay 1–2 khung giờ mới** — *Nếu bạn hủy mà đẩy quả bóng tìm lịch mới sang cho đối phương, họ sẽ cảm thấy bạn thiếu tôn trọng thời gian của họ.*
@@ -210,8 +210,8 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Would you mind...?`** → nghe như **`/wʊdʒə maɪnd/` ("wood-ja mind?")** — *`/d/` + `/j/` ở "would you" đồng hóa thành âm `/dʒ/` ("ja").*
-- **`Need a hand?`** → nghe như **`/niːdə hænd/` ("nee-da hand?")** — *"need" nối mượt sang "a", nghe nhanh thành 2 nhịp.*
-- **`When you get a chance`** → nghe như **`/wɛnjə ɡɛdə tʃæns/` ("wen-ya ged-a chance")** — *"get" + "a" nối thành "ged-a" trong tiếng Anh-Mỹ.*
+- **`Need a hand?`** → nghe như **`/niːɾə hænd/` ("nee-da hand?")** — *"need" nối mượt sang "a" với âm flap D `/ɾ/`, nghe nhanh thành 2 nhịp.*
+- **`When you get a chance`** → nghe như **`/wɛnjə ɡɛɾə tʃæns/` ("wen-ya ged-a chance")** — *"get" + "a" nối thành "ged-a" với âm flap T `/ɾ/` trong tiếng Anh-Mỹ.*
 - **`Keep an eye on`** → nghe như **`/kiːpən ˈaɪjɑːn/` ("kee-pun eye-yon")** — *Nối liên hoàn từ "keep" sang "an", rồi từ "eye" sang "on".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -255,7 +255,7 @@
 
 ### Hội thoại mẫu sát đời thật
 - **A (Minh — nói chuyện với bạn cùng phòng về việc nhà cuối tuần):** Hey Ben, got a minute? Since our friends are coming over tomorrow night, should we split up some chores? *(Này Ben, rảnh một phút không? Vì tối mai mấy đứa bạn qua chơi, tụi mình chia nhau dọn nhà chút nhé?)*
-- **B (Ben):** Yeah, for sure! The living room's looking a little rough, haha. What needs doing? *(Ừ, chắc chắn rồi! Phòng khách nhìn hơi bừa bộn thật, haha. Cần làm những gì nhỉ?)*
+- **B (Ben):** Yeah, for sure! The living room's looking a little rough, haha. What needs to be done? *(Ừ, chắc chắn rồi! Phòng khách nhìn hơi bừa bộn thật, haha. Cần làm những gì nhỉ?)*
 - **A (Minh):** Nothing crazy — mostly just vacuuming, wiping down the kitchen counters, and taking out the trash. I can knock out the kitchen and the bathroom if you wanna handle the living room? *(Không có gì kinh khủng đâu — chủ yếu hút bụi, lau mặt bếp với đi đổ rác thôi. Mình dọn khu bếp với nhà tắm, còn cậu lo phòng khách nhé?)*
 - **B (Ben):** Sounds like a fair trade! I've also gotta run some errands this afternoon anyway — need to do a grocery run and pick up my laundry. Want me to grab anything for tomorrow? *(Kèo công bằng đấy! Dù sao chiều nay mình cũng phải chạy đi làm mấy việc vặt — đi siêu thị mua đồ với lấy đồ giặt. Cậu cần mình mua thêm gì cho ngày mai không?)*
 - **A (Minh):** Oh, actually, could you grab some paper towels and dish soap? We're almost out. *(Ồ, thật ra cậu mua thêm ít khăn giấy với nước rửa chén nhé? Nhà mình sắp hết rồi.)*
@@ -264,8 +264,8 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Do the dishes`** → nghe như **`/duː ðə ˈdɪʃɪz/` ("doo-tha dishes")** — *Trọng âm rơi hoàn toàn vào "dishes", "do the" đọc lướt rất nhẹ.*
-- **`Take out the trash`** → nghe như **`/teɪk aʊt ðə træʃ/` ("take ow-tha trash")** — *`/k/` nối sang "out", `/t/` cuối "out" nuốt gọn vào "the".*
-- **`Sort of / Kind of stuff`** → nghe như **`/ˈkaɪndə stʌf/` ("kinda stuff")** — *Cụm cực phổ biến khi liệt kê việc vặt mà không muốn kể dài dòng.*
+- **`Take out the trash`** → nghe như **`/teɪk aʊʔ ðə træʃ/` ("take ow'-tha trash")** — *`/k/` nối sang "out", âm `/t/` cuối "out" bị chặn hơi (glottal stop `/ʔ/`) trước "the".*
+- **`Got a minute?`** → nghe như **`/ɡɑːɾə ˈmɪnɪt/` ("godda minute?")** — *Người bản xứ lược "Have you" ở đầu câu, đồng thời âm `/t/` của "got" nối sang "a" thành flap T `/ɾ/` ("godda").*
 - **`We're almost out`** → nghe như **`/wɪr ˈɔːlmoʊs aʊt/` ("weer almos-owt")** — *Âm `/t/` của "almost" thường bị lược nhẹ trước "out" khi nói nhanh.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp

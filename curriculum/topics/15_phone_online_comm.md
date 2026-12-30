@@ -96,7 +96,7 @@
 - **A:** Oh, I'm sorry Alex, she's actually tied up in a client call right now. Would you like to leave a message, or should I put you through to her voicemail? *(Ồ, xin lỗi Alex, cô ấy đang kẹt cuộc gọi với khách hàng mất rồi. Bạn muốn để lại lời nhắn hay để mình chuyển sang hộp thư thoại của cô ấy?)*
 - **B:** Leaving a message with you would be great, actually. Could you just let her know we're all set for Friday's workshop, and ask her to give me a quick call back if she wants to tweak the agenda? *(Nhắn lại qua bạn luôn thì tốt quá. Bạn chỉ cần báo cô ấy là bên mình đã sẵn sàng hết cho buổi workshop thứ Sáu, và nhờ cô ấy gọi lại nhanh nếu muốn chỉnh gì trong lịch trình nhé?)*
 - **A:** Got it — all set for Friday, call back if any changes to the agenda. Does she have your number, or should I jot it down just in case? *(Rồi mình ghi lại rồi — thứ Sáu sẵn sàng, gọi lại nếu cần chỉnh lịch trình. Cô ấy có số bạn rồi hay để mình ghi lại cho chắc nhé?)*
-- **B:** Better grab it just in case: it's 415-890-3321. And tell her there's no rush — anytime before 5 works. *(Cứ ghi lại cho chắc đi: 415-890-3321. Với nhắn cô ấy không cần gấp đâu — lúc nào trước 5 giờ cũng được.)*
+- **B:** Better grab it just in case: it's 415-555-0121. And tell her there's no rush — anytime before 5 works. *(Cứ ghi lại cho chắc đi: 415-555-0121. Với nhắn cô ấy không cần gấp đâu — lúc nào trước 5 giờ cũng được.)*
 - **A:** Perfect, I'll make sure she gets it as soon as she's off her call. Have a good one! *(Tuyệt, mình sẽ chuyển ngay cho cô ấy vừa khi kết thúc cuộc gọi. Chúc bạn một ngày tốt lành!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
@@ -107,7 +107,7 @@
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Can I send a message for him? / Keep a message for him.** → ✅ **Could I leave a message for him?** — *Nhắn lại qua người khác hay hộp thư thoại là **`leave a message`**, còn nhắn tin SMS/Zalo/Slack mới là `send a message` / `text`.*
-- ❌ **Đọc số điện thoại quá nhanh khi để lại Voicemail.** → ✅ **You can reach me at 415... 890... 3321. Again, that's 415-890-3321.** — *Voicemail là thứ người Mỹ dùng hằng ngày. Nguyên tắc bản xứ là đọc rõ tên + lý do ngắn + số điện thoại 2 lần có ngắt nhịp.*
+- ❌ **Đọc số điện thoại quá nhanh khi để lại Voicemail.** → ✅ **You can reach me at 415... 555... 0121. Again, that's 415-555-0121.** — *Voicemail là thứ người Mỹ dùng hằng ngày. Nguyên tắc bản xứ là đọc rõ tên + lý do ngắn + số điện thoại 2 lần có ngắt nhịp.*
 - ❌ **I will call back you later.** → ✅ **I'll call you back later.** — *Với đại từ nhân xưng (`me, you, him, her, them`), LUÔN đặt đại từ ở giữa phrasal verb: `call you back`, KHÔNG bao giờ nói `call back you`.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
@@ -142,7 +142,7 @@
   - **`Could you spell your last name out for me, just to make sure I get it right?`** `[Lịch sự / Công sở]` — *Bạn đánh vần giúp mình họ của bạn được không, để chắc chắn mình ghi đúng?*
   - **`That's N as in Nancy, G, U, Y, E, N as in Nancy.`** `[Bản xứ hay dùng]` — *Đánh vần là N như Nancy, G, U, Y, E, N như Nancy.* *(Cực kỳ hữu ích cho họ tên Việt Nam!)*
   - **`Is that a "B" as in Bravo, or a "V" as in Victor?`** `[Lịch sự / Công sở]` — *Chữ đó là B (như Bravo) hay V (như Victor) ạ?*
-  - **`All lowercase, no spaces: `minh` dot `tran` underscore `92` at `outlook` dot `com`.`** `[Lịch sự / Công sở]` — *Viết thường hết, không dấu cách: minh.tran_92@outlook.com.*
+  - **`All lowercase, no spaces: "minh" dot "tran" underscore "92" at "outlook" dot "com".`** `[Lịch sự / Công sở]` — *Viết thường hết, không dấu cách: minh.tran_92@outlook.com.*
   - **`Let me read that back to you to double-check.`** `[Lịch sự / Công sở]` — *Để mình đọc lại cho bạn kiểm tra cho chắc nhé.*
 
 ### Hội thoại mẫu sát đời thật
@@ -159,7 +159,7 @@
 - **`breaking up`** → nghe như **`bray-king-up`** (`/ˌbreɪkɪŋˈʌp/`) — *Cụm cực quan trọng: vừa nghĩa "chia tay" trong tình yêu, nhưng trên điện thoại luôn nghĩa là "tiếng bị giật/vỡ sóng".*
 - **`cut out`** → nghe như **`cu-dout`** (`/kʌˈɾaʊt/`) — *Âm /t/ chuyển thành flap T nối thẳng sang `out`.*
 - **`Loud and clear`** → nghe như **`Lou-dn clear`** (`/laʊdn klɪr/`) — *`and` giảm gọn thành âm /n/, dính ngay sau `loud`. Nghĩa là "nghe to và rõ mồn một".*
-- **`read that back to you`** → nghe như **`ree-that back tuh-yuh`** (`/riːðæt ˈbæk təjə/`) — *Nói rất nhanh trong các cuộc gọi tổng đài xác nhận thông tin.*
+- **`read that back to you`** → nghe như **`ree(d)-that back tuh-yuh`** (`/riːd̚ðæt ˈbæk təjə/`) — *Âm `/d/` cuối `read` giữ lưỡi không bật hơi (`d̚`) rồi chuyển thẳng sang `/ð/` của `that`, `to you` giảm thành `tuh-yuh`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Đọc dấu gạch dưới `_` là "line" hoặc đọc dấu gạch ngang `-` là "minus".** → ✅ **`_` = `underscore` · `-` = `dash` (hoặc `hyphen`) · `.` = `dot` · `/` = `slash` · `@` = `at`.** — *Đọc sai tên ký tự khiến đối phương gõ sai email/mã đơn hàng ngay lập tức.*
@@ -272,15 +272,15 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 *(Những cụm viết email/chat này cũng được dùng y hệt khi nói chuyện hoặc đọc lướt trong cuộc họp)*
-- **`do you happen to have`** → nghe như **`dya hap-pen-da have`** (`/djə ˈhæpəndə hæv/`) — *`do you` nén thành `dya`, `to` giảm nhẹ nối sau `happen`.*
+- **`do you happen to have`** → nghe như **`dya hap-pen-tuh have`** (`/djə ˈhæpəntə hæv/` hoặc `/djə ˈhæpənə hæv/`) — *`do you` nén thành `dya`, `to` giảm nhẹ thành `/tə/` sau `happen` (nói nhanh lướt thành `/ˈhæpənə/`).*
 - **`get it over to you`** → nghe như **`ge-did-over tuh-yuh`** (`/ˈɡɛɾɪɾˌoʊvər təjə/`) — *Nối flap T liên hoàn, nghĩa là "gửi tài liệu/thông tin qua cho bạn".*
-- **`slipped through the cracks`** → nghe như **`slip-through the cracks`** (`/slɪpt θruː ðə kræks/`) — *Thành ngữ công sở cực phổ biến: "bị lọt lưới / vô tình bị bỏ sót".*
+- **`slipped through the cracks`** → nghe như **`slip-through the cracks`** (`/slɪp(t) θruː ðə kræks/`) — *Thành ngữ công sở cực phổ biến: "bị lọt lưới / vô tình bị bỏ sót".*
 - **`by EOD`** → đọc từng chữ cái **`by E-O-D`** (`/baɪ iː oʊ diː/`) — *Viết tắt công sở dùng hàng ngày cho `End of Day` (hết giờ làm việc hôm đó, thường là 5h chiều); tương tự có `OOO` = `Out of Office`, `FYI` = `For Your Information`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nhắn một chữ "Hi" trên Slack/Teams rồi im lặng chờ đối phương trả lời mới nhắn tiếp.** → ✅ **Hey Jamie! Quick question — could you share the Q2 report when you get a sec?** — *Quy tắc bất thành văn của công sở toàn cầu ("No Hello"): luôn gộp lời chào + câu hỏi vào cùng một tin nhắn để đỡ làm gián đoạn đối phương hai lần.*
 - ❌ **Please check the attached file and reply ASAP.** → ✅ **I've attached the file for your review — would love to get your thoughts by Wednesday afternoon if that works.** — *Dùng `ASAP` cho đồng nghiệp ngang hàng hoặc khách hàng dễ gây cảm giác bị ép buộc. Luôn đưa ra deadline rõ ràng kèm câu mềm (`if that works`).*
-- ❌ **Dear Mr. John, / Regards, ...** → ✅ **Hi John, / Best, ...** — *Tránh dùng `Mr./Ms.` + tên riêng (`Mr. John` là sai chuẩn; hoặc là `Mr. Smith` [họ], hoặc gọi thân thiện `Hi John`). Trong môi trường hiện đại, `Hi [Tên]` là chuẩn mực an toàn nhất.*
+- ❌ **Dear Mr. John, ...** *(hoặc kết email đồng nghiệp bằng **Regards,** hơi xa cách)* → ✅ **Hi John, / Best, ...** — *Tránh dùng `Mr./Ms.` + tên riêng (`Mr. John` là sai chuẩn; phải dùng `Mr. Smith` [họ] hoặc gọi thân thiện `Hi John`). Lưu ý: `Regards,` không sai chuẩn, nhưng trang trọng và xa cách hơn `Best,` trong email đồng nghiệp hiện đại.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Hỏi nhanh xíu — bạn có sẵn bản báo cáo mới nhất ở đó không? → **Quick question — do you happen to have the latest report on hand?**

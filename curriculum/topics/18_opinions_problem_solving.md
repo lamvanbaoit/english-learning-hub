@@ -16,7 +16,7 @@
 | In my opinion, I think remote work is very good. | Personally, I'm a big fan of remote work, mainly because... | Dùng cả "In my opinion" lẫn "I think" trong cùng một câu là lỗi lặp nghĩa (redundant) kinh điển; tách gọn bằng `Personally,` hoặc `The way I see it,`. |
 | Firstly... Secondly... Finally... | For one thing, ... And on top of that, ... | "Firstly / Secondly" hợp viết bài luận IELTS hơn là nói chuyện thật; văn nói dùng `For one thing`, `Plus`, `On top of that` mượt mà hơn hẳn. |
 | It is very important to do this. | Honestly, I think it makes a lot of sense to do this. | Thay vì tuyên bố như chân lý ("It is very important"), bản xứ diễn đạt qua góc nhìn hợp lý (`makes a lot of sense`) để người nghe dễ tiếp thu. |
-| I have no idea about this. | I'm a bit on the fence about that, to be honest. | `On the fence` (đang phân vân, đứng giữa hai luồng) nghe thông minh và chín chắn hơn nhiều so với "I don't know / I have no idea". |
+| I don't know if I agree or disagree. | I'm a bit on the fence about that, to be honest. | `On the fence` (đang phân vân, đứng giữa hai luồng) nghe gọn gàng, thông minh và chín chắn hơn nhiều so với cách nói dài dòng "I don't know if I agree or disagree". |
 
 ### Cụm câu bản xứ cốt lõi
 - **Mở đầu nêu quan điểm tự nhiên (đa sắc thái):**
@@ -42,10 +42,10 @@
 - **B (Minh):** Right, we'd definitely have to rotate Friday coverage. So yeah, that's my take—worth testing for a month and seeing the numbers. *(Đúng rồi, chắc chắn tụi mình phải xoay ca trực thứ Sáu. Nên đó là góc nhìn của mình—đáng thử một tháng rồi xem số liệu thực tế.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`The way I see it`** → nghe như **`ðə weɪ-jaɪ siː-jɪt`** — *âm lướt `/j/` nối mượt giữa `way-I` và `see-it`*.
-- **`And on top of that`** → nghe như **`ə-nɑːn tɑː-pə ðæt`** — *`And on` đọc nhẹ thành `/ənɑːn/`, `of` trước phụ âm `th` giảm thành `/ə/`*.
-- **`I'm kind of on the fence`** → nghe như **`aɪm kaɪn-də-vɑːn ðə fens`** — *`kind of on` dính liền thành `/kaɪndəvɑːn/`*.
-- **`That's my take`** → nghe như **`ðæts maɪ teɪk`** — *cụm ngắn siêu bản xứ nghĩa là "Đó là góc nhìn / nhận định của tôi"*.
+- **`The way I see it`** → nghe như **`The way-yI see-yit`** (`/ðə ˈweɪjaɪ ˈsiːjɪt/`) — *Âm lướt `/j/` nối mượt giữa `way–I` và `see–it`.*
+- **`And on top of that`** → nghe như **`Un-on tah-puh that`** (`/ənɑːn ˈtɑːpə ðæt/`) — *`And on` đọc nhẹ thành `/ənɑːn/`, `of` trước phụ âm `/ð/` giảm thành `/ə/`.*
+- **`I'm kind of on the fence`** → nghe như **`I'm kin-duv-on the fence`** (`/aɪm ˈkaɪndəvɑːn ðə fɛns/`) — *`kind of on` dính liền thành `/ˈkaɪndəvɑːn/`.*
+- **`makes a lot of sense`** → nghe như **`make-suh la-duh sense`** (`/ˈmeɪksə ˈlɑːɾə sɛns/`) — *`makes a` nối âm `/s/`, `lot of` đọc lướt qua flap T (`/ɾ/`) thành `/ˈlɑːɾə/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng lặp nghĩa "In my opinion, I think..." hoặc "According to me, ..."** → ✅ **Chỉ dùng 1 cụm: "In my opinion, ..." hoặc "From my point of view, ..." (TUYỆT ĐỐI KHÔNG nói "According to me")** — *`According to` chỉ dùng để trích dẫn nguồn khác (`according to the report`, `according to Sarah`), không dùng với `me`.*
@@ -95,10 +95,10 @@
 - **A (David):** You're spot on. Better safe than sorry—let's aim for Thursday then. *(Em nói chuẩn đấy. Cẩn tắc vô áy náy—vậy chốt mục tiêu thứ Năm nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I see where you're coming from`** → nghe như **`aɪ siː wer-jər kʌ-mɪn frʌm`** — *`where you're` đọc lướt `/werjər/`, `coming` nhẹ đuôi `-in`*.
-- **`Couldn't agree more`** → nghe như **`kʊ-dn-də-ɡriː mɔːr`** — *`Couldn't` nuốt âm `t` cuối nhẹ rồi nối sang `agree`*.
-- **`I hadn't thought of that`** → nghe như **`aɪ hæ-dn θɔː-də ðæt`** — *`thought of` đọc lướt thành `/θɔːdə/`*.
-- **`Fair enough`** → nghe như **`fe-rɪ-nʌf`** — *`fair` nối âm `/r/` thẳng sang `enough`*.
+- **`I see where you're coming from`** → nghe như **`I see wer-yer cu-min frum`** (`/aɪ siː ˈwɛrjər ˈkʌmɪn frʌm/`) — *`where you're` đọc lướt `/ˈwɛrjər/`, đuôi `-ing` trong `coming` rút `/ɪŋ/` thành `/ɪn/`.*
+- **`Couldn't agree more`** → nghe như **`could-n uh-gree more`** (`/ˈkʊdn̩ʔ əˈɡriː mɔːr/`) — *Âm `/t/` cuối `couldn't` chuyển thành âm chặn thanh hầu (`/ʔ/`) ngay sau `/n̩/` trước khi nối sang `agree`.*
+- **`I hadn't thought of that`** → nghe như **`I had-n thah-duh that`** (`/aɪ ˈhædn̩ʔ ˈθɔːɾə ðæt/`) — *`hadn't` chặn nhẹ (`/ʔ/`), `thought of` đọc lướt qua flap T (`/ɾ/`) thành `/ˈθɔːɾə/`.*
+- **`Fair enough`** → nghe như **`Fai-ri-nuf`** (`/ˌfɛrɪˈnʌf/`) — *`fair` nối âm `/r/` thẳng sang `enough`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng câu khẳng định phủ định quá mạnh: "No, I don't think so" (cụt lủn) hoặc "You're totally wrong"** → ✅ **Thêm lớp đệm trước khi phản biện: "I see your point, though I'm not sure..."** — *Trong văn hóa công sở phương Tây, phản biện không có lớp đệm dễ bị đánh giá là thiếu kỹ năng làm việc nhóm (abrasive/defensive).*
@@ -108,7 +108,7 @@
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Bạn nói chuẩn không cần chỉnh—ý đó hay thật, tôi chưa nghĩ tới góc đó luôn. → **You're spot on—that's a really good point, I hadn't thought of that.**
 2. Tôi hiểu góc nhìn của bạn, chỉ là tôi nhìn nhận chuyện này hơi khác một chút. → **I see where you're coming from, I just look at it a bit differently.**
-3. Tôi đồng ý với bạn ở một mức độ nào đó, nhưng đồng thời mình cũng cần cân nhắc ngân sách. → **I agree with you up to a point, though at the same time we need to consider the budget.**
+3. Tôi đồng ý với bạn ở một mức độ nào đó, nhưng mình cũng cần cân nhắc ngân sách. → **I agree with you up to a point, though we also need to consider the budget.**
 4. Tôi hiểu ý bạn nói, nhưng tôi chưa hoàn toàn bị thuyết phục rằng cách đó sẽ hiệu quả ngoài thực tế. → **I hear what you're saying, but I'm not entirely convinced that'll work in practice.**
 5. Thôi vụ này tụi mình cứ tôn trọng quan điểm riêng của nhau nhé! → **Let's just agree to disagree on this one!**
 
@@ -124,7 +124,7 @@
 | You should do X. You shouldn't do Y. | If I were in your shoes, I'd probably... / Have you thought about...? | "You should..." lặp nhiều nghe như đang dạy đời; câu điều kiện `If I were you` hoặc câu hỏi gợi mở `Have you thought about...` tôn trọng người nghe hơn hẳn. |
 | The advantage is... The disadvantage is... | The upside is... On the flip side, ... / The catch is... | `Advantage / Disadvantage` nghe như văn viết học thuật; bản xứ dùng `the upside`, `the downside`, `on the flip side`, `the catch` cực tự nhiên. |
 | Option A is better than Option B. | Option A gives us more flexibility, whereas Option B is cheaper upfront. | So sánh theo tiêu chí cụ thể (`flexibility` vs. `cost upfront`) chuyên nghiệp và thuyết phục hơn nói chung chung "better". |
-| Let's do this! | What if we tried [X] first and see how it plays out? | Đề xuất phương án bằng `What if we...` mời gọi mọi người cùng suy nghĩ và ít gặp phản kháng hơn. |
+| Let's do this! | What if we try [X] first and see how it plays out? | Đề xuất phương án bằng `What if we...` mời gọi mọi người cùng suy nghĩ và ít gặp phản kháng hơn. |
 
 ### Cụm câu bản xứ cốt lõi
 - **Đưa lời khuyên khéo léo (không dạy đời):**
@@ -151,10 +151,10 @@
 - **A (Linh):** Ooh, good call! It's definitely worth asking before I decide. *(Ồ, ý hay đấy! Nhất định đáng hỏi thử trước khi chốt.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`If I were in your shoes`** → nghe như **`ɪ-faɪ wə-rɪn jər ʃuːz`** — *`If I` nối `/ɪfaɪ/`, `were in` nối âm `/r/` thành `/wərɪn/`*.
-- **`Have you thought about...?`** → nghe như **`həv-jə θɔː-də-baʊt`** — *`Have you` giảm nhẹ thành `/həvjə/`, `thought about` nối flap-t `/θɔːdəbaʊt/`*.
-- **`Weigh up the trade-offs`** → nghe như **`weɪ-jʌp ðə treɪ-dɔːfs`** — *`weigh up` có âm lướt `/j/`, `trade-offs` nối `/d/` sang `offs`*.
-- **`Worst they can say is no`** → nghe như **`wɜːrst ðeɪ kən seɪ-jɪz noʊ`** — *câu cửa miệng cực hay của người bản xứ khi khuyến khích ai đó cứ mạnh dạn thử*.
+- **`If I were in your shoes`** → nghe như **`I-fI we-rin yer shoes`** (`/ɪˈfaɪ wərɪn jər ʃuːz/`) — *`If I` nối `/ɪˈfaɪ/`, `were in` nối âm `/r/` thành `/wərɪn/`, `your` giảm thành `/jər/`.*
+- **`Have you thought about...?`** → nghe như **`Huv-yuh thah-duh-bout...?`** (`/həvjə ˈθɔːɾəˌbaʊt/`) — *`Have you` giảm nhẹ thành `/həvjə/`, `thought about` nối qua flap T (`/ɾ/`) thành `/ˈθɔːɾəˌbaʊt/`.*
+- **`Weigh up the trade-offs`** → nghe như **`Way-yup the tray-doffs`** (`/weɪˈjʌp ðə ˈtreɪdɔːfs/`) — *`weigh up` có âm lướt `/j/`, `trade-offs` nối `/d/` sang `offs`.*
+- **`Worst they can say is no`** → nghe như **`Werst they k'n say-yiz no`** (`/wɜːrst ðeɪ kən ˈseɪjɪz noʊ/`) — *`can` giảm thành `/kən/`, `say is` nối qua âm lướt `/j/`; câu cửa miệng cực hay khi khuyến khích ai đó cứ mạnh dạn thử.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "I give you an advice" (sai 2 lỗi: `advice` không đếm được, không dùng `an` và không nói "I give you advice" kiểu cứng nhắc)** → ✅ **Nói "Can I offer a piece of advice?" hoặc "Here's a quick thought..."** — *`Advice` là danh từ không đếm được (`some advice`, `a piece of advice`).*
@@ -200,15 +200,15 @@
 - **A (Rachel - đại diện khách hàng):** Thanks for the proposal, Minh. We love the scope, though $4,500 is a bit above what we budgeted for this quarter. Is there any wiggle room on the fee? *(Cảm ơn bản đề xuất của bạn nhé, Minh. Bên mình rất thích phạm vi công việc, nhưng 4.500 đô hơi vượt ngân sách quý này. Chi phí có thể linh hoạt chút nào không?)*
 - **B (Minh - freelancer / agency):** Totally understand budget constraints, Rachel. What ballpark figure were you hoping to stay within? *(Mình hoàn toàn hiểu bài toán ngân sách, Rachel ạ. Bên bạn đang mong muốn giữ trong khoảng tầm bao nhiêu?)*
 - **A (Rachel):** Ideally closer to $3,500. *(Lý tưởng nhất là gần mức 3.500 đô.)*
-- **B (Minh):** Gotcha. At $3,500, I wouldn't be able to include the full two rounds of video edits, since that's where most of the hours go. What if we meet halfway at $3,900, and keep one comprehensive round of revisions instead of two? Or if $3,500 is a hard cap, we could trim the social media clips for phase one. *(Mình hiểu rồi. Ở mức 3.500 đô thì mình không thể gộp đủ hai vòng dựng video vì khâu đó tốn nhiều giờ nhất. Thế nếu mình chốt giữa ở mức 3.900 đô và giữ một vòng chỉnh sửa toàn diện thay vì hai thì sao? Còn nếu 3.500 đô là trần cứng, mình có thể tạm tách phần clip mạng xã hội sang giai đoạn sau.)*
+- **B (Minh):** Gotcha. At $3,500, I wouldn't be able to include the full two rounds of video edits, since that's where most of the hours go. What if we meet halfway at $3,900, and keep one comprehensive round of revisions instead of two? Or if $3,500 is a hard cap, we could push the social media clips to phase two. *(Mình hiểu rồi. Ở mức 3.500 đô thì mình không thể gộp đủ hai vòng dựng video vì khâu đó tốn nhiều giờ nhất. Thế nếu mình chốt giữa ở mức 3.900 đô và giữ một vòng chỉnh sửa toàn diện thay vì hai thì sao? Còn nếu 3.500 đô là trần cứng, mình có thể tạm tách phần clip mạng xã hội sang giai đoạn sau.)*
 - **A (Rachel):** Hmm, actually $3,900 with one thorough revision round works really well for us—as long as we still hit the May 15th launch date. *(Ừm, thật ra 3.900 đô kèm một vòng chỉnh sửa kỹ lưỡng rất ổn với bên mình—miễn là vẫn kịp ngày ra mắt 15 tháng 5.)*
 - **B (Minh):** Deal! As long as we get your feedback within 48 hours of the first draft, May 15th is totally doable. Just to make sure we're on the same page: $3,900, one revision round, delivery by May 15th. I'll send over an updated agreement this afternoon. *(Chốt luôn! Miễn là bên bạn gửi góp ý trong vòng 48 giờ sau bản nháp đầu tiên thì ngày 15 tháng 5 hoàn toàn khả thi. Để chắc chắn hai bên khớp nhau nhé: 3.900 đô, một vòng chỉnh sửa, bàn giao trước 15/5. Chiều nay mình sẽ gửi bản hợp đồng cập nhật qua nha.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Gotcha`** → nghe như **`ɡɑː-tʃə`** — *viết tắt khẩu ngữ của `Got you` = "Tôi hiểu ý bạn rồi / Đã rõ!"*.
-- **`Is there any wiggle room?`** → nghe như **`ɪz ðe-re-ni wɪ-ɡəl ruːm`** — *`there any` nối âm `/r/` thành `/ðereni/`*.
-- **`What if we meet halfway?`** → nghe như **`wʌ-dɪf wi miːt hæf-weɪ`** — *`What if` nối flap-t thành `/wʌdɪf/`*.
-- **`Send over an updated agreement`** → nghe như **`sen-doʊ-və-rə-nʌp-deɪ-dɪd ə-ɡriː-mənt`** — *nối âm liên hoàn `send-over-an-updated`*.
+- **`Gotcha`** → nghe như **`Gah-chuh`** (`/ˈɡɑːtʃə/`) — *Đồng hóa `/t/ + /j/` từ `Got you` thành `/tʃ/` = "Tôi hiểu ý bạn rồi / Đã rõ!".*
+- **`Is there any wiggle room?`** → nghe như **`Iz the-ren-ee wi-g'l room?`** (`/ɪz ðɛˈrɛni ˈwɪɡəl ruːm/`) — *`there any` nối âm `/r/` thành `/ðɛˈrɛni/`.*
+- **`What if we meet halfway?`** → nghe như **`Wha-dif we mee-thaf-way?`** (`/ˈwʌɾɪf wi ˈmiːʔ ˈhæfweɪ/`) — *`What if` nối qua flap T (`/ɾ/`) thành `/ˈwʌɾɪf/`, âm `/t/` cuối `meet` chặn nhẹ (`/ʔ/`) trước `halfway`.*
+- **`send over an updated agreement`** → nghe như **`sen-do-ve-ruh-nup-day-did agreement`** (`/sɛnˈdoʊvərən ʌpˈdeɪɾɪd əˈɡriːmənt/`) — *Nối âm liên hoàn `send–over–an–updated`, âm `/t/` trong `updated` đọc thành flap T (`/ɾ/`).*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Giảm giá hoặc nhượng bộ ngay lập tức mà không đổi lại điều kiện gì** → ✅ **Luôn gắn nhượng bộ với điều kiện tương ứng (`If we lower the price, we can adjust the scope / timeline`)** — *Nhượng bộ có qua có lại vừa bảo vệ giá trị công sức của bạn vừa khiến đối phương trân trọng thỏa thuận hơn.*
@@ -263,10 +263,10 @@
 - **B (Minh):** Long story short, I sprinted through security like an Olympic runner and literally made the gate two minutes before they closed the doors. Somehow, the pitch went great the next morning, so it all worked out in the end. Lesson learned: never fly in the night before a huge meeting! *(Nói ngắn gọn là mình chạy nước rút qua cửa an ninh như vận động viên Olympic và kịp tới cửa lên máy bay đúng 2 phút trước khi đóng cửa. Không hiểu sao sáng hôm sau thuyết trình lại trơn tru cực kỳ, nên cuối cùng mọi thứ đều ổn. Bài học xương máu: đừng bao giờ bay sát đêm trước cuộc họp lớn!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Out of nowhere`** → nghe như **`aʊ-də noʊ-wer`** — *`Out of` rút gọn thành `outta` `/aʊdə/`*.
-- **`Before I knew it`** → nghe như **`bɪ-fɔː-raɪ nuː-wɪt`** — *`Before I` nối âm `/r/`, `knew it` có âm lướt `/w/`*.
-- **`Long story short`** → nghe như **`lɔːŋ stɔː-ri ʃɔːrt`** — *đọc liền mạch với nhịp nhanh để chuyển sang phần kết*.
-- **`Worked out in the end`** → nghe như **`wɜːrk-taʊ-dɪn ði jend`** — *`worked out in` nối âm liên tiếp, `the end` đọc `/ði jend/`*.
+- **`Out of nowhere`** → nghe như **`Ou-duh no-wer`** (`/ˈaʊɾə ˈnoʊwɛr/`) — *`Out of` rút gọn qua flap T (`/ɾ/`) thành `outta` `/ˈaʊɾə/`.*
+- **`Before I knew it`** → nghe như **`B'fo-rI noo-wit`** (`/bɪˈfɔːraɪ ˈnuːwɪt/`) — *`Before I` nối âm `/r/`, `knew it` có âm lướt `/w/`.*
+- **`Don't even get me started`** → nghe như **`Doh-nee-ven ge-mee star-ded`** (`/ˌdoʊnˈiːvən ˈɡɛʔmi ˈstɑːrɾɪd/`) — *`don't even` nuốt `/t/` sau `/n/` nối thẳng sang `even`, `get` chặn nhẹ (`/ʔ/`), `started` đọc flap T (`/ɾ/`).*
+- **`Worked out in the end`** → nghe như **`Werk-tou-din thee-yend`** (`/wɜːrkˈtaʊɾɪn ðiˈjɛnd/`) — *`worked out in` nối âm liên tiếp qua flap T (`/ɾ/`), `the end` đọc `/ðiˈjɛnd/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Lẫn lộn thì quá khứ và hiện tại liên tục khi kể chuyện (`Yesterday I go to the airport and my flight is canceled`)** → ✅ **Giữ khung thì quá khứ đơn (`went`, `got`, `found`) cho chuỗi sự kiện chính, quá khứ tiếp diễn (`was raining`, `was calling`) cho bối cảnh nền** — *Nhất quán về thì giúp người nghe nắm bắt dòng thời gian không bị rối.*
@@ -285,8 +285,8 @@
 ## Tổng kết & Thử thách thực chiến Chủ đề 18
 
 - **Checklist tự kiểm tra:**
-  - Biết nêu ý kiến rõ ràng kèm 1–2 lý do mạch lạc bằng `The way I see it`, `For one thing...`, `On top of that...` (tránh lặp "In my opinion, I think" và tuyệt đối tránh "According to me").
-  - Biết phản biện lịch sự theo công thức Đệm + Ý kiến (`I see where you're coming from, though...`) thay vì nói thẳng "You're wrong".
-  - Biết gợi ý khéo (`If I were in your shoes`, `Have you thought about...`) và phân tích ưu–nhược điểm bằng `upside`, `downside`, `the catch`, `trade-off`.
-  - Biết thương lượng đôi bên cùng lợi (`wiggle room`, `meet halfway`, `on the same page`) và kể chuyện có nhịp điệu bằng `out of nowhere`, `to make matters worse`, `long story short`, `in the end`.
+  - [ ] Biết nêu ý kiến rõ ràng kèm 1–2 lý do mạch lạc bằng `The way I see it`, `For one thing...`, `On top of that...` (tránh lặp "In my opinion, I think" và tuyệt đối tránh "According to me").
+  - [ ] Biết phản biện lịch sự theo công thức Đệm + Ý kiến (`I see where you're coming from, though...`) thay vì nói thẳng "You're wrong".
+  - [ ] Biết gợi ý khéo (`If I were in your shoes`, `Have you thought about...`) và phân tích ưu–nhược điểm bằng `upside`, `downside`, `the catch`, `trade-off`.
+  - [ ] Biết thương lượng đôi bên cùng lợi (`wiggle room`, `meet halfway`, `on the same page`) và kể chuyện có nhịp điệu bằng `out of nowhere`, `to make matters worse`, `long story short`, `in the end`.
 - **Thử thách Role-play 2 phút:** Team của bạn đang bàn chuyện tổ chức chuyến du lịch công ty (company retreat) cuối quý. Đồng nghiệp muốn đi resort xa 4 tiếng lái xe, còn bạn muốn chọn địa điểm gần hơn. Hãy: (1) kể nhanh một trải nghiệm ngắn (20 giây) lần trước bị kẹt xe mệt mỏi khi đi xa, (2) ghi nhận ý hay của đồng nghiệp rồi phản biện lịch sự bằng 2 lý do và so sánh ưu–nhược điểm, và (3) đề xuất giải pháp dung hòa (ví dụ đi sớm hơn hoặc chọn khu nghỉ dưỡng cách 1,5 tiếng có đủ hoạt động) rồi chốt để cả hai cùng thống nhất.

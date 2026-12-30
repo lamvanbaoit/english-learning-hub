@@ -43,14 +43,14 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Must have been`** → nghe như **`/ˈmʌstəv bɪn/` hoặc `/ˈmʌstə bɪn/` ("musta bin")** — *"have" bị giảm hoàn toàn thành âm `/ə/`, nghe cực nhẹ.*
-- **`I've got one older sister`** → nghe như **`/aɪv ɡɑːt wʌn ˈoʊldər ˈsɪstər/` ("I've got wun older sister")** — *Khi nói nhanh, "I've" gần như lướt thành `/aɪv/` rất ngắn hoặc chỉ còn "Got one older sister".*
+- **`I've got one older sister`** → nghe như **`/aɪv ɡɑːʔ wʌˈnoʊldər ˈsɪstər/` ("I've go' wun-older sister")** — *Âm `/t/` cuối "got" bị chặn hơi (glottal stop `/ʔ/`), còn "one older" nối liền phụ âm `/n/` sang nguyên âm `/oʊ/` thành "wun-older".*
 - **`Used to`** → nghe như **`/ˈjuːstə/` ("yoosta")** — *Âm `/d/` hoàn toàn biến mất, "to" hạ thành `/tə/`.*
 - **`Couple of months`** → nghe như **`/ˈkʌplə mʌnθs/` ("cup-la months")** — *"of" rút gọn thành `/ə/` gắn chặt vào "couple".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dịch "anh trai/em trai" thành "big brother / small brother"** → ✅ **Dùng "older brother / younger brother" (hoặc "little brother" khi thân mật)** — *"Small brother" sai tự nhiên trong tiếng Anh (nghe như anh trai bị lùn).*
 - ❌ **Gọi bố mẹ là "my father and mother" trong trò chuyện đời thường** → ✅ **Dùng "my parents", "my mom and dad", hoặc "my folks"** — *"Father / Mother" nghe quá trang trọng hoặc có cảm giác xa cách trong đời sống hằng ngày.*
-- ❌ **Dùng "My family has 5 people" cho mọi bối cảnh** → ✅ **Dùng "There's five of us" hoặc "I'm one of three kids"** — *Tự nhiên và gọn hơn nhiều trong văn nói.*
+- ❌ **Dùng "My family has 5 people" cho mọi bối cảnh** → ✅ **Dùng "There's five of us" *(văn viết/trang trọng dùng `There are five of us`)* hoặc "I'm one of three kids"** — *Tự nhiên và gọn hơn nhiều trong văn nói.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Mình là con một, nên từ nhỏ đã khá tự lập. → **I'm an only child, so I grew up pretty independent.**
@@ -97,9 +97,9 @@
 - **A (Mai):** Deal! Just shoot me a text whenever you're settled. *(Chốt nhé! Bao giờ ổn định thì cứ nhắn mình.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What's been keeping you busy?`** → nghe như **`/wʌts bɪn ˈkiːpɪŋ jə ˈbɪzi/` ("what's bin keepin' ya busy?")** — *"been" đọc ngắn `/bɪn/`, "you" lướt thành `/jə/`.*
+- **`What's been keeping you busy?`** → nghe như **`/wʌts bɪn ˈkiːpɪn jə ˈbɪzi/` ("what's bin keepin' ya busy?")** — *"been" đọc ngắn `/bɪn/`, đuôi `-ing` của "keeping" lướt nhẹ thành `/n/`, còn "you" giảm thành `/jə/`.*
 - **`Tell your parents I said hi`** → nghe như **`/tɛljər ˈpɛrənts aɪ sɛd haɪ/` ("tell-yer parents I sed hi")** — *"your" luôn giảm thành `/jər/` trong tốc độ nói thật.*
-- **`We've gotta grab dinner`** → nghe như **`/wiːv ˈɡɑːdə ɡræb ˈdɪnər/` ("weev godda grab dinner")** — *"got to" biến thành "gotta" (`/ˈɡɑːdə/`).*
+- **`We've gotta grab dinner`** → nghe như **`/wiːv ˈɡɑːɾə ɡræb ˈdɪnər/` ("weev godda grab dinner")** — *"got to" biến thành "gotta" (`/ˈɡɑːɾə/`) với âm flap T `/ɾ/`.*
 - **`Fill me in`** → nghe như **`/fɪl miː jɪn/` ("fill mee-yin")** — *Giữa nguyên âm `/iː/` và `/ɪ/` tự sinh ra một âm đệm nhẹ `/j/` giúp nối trơn tru.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -150,13 +150,13 @@
 - **A (Quân):** Oh, that's a relief! Wait — is she the tall woman with curly hair who walked past our desk earlier? *(Ồ, nghe nhẹ cả người! Khoan — có phải chị cao cao tóc xoăn lúc nãy đi ngang bàn mình không?)*
 - **B (Tessa):** No, that's Maya from HR. Claire's in her mid-thirties, medium height, with shoulder-length dark hair and round glasses. Always looks super put-together. *(Không, đó là chị Maya bên nhân sự. Claire tầm ngoài 30, cao vừa phải, tóc tối màu ngang vai với đeo kính tròn. Nhìn lúc nào cũng cực kỳ chỉn chu.)*
 - **A (Quân):** Gotcha. And how is she work-wise? Pretty strict? *(Hiểu rồi. Thế về công việc chị ấy sao? Có nghiêm khắc lắm không?)*
-- **B (Tessa):** I wouldn't say strict, just pretty particular about details — which is honestly great for design. Plus, she's got a dry sense of humor, so meetings definitely won't be boring. *(Mình không nghĩ là nghiêm khắc, chỉ là khá kỹ tính về chi tiết — mà với dân thiết kế thì thế lại hay. Với lại chị ấy có kiểu hài hước thâm thúy lắm, nên họp hành chắc chắn không chán đâu.)*
+- **B (Tessa):** I wouldn't say strict, just pretty particular about details — which is honestly great for design. Plus, she's got a dry sense of humor, so meetings definitely won't be boring. *(Mình không nghĩ là nghiêm khắc, chỉ là khá kỹ tính về chi tiết — mà với dân thiết kế thì thế lại hay. Với lại chị ấy có kiểu hài hước tỉnh bơ / duyên ngầm lắm, nên họp hành chắc chắn không chán đâu.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What's she like?`** → nghe như **`/wʌt ʃiː laɪk/` ("wut shee like?")** — *Âm `/s/` của "what's" hòa luôn vào âm `/ʃ/` của "she".*
-- **`Once you get to know her`** → nghe như **`/wʌntʃə ɡɛtə noʊər/` ("wun-cha get-ta know-er")** — *"once you" biến thành "wun-cha", "get to" thành "get-ta", còn âm `/h/` của "her" bị nuốt hẳn.*
-- **`Sort of / Kind of`** → nghe như **`/ˈsɔːrdə/` ("sorda") / `/ˈkaɪndə/` ("kinda")** — *Xuất hiện cực dày đặc khi người bản xứ mô tả ngoại hình hoặc tính cách.*
-- **`I wouldn't say`** → nghe như **`/aɪ ˈwʊdn seɪ/` ("I wood-n say")** — *Âm `/t/` cuối "wouldn't" bị nuốt trước phụ âm `/s/`.*
+- **`What's she like?`** → nghe như **`/wʌʔ ʃiː laɪk/` ("wu' shee like?")** — *Âm `/s/` của "what's" hòa luôn vào âm `/ʃ/` của "she", âm `/t/` bị chặn hơi (glottal stop `/ʔ/`).*
+- **`Once you get to know her`** → nghe như **`/wʌntʃə ɡɛtə noʊər/` hoặc `/wʌnʃə ɡɛtə noʊər/` ("wun-cha / wun-sha get-ta know-er")** — *"once you" đồng hóa `/s/ + /j/` thành `/ʃ/` hoặc `/tʃ/` (do có âm chuyển `/t/` giữa `/n/` và `/s/`), "get to" thành "get-ta", còn âm `/h/` của "her" bị nuốt hẳn.*
+- **`got a really good vibe`** → nghe như **`/ɡɑːɾə ˈrɪli ɡʊd vaɪb/` ("godda really good vibe")** — *Âm `/t/` cuối "got" nằm giữa hai nguyên âm biến thành flap T `/ɾ/` nối liền sang "a" thành "godda".*
+- **`I wouldn't say`** → nghe như **`/aɪ ˈwʊdnʔ seɪ/` ("I wood-n' say")** — *Âm `/t/` cuối "wouldn't" bị chặn hơi (glottal stop `/ʔ/`) trước phụ âm `/s/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nhầm giữa "What does she look like?" (Ngoại hình) và "What is she like?" (Tính cách)** → ✅ **Nhớ: có `look` = nhìn bên ngoài; không có `look` = con người/tính cách bên trong** — *Nếu ai hỏi "What's your boss like?" mà bạn trả lời "He's tall and wears glasses" là trật nhịp hoàn toàn!*
@@ -209,9 +209,9 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Wanna grab a bite?`** → nghe như **`/ˈwɑːnə ɡræbə baɪt/` ("wanna grab-a bite?")** — *"want to" rút thành "wanna", "grab" nối thẳng sang "a".*
-- **`Count me in`** → nghe như **`/kaʊnt miː jɪn/` hoặc `/kaʊn miː jɪn/` ("cown mee-yin")** — *Âm `/t/` cuối "count" thường bị nuốt trước `/m/`, "me" nối nhẹ sang "in".*
+- **`Count me in`** → nghe như **`/kaʊnʔ miː jɪn/` hoặc `/kaʊn miː jɪn/` ("cown' mee-yin")** — *Âm `/t/` cuối "count" bị chặn hơi (glottal stop `/ʔ/`) hoặc nuốt nhẹ trước `/m/`, "me" nối nhẹ sang "in".*
 - **`Sounds like a blast`** → nghe như **`/saʊnz laɪkə blæst/` ("sownz like-a blast")** — *Âm `/d/` trong "sounds" biến mất, "like" nối mượt sang "a".*
-- **`Feel free to bring`** → nghe như **`/fiːl friːdə brɪŋ/` ("feel free-da bring")** — *"to" giữa hai nguyên âm được đọc mềm thành `/də/`.*
+- **`Feel free to bring`** → nghe như **`/fiːl friːɾə brɪŋ/` ("feel free-da bring")** — *Âm `/t/` của "to" nằm giữa hai nguyên âm (`/iː/` và `/ə/`) nên biến thành flap T `/ɾ/` (`/friːɾə brɪŋ/`).*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng "go to eat / go to drink" liên tục** → ✅ **Dùng "grab a bite / grab lunch / grab a drink / hang out"** — *Động từ `grab` tạo cảm giác nhẹ nhàng, ngẫu hứng đúng chất rủ bạn đi chơi.*
@@ -260,17 +260,17 @@
 ### Hội thoại mẫu sát đời thật
 - **A (Ngọc — vừa nghe tin bạn thân trượt buổi phỏng vấn mơ ước):** Hey, I just saw your text. Ugh, I'm so sorry, Leo — that really sucks. *(Này, mình vừa thấy tin nhắn của cậu. Ôi, mình tiếc quá Leo ơi — tệ thật đấy.)*
 - **B (Leo):** Thanks, Ngọc. Honestly, I'm just super bummed. I made it all the way to the final round, you know? *(Cảm ơn Ngọc. Thật ra mình đang hụt hẫng lắm. Mình đã lết tới tận vòng cuối rồi cơ mà.)*
-- **A (Ngọc):** I totally get why you're gutted — you put so much work into prepping for it. Listen, I'm not gonna hit you with cheesy advice right now, I'm just here if you wanna vent. *(Mình hoàn toàn hiểu sao cậu suy sụp — cậu bỏ bao nhiêu công sức ôn luyện cơ mà. Nghe này, giờ mình không nói mấy lời khuyên sáo rỗng đâu, mình ở đây nếu cậu muốn trút hết ra nhé.)*
+- **A (Ngọc):** I totally get why you're crushed — you put so much work into prepping for it. Listen, I'm not gonna hit you with cheesy advice right now, I'm just here if you wanna vent. *(Mình hoàn toàn hiểu sao cậu suy sụp — cậu bỏ bao nhiêu công sức ôn luyện cơ mà. Nghe này, giờ mình không nói mấy lời khuyên sáo rỗng đâu, mình ở đây nếu cậu muốn trút hết ra nhé.)*
 - **B (Leo):** Haha, honestly, I really appreciate that. That actually means a lot. *(Haha, thật sự cảm kích cậu lắm. Nghe vậy đỡ hẳn luôn ấy.)*
 - **A (Ngọc):** Anytime! Hey, how about I swing by with some ice cream later? My treat. *(Lúc nào cũng sẵn sàng! Này, lát mình ghé qua mang ít kem nhé? Mình khao.)*
 - **B (Leo):** You're the best. Oh, and sorry for being such a downer today — I totally forgot to congratulate you on your new apartment! Huge congrats! *(Cậu là nhất luôn. À mà xin lỗi hôm nay mình hơi tiêu cực — quên khuấy mất chưa chúc mừng cậu mua căn hộ mới! Chúc mừng lớn nhé!)*
 - **A (Ngọc):** Don't even worry about it! We'll celebrate both soon, I promise. *(Đừng bận tâm làm gì! Sớm thôi tụi mình sẽ ăn mừng cả hai chuyện luôn, mình hứa đấy.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I'm not gonna hit you with`** → nghe như **`/aɪm nɑːt ɡʌnə hɪtʃə wɪθ/` ("I'm not gunna hit-cha with")** — *"going to" thành "gonna", "hit you" đồng hóa thành "hit-cha".*
-- **`Let me make it up to you`** → nghe như **`/lɛmi meɪkɪdʌp tə jə/` ("lem-mee make-id-up ta ya")** — *"let me" rút thành "lem-mee", còn "make it up" nối liền 3 từ thành một cụm trơn.*
-- **`I appreciate it`** → nghe như **`/aɪ əˈpriːʃieɪdɪt/` ("I uh-pree-shee-ay-dit")** — *Âm `/t/` cuối "appreciate" biến thành flap `/d/` khi nối sang "it".*
-- **`Don't even worry about it`** → nghe như **`/doʊn ˈiːvən ˈwɜːri əˈbaʊdɪt/` ("doan even worry uh-bow-dit")** — *"about it" gần như luôn nghe thành "uh-bow-dit".*
+- **`I'm not gonna hit you with`** → nghe như **`/aɪm nɑːʔ ɡʌnə hɪtʃə wɪθ/` ("I'm no' gunna hit-cha with")** — *Âm `/t/` cuối "not" chặn hơi thành glottal stop `/ʔ/`, "going to" thành "gonna", "hit you" đồng hóa thành "hit-cha".*
+- **`Let me make it up to you`** → nghe như **`/lɛmi meɪkɪɾʌp tə jə/` ("lem-mee make-id-up ta ya")** — *"let me" rút thành "lem-mee", còn "make it up" nối liền 3 từ với âm flap T `/ɾ/` ở "it".*
+- **`I appreciate it`** → nghe như **`/aɪ əˈpriːʃieɪɾɪt/` ("I uh-pree-shee-ay-dit")** — *Âm `/t/` cuối "appreciate" biến thành flap T `/ɾ/` khi nối sang "it".*
+- **`Don't even worry about it`** → nghe như **`/doʊn ˈiːvən ˈwɜːri əˈbaʊɾɪt/` ("doan even worry uh-bow-dit")** — *"about it" gần như luôn nghe thành "uh-bow-dit" với âm flap T `/ɾ/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng "Don't cry / Don't worry / Cheer up!" ngay khi bạn vừa báo tin buồn** → ✅ **Công nhận cảm xúc trước: "That sounds really tough" / "I'm so sorry you're dealing with that"** — *Trong giao tiếp đồng cảm kiểu phương Tây, ép người khác vui ngay lập tức bị coi là "toxic positivity" (tích cực độc hại).*
@@ -281,7 +281,7 @@
 1. Chúc mừng lớn vì được thăng chức nhé — hoàn toàn xứng đáng luôn! → **Huge congrats on the promotion — so well deserved!**
 2. Mình rất tiếc khi nghe chuyện đó — mình ở đây nếu cậu muốn trút bầu tâm sự nhé. → **I'm so sorry to hear that — I'm here if you just want to vent.**
 3. Cậu đúng là cứu tinh — thật sự cảm kích lắm, mình nợ cậu một chầu nhé! → **You're a lifesaver — I really appreciate it, I owe you one!**
-4. Lỗi mình hoàn toàn! Để mình chuộc lỗi nhé — lần tới mình khao bữa tối. → **My bad, totally on me! Let me make it up to you — dinner's on me next time.**
+4. Lỗi mình hoàn toàn! Để mình chuộc lỗi nhé — lần tới mình khao bữa tối. → **My bad, that's totally my fault! Let me make it up to you — dinner's on me next time.**
 5. Chúc hai bạn trăm năm hạnh phúc! → **Wishing you both a lifetime of happiness!**
 
 ---

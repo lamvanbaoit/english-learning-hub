@@ -36,7 +36,7 @@
 
 ### Hội thoại mẫu sát đời thật
 - **A (Khoa - bước vào văn phòng với áo khoác cài kín cổ dù trời ấm):** Don't even ask. It's been one of those mornings already. *(Đừng hỏi luôn. Sáng nay đúng kiểu sáng xui toàn tập rồi.)*
-- **B (Ben - đồng nghiệp):** Uh-oh, what happened? Why are you wearing a winter jacket in 25-degree weather? *(Úi chà, chuyện gì thế? Sao trời 25 độ mà bạn mặc áo khoác mùa đông kín mít vậy?)*
+- **B (Ben - đồng nghiệp):** Uh-oh, what happened? Why are you wearing a winter jacket in 75-degree weather? *(Úi chà, chuyện gì thế? Sao trời 75 độ F—ấm tầm 24°C—mà bạn mặc áo khoác mùa đông kín mít vậy?)*
 - **A (Khoa):** You're not gonna believe this. Of all days—right before our client pitch—I tripped on the subway stairs and spilled an entire iced latte straight down my white shirt. *(Bạn không tin nổi đâu. Ngày nào không bị, đúng ngay trước buổi thuyết trình với khách hàng—mình vấp bậc thang tàu điện ngầm rồi đổ nguyên ly latte đá từ trên xuống dưới chiếc áo sơ mi trắng.)*
 - **B (Ben):** Oh no! What a nightmare! Did you burn yourself or anything? *(Ôi trời ơi! Ác mộng thật sự! Bạn có bị bỏng hay đau ở đâu không?)*
 - **A (Khoa):** Nah, thank goodness it was iced—just my pride got bruised! And then I ran to the corner shop to buy a spare shirt, and realized I'd left my wallet on my kitchen counter. *(Không, may mà là cà phê đá—chỉ có cái tôi bị tổn thương thôi! Xong mình chạy ù ra cửa hàng góc đường mua áo dự phòng, tới lúc tính tiền mới sực nhớ để quên ví trên bàn bếp.)*
@@ -46,10 +46,10 @@
 - **A (Khoa):** Dude, you are an absolute lifesaver. I owe you coffee—just not near my shirt! *(Trời ơi, bạn đúng là ân nhân cứu mạng luôn. Mình nợ bạn một ly cà phê—nhưng để xa áo mình ra nha!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`You're not gonna believe this`** → nghe như **`jər nɑːt ɡʌ-nə bə-liːv ðɪs`** — *`You're` giảm thành `yər`, `going to` thành `gonna`, `believe` nhấn mạnh ở âm tiết hai.*
-- **`It's been one of those mornings`** → nghe như **`ɪts bɪn wʌ-nəv ðoʊz mɔːr-nɪŋz`** — *`one of` nối mượt thành `wu-nəv`, `been` giảm ngắn thành `bɪn` chứ không kéo dài `biːn`.*
-- **`I'd left my wallet`** → nghe như **`aɪd lef maɪ wɑː-lɪt`** — *âm `/t/` cuối của `left` thường bị lược nhẹ trước phụ âm `/m/` của `my`.*
-- **`Want to borrow it?`** → nghe như **`wɑː-nə bɑː-roʊ-wɪt`** — *`Want to` thành `wanna`, `borrow it` trượt thêm âm bán nguyên âm `/w/` nối sang `it`.*
+- **`You're not gonna believe this`** → nghe như **`"yer not gunna believe this"` (`/jər nɑːʔ ˈɡʌnə bɪˈliːv ðɪs/`)** — *`You're` giảm thành `/jər/`, `not` chặn hơi `/ʔ/`, `going to` thành `gonna`, trọng âm nhấn ở `believe`.*
+- **`It's been one of those mornings`** → nghe như **`"it's bin wun-uv those mornings"` (`/ɪts bɪn ˈwʌnəv ðoʊz ˈmɔːrnɪŋz/`)** — *`one of` nối mượt thành `wun-uv`, `been` giảm ngắn thành `/bɪn/` chứ không kéo dài `/biːn/`.*
+- **`I'd left my wallet`** → nghe như **`"I'd lef my wallet"` (`/aɪd lɛf maɪ ˈwɑːlɪʔ/`)** — *âm `/t/` cuối của `left` thường bị lược nhẹ trước phụ âm `/m/` của `my`, còn `/t/` cuối `wallet` chặn hơi `/ʔ/`.*
+- **`Want to borrow it?`** → nghe như **`"wanna borrow-wit?"` (`/ˈwɑːnə ˈbɑːroʊwɪʔ/`)** — *`Want to` thành `wanna`, `borrow it` trượt thêm âm bán nguyên âm `/w/` nối sang `it`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng `I forgot my wallet at home`** → ✅ **Dùng `I left my wallet at home`** — *Lỗi kinh điển của người Việt! Khi có địa điểm đi kèm (`at home`, `in the car`, `on the bus`), tiếng Anh chuẩn bắt buộc dùng **leave**, không dùng **forget** (chỉ nói `I forgot my wallet` khi không nêu nơi chốn).*
@@ -89,7 +89,7 @@
 - **Đặt ranh giới cá nhân khi bị nài ép / hỏi chuyện riêng tư:**
   - **`I appreciate you asking, though I'd rather not get into that right now.`** `[Trung tính / Lịch sự]` — *Mình cảm ơn bạn đã quan tâm, nhưng chuyện đó mình xin phép không bàn sâu lúc này nha.* *(Chặn câu hỏi quá riêng tư rất điềm tĩnh)*
   - **`I'm just not comfortable with that, hope you understand.`** `[Trung tính / Kiên quyết]` — *Mình thật sự không thấy thoải mái với việc đó, mong bạn hiểu cho.* *(Câu đặt ranh giới trực diện nhưng không gây hấn)*
-  - **`No is a complete sentence—thanks for understanding!`** *(tư duy)* / **`That doesn't really work for me, unfortunately.`** `[Lịch sự / Dứt khoát]` — *Tiếc là phương án đó không phù hợp với mình.* *(Không để kẽ hở cho đối phương mặc cả thêm)*
+  - **`That doesn't really work for me, unfortunately.`** `[Lịch sự / Dứt khoát]` — *Tiếc là phương án đó không phù hợp với mình.* *(Gọn gàng, lịch sự, không để kẽ hở cho đối phương mặc cả thêm)*
 
 ### Hội thoại mẫu sát đời thật
 - **A (Mark - đồng nghiệp nhóm khác nhắn sang vào chiều thứ Sáu):** Hey Trang! Quick favor—could you review these 40 slides and polish the copy before Monday morning? Shouldn't take too long! *(Chào Trang! Nhờ chút xíu—bạn xem lại 40 slide này rồi trau chuốt lại câu chữ trước sáng thứ Hai được không? Chắc không lâu đâu!)*
@@ -102,14 +102,14 @@
 - **B (Trang):** Of course! Just shoot me a message if Tuesday works. Have a great weekend! *(Không có gì đâu! Nếu thứ Ba ổn thì nhắn mình nhé. Cuối tuần vui vẻ!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I'm gonna have to sit this one out`** → nghe như **`aɪm ɡʌ-nə hæf-tə sɪt ðɪs wʌ-naʊt`** — *`have to` khi nói nhanh thành `haf-tə`, `one out` nối âm `/n/` thành `wʌ-naʊt`.*
-- **`I don't have the bandwidth`** → nghe như **`aɪ doʊn hæv ðə bænd-wɪθ`** — *`don't` nuốt `/t/` nhẹ trước `have`; `bandwidth` hay đọc lướt nhẹ âm `/d/`.*
-- **`What I can do is...`** → nghe như **`wʌ-daɪ kæn duː wɪz`** — *nhấn rõ từ `can` (không giảm âm!) để tạo tương phản với việc mình không thể làm, `do is` nối nhẹ bằng `/w/`.*
-- **`Thanks for being upfront about it`** → nghe như **`θæŋks fər biː-ɪŋ ʌp-frʌn-də-baʊ-dɪt`** — *`upfront about it` trong giọng Mỹ đọc flap-T liên hoàn `up-frun-də-bou-dit`.*
+- **`I'm gonna have to sit this one out`** → nghe như **`"I'm gunna haf-tuh sit this wun-nout"` (`/aɪm ˈɡʌnə ˈhæftə sɪʔ ðɪs ˈwʌnaʊʔ/`)** — *`have to` khi nói nhanh thành `haf-tuh`, `one out` nối âm `/n/` thành `wun-nout`.*
+- **`I don't have the bandwidth`** → nghe như **`"I don't have the ban(d)-with"` (`/aɪ doʊnʔ hæv ðə ˈbæn(d)wɪθ/`)** — *`don't` chặn hơi `/ʔ/` trước `have`; `bandwidth` hay đọc lướt nhẹ âm `/d/` thành `/ˈbæn(d)wɪθ/`.*
+- **`What I can do is...`** → nghe như **`"whud-I CAN do-wiz..."` (`/wʌɾaɪ ˈkæn duːwɪz/`)** — *`What I` nối âm vỗ lưỡi `/ɾ/`, nhấn rõ từ `can` (không giảm âm!) để tạo tương phản với việc mình không thể làm, `do is` nối nhẹ bằng `/w/`.*
+- **`Thanks for being upfront about it`** → nghe như **`"thanks fer being up-front a-bou-dit"` (`/θæŋks fər ˈbiːɪŋ ʌpˈfrʌnt əˈbaʊɾɪʔ/` hoặc `/ʌpˈfrʌn əˈbaʊɾɪʔ/`)** — *`for` giảm thành `/fər/`, `about it` đọc âm vỗ lưỡi `/ɾ/` nối mượt thành `a-bou-dit`; còn `upfront about` giữ `/t/` nhẹ hoặc lược `/t/` chứ không đọc thành `up-frun-də`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng `Let me think about it` hoặc `I'll try my best` để từ chối khéo cho đỡ mất lòng** → ✅ **Từ chối rõ ràng ngay từ đầu (`I'm afraid I can't make it` / `I'm gonna have to pass`)** — *Trong văn hóa "low-context" của Mỹ/Anh/Úc, nói "Let me think" khiến họ tưởng bạn sắp đồng ý và cứ chờ câu trả lời. Sau đó bạn im lặng hoặc hủy sát giờ mới là thứ làm mất lòng nặng nhất!*
-- ❌ **Bịa lý do phức tạp (đau bụng, kẹt xe, họ hàng từ quê lên) khiến người nghe dễ nghi ngờ** → ✅ **Nói lý do đơn giản, trung thực và không cần chứng minh (`I've got a lot on my plate right now`, `I'm just needing a quiet night in`)** — *Bạn có toàn quyền từ chối chỉ vì muốn nghỉ ngơi—ở phương Tây đó là lý do hoàn toàn chính đáng.*
+- ❌ **Bịa lý do phức tạp (đau bụng, kẹt xe, họ hàng từ quê lên) khiến người nghe dễ nghi ngờ** → ✅ **Nói lý do đơn giản, trung thực và không cần chứng minh (`I've got a lot on my plate right now`, `I'm just needing a quiet night in`)** — *Người phương Tây có câu châm ngôn tâm lý `"No is a complete sentence"` (từ chối là đủ, không cần giải trình dài dòng). Tuy nhiên, đây là **tư duy ngầm** giúp bạn tự tin đặt ranh giới — đừng nói nguyên câu đó ra miệng với đồng nghiệp hay bạn bè vì nghe sẽ cực kỳ gay gắt!*
 - ❌ **Xin lỗi quá nhiều lần (`I'm so, so, so sorry, please don't be mad at me`) khi đặt ranh giới bình thường** → ✅ **Thay "Sorry" bằng "Thank you" (`Thanks for understanding`, `I appreciate you checking in`)** — *Xin lỗi cuống quýt biến một ranh giới lành mạnh thành cảm giác như bạn đang làm sai điều gì đó.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
@@ -141,7 +141,7 @@
 - **Nhận lỗi nghiêm túc (công việc, lỡ hẹn, lỡ lời) & đề xuất khắc phục:**
   - **`I dropped the ball on this—that's completely on me.`** `[Lịch sự / Công sở / Bản xứ hay dùng]` — *Tôi đã để sót/lỡ việc này—hoàn toàn là lỗi của tôi.* *(Nhận trách nhiệm 100%, không quanh co)*
   - **`No excuses—I should've double-checked before sending it out.`** `[Lịch sự / Công sở]` — *Không viện cớ gì cả—lẽ ra tôi phải kiểm tra kỹ lại trước khi gửi đi.* *(Chặn đứng cảm giác biện hộ, tăng độ tin cậy cực mạnh)*
-  - **`I owe you a huge apology for cancelling last minute. Let me make it up to you—dinner's on me next week.`** `[Thân mật / Chân thành]` — *Mình nợ bạn một lời xin lỗi thật to vì hủy kèo phút chót. Để mình chuộc lỗi nha—tuần sau bữa tối mình mời.* *(Make it up to someone = bù đắp/chuộc lỗi)*
+  - **`I owe you a huge apology for canceling last minute. Let me make it up to you—dinner's on me next week.`** `[Thân mật / Chân thành]` — *Mình nợ bạn một lời xin lỗi thật to vì hủy kèo phút chót. Để mình chuộc lỗi nha—tuần sau bữa tối mình mời.* *(Make it up to someone = bù đắp/chuộc lỗi)*
   - **`I didn't mean to come across so harsh earlier—I'm really sorry about that.`** `[Trung tính / Lịch sự]` — *Lúc nãy mình không cố ý nói gay gắt vậy đâu—mình thật sự xin lỗi nhé.* *(Come across = gây ấn tượng/nghe có vẻ)*
 - **Chấp nhận lời xin lỗi một cách rộng lượng:**
   - **`No worries at all—seriously, don't sweat it!`** `[Thân mật / Bản xứ hay dùng]` — *Không sao đâu mà—thật đấy, đừng bận tâm!* *(Don't sweat it = đừng lo lắng/lăn tăn)*
@@ -159,10 +159,10 @@
 - **B (Sam):** Don't sweat it—it happens to the best of us. See you Friday! *(Đừng lăn tăn nữa—ai mà chẳng có lúc thế. Hẹn thứ Sáu nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I should've set an alarm`** → nghe như **`aɪ ʃʊ-dəv se-də-nə-lɑːrm`** — *`should have` rút thành `should've` (`shoo-dəv`), `set an alarm` nối liền 3 từ thành `se-də-nə-larm`.*
-- **`Let me make it up to you`** → nghe như **`le-mi meɪ-kɪ-dʌp tə-juː`** — *`Let me` giảm thành `lemme`, `make it up` nối mượt `may-ki-dup`.*
-- **`not gonna lie`** → nghe như **`nɑːt ɡʌ-nə laɪ`** — *cụm cực kỳ phổ biến khi thừa nhận cảm xúc thật một cách tự nhiên.*
-- **`Don't sweat it`** → nghe như **`doʊn swe-dɪt`** — *`don't` lược `/t/` nhẹ, `sweat it` đọc flap-T nối âm thành `swe-dit`.*
+- **`I should've set an alarm`** → nghe như **`"I shoo-duv se-da-na-larm"` (`/aɪ ˈʃʊɾəv ˈsɛɾən əˈlɑːrm/`)** — *`should have` rút thành `should've` (`/ˈʃʊɾəv/`), `set an alarm` nối liền 3 từ bằng âm vỗ `/ɾ/` thành `se-da-na-larm`.*
+- **`Let me make it up to you`** → nghe như **`"lemme may-ki-dup tuh-ya"` (`/ˈlɛmi ˈmeɪkɪɾʌp təjə/`)** — *`Let me` giảm thành `lemme`, `make it up` nối mượt với âm vỗ `/ɾ/` thành `may-ki-dup`.*
+- **`not gonna lie`** → nghe như **`"not gunna lie"` (`/nɑːʔ ˈɡʌnə laɪ/`)** — *âm `/t/` cuối `not` chặn hơi `/ʔ/`, cụm cực kỳ phổ biến khi thừa nhận cảm xúc thật một cách tự nhiên.*
+- **`Don't sweat it`** → nghe như **`"don't swe-dit"` (`/doʊnʔ ˈswɛɾɪʔ/`)** — *`don't` chặn hơi `/ʔ/`, `sweat it` đọc âm vỗ lưỡi `/ɾ/` nối âm thành `swe-dit`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng chữ `but` ngay sau lời xin lỗi (`I'm sorry, but you didn't remind me either!`)** → ✅ **Cắt đứt câu ở lời xin lỗi hoặc dùng `and` (`I'm sorry I missed that. Next time, could we put a quick calendar invite so it stays on my radar?`)** — *Chữ "but" trong câu xin lỗi tự động xóa sạch mọi thành ý phía trước và biến câu nói thành phản công đổ lỗi.*
@@ -211,7 +211,7 @@
 - **B (Emily):** Ooh, I'm listening! Spill! *(Ùi, mình đang nghe đây! Kể mau đi!)*
 - **A (Vy):** So I'm sitting at this tiny family-run trattoria in a random alley in Florence, right? And I hear someone at the next table speaking Vietnamese. *(Thì mình đang ngồi ở một quán ăn gia đình bé xíu trong con hẻm ngẫu nhiên ở Florence, được chưa? Tự nhiên nghe bàn bên cạnh có người nói tiếng Việt.)*
 - **B (Emily):** Okay, nice—lots of Vietnamese travelers in Europe these days. *(Ừ, hay đấy—dạo này khách Việt đi châu Âu cũng đông mà.)*
-- **A (Vy):** Right, that part's normal. Now get this: I turn around to say hi, and it's my high school math teacher from ten years ago—whom I hadn't seen since graduation! *(Đúng, đoạn đó bình thường. Giờ nghe quả này mới đỉnh: mình quay lại chào, hóa ra đó là thầy dạy toán cấp ba cách đây mười năm của mình—người mình chưa gặp lại từ hồi tốt nghiệp!)*
+- **A (Vy):** Right, that part's normal. Now get this: I turn around to say hi, and it's my high school math teacher from ten years ago—who I hadn't seen since graduation! *(Đúng, đoạn đó bình thường. Giờ nghe quả này mới đỉnh: mình quay lại chào, hóa ra đó là thầy dạy toán cấp ba cách đây mười năm của mình—người mình chưa gặp lại từ hồi tốt nghiệp!)*
 - **B (Emily):** Shut up! No way! In a random alley in Florence?! *(Xạo hoài! Không thể nào! Ngay trong một con hẻm ngẫu nhiên ở Florence á?!)*
 - **A (Vy):** Swear to God! And plot twist—he was actually there for his daughter's wedding, and guess who her fiancé is? *(Thề luôn! Xong cú bẻ lái nữa—thầy qua đó dự đám cưới con gái, mà đoán xem chồng sắp cưới của chị ấy là ai?)*
 - **B (Emily):** Wait, don't tell me... *(Khoan, đừng nói với mình là...)*
@@ -220,10 +220,10 @@
 - **A (Vy):** Yep—and he even invited me to the wedding reception the next night! *(Có chứ—thầy còn mời mình sang dự tiệc cưới tối hôm sau luôn!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Wait till you hear this`** → nghe như **`weɪ-tɪl jə hɪər ðɪs`** — *hai âm `/t/` giữa `wait` và `till` gộp lại thành một nhịp, `you` giảm thành `yə`.*
-- **`Get out of here!`** → nghe như **`ɡe-daʊ-də-hɪər`** — *trong giọng Mỹ, cả `get out` và `out of` đều biến thành flap-T mượt mà, nghe như `ge-dow-da-here`.*
-- **`What are the odds?`** → nghe như **`wʌ-dər ði ɑːdz`** — *`What are` đọc nhanh thành `wʌ-dər`, `the` trước nguyên âm `odds` đọc rõ thành `/ðiː/`.*
-- **`didn't see that coming`** → nghe như **`dɪ-dən siː ðæt kʌ-mɪŋ`** — *nhấn cực mạnh vào từ `NOT` nếu nói `I did NOT see that coming` để bộc lộ độ bất ngờ.*
+- **`Wait till you hear this`** → nghe như **`"way-til ya hear this"` (`/ˈweɪtɪl jə ˈhɪr ðɪs/`)** — *hai âm `/t/` giữa `wait` và `till` gộp lại thành một nhịp, `you` giảm thành `/jə/`.*
+- **`Get out of here!`** → nghe như **`"ge-dow-da here!"` (`/ˈɡɛɾaʊɾə hɪr/`)** — *trong giọng Mỹ, cả `get out` và `out of` đều biến thành âm vỗ `/ɾ/` mượt mà, nghe như `ge-dow-da here`.*
+- **`What are the odds?`** → nghe như **`"whud-er thee odds?"` (`/ˈwʌɾər ði ˈɑːdz/`)** — *`What are` đọc nhanh thành `whud-er` (`/ˈwʌɾər/`), `the` trước nguyên âm `odds` đọc rõ thành `/ði/`.*
+- **`didn't see that coming`** → nghe như **`"didn see that coming"` (`/ˈdɪdn̩ siː ðæʔ ˈkʌmɪŋ/`)** — *`didn't` nuốt `/t/` thành `/n̩/`, `that` chặn hơi `/ʔ/`; nhấn cực mạnh vào từ `NOT` nếu nói `I did NOT see that coming` để bộc lộ độ bất ngờ.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nghe người bản xứ nói `Shut up!` hoặc `Get out of here!` khi mình đang kể chuyện vui lại tưởng họ đang cáu hoặc đuổi mình đi** → ✅ **Nhìn nét mặt, nụ cười và ngữ điệu lên cao — đó là lời khen chuyện bạn kể quá thú vị!** — *Hiểu nhầm ngữ dụng này làm nhiều người Việt bị "khựng" giữa chừng; ngược lại, bạn cũng chỉ nên dùng `Shut up!` với bạn bè thân thiết cùng trang lứa, không dùng ở công sở.*
@@ -255,7 +255,7 @@
 - **Chia sẻ cảm giác stress, lo âu hoặc kiệt sức (Burnout):**
   - **`I'm honestly running on empty this week.`** `[Thân mật / Bản xứ hay dùng]` — *Thật lòng tuần này mình đang chạy bằng chút năng lượng cuối cùng / cạn pin hoàn toàn rồi.* *(Run on empty = cạn kiệt nhiên liệu, cực gợi hình)*
   - **`I've got a lot on my plate right now, and it's starting to catch up with me.`** `[Trung tính]` — *Hiện tại mình đang ôm quá nhiều việc, và bắt đầu thấy thấm mệt rồi.* *(Have a lot on one's plate = có quá nhiều thứ phải lo)*
-  - **`I've been spiralling a bit over [the presentation / the move].`** `[Thân mật]` — *Mấy hôm nay mình hơi bị cuốn vào vòng xoáy lo âu vì [bài thuyết trình / chuyện chuyển nhà].* *(Spiral = suy nghĩ tiêu cực kéo theo nhau không dứt)*
+  - **`I've been spiraling a bit over [the presentation / the move].`** `[Thân mật]` — *Mấy hôm nay mình hơi bị cuốn vào vòng xoáy lo âu vì [bài thuyết trình / chuyện chuyển nhà].* *(Spiral = suy nghĩ tiêu cực kéo theo nhau không dứt)*
   - **`I just need to vent for five minutes, if you don't mind.`** `[Thân mật / Tinh tế]` — *Mình chỉ cần xả nỗi lòng tầm năm phút thôi, nếu bạn không phiền.* *(Nói rõ nhu cầu "vent" giúp người nghe biết cách lắng nghe đúng ý)*
 - **Đồng cảm thực chất (Genuine Empathy):**
   - **`That sounds brutal—no wonder you're exhausted.`** `[Thân mật / Bản xứ hay dùng]` — *Nghe mà thấy oải thật sự—hèn gì bạn kiệt sức là phải.* *(No wonder = bảo sao/hèn gì — câu công nhận cảm xúc cực mạnh)*
@@ -280,10 +280,10 @@
 - **B (Alex):** Are you serious? You're the best roommate ever. *(Thật á? Bạn đúng là bạn cùng phòng đỉnh nhất quả đất luôn.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I'm running on empty`** → nghe như **`aɪm rʌ-nɪŋ-ɑː-nemp-ti`** — *`running on` nối mượt `/ŋɑː/`, `on empty` nối âm `/n/` sang `empty`.*
-- **`getting it off my chest`** → nghe như **`ɡe-dɪŋ-ɪ-dɑːf maɪ tʃest`** — *`getting it off` trong giọng Mỹ đọc flap-T liên hoàn rất nhanh `ge-ding-i-doff`.*
-- **`I don't mean to nitpick`** → nghe như **`aɪ doʊn miːn-də nɪt-pɪk`** — *`mean to` giảm mượt thành `mean-də`.*
-- **`Could we work out a quick rule?`** → nghe như **`kʊd wi wɜːr-kaʊ-də kwɪk ruːl`** — *`work out a` nối dính thành 3 âm tiết `wur-kow-də`.*
+- **`I'm running on empty`** → nghe như **`"I'm running-on-empty"` (`/aɪm ˈrʌnɪŋ ɑːˈnɛmpti/`)** — *`running on` nối mượt `/ŋɑː/`, `on empty` nối âm `/n/` sang `empty`.*
+- **`getting it off my chest`** → nghe như **`"ge-ding-i-doff my chest"` (`/ˈɡɛɾɪŋɪɾɔːf maɪ ˈtʃɛst/`)** — *`getting it off` trong giọng Mỹ đọc âm vỗ `/ɾ/` liên hoàn rất nhanh `ge-ding-i-doff`.*
+- **`I don't mean to nitpick`** → nghe như **`"I don't mean-tuh nitpick"` (`/aɪ doʊn miːn tə ˈnɪtpɪk/` hoặc `/aɪ doʊn ˈmiːnə ˈnɪtpɪk/`)** — *`don't` lược `/t/` nhẹ trước `/m/`, còn `mean to` giảm mượt thành `/miːn tə/` hoặc `/ˈmiːnə/`.*
+- **`Could we work out a quick rule?`** → nghe như **`"could we wur-kow-da quick rule?"` (`/kʊd wi ˈwɜːrkaʊɾə kwɪk ˈruːl/`)** — *`work out a` nối dính bằng âm vỗ `/ɾ/` thành `wur-kow-da`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Im lặng chịu đựng bực bội với bạn cùng phòng cả tháng trời, tới lúc tức nước vỡ bờ mới nổ tung cãi nhau** → ✅ **Góp ý sớm khi vấn đề còn nhỏ bằng giọng nhẹ nhàng (`Hey, quick thing—would you mind...?`)** — *Văn hóa ở ghép phương Tây rất chuộng việc trao đổi thẳng thắn, sớm và tôn trọng ("direct & kind") thay vì ngầm chịu đựng rồi chiến tranh lạnh.*
@@ -302,8 +302,8 @@
 ## Tổng kết & Thử thách thực chiến Chủ đề 22
 
 - **Checklist tự kiểm tra:**
-  - Kể được sự cố vặt hằng ngày một cách hài hước tự trào (`Just my luck!`, `lock myself out`, `left my wallet at home`, `crisis averted`).
-  - Biết từ chối khéo mà dứt khoát không để lại hy vọng giả (`sit this one out`, `don't have the bandwidth`, `unplugging this weekend`) — bỏ hoàn toàn bẫy "Let me think".
-  - Nhận lỗi gọn gàng không biện minh (`dropped the ball`, `that's on me`, `make it up to you`) và xí xóa lịch sự (`no worries at all`, `don't sweat it`).
-  - Phản ứng tự nhiên trước chuyện bất ngờ (`No way!`, `What are the odds?`), đồng cảm đúng cách (`vent or brainstorm?`) và góp ý bạn cùng phòng bằng giọng xây dựng không công kích.
+  - [ ] Kể được sự cố vặt hằng ngày một cách hài hước tự trào (`Just my luck!`, `lock myself out`, `left my wallet at home`, `crisis averted`).
+  - [ ] Biết từ chối khéo mà dứt khoát không để lại hy vọng giả (`sit this one out`, `don't have the bandwidth`, `unplugging this weekend`) — bỏ hoàn toàn bẫy "Let me think".
+  - [ ] Nhận lỗi gọn gàng không biện minh (`dropped the ball`, `that's on me`, `make it up to you`) và xí xóa lịch sự (`no worries at all`, `don't sweat it`).
+  - [ ] Phản ứng tự nhiên trước chuyện bất ngờ (`No way!`, `What are the odds?`), đồng cảm đúng cách (`vent or brainstorm?`) và góp ý bạn cùng phòng bằng giọng xây dựng không công kích.
 - **Thử thách Role-play 2 phút:** Một tuần đầy biến cố vừa trôi qua và bạn đang ngồi nói chuyện với bạn thân/bạn cùng phòng người nước ngoài. Trong 2 phút nói liền mạch, hãy: (1) kể nhanh một sự cố dở khóc dở cười xảy ra sáng nay (ví dụ quên chìa khóa hoặc đổ cà phê) kèm một chi tiết trùng hợp khó tin sau đó; (2) xin lỗi thẳng thắn vì tối qua bạn lỡ quên dọn bếp và đề nghị nấu bữa tối chuộc lỗi; (3) từ chối khéo lời rủ đi tiệc tối nay vì bạn đang bị burnout và cần nghỉ ngơi; (4) hỏi thăm và đồng cảm khi họ chia sẻ rằng tuần này họ cũng đang rất áp lực công việc.

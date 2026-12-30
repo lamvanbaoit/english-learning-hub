@@ -42,15 +42,15 @@
 - **B (Người bản địa):** No worries at all! Enjoy your walk! *(Không có gì đâu! Đi dạo vui vẻ nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Do you happen to know where...`** → nghe như **`D'ya happən-tə know where...`** `/djə ˈhæpəntə noʊ wer/` — *"Do you" rút ngắn thành "d'ya"; "to" yếu đi thành /tə/ dính liền sau "happen".*
-- **`Head straight down to those lights`** → nghe như **`Head straight down-tə those lights`** `/hed streɪt daʊntə ðoʊz laɪts/` — *"to" đọc lướt rất nhanh; trọng âm rơi vào "straight", "down", "lights".*
-- **`Right across from`** → nghe như **`Rai-də-cross frəm`** `/raɪɾəˈkrɒs frəm/` — *Âm /t/ ở "right" hóa thành /ɾ/ nối thẳng vào "across", "from" giảm âm thành /frəm/.*
-- **`You can't miss it`** → nghe như **`Yə can't mi-sit`** `/jə kænt ˈmɪsɪt/` — *"miss it" nối âm /s/ sang /ɪt/ thành "mi-sit"; người Mỹ đọc "can't" với âm /t/ chặn họng nhẹ (glottal stop).*
+- **`Do you happen to know where...`** → nghe như **`D'ya happən-tə know where...`** (`/djə ˈhæpəntə noʊ wɛr/`) — *"Do you" rút ngắn thành "d'ya"; "to" yếu đi thành /tə/ dính liền sau "happen".*
+- **`Head straight down to those lights`** → nghe như **`Head straight down-tə those lights`** (`/hɛd streɪt daʊntə ðoʊz laɪts/`) — *"to" đọc lướt rất nhanh; trọng âm rơi vào "straight", "down", "lights".*
+- **`Right across from`** → nghe như **`Rai-də-cross frəm`** (`/raɪɾəˈkrɔːs frəm/`) — *Âm /t/ ở "right" hóa thành /ɾ/ nối thẳng vào "across", "from" giảm âm thành /frəm/.*
+- **`You can't miss it`** → nghe như **`Yə can't mi-sit`** (`/jə kænʔ ˈmɪsɪt/`) — *"miss it" nối âm /s/ sang /ɪt/ thành "mi-sit"; người Mỹ đọc "can't" với âm /t/ chặn họng nhẹ `/ʔ/` (glottal stop).*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Hỏi đường mà quên "Excuse me" hoặc chặn đột ngột trước mặt người đi bộ** → ✅ **Giữ khoảng cách vừa phải, giao tiếp bằng mắt và mở đầu bằng `Excuse me, sorry to bother you...`** — *Ở phương Tây, không gian cá nhân rất quan trọng; mở lời nhẹ nhàng giúp người lạ vui vẻ dừng lại giúp bạn.*
 - ❌ **Lặp lại cả câu dài để xác nhận, hoặc gật đầu dù chưa hiểu** → ✅ **Nhắc lại ngắn gọn các từ khóa theo trình tự như: `Got it—straight to the lights, left, then past the park?`** — *Vừa chắc chắn mình không nghe nhầm, vừa thể hiện khả năng giao tiếp chủ động.*
-- ❌ **Dùng "crossroad" cho mọi ngã tư** → ✅ **Dùng `intersection` (Mỹ) hoặc `junction` (Anh) cho ngã tư có đèn tín hiệu** — *"Crossroads" ngoài đời hay mang nghĩa bóng ("ngã rẽ cuộc đời") hơn là ngã tư đường phố.*
+- ❌ **Dùng "crossroad" cho mọi ngã tư** → ✅ **Dùng `intersection` (Mỹ) hoặc `junction` (Anh) cho ngã tư có đèn tín hiệu** — *Trong tiếng Anh-Mỹ, "crossroads" ngoài đời hay mang nghĩa bóng ("ngã rẽ cuộc đời") hơn là ngã tư đường phố.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Xin lỗi làm phiền, bạn có biết ga tàu điện gần nhất ở đâu không? → **Excuse me, sorry to bother you—do you happen to know where the nearest subway station is?**
@@ -75,7 +75,7 @@
 
 ### Cụm câu bản xứ cốt lõi
 - **Hỏi khoảng cách & thời gian:**
-  - **`How far of a walk is it from here?`** `[Bản xứ hay dùng]` — *Đi bộ từ đây tới đó mất khoảng bao lâu?* *(Hỏi thẳng thời gian đi bộ)*
+  - **`How long of a walk is it from here?`** `[Bản xứ hay dùng]` — *Đi bộ từ đây tới đó mất khoảng bao lâu?* *(Hỏi thẳng thời gian đi bộ)*
   - **`Is it within walking distance, or should I grab a cab?`** `[Trung tính / Tự nhiên]` — *Chỗ đó có đi bộ được không, hay tôi nên bắt taxi?*
   - **`How long does it normally take to get to the airport during rush hour?`** `[Trung tính]` — *Giờ cao điểm đi ra sân bay thường mất bao lâu nhỉ?* *(rush hour = giờ cao điểm)*
   - **`Roughly how much would a taxi run me from downtown?`** `[Thân mật / Mỹ]` — *Đi taxi từ trung tâm tới đó tầm khoảng bao nhiêu tiền nhỉ?* *(run someone + tiền = tốn của ai bao nhiêu tiền)*
@@ -90,16 +90,16 @@
 - **A (Khách khách sạn):** Hey, quick question—is the Harbor Market within walking distance from here, or is it a bit too far? *(Chào bạn, hỏi nhanh chút — khu Chợ Cảng có đi bộ từ đây ra được không, hay hơi xa quá?)*
 - **B (Lễ tân):** Hmm, it's doable, about a 25-minute walk, though it's pretty uphill on the way back. *(Ừm, đi thì cũng đi được, tầm 25 phút đi bộ, nhưng lúc về hơi dốc lên đấy.)*
 - **A (Khách khách sạn):** Ooh, good to know! What's the easiest way to get there otherwise? *(Ồ, biết vậy tốt quá! Thế ngoài đi bộ ra thì đi bằng gì tiện nhất bạn?)*
-- **B (Lễ tân):** Honestly, you're better off hopping on the tram—there's a stop literally two minutes down the street, and it drops you right outside the market. *(Thật ra bạn nên nhảy lên tàu điện mặt đất — có trạm ngay cách đây đúng 2 phút đi bộ, và nó thả bạn ngay trước cửa chợ luôn.)*
+- **B (Lễ tân):** Honestly, you're better off hopping on the tram—there's a stop literally two minutes down the street, and it drops you off right outside the market. *(Thật ra bạn nên nhảy lên tàu điện mặt đất — có trạm ngay cách đây đúng 2 phút đi bộ, và nó thả bạn ngay trước cửa chợ luôn.)*
 - **A (Khách khách sạn):** Oh nice! How long does the tram take? *(Ồ hay quá! Đi tàu điện đó mất bao lâu?)*
 - **B (Lễ tân):** Only about ten minutes, and they run every five minutes or so. Way faster than a cab at this time of day. *(Chỉ tầm 10 phút thôi, mà cứ khoảng 5 phút lại có một chuyến. Nhanh hơn đi taxi nhiều vào tầm giờ này.)*
 - **A (Khách khách sạn):** Sold! Tram it is. Thanks a bunch! *(Chốt luôn! Đi tàu điện vậy. Cảm ơn bạn nhiều nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Within walking distance`** → nghe như **`Wi-thin walking dis-təns`** `/wɪˈðɪn ˈwɔːkɪŋ ˈdɪstəns/` — *Đọc liền thành một khối cụm từ, nhấn vào "walk" và "dis".*
-- **`You're better off hopping on`** → nghe như **`Yə be-də-roff hoppin-gon`** `/jə ˈbeɾərɒf ˈhɑːpɪŋɑːn/` — *"better off" nối âm /r/ sang "off" cực mượt; "hopping on" nối /ŋ/ sang "on".*
-- **`Every five minutes or so`** → nghe như **`Ev-ry five mi-nits-ər so`** `/ˈevri faɪv ˈmɪnɪtsər soʊ/` — *"every" chỉ đọc 2 âm tiết (ev-ry, không đọc e-vơ-ry); "or so" (khoảng chừng) nối liền sau "minutes".*
-- **`At this time of day`** → nghe như **`Ət this tai-mə day`** `/ət ðɪs taɪmə deɪ/` — *"of" gần như mất âm /v/, chỉ còn âm lướt /ə/ nối "time" với "day".*
+- **`Within walking distance`** → nghe như **`Wi-thin walking dis-təns`** (`/wɪˈðɪn ˈwɔːkɪŋ ˈdɪstəns/`) — *Đọc liền thành một khối cụm từ, nhấn vào "walk" và "dis".*
+- **`You're better off hopping on`** → nghe như **`Yər be-də-roff hoppin-gon`** (`/jər ˈbɛɾərɔːf ˈhɑːpɪŋɑːn/`) — *"better off" nối âm /r/ sang "off" cực mượt; "hopping on" nối /ŋ/ sang "on".*
+- **`Every five minutes or so`** → nghe như **`Ev-ry five mi-nits-ər so`** (`/ˈɛvri faɪv ˈmɪnɪtsər soʊ/`) — *"every" chỉ đọc 2 âm tiết (ev-ry, không đọc e-vơ-ry); "or so" (khoảng chừng) nối liền sau "minutes".*
+- **`At this time of day`** → nghe như **`Ət this tai-mə day`** (`/ət ðɪs taɪmə deɪ/`) — *"of" gần như mất âm /v/, chỉ còn âm lướt /ə/ nối "time" với "day".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "It takes me 20 minutes by foot"** → ✅ **Nói `on foot` hoặc tự nhiên nhất là `It's a 20-minute walk`** — *Đi xe thì dùng `by` (by bus, by car, by train), nhưng đi bộ bắt buộc là `on foot`!*
@@ -145,22 +145,22 @@
 ### Hội thoại mẫu sát đời thật
 - **A (Khách):** Hi, quick question—can I just tap my phone to get through, or do I need to buy a paper ticket? *(Chào bạn, hỏi nhanh chút — tôi quẹt điện thoại qua cổng luôn được không, hay phải mua vé giấy?)*
 - **B (Nhân viên nhà ga):** Yep, contactless works everywhere! Just make sure you tap in and tap out with the same card or phone. *(Được nhé, thanh toán không chạm dùng được hết! Chỉ nhớ quẹt lúc vào và quẹt lúc ra bằng cùng một thẻ hoặc điện thoại thôi.)*
-- **A (Khách):** Gotcha, thanks! And I'm trying to get to King's Cross—which line should I hop on? *(Hiểu rồi, cảm ơn! Tôi đang muốn tới King's Cross — tôi nên đi tuyến nào nhỉ?)*
+- **A (Khách):** Gotcha, thanks! And I'm trying to get to Union Station—which line should I hop on? *(Hiểu rồi, cảm ơn! Tôi đang muốn tới Union Station — tôi nên đi tuyến nào nhỉ?)*
 - **B (Nhân viên nhà ga):** Take the Blue Line heading north from Platform 2. It's a straight shot—no transfers needed. *(Bạn đi tuyến Xanh dương hướng Bắc ở Sân ga số 2 nhé. Đi thẳng một mạch luôn — không cần đổi tàu đâu.)*
 - **A (Khách):** Oh awesome! How many stops is that? *(Ồ tuyệt quá! Mấy trạm thì tới nhỉ?)*
-- **B (Nhân viên nhà ga):** Five stops—takes maybe twelve minutes. Just get off at King's Cross and follow the signs for Exit C. *(Năm trạm — chắc mất tầm 12 phút. Cứ xuống ở King's Cross rồi đi theo biển chỉ dẫn ra Lối ra C là được.)*
+- **B (Nhân viên nhà ga):** Five stops—takes maybe twelve minutes. Just get off at Union Station and follow the signs for Exit C. *(Năm trạm — chắc mất tầm 12 phút. Cứ xuống ở Union Station rồi đi theo biển chỉ dẫn ra Lối ra C là được.)*
 - **A (Khách):** Brilliant, appreciate it! *(Tuyệt vời, cảm ơn bạn nhiều nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Tap in and tap out`** → nghe như **`Ta-pin-ən ta-pout`** `/tæpɪnən tæpaʊt/` — *Nối phụ âm /p/ sang nguyên âm /ɪ/ và /aʊ/; "and" rút gọn thành /ən/. Cụm cực kỳ phổ biến ở mọi hệ thống metro hiện đại.*
-- **`It's a straight shot`** → nghe như **`It-sə straight shot`** `/ɪtsə streɪt ʃɑːt/` — *Thành ngữ giao thông bản xứ nghĩa là "đi thẳng một mạch, không rẽ / không đổi tuyến".*
-- **`Gotcha`** → nghe như **`Go-chə`** `/ˈɡɑːtʃə/` — *Viết tắt tự nhiên của "Got you" (= Tôi hiểu rồi / Rõ rồi), người bản xứ dùng cực kỳ nhiều thay cho "I understand".*
-- **`Get off at the next stop`** → nghe như **`Ge-doff ət thə nek-stop`** `/ɡeɾɒf ət ðə nekstɑːp/` — *"get off" nối /ɾ/; âm /t/ trong "next" bị nuốt khi nối sang "stop".*
+- **`Tap in and tap out`** → nghe như **`Ta-pin-ən ta-pout`** (`/tæpɪnən tæpaʊt/`) — *Nối phụ âm /p/ sang nguyên âm /ɪ/ và /aʊ/; "and" rút gọn thành /ən/. Cụm cực kỳ phổ biến ở mọi hệ thống metro hiện đại.*
+- **`It's a straight shot`** → nghe như **`It-sə straight shot`** (`/ɪtsə streɪt ʃɑːt/`) — *Thành ngữ giao thông bản xứ nghĩa là "đi thẳng một mạch, không rẽ / không đổi tuyến".*
+- **`Gotcha`** → nghe như **`Go-chə`** (`/ˈɡɑːtʃə/`) — *Viết tắt tự nhiên của "Got you" (= Tôi hiểu rồi / Rõ rồi), người bản xứ dùng cực kỳ nhiều thay cho "I understand".*
+- **`Get off at the next stop`** → nghe như **`Ge-doff ət thə nek-stop`** (`/ɡɛɾɔːf ət ðə nɛkstɑːp/`) — *"get off" nối /ɾ/; âm /t/ trong "next" bị nuốt khi nối sang "stop".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "get in the bus / get out of the train"** → ✅ **Dùng `get on / get off` cho xe buýt, tàu hỏa, tàu điện, máy bay (phương tiện đi lại được bên trong), và `get in / get out of` cho ô tô, taxi** — *Quy tắc vàng cực dễ nhớ: đứng đi lại được bên trong = `on/off`; phải cúi người chui vào ngồi = `in/out of`.*
 - ❌ **Đứng chặn ngay giữa cửa tàu khi cửa mở** → ✅ **Đứng nép sang hai bên chờ người bên trong bước ra hết trước (*Let people off first*), và nói `Excuse me, coming through!` khi cần len ra** — *Chen vào tàu khi người khác chưa ra là hành động bị đánh giá rất thiếu lịch sự ở nước ngoài.*
-- ❌ **Quên "tap out" (quẹt thẻ lúc ra khỏi tàu/xe buýt)** → ✅ **Luôn để ý biển báo `Tap off / Tap out`** — *Ở nhiều thành phố (London, Sydney, Singapore), quên quẹt thẻ lúc ra sẽ bị hệ thống trừ mức cước tối đa của cả tuyến.*
+- ❌ **Quên "tap out" (quẹt thẻ lúc ra khỏi tàu/xe buýt)** → ✅ **Luôn để ý quy định từng thành phố về `Tap off / Tap out`** — *Ở Sydney hay Singapore, bạn phải `tap off` cho cả tàu lẫn xe buýt; riêng ở London chỉ `tap out` khi đi tàu điện/Tube (còn xe buýt London chỉ `tap in` lúc lên). Quên quẹt lúc ra ở nơi yêu cầu sẽ bị trừ mức cước tối đa của cả tuyến!*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Tôi có thể quẹt thẳng thẻ ngân hàng ở cổng không, hay phải mua thẻ tàu riêng? → **Can I just tap my credit card at the gate, or do I need a transit card?**
@@ -212,10 +212,10 @@
 - **B (Khách):** You too, thanks for the ride! *(Anh cũng vậy, cảm ơn chuyến đi nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Where are you at?`** → nghe như **`Whe-rə-yə at?`** `/werəjə æt/` — *Câu nói cực kỳ phổ biến kiểu Mỹ (= Bạn đang ở đâu thế?), "are you" lướt nhanh thành /əjə/.*
-- **`Hop on in!`** → nghe như **`Ho-pɑː-nin!`** `/hɑːpɑːnɪn/` — *Tài xế thân thiện hay nói câu này khi mở cửa đón khách (= Lên xe đi!), nối âm liên tiếp p-o-n-i.*
-- **`Should be no problem`** → nghe như **`Shʊ-bi no problem`** `/ʃʊbi noʊ ˈprɑːbləm/` — *Âm /d/ cuối "should" bị nuốt hẳn trước /b/ của "be".*
-- **`Thanks for the ride!`** → nghe như **`Thanks fə thə ride!`** `/θæŋks fə ðə raɪd/` — *Câu tạm biệt siêu tự nhiên khi xuống taxi/xe công nghệ, "for" giảm âm thành /fə/.*
+- **`Where are you at?`** → nghe như **`Whe-rə-yə at?`** (`/wɛrəjə æt/`) — *Câu nói cực kỳ phổ biến kiểu Mỹ (= Bạn đang ở đâu thế?), "are you" lướt nhanh thành /əjə/.*
+- **`Hop on in!`** → nghe như **`Hop-o-nin!`** (`/hɑːpɑːnɪn/`) — *Tài xế thân thiện hay nói câu này khi mở cửa đón khách (= Lên xe đi!), nối âm liên tiếp p-o-n-i.*
+- **`Should be no problem`** → nghe như **`Shoo-bi no problem`** (`/ʃʊbi noʊ ˈprɑːbləm/`) — *Âm /d/ cuối "should" bị nuốt hẳn trước /b/ của "be".*
+- **`Thanks for the ride!`** → nghe như **`Thanks fər thə ride!`** (`/θæŋks fər ðə raɪd/`) — *Câu tạm biệt siêu tự nhiên khi xuống taxi/xe công nghệ, "for" giảm âm thành /fər/.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Phát âm "receipt" thành "ri-síp-tờ" (đọc rõ chữ p)** → ✅ **Đọc là `/rɪˈsiːt/` (âm `p` hoàn toàn câm)** — *Lỗi phát âm cực hay gặp khi đi công tác xin hóa đơn taxi.*
@@ -258,8 +258,8 @@
   - **`Just hop off at the next stop and cross over to the opposite platform.`** `[Bản xứ hay dùng]` — *Cứ xuống ở trạm tiếp theo rồi đi sang sân ga đối diện là được.* *(Câu giải cứu kinh điển khi đi ngược chiều tàu điện)*
 
 ### Hội thoại mẫu sát đời thật
-- **A (Người đi nhầm tàu - hỏi hành khách bên cạnh):** Excuse me, sorry—does this train stop at 42nd Street? *(Xin lỗi làm phiền chút — tàu này có dừng ở phố 42 không bạn?)*
-- **B (Hành khách địa phương):** Oh, actually no—this is the downtown express! We're heading away from 42nd. *(Ồ, thực ra không đâu — đây là tàu tốc hành đi xuống trung tâm! Mình đang đi ngược xa khỏi phố 42 rồi.)*
+- **A (Người đi nhầm tàu - hỏi hành khách bên cạnh):** Excuse me, sorry—does this train stop at 23rd Street? *(Xin lỗi làm phiền chút — tàu này có dừng ở phố 23 không bạn?)*
+- **B (Hành khách địa phương):** Oh, actually no—this is the downtown express! We're heading away from 23rd. *(Ồ, thực ra không đâu — đây là tàu tốc hành đi xuống trung tâm! Mình đang đi ngược xa khỏi phố 23 rồi.)*
 - **A (Người đi nhầm tàu):** Oh shoot, I totally got on the wrong side! What's my best move from here? *(Ôi trời, tôi lên nhầm hẳn chiều rồi! Giờ tôi nên làm thế nào là tiện nhất nhỉ?)*
 - **B (Hành khách địa phương):** No stress, happens to everyone! Just get off at the very next stop—14th Street—and you don't even have to leave the station. Just go down the stairs and cross over to the uptown platform. *(Đừng lo, ai cũng bị suốt ấy mà! Bạn cứ xuống ngay trạm kế tiếp — phố 14 — thậm chí chẳng cần ra khỏi ga đâu. Cứ đi xuống cầu thang rồi băng sang sân ga hướng đi lên thôi.)*
 - **A (Người đi nhầm tàu):** And I won't have to pay again, right? *(Và tôi không phải trả thêm tiền vé nữa đúng không?)*
@@ -267,10 +267,10 @@
 - **A (Người đi nhầm tàu):** You're a lifesaver, seriously—thanks so much! *(Bạn đúng là cứu tinh thật sự — cảm ơn nhiều lắm!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Just a heads-up`** → nghe như **`Jus-tə head-zup`** `/dʒʌstə hedzʌp/` — *"just a" nối âm /t/ sang /ə/; "heads-up" nối âm /z/ sang "up". Rất hay dùng khi nhắn tin hoặc gọi báo trễ.*
-- **`I'm gonna be about 15 minutes behind`** → nghe như **`Am gənə be-yə-bout fifteen mi-nits behind`** `/əm ˈɡʌnə biːjəˈbaʊt ˌfɪfˈtiːn ˈmɪnɪts bɪˈhaɪnd/` — *"I'm going to" rút mạnh thành "Am gonna"; "be about" thêm âm nối nhẹ /j/.*
-- **`Happens to everyone`** → nghe như **`Happəns-tə ev-ry-one`** `/ˈhæpənstə ˈevriwʌn/` — *Cách an ủi cực bản xứ khi ai đó lỡ nhầm đường/nhầm tàu (= Ai cũng gặp chuyện này suốt mà).*
-- **`Go down the stairs and cross over`** → nghe như **`Go down thə stair-zən cros-sover`** `/ɡoʊ daʊn ðə sterzən krɒsˈoʊvər/` — *"stairs and" nối thành "stair-zən", "cross over" nối mượt âm /s/ sang /oʊ/.*
+- **`Just a heads-up`** → nghe như **`Jus-tə head-zup`** (`/dʒʌstə hɛdzʌp/`) — *"just a" nối âm /t/ sang /ə/; "heads-up" nối âm /z/ sang "up". Rất hay dùng khi nhắn tin hoặc gọi báo trễ.*
+- **`I'm gonna be about 15 minutes behind`** → nghe như **`Am gənə be-yə-bout fifteen mi-nits behind`** (`/əm ˈɡʌnə biːjəˈbaʊt ˌfɪfˈtiːn ˈmɪnɪts bɪˈhaɪnd/`) — *"I'm going to" rút mạnh thành "Am gonna"; "be about" thêm âm nối nhẹ /j/.*
+- **`Happens to everyone`** → nghe như **`Happənz-tə ev-ry-one`** (`/ˈhæpənztə ˈɛvriwʌn/`) — *Cách an ủi cực bản xứ khi ai đó lỡ nhầm đường/nhầm tàu (= Ai cũng gặp chuyện này suốt mà); chú ý đuôi `-s` của `happens` đọc là `/z/` (`/ˈhæpənz/`).*
+- **`Go down the stairs and cross over`** → nghe như **`Go down thə stair-zən cros-sover`** (`/ɡoʊ daʊn ðə stɛrzən krɔːsˈoʊvər/`) — *"stairs and" nối thành "stair-zən", "cross over" nối mượt âm /s/ sang /oʊ/.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Đợi đến tận giờ hẹn mới báo mình bị kẹt xe** → ✅ **Nhắn hoặc gọi ngay khi thấy dấu hiệu kẹt bằng câu `Just a heads-up, I'm stuck in traffic—looks like I'll be about 15 mins late`** — *Trong văn hóa phương Tây, trễ 10 phút mà báo trước từ sớm hoàn toàn được thông cảm; trễ 10 phút mà im lặng lại bị coi là thiếu tôn trọng.*

@@ -47,10 +47,10 @@
 - **B (Hannah):** Thanks! I was actually on the fence about wearing it tonight, so you just made my day. Come on in, grab a drink! *(Cảm ơn nha! Thật ra nãy mình còn lăn tăn không biết có nên mặc tối nay không, bạn khen thế làm mình vui cả buổi luôn. Vào nhà đi, lấy ly nước uống nào!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`You really shouldn't have`** → nghe như **`jə rɪə-li ʃʊ-dən-təv`** — *`shouldn't` nuốt âm `/t/` cuối nhẹ, nối mượt vào `have` giảm âm thành `/əv/`.*
-- **`I saw this and immediately thought of you`** → nghe như **`aɪ sɔː ðɪ-sən ɪ-miː-di-ət-li θɔː-dəv-juː`** — *`this and` nối thành `this-an`, `thought of` trong giọng Mỹ đọc flap-T thành `thaw-duv`.*
-- **`Can I open it now?`** → nghe như **`kə-naɪ oʊ-pə-nɪt naʊ`** — *`Can I` giảm thành `kə-naɪ`, `open it` nối mượt `/nɪt/`.*
-- **`Come on in, grab a drink`** → nghe như **`kʌ-mɑː-nɪn ɡræ-bə drɪŋk`** — *`Come on in` nối liền 3 chữ thành một nhịp duy nhất `cu-mo-nin`, `grab a` nối thành `gra-bə`.*
+- **`You really shouldn't have`** → nghe như **`"ya really shouldn-uv"` (`/jə ˈrɪli ˈʃʊdn̩əv/`)** — *`you` giảm thành `/jə/`, `shouldn't` nuốt âm `/t/` cuối thành âm mũi âm tiết `/n̩/` và nối mượt vào `have` giảm âm `/əv/`.*
+- **`I saw this and immediately thought of you`** → nghe như **`"I saw this-an immediately thaw-duv-ya"` (`/aɪ sɔː ˈðɪsən ɪˈmiːdiətli ˈθɔːɾəv jə/`)** — *`this and` nối thành `this-an`, `thought of` trong giọng Mỹ đọc âm vỗ lưỡi `/ɾ/` thành `thaw-duv`.*
+- **`Can I open it now?`** → nghe như **`"ka-nai ope-nit now?"` (`/kəˈnaɪ ˈoʊpənɪʔ naʊ/`)** — *`Can I` giảm âm thành `/kəˈnaɪ/`, `open it` nối mượt `/nɪʔ/` với âm `/t/` chặn hơi `/ʔ/`.*
+- **`Come on in, grab a drink`** → nghe như **`"cu-mo-nin, gra-ba drink"` (`/kʌˈmɑːnɪn ˈɡræbə drɪŋk/`)** — *`Come on in` nối liền 3 chữ thành một nhịp duy nhất `cu-mo-nin`, `grab a` nối thành `gra-ba`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nhận quà xong cất ngay sang một bên không mở vì sợ bị đánh giá là "tham lam"** → ✅ **Hỏi nhẹ `Mind if I open it now?` rồi mở ngay trước mặt người tặng và khen cụ thể** — *Ở phương Tây, mở quà ngay để thể hiện sự hào hứng là phép lịch sự bắt buộc; nếu bạn cất đi không mở, người tặng sẽ nghĩ bạn không thích món quà đó.*
@@ -103,10 +103,10 @@
 - **B (Jake):** Yeah, super casual—shorts and a t-shirt, whatever you're comfortable in. Just bring a light jacket in case it gets chilly after sunset. *(Ừ, siêu thoải mái—quần short áo thun, mặc gì bạn thấy dễ chịu là được. Nhớ mang thêm áo khoác mỏng phòng tối xuống hơi se lạnh nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Count me in`** → nghe như **`kaʊn-mi-jɪn`** — *âm `/t/` của `count` bị nuốt nhẹ (glottal stop), nối liền sang `me` và trượt nhẹ âm `/j/` vào `in`.*
-- **`What can I bring?`** → nghe như **`wʌt kə-naɪ brɪŋ`** — *`can I` không đọc `/kæn aɪ/` mà giảm hoàn toàn thành `kə-naɪ`.*
-- **`It's gonna be a pretty chill`** → nghe như **`ɪts ɡʌ-nə bi-jə prɪ-di tʃɪl`** — *`going to` rút thành `gonna`, `pretty` đọc flap-T thành `pri-dee`.*
-- **`Good thing I asked`** → nghe như **`ɡʊd θɪŋ-aɪ æst`** — *`asked` trong tốc độ thật thường lược âm `/k/` rất nhẹ, nghe gần giống `æst`.*
+- **`Count me in`** → nghe như **`"coun-me-yin"` (`/ˈkaʊnʔ miːjɪn/`)** — *âm `/t/` của `count` bị chặn hơi (glottal stop `/ʔ/`), nối liền sang `me` và trượt nhẹ âm `/j/` vào `in`.*
+- **`What can I bring?`** → nghe như **`"what ka-nai bring?"` (`/wʌʔ kəˈnaɪ brɪŋ/`)** — *`can I` không đọc `/kæn aɪ/` mà giảm hoàn toàn thành `/kəˈnaɪ/`.*
+- **`It's gonna be a pretty chill hangout`** → nghe như **`"it's gunna be-ya pri-dee chill hangout"` (`/ɪts ˈɡʌnə biːjə ˈprɪɾi tʃɪl ˈhæŋaʊʔ/`)** — *`going to` rút thành `gonna`, `pretty` đọc âm vỗ lưỡi `/ɾ/` thành `pri-dee`, `hangout` chặn hơi `/ʔ/` nhẹ ở cuối.*
+- **`Good thing I asked`** → nghe như **`"good thing-I ast"` (`/ɡʊd ˈθɪŋaɪ æst/`)** — *`thing I` nối liền âm `/ŋ/` sang `/aɪ/`, còn `asked` trong tốc độ thật thường lược âm `/k/` rất nhẹ, nghe gần giống `ast`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Không trả lời RSVP (vì nghĩ tới gần ngày mới biết đi được không) hoặc đồng ý rồi "bùng" phút chót** → ✅ **RSVP sớm nhất có thể (`I'd love to come!` hoặc `I'm a maybe right now—can I let you know by Thursday?`)** — *Với người bản xứ, chủ tiệc cần RSVP để tính lượng đồ ăn, chỗ ngồi. Im lặng không phản hồi bị coi là rất thiếu tôn trọng.*
@@ -114,8 +114,8 @@
 - ❌ **Nhầm lẫn "Smart Casual" với mặc vest cà vạt (quá cứng) hoặc áo phông quần đùi (quá xuề xòa)** → ✅ **Hiểu đúng: Smart casual = áo sơ mi / blazer nhẹ + quần chinos / jeans tối màu gọn gàng (hoặc váy midi thanh lịch)** — *Khi chưa chắc, cứ hỏi thẳng `Are people wearing blazers or is it more relaxed?` — người bản xứ rất thích sự thẳng thắn này.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
-1. Cho mình tham gia với nhé! Mình có thể mang gì qua góp vui không? → **Count me in! What can I bring?**
-2. Tiệc này có cần tự mang đồ uống hay mỗi người góp một món không? → **Is it BYOB, or is it more of a potluck?**
+1. Mình rất muốn qua—tiệc này là mỗi người góp một món (potluck), hay để mình mua ít đồ uống trên đường tới nhé? → **I'd love to come—is it a potluck, or should I grab some drinks on the way?**
+2. Hỏi kỹ xíu—tiệc này tự mang đồ uống (BYOB) hay bạn lo hết rồi? → **Just checking—is it BYOB, or do you have drinks covered?**
 3. Có ai bị dị ứng đồ ăn hay ăn chay mình cần lưu ý không? → **Are there any allergies or dietary restrictions I should keep in mind?**
 4. Tiệc tối nay dress code thế nào—mặc thoải mái hay lên đồ chỉn chu? → **What's the dress code tonight—pretty casual or are people dressing up?**
 5. Hỏi chút, mình dẫn thêm một người bạn đi cùng có tiện không? → **Hey, is it cool if I bring a plus-one?**
@@ -129,7 +129,7 @@
 ### Sách giáo khoa vs. Người bản xứ nói thật
 | ❌ Người học hay nói | ✅ Người bản xứ nói thật | 💡 Sắc thái & Lý do |
 |---|---|---|
-| Banh Chung is square cake made from sticky rice, pork, green bean. | Think of *bánh chưng* as a savory sticky-rice cake stuffed with pork and mung beans, wrapped in banana leaves. | Người nước ngoài nghe "cake" sẽ tưởng là bánh kem ngọt! Thêm từ "savory" (vị mặn) và cấu trúc "Think of X as..." giúp họ hình dung ngay lập tức. |
+| Banh Chung is square cake made from sticky rice, pork, green bean. | Think of *bánh chưng* as a savory sticky-rice cake stuffed with pork and mung beans, wrapped in dong (or banana) leaves. | Người nước ngoài nghe "cake" sẽ tưởng là bánh kem ngọt! Thêm từ "savory" (vị mặn) và cấu trúc "Think of X as..." giúp họ hình dung ngay lập tức. |
 | On Tet holiday, old people give lucky money to children. | Elders hand out red envelopes with crisp bills inside—we call it *lì xì*—to wish kids good luck for the new year. | "Old people" hơi thiếu tế nhị; dùng "elders / older relatives" vừa tôn kính vừa đúng văn hóa. Miêu tả "crisp bills" (tiền mới cứng) làm câu chuyện sống động hơn hẳn. |
 | Fish sauce is very smelly, maybe you don't like it. | Fish sauce smells pretty funky on its own, I won't lie—but once it's mixed with lime, garlic, and chili, it's pure umami magic. | Đừng "dọa" khách bằng từ "smelly" (hôi thối). Từ "funky" hoặc "pungent" trong ẩm thực mang sắc thái thú vị, đậm đà, rồi giải thích công dụng tạo vị ngọt sâu (umami). |
 | Vietnamese people worship dead people on Tet. | We set up a family altar to honor our ancestors and invite them home to celebrate with us. | "Worship dead people" nghe rùng rợn và sai hoàn toàn sắc thái! "Honor our ancestors" (tưởng nhớ/tôn kính tổ tiên) mới đúng tinh thần ấm cúng của người Việt. |
@@ -147,23 +147,23 @@
   - **`Vietnamese iced coffee will seriously wake you up—it's strong dark roast with sweetened condensed milk.`** `[Thân mật / Bản xứ hay dùng]` — *Cà phê sữa đá Việt Nam uống vào tỉnh ngủ ngay lập tức—cà phê rang đậm pha với sữa đặc có đường đấy.* *(Giải thích cà phê sữa đá ngắn gọn, hấp dẫn)*
 - **Nói về phong tục & không khí lễ hội:**
   - **`The whole country basically shuts down for a week so everyone can head back to their hometowns.`** `[Thân mật / Trung tính]` — *Gần như cả nước đóng cửa nghỉ một tuần để ai nấy đều về quê đoàn tụ.* *(Diễn đạt sống động không khí về quê ăn Tết)*
-  - **`There's a fun superstition about who steps into your house first in the new year.`** `[Trung tính]` — *Có một quan niệm dân gian khá thú vị về người đầu tiên bước chân vào nhà bạn trong năm mới.* *(Giải thích tục xông đất — "first-footing" — một cách vui vẻ, gần gũi)*
+  - **`There's a fun tradition / bit of folklore about who steps into your house first in the new year.`** `[Trung tính]` — *Có một phong tục / quan niệm dân gian khá thú vị về người đầu tiên bước chân vào nhà bạn trong năm mới.* *(Giải thích tục xông đất — "first-footing" — một cách vui vẻ, gần gũi)*
 
 ### Hội thoại mẫu sát đời thật
 - **A (Claire - đồng nghiệp người Úc chuẩn bị du lịch Việt Nam tháng 2):** Wait, so if I visit Vietnam in early February, will everything be closed for Tết? *(Khoan đã, vậy nếu đầu tháng Hai mình qua Việt Nam thì mọi thứ có đóng cửa nghỉ Tết hết không?)*
 - **B (Tuấn):** Honestly, for the first two or three days, yeah, a lot of local spots shut down. Think of Tết as Christmas, Thanksgiving, and New Year's all rolled into one—everyone drops everything to be with family. *(Thật ra trong hai ba ngày đầu thì có đấy, nhiều quán địa phương đóng cửa lắm. Bạn cứ hình dung Tết như Giáng sinh, Lễ Tạ ơn với Năm mới gộp chung làm một vậy—ai cũng gác hết mọi thứ để về với gia đình.)*
 - **A (Claire):** Oh, gotcha! That makes total sense. What's the food like during Tết? Anything I have to try? *(Ồ, hiểu rồi! Hợp lý ghê. Đồ ăn dịp Tết có gì đặc biệt không? Có món nào mình nhất định phải thử không?)*
-- **B (Tuấn):** You've gotta try *bánh chưng*—especially when it's pan-fried till the outside gets crispy. It's basically a savory sticky-rice cake stuffed with fatty pork and mung beans, wrapped in banana leaves. *(Bạn nhất định phải thử bánh chưng—nhất là lúc chiên áp chảo cho vỏ ngoài giòn rụm ấy. Về cơ bản nó là bánh nếp mặn nhân thịt ba chỉ với đậu xanh, gói trong lá dong/lá chuối.)*
+- **B (Tuấn):** You've gotta try *bánh chưng*—especially when it's pan-fried till the outside gets crispy. It's basically a savory sticky-rice cake stuffed with fatty pork and mung beans, wrapped in dong (or banana) leaves. *(Bạn nhất định phải thử bánh chưng—nhất là lúc chiên áp chảo cho vỏ ngoài giòn rụm ấy. Về cơ bản nó là bánh nếp mặn nhân thịt ba chỉ với đậu xanh, gói trong lá dong hoặc lá chuối.)*
 - **A (Claire):** Ooh, crispy sticky rice sounds incredible! And what's the deal with the red envelopes I keep seeing online? *(Ùi, bánh nếp chiên giòn nghe đỉnh quá! Còn mấy cái bao lì xì đỏ mình hay thấy trên mạng là sao thế?)*
 - **B (Tuấn):** Haha, that's *lì xì*—lucky money! Older relatives hand out crisp new bills in red envelopes to kids and younger family members to wish them good health and luck. It's not really about the amount; it's the blessing behind it. *(Haha, đó là lì xì—tiền mừng tuổi đấy! Người lớn trong nhà sẽ phát tiền mới cứng bỏ trong bao đỏ cho trẻ con và em út để chúc sức khỏe, may mắn. Chủ yếu không nằm ở số tiền mà ở lời chúc phía sau.)*
 - **A (Claire):** Aw, I love that! Should I bring anything if a local family invites me over during Tết? *(Ồ, dễ thương quá! Nếu có gia đình địa phương mời mình sang chơi dịp Tết thì mình nên mang gì theo nhỉ?)*
 - **B (Tuấn):** A nice basket of fruit or a box of tea is always a safe bet. Just avoid wrapping gifts in black or white paper—stick to red or gold, since those stand for luck and prosperity. *(Một giỏ trái cây đẹp hoặc hộp trà ngon lúc nào cũng chuẩn bài. Chỉ cần tránh gói quà bằng giấy đen hoặc trắng thôi—cứ chọn màu đỏ hoặc vàng ánh kim, vì hai màu đó tượng trưng cho may mắn và sung túc.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`all rolled into one`** → nghe như **`ɔːl roʊl-dɪn-də wʌn`** — *`rolled into` nối âm `/d/` sang `into`, và `into` giảm nhanh thành `in-də`.*
-- **`You've gotta try`** → nghe như **`juːv ɡɑː-də traɪ`** — *`got to` rút gọn hoàn toàn thành `gotta` với flap-T `ga-da`.*
-- **`What's the deal with...?`** → nghe như **`wʌts ðə diːl wɪθ`** — *cụm cực phổ biến để hỏi "...là chuyện gì thế / có ý nghĩa gì thế?".*
-- **`a safe bet`** → nghe như **`ə seɪf bet`** — *nhịp nhấn rơi vào `safe` và `bet`, dùng rất nhiều khi khuyên chọn phương án an toàn.*
+- **`all rolled into one`** → nghe như **`"all roll-din-tuh one"` (`/ɔːl roʊld ˈɪntə wʌn/` hoặc `/ɔːl roʊld ˈɪnə wʌn/`)** — *`rolled into` nối âm `/d/` sang `into`; trong giọng Mỹ nói nhanh, `into` giảm còn `/ˈɪntə/` hoặc lược `/t/` thành `/ˈɪnə/`.*
+- **`You've gotta try`** → nghe như **`"you've go-da try"` (`/juːv ˈɡɑːɾə traɪ/`)** — *`got to` rút gọn hoàn toàn thành `gotta` với âm vỗ lưỡi `/ɾ/` nghe như `go-da`.*
+- **`What's the deal with...?`** → nghe như **`"what's the deal with...?"` (`/wʌts ðə ˈdiːl wɪθ/`)** — *nhấn rõ vào `deal`, cụm cực phổ biến để hỏi "...là chuyện gì thế / có ý nghĩa gì thế?".*
+- **`a safe bet`** → nghe như **`"a safe bet"` (`/ə ˈseɪf bɛʔ/`)** — *nhịp nhấn rơi vào `safe` và `bet`, âm `/t/` cuối `bet` chặn hơi nhẹ `/ʔ/`, dùng rất nhiều khi khuyên chọn phương án an toàn.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dịch tên món ăn kiểu ghép chữ ngô nghê (`bread` cho bánh mì, `spring roll` lẫn lộn giữa gỏi cuốn và chả giò, `square cake` cho bánh chưng)** → ✅ **Giữ nguyên tên tiếng Việt rồi mô tả ngắn kèm hình ảnh** (`*bánh mì*—a crispy Vietnamese baguette filled with...`; `fresh summer rolls` vs. `crispy fried spring rolls`) — *Tên món ăn Việt như *phở*, *bánh mì*, *bún chả* đã rất nổi tiếng toàn cầu; giữ tên gốc kèm mô tả vị/kết cấu vừa tự hào văn hóa vừa rõ nghĩa.*
@@ -173,9 +173,9 @@
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Cứ hình dung Tết giống như Giáng sinh, Lễ Tạ ơn và Năm mới gộp chung làm một vậy. → **Think of Tết as Christmas, Thanksgiving, and New Year's all rolled into one.**
 2. Tinh túy của ẩm thực Việt Nam là sự cân bằng giữa vị ngọt, chua, mặn và cay. → **Vietnamese food is all about balancing sweet, sour, salty, and spicy.**
-3. Đừng để mùi nước mắm đánh lừa bạn—khi pha lên ăn vị đậm đà và dịu hơn mùi nhiều. → **Don't let the smell of fish sauce fool you—once it's mixed, it tastes way milder than it smells.**
+3. Đừng để mùi nước mắm đánh lừa bạn—khi pha lên ăn vị đậm đà và dịu hơn mùi nhiều. → **Don't let the smell of fish sauce fool you—once it's mixed, it tastes way richer and milder than it smells.**
 4. Cả nước gần như nghỉ trọn một tuần để ai nấy đều về quê sum họp gia đình. → **The whole country basically shuts down for a week so everyone can head back to their hometowns.**
-5. Bánh chưng là bánh nếp mặn nhân thịt heo và đậu xanh, gói bằng lá chuối. → **Bánh chưng is a savory sticky-rice cake stuffed with pork and mung beans, wrapped in banana leaves.**
+5. Bánh chưng là bánh nếp mặn nhân thịt heo và đậu xanh, gói bằng lá dong (hoặc lá chuối). → **Bánh chưng is a savory sticky-rice cake stuffed with pork and mung beans, wrapped in dong (or banana) leaves.**
 
 ---
 
@@ -218,10 +218,10 @@
 - **A (David):** Haha, noted! Slow and steady. Send me a pinned list on Google Maps when you get a chance! *(Haha, ghi nhớ! Chậm và đều. Lúc nào rảnh gửi mình danh sách ghim trên Google Maps với nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Where should I even start?`** → nghe như **`wer ʃʊ-daɪ iː-vən stɑːrt`** — *`should I` nối gọn thành `shoo-dai`.*
-- **`get a feel for the city`** → nghe như **`ɡe-də fiːl fər ðə sɪ-di`** — *`get a` đọc flap-T nối mượt thành `ge-də`, `for` giảm âm thành `fər`.*
-- **`pop in for twenty minutes`** → nghe như **`pɑː-pɪn fər twen-ni mɪ-nɪts`** — *`pop in` nối âm `/p/` thành `po-pin`; giọng Mỹ hay đọc `twenty` nuốt âm `/t/` thứ hai thành `twen-ny`.*
-- **`when you get a chance`** → nghe như **`wen-jə ɡe-də tʃæns`** — *`when you` lướt nhanh thành `wen-ya`, `get a` thành `ge-da`.*
+- **`Where should I even start?`** → nghe như **`"where shoo-dai even start?"` (`/wɛr ʃʊˈdaɪ ˈiːvən stɑːrʔ/`)** — *`should I` nối gọn thành `shoo-dai`, nhấn vào `even` và `start`.*
+- **`get a feel for the city`** → nghe như **`"ge-da feel fer the si-dee"` (`/ˈɡɛɾə fiːl fər ðə ˈsɪɾi/`)** — *`get a` và `city` đều đọc âm vỗ lưỡi `/ɾ/` kiểu Mỹ, `for` giảm âm thành `/fər/`.*
+- **`pop in for twenty minutes`** → nghe như **`"po-pin fer twen-ny minutes"` (`/ˈpɑːpɪn fər ˈtwɛni ˈmɪnɪts/`)** — *`pop in` nối âm `/p/` thành `po-pin`; giọng Mỹ hay đọc `twenty` nuốt âm `/t/` thứ hai thành `twen-ny`.*
+- **`when you get a chance`** → nghe như **`"wen-ya ge-da chance"` (`/ˈwɛnjə ˈɡɛɾə tʃæns/`)** — *`when you` lướt nhanh thành `wen-ya`, `get a` thành `ge-da`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Lạm dụng chữ `famous` và `delicious` lặp đi lặp lại** (`Hanoi is famous for pho. Pho is very delicious.`) → ✅ **Đổi sang từ gợi cảm giác bản xứ** (`Hanoi's known for its pho`, `killer seafood`, `insanely good street food`, `mouthwatering`) — *Người bản xứ hiếm khi nói "very delicious" trong văn nói đời thường (chỉ dùng "delicious" đứng một mình, hoặc dùng "amazing / unreal / to die for").*
@@ -274,10 +274,10 @@
 - **B (Rachel):** Haha, fair enough! Everything in moderation—life's too short to skip good street food. *(Haha, hợp lý mà! Cái gì cũng vừa phải là được—đời ngắn lắm, tội gì bỏ qua đồ ăn đường phố ngon.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Don't get me wrong`** → nghe như **`doʊn ɡe-mi rɔːŋ`** — *âm `/t/` trong `don't` và `get` đều lược nhẹ (glottal stop), đọc liền mạch thành một cụm nhịp nhanh.*
-- **`the best of both worlds`** → nghe như **`ðə bes-təv boʊθ wɜːrldz`** — *`best of` nối thành `bes-tuv`.*
-- **`cut back on processed stuff`** → nghe như **`kʌt bæ-kɑːn prɑː-sest stʌf`** — *`back on` nối âm `/k/` sang `on` thành `ba-kon`; hai âm `/st/` giữa `processed` và `stuff` nhập gọn lại.*
-- **`a bit cleaner`** → nghe như **`ə bɪt kliː-nər`** — *âm `/t/` của `bit` chặn nhẹ trước `/k/` chứ không bật mạnh.*
+- **`Don't get me wrong`** → nghe như **`"don't ge-me wrong"` (`/doʊnʔ ˈɡɛʔmi rɔːŋ/`)** — *âm `/t/` trong `don't` và `get` đều chặn hơi (glottal stop `/ʔ/`), đọc liền mạch thành một cụm nhịp nhanh.*
+- **`the best of both worlds`** → nghe như **`"the bes-tuv both worlds"` (`/ðə ˈbɛstəv boʊθ ˈwɜːrldz/`)** — *`best of` nối thành `bes-tuv`, trọng âm rơi vào `best` và `worlds`.*
+- **`cut back on processed stuff`** → nghe như **`"cut ba-kon pro-ces-tuff"` (`/kʌt bæk ɑːn ˈprɑːsɛstʌf/`)** — *`back on` nối âm `/k/` sang `on` thành `ba-kon`; hai cụm `/st/` giữa `processed` và `stuff` nhập gọn lại thành `/ˈprɑːsɛstʌf/`.*
+- **`a bit cleaner`** → nghe như **`"a bi' cleaner"` (`/ə bɪʔ ˈkliːnər/`)** — *âm `/t/` của `bit` chặn hơi `/ʔ/` trước `/k/` chứ không bật mạnh.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói `I'm on a diet` khi thực ra chỉ đang ăn uống lành mạnh hơn** → ✅ **Nói `I'm trying to eat a bit cleaner` hoặc `I'm watching what I eat`** — *Với người bản xứ, "on a diet" thường gắn với ăn kiêng giảm cân nghiêm ngặt (nhịn tinh bột, tính từng calo). Nếu chỉ ăn lành mạnh, dùng "eat cleaner / eat healthier" tự nhiên hơn nhiều.*
@@ -296,8 +296,8 @@
 ## Tổng kết & Thử thách thực chiến Chủ đề 21
 
 - **Checklist tự kiểm tra:**
-  - Biết trao quà tự nhiên (`I saw this and thought of you`), mở quà ngay trước mặt người tặng và đáp lại lời khen mà không chối đẩy (`Thanks! You just made my day`).
-  - Nắm vững luật ngầm tiệc tùng bản xứ: RSVP đúng hạn, hỏi `potluck / BYOB / plus-one / allergies` và xác nhận `dress code` trước khi đi.
-  - Giải thích được Tết, bánh chưng, lì xì, nước mắm bằng hình ảnh so sánh dễ hiểu (`Think of X as...`) thay vì dịch từng chữ.
-  - Giới thiệu được quê hương/thành phố có chiều sâu (`vibe`, `hidden gems`, `tourist traps`) và bàn chuyện lối sống/dinh dưỡng cân bằng (`pros and cons`, `eat cleaner`, `everything in moderation`).
+  - [ ] Biết trao quà tự nhiên (`I saw this and thought of you`), mở quà ngay trước mặt người tặng và đáp lại lời khen mà không chối đẩy (`Thanks! You just made my day`).
+  - [ ] Nắm vững luật ngầm tiệc tùng bản xứ: RSVP đúng hạn, hỏi `potluck / BYOB / plus-one / allergies` và xác nhận `dress code` trước khi đi.
+  - [ ] Giải thích được Tết, bánh chưng, lì xì, nước mắm bằng hình ảnh so sánh dễ hiểu (`Think of X as...`) thay vì dịch từng chữ.
+  - [ ] Giới thiệu được quê hương/thành phố có chiều sâu (`vibe`, `hidden gems`, `tourist traps`) và bàn chuyện lối sống/dinh dưỡng cân bằng (`pros and cons`, `eat cleaner`, `everything in moderation`).
 - **Thử thách Role-play 2 phút:** Bạn được một đồng nghiệp nước ngoài mời sang nhà ăn tối kiểu potluck cuối tuần này. Trong 2 phút nói liền mạch (tự đóng vai hoặc thu âm), hãy: (1) xác nhận tham gia, hỏi xem có ai dị ứng món gì không và đề xuất mang một món Việt Nam bạn tự làm; (2) giải thích nhanh món đó ăn thế nào và vì sao ngon; (3) khi đến nơi, tặng thêm một món quà nhỏ mang từ quê hương bạn và đáp lại tự nhiên khi họ khen bộ trang phục bạn đang mặc; (4) gợi ý ngắn 2 điểm nhất định phải đi ở thành phố của bạn vì họ dự định du lịch Việt Nam vào dịp Tết tới.

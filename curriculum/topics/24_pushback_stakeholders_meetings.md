@@ -96,8 +96,8 @@
 - **B (Tom):** Totally—I'll loop Maya in right now. Really appreciate you flagging this early, Huy. *(Hoàn toàn ổn—để mình nhắn kéo Maya vào ngay bây giờ. Rất cảm kích vì Huy đã báo sớm chuyện này nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Give you a quick heads-up`** → nghe như **`/ˈɡɪvjə-wə kwɪk hedz-ʌp/`** ("giv-yuh-wuh quick heads-up") — *`give you` nối thành `/ˈɡɪvjə/`, `heads-up` nối phụ âm `/z/` sang `/ʌ/` cực phổ biến nghĩa là "báo trước"*.
-- **`Found out the checkout flow`** → nghe như **`/faʊn-daʊt ðə ˈtʃekaʊt floʊ/`** — *`found out` nối chữ `d` sang `out`, giảm bớt chữ `d` giữa `n` và `d`*.
+- **`Give you a quick heads-up`** → nghe như **`/ˈɡɪvjuːwə kwɪk ˈhɛdzʌp/`** ("giv-you-wuh quick heads-up") — *`give you a` nối liền bằng âm lướt `/w/`, `heads-up` nối phụ âm `/z/` sang `/ʌ/` cực phổ biến nghĩa là "báo trước"*.
+- **`Found out the checkout flow`** → nghe như **`/faʊn-daʊt ðə ˈtʃekaʊt floʊ/`** — *nối phụ âm `/d/` sang nguyên âm đầu của `out` thành `foun-dout` (khi nói cực nhanh đôi lúc lược `/d/` thành `foun-out`)*.
 - **`At risk of slipping`** → nghe như **`/æt rɪsk-ə ˈslɪpɪŋ/`** ("at risk-uh slipping") — *`of` trước phụ âm `s` lướt gọn thành `/ə/`*.
 - **`Take a first pass at`** → nghe như **`/teɪk-ə fɜːrst pæs-æt/`** — *cụm siêu bản xứ nghĩa là "làm bản nháp/lượt xử lý đầu tiên"*.
 
@@ -240,7 +240,7 @@
 ### Cụm câu bản xứ cốt lõi
 - **Xử lý Q&A khó khi chưa biết câu trả lời (Không đoán bừa, giữ phong thái tự tin):**
   - **`That's a really sharp question—I don't have the exact figure off the top of my head, let me verify and follow up by [EOD].`** `[Lịch sự / Công sở]` — *Câu hỏi sắc bén đấy—mình không nhớ con số chính xác ngay lúc này, để mình kiểm tra lại rồi nhắn lại trước [cuối ngày] nhé.* *(`off the top of my head` = nhớ ngay trong đầu; `EOD` = End of Day)*
-  - **`I'd rather not guess and give you bad data—what I CAN tell you right now is [context you know].`** `[Bản xứ hay dùng]` — *Mình thà không đoán bừa để tránh đưa số liệu sai—điều mình CÓ THỂ chia sẻ ngay lúc này là...* *(Kỹ thuật "Bridge" cực đỉnh: thừa nhận chưa rõ 1 chi tiết nhưng vẫn thể hiện sự nắm chắc tổng thể)*
+  - **`I'd rather not guess and give you bad data—what I CAN tell you right now is [context you know].`** `[Bản xứ hay dùng]` — *Mình không muốn đoán bừa để tránh đưa số liệu sai—điều mình CÓ THỂ chia sẻ ngay lúc này là...* *(Kỹ thuật "Bridge" cực đỉnh: thừa nhận chưa rõ 1 chi tiết nhưng vẫn thể hiện sự nắm chắc tổng thể)*
   - **`Honestly, that's a blind spot for me—[Maya] on Analytics would be the best person to weigh in on that.`** `[Lịch sự / Công sở]` — *Thật lòng thì phần đó là điểm mù của mình—[Maya] bên Phân tích sẽ là người chuẩn nhất để góp ý vụ đó.* *(Chuyền bóng thông minh cho đúng chuyên gia)*
   - **`Let me make sure I'm answering the right thing—are you asking about [X] or more about [Y]?`** `[Trung tính / Công sở]` — *Để mình chắc chắn trả lời đúng trọng tâm—bạn đang hỏi về [X] hay thiên về [Y] hơn?* *(Mua thêm 5 giây suy nghĩ khi gặp câu hỏi mơ hồ hoặc gài bẫy)*
 - **Small talk & Networking công sở (Coffee chat, đầu cuộc gọi, offsite):**
@@ -258,13 +258,13 @@
 
 - **Phần B — Coffee chat online với đồng nghiệp phòng ban khác:**
 - **C (Sam - Staff Designer ở London):** Hey Vy! So good to finally put a face to the name—how's your week treating you so far? *(Chào Vy! Vui quá cuối cùng cũng được thấy mặt nói chuyện trực tiếp—tuần này của bạn thế nào rồi?)*
-- **B (Vy):** Hey Sam! Pretty solid, just surviving a super meeting-heavy Wednesday. How about you—surviving the London rain? *(Chào Sam! Cũng khá ổn, chỉ đang sống sót qua ngày thứ Tư dày đặc họp thôi. Còn bạn thì sao—vẫn trụ vững giữa mưa London chứ?)*
-- **C (Sam):** Haha, barely! It's been pouring all morning. So tell me, what's been the most interesting thing on your plate on the Growth side lately? *(Haha, mém ngỏm! Mưa tầm tã từ sáng tới giờ. Thế kể mình nghe xem, dạo này bên team Growth có dự án gì trên bàn bạn thấy hay ho nhất?)*
+- **B (Vy):** Hey Sam! Pretty solid, just surviving a super meeting-heavy Wednesday. How about you—braving the London rain? *(Chào Sam! Cũng khá ổn, chỉ đang sống sót qua ngày thứ Tư dày đặc họp thôi. Còn bạn thì sao—vẫn trụ vững giữa mưa London chứ?)*
+- **C (Sam):** Haha, barely! It's been pouring all morning. So tell me, what's been the most interesting thing on your plate on the Growth side lately? *(Haha, suýt không trụ nổi! Mưa tầm tã từ sáng tới giờ. Thế kể mình nghe xem, dạo này bên team Growth có dự án gì trên bàn bạn thấy hay ho nhất?)*
 - **B (Vy):** Oh, we've been running a bunch of onboarding experiments—actually, I'd love to pick your brain on one of the flows if you have a sec, since I heard you worked on the original design. *(Ồ, tụi mình đang chạy cả loạt thử nghiệm onboarding—thật ra mình rất muốn xin góc nhìn của bạn về một trong các luồng đó nếu bạn tiện, vì nghe nói hồi trước bạn làm bản thiết kế gốc.)*
 - **C (Sam):** Oh yeah, happy to! Tell you what, let's chat through it now—and I've got a hard stop at the top of the hour, so feel free to dive right in. *(Ồ được quá đi chứ! Thế này nhé, mình bàn luôn bây giờ—mình có lịch cứng vào đúng đầu giờ tới, nên bạn cứ vào thẳng việc đi.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Off the top of my head`** → nghe như **`/ɔːf ðə tɑːp-ə maɪ hed/`** ("off the top-uh my head") — *`top of` nối và giảm âm thành `/tɑːpə/`, cụm cực phổ biến khi không nhớ sẵn chi tiết*.
+- **`Pick your brain on`** → nghe như **`/pɪk jər breɪn ɑːn/`** ("pick yer brain-on") — *`your` giảm thành `/jər/`, `brain on` nối phụ âm `/n/` sang `on` — cụm công sở cực phổ biến nghĩa là "xin góc nhìn / tham vấn ý kiến ai đó"*.
 - **`Put a face to the name`** → nghe như **`/pʊɾ-ə feɪs tə ðə neɪm/`** ("pud-uh face tuh the name") — *`put a` nối âm vỗ `/ɾ/`, `to` giảm thành `/tə/`*.
 - **`How's your week treating you`** → nghe như **`/haʊz jər wiːk ˈtriːɾɪŋ jə/`** ("how's yer week treeding ya") — *`your` → `/jər/`, `treating` vỗ âm `/ɾ/`, `you` → `/jə/`*.
 - **`Hard stop at the top of the hour`** → nghe như **`/hɑːrd stɑːp-ət ðə tɑːp-ə ði ˈaʊər/`** — *nghĩa là "có lịch cứng đúng giờ chẵn (ví dụ 3:00, 4:00) không thể kéo dài thêm"*.
@@ -276,7 +276,7 @@
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Câu hỏi rất sắc bén—mình không nhớ con số chính xác ngay lúc này, để mình kiểm tra rồi gửi lại trước cuối ngày nhé. → **That's a sharp question—I don't have the exact number off the top of my head, so let me verify and follow up by EOD.**
-2. Mình thà không đoán bừa để tránh đưa số liệu sai—điều mình có thể chia sẻ ngay lúc này là tổng quan xu hướng. → **I'd rather not guess and give you bad data—what I can share right now is the overall trend.**
+2. Mình không muốn đoán bừa để tránh đưa số liệu sai—điều mình có thể chia sẻ ngay lúc này là tổng quan xu hướng. → **I'd rather not guess and give you bad data—what I can share right now is the overall trend.**
 3. Để mình chắc chắn trả lời đúng ý—bạn đang hỏi về chi phí vận hành hay thời gian triển khai? → **Let me make sure I'm answering the right thing—are you asking about operating costs or rollout timeline?**
 4. Vui quá cuối cùng cũng được gặp mặt nói chuyện trực tiếp—tuần này của bạn thế nào rồi? → **So glad we finally get to put a face to the name—how's your week treating you so far?**
 5. Nói chuyện với bạn vui thật—mình phải chạy sang buổi họp 3 giờ rồi, hẹn cà phê lại sớm nhé! → **It was awesome catching up—I've gotta jump to my 3 o'clock, let's grab coffee again soon!**

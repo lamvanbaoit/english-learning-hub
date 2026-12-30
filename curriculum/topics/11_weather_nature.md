@@ -42,7 +42,7 @@
 - **A (Ryan):** Let me check my phone... Oh yeah, it's supposed to pour around 5 p.m. Good thing I didn't bike to work today! *(Để mình check điện thoại... Ồ đúng thật, dự báo khoảng 5 giờ chiều mưa như trút. May mà hôm nay mình không đạp xe đi làm!)*
 - **B (Tuấn):** At least it'll cool things down a bit tonight. *(Ít ra tối nay trời cũng sẽ dịu mát đi một chút.)*
 - **A (Ryan):** Fingers crossed! What's the forecast looking like for Saturday, though? *(Mong là vậy! Thế dự báo thứ Bảy sao rồi?)*
-- **B (Tuấn):** Supposed to clear up by Friday night — sunny and mid-twenties all weekend! *(Dự báo tối thứ Sáu sẽ tạnh ráo — cuối tuần nắng đẹp, tầm giữa 20 độ C!)*
+- **B (Tuấn):** Supposed to clear up by Friday night — sunny and mid-twenties all weekend! *(Dự báo tối thứ Sáu sẽ tạnh ráo — cuối tuần nắng đẹp, tầm 24–26 độ C!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`What's it like out there?`** → nghe như **`wha-tsit li-kout there?`** (`/wʌtsɪt ˈlaɪkaʊt ðɛr/`) — *`What's` nối sang `it` thành `wutsit`; `like` nối âm `/k/` sang `out` thành `likout`.*
@@ -102,8 +102,8 @@
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`isn't it?`** → nghe như **`i-zn-nit?`** (`/ˈɪznɪt/`) hoặc giọng Anh-Anh nhanh **`innit?`** — *Khi dùng làm câu hỏi đuôi (tag question) để đồng tình, giọng **đi xuống** ở cuối câu (chứ không lên giọng như câu hỏi thật).*
 - **`Tell me about it!`** → nghe như **`Tell-me-ə-bou-dit!`** (`/ˈtɛlmi əˈbaʊɾɪt/`) — *Nối liên hoàn `me` + `about` + `it`, âm `/t/` cuối `about` hóa thành `/ɾ/` sang `it`.*
-- **`Bit of a gloomy one`** → nghe như **`Bi-də-və gloomy one`** (`/ˈbɪɾəvə ˈɡluːmi wʌn/`) — *Lược bỏ luôn `It's a` đầu câu và nối cụm `bit of a` siêu nhanh.*
-- **`Can't complain`** → nghe như **`can' complain`** (`/kænt kəmˈpleɪn/`) — *Âm `/t/` cuối `can't` không bật ra mà chặn hơi trước âm `/k/` của `complain`.*
+- **`Bit of a gloomy one`** → nghe như **`Bi-də-və gloomy one`** (`/ˈbɪɾəvə ˈɡluːmi wʌn/`) — *Lược bỏ luôn `It's a` đầu câu và nối cụm `bit of a` siêu nhanh (phiên âm theo Anh-Mỹ `/ˈbɪɾəvə/`; người Anh-Anh sẽ đọc `/ˈbɪtəvə/` hoặc `/ˈbɪʔəvə/`).*
+- **`Can't complain`** → nghe như **`can' complain`** (`/kænʔ kəmˈpleɪn/`) — *Âm `/t/` cuối `can't` không bật ra mà chặn hơi `/ʔ/` trước âm `/k/` của `complain`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Phản bác khi người bản xứ khen/chê thời tiết** (Ví dụ: họ nói *"Lovely day, isn't it?"*, bạn đáp *"No, I think it's too hot"*) → ✅ **Luôn đồng thuận trước (`Yeah, it really is!` / `Definitely!`), rồi mới thêm cảm nhận nhẹ nếu muốn** — *Trong văn hóa Anh-Mỹ, weather talk là nghi thức đồng điệu (bonding ritual), không phải cuộc tranh luận khí hậu. Phản bác thẳng sẽ tạo cảm giác khó gần.*
@@ -159,7 +159,7 @@
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`What's the weather like that time of year?`** → nghe như **`...tha-ti-məv year?`** (`/ðæt ˈtaɪməv jɪr/`) — *`that` + `time` gộp âm `/t/`; `time` nối âm `/m/` sang `of` (`/əv/`) thành `timəv`.*
 - **`dress in layers`** → nghe như **`dre-ssin layers`** (`/ˈdrɛsɪn ˈleɪərz/`) — *Âm `/s/` của `dress` nối thẳng sang `in`.*
-- **`tail end of the rainy season`** → nghe như **`tai-len-dəv the rainy season`** (`/ˈteɪlɛndəv ðə.../`) — *`tail` + `end` + `of` nối liền nhau như một từ dài.*
+- **`tail end of the rainy season`** → nghe như **`tai-len-dəv the rainy season`** (`/ˈteɪlɛndəv ðə ˈreɪni ˈsiːzən/`) — *`tail` + `end` + `of` nối liền nhau như một từ dài.*
 - **`just in case`** → nghe như **`jus-tin case`** (`/ˈdʒʌstɪn keɪs/`) — *Âm `/t/` cuối `just` nối mượt sang `in`, cụm này nói cực nhanh ở cuối câu.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -215,7 +215,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`call it off`** → nghe như **`caw-li-doff`** (`/ˈkɔːlɪɾɔːf/`) — *`call` nối sang `it`, `t` cuối `it` biến thành `/ɾ/` nối sang `off` thành một cụm liền mạch.*
-- **`push it back`** → nghe như **`pu-shit back`** (`/ˈpʊʃɪt bæk/`) — *Âm `/ʃ/` cuối `push` nối sang `it`, chữ `t` chặn hơi trước `b`.*
+- **`push it back`** → nghe như **`push-it back`** (`/ˈpʊʃɪʔ bæk/`) — *Âm `/ʃ/` cuối `push` nối sang `it`, chữ `t` chặn hơi `/ʔ/` trước `b`.*
 - **`play it by ear`** → nghe như **`play-yit by ear`** (`/ˈpleɪjɪt baɪ jɪr/`) — *Có âm lướt nhẹ `/j/` giữa `play` + `it` và giữa `by` + `ear`.*
 - **`wait out the rain`** → nghe như **`way-dout the rain`** (`/ˈweɪɾaʊt ðə reɪn/`) — *Âm `/t/` giữa hai nguyên âm trong `wait out` đọc vỗ lưỡi `/ɾ/` nghe như `way-dout`.*
 
@@ -270,10 +270,10 @@
 - **A (Liam):** Nice, I love seeing little changes like that. Every little bit helps! *(Hay ghê, mình thích mấy thay đổi nhỏ nhỏ vậy lắm. Góp gió thành bão mà!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`cut down on`** → nghe như **`cu-dow-non`** (`/kʌt ˈdaʊnɑːn/`) — *Âm `/t/` cuối `cut` bị chặn hơi trước `d`; `down` nối mượt sang `on` thành `downon`.*
+- **`cut down on`** → nghe như **`cu'-dow-non`** (`/kʌʔ ˈdaʊnɑːn/`) — *Âm `/t/` cuối `cut` bị chặn hơi `/ʔ/` trước `d`; `down` nối mượt sang `on` thành `downon`.*
 - **`rinse it out`** → nghe như **`rin-si-dout`** (`/ˈrɪnsɪɾaʊt/`) — *`rinse` + `it` + `out` nối âm liên hoàn với âm vỗ lưỡi `/ɾ/`.*
-- **`switched to a...`** → nghe như **`switch-tə-wə...`** (`/swɪtʃtəwə/`) — *Âm `-ed` (`/t/`) của `switched` nhập làm một với `/t/` của `to`, giảm còn `/tə/` rồi lướt sang `a`.*
-- **`Every little bit helps`** → nghe như **`ev-ry li-dəl bi-thelps`** (`/ˈɛvri ˈlɪɾəl bɪt hɛlps/`) — *`Every` đọc 2 âm tiết `ev-ry`; `little` đọc `li-dəl` trong Anh-Mỹ.*
+- **`switched to a...`** → nghe như **`switch-tu-wə...`** (`/swɪtʃtuwə/`) — *Âm `-ed` (`/t/`) của `switched` nhập làm một với `/t/` của `to`; trước nguyên âm `a`, `to` giữ âm `/u/` rồi tự nhiên chèn âm lướt `/w/` sang `a`.*
+- **`Every little bit helps`** → nghe như **`ev-ry li-dəl bit-helps`** (`/ˈɛvri ˈlɪɾəl bɪʔ hɛlps/`) — *`Every` đọc 2 âm tiết `ev-ry`; `little` đọc `li-dəl` trong Anh-Mỹ; âm `/t/` cuối `bit` chặn nhẹ `/ʔ/` trước `/h/`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói kiểu mệnh lệnh/giáo điều: "You must protect the environment!" hoặc "People shouldn't use plastic!"** → ✅ **Nói bằng ngôi thứ nhất mềm mại: "I've been trying to cut down on..." hoặc "It's nice when we can..."** — *Người phương Tây rất dị ứng kiểu lên lớp đạo đức (`preachy`). Chia sẻ thói quen của chính mình sẽ truyền cảm hứng và tự nhiên hơn nhiều.*

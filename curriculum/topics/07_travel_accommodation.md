@@ -42,10 +42,10 @@
 - **B (Nhân viên):** Let me check the seat map... Yep, 14C is open. I'll lock that in for you! *(Để tôi xem sơ đồ ghế... Rồi, ghế 14C còn trống. Tôi chốt ghế đó cho bạn luôn nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Let me pull that up for you`** → nghe như **`Lemme pull tha-dup fə ya`** `/ˈlemi pʊl ðæɾʌp fə jə/` — *Let me rút gọn thành "lemme"; âm /t/ ở "that" biến thành flap /ɾ/ nối thẳng sang "up"; "for you" lướt rất nhanh.*
-- **`What's the best fare you've got?`** → nghe như **`Whəts thə bes-fair yəv got?`** `/wʌts ðə bes feə jəv ɡɑːt/` — *Âm /t/ cuối "best" bị nuốt khi đứng trước phụ âm /f/; "you've" giảm âm thành /jəv/.*
-- **`Any chance I could get an aisle seat?`** → nghe như **`Any chan-sai kəd ge-dən aile seat?`** `/ˈeni tʃænsaɪ kəd ɡeɾən aɪl siːt/` — *Chú ý "aisle" đọc là `/aɪl/` (âm s hoàn toàn câm, KHÔNG đọc là "ai-sờ"); "get an" nối âm mềm thành "ge-dən".*
-- **`I'll lock that in`** → nghe như **`All lock tha-din`** `/ɑːl lɑːk ðæɾɪn/` — *"I'll" trong văn nói tốc độ cao thường giảm thành gần giống "All" /ɑːl/, "that in" nối liền.*
+- **`Let me pull that up for you`** → nghe như **`Lemme pull tha-dup fer ya`** (`/ˈlɛmi pʊl ðæɾʌp fər jə/`) — *Let me rút gọn thành "lemme"; âm /t/ ở "that" biến thành flap /ɾ/ nối thẳng sang "up"; "for you" lướt rất nhanh thành /fər jə/.*
+- **`What's the best fare you've got?`** → nghe như **`Whəts thə bes-fair yəv got?`** (`/wʌts ðə bɛs fɛr jəv ɡɑːt/`) — *Âm /t/ cuối "best" bị nuốt khi đứng trước phụ âm /f/; "you've" giảm âm thành /jəv/.*
+- **`Any chance I could get an aisle seat?`** → nghe như **`Any chan-sai kəd ge-dən aile seat?`** (`/ˈɛni tʃænsaɪ kəd ɡɛɾən aɪl siːt/`) — *Chú ý "aisle" đọc là `/aɪl/` (âm s hoàn toàn câm, KHÔNG đọc là "ai-sờ"); "get an" nối âm mềm thành "ge-dən".*
+- **`I'll lock that in`** → nghe như **`All lock tha-din`** (`/ɑːl lɑːk ðæɾɪn/`) — *"I'll" trong văn nói tốc độ cao thường giảm thành gần giống "All" /ɑːl/, "that in" nối liền.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Phát âm "aisle" thành `/aɪsəl/` hoặc nói "corridor seat"** → ✅ **Đọc là `/aɪl siːt/` (`aisle seat`)** — *Trên máy bay/tàu hỏa chỉ dùng "aisle" (lối đi giữa các hàng ghế), tuyệt đối không dùng "corridor" (hành lang tòa nhà).*
@@ -54,7 +54,7 @@
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Tôi đang muốn đặt vé khứ hồi đi Seoul vào thứ Sáu tuần sau. → **I'm looking to book a round-trip ticket to Seoul for next Friday.**
-2. Chuyến này bay thẳng hay tôi phải quá cảnh ở đâu không? → **Is this a non-stop flight, or do I have to lay over somewhere?**
+2. Chuyến này bay thẳng hay có quá cảnh ở đâu không? → **Is this a non-stop flight, or is there a layover somewhere?**
 3. Giá này đã bao gồm hành lý ký gửi chưa, hay chỉ được xách tay thôi? → **Does this price include checked baggage, or is it carry-on only?**
 4. Có thể xếp giúp tôi ghế lối đi ở phía trên được không? → **Any chance I could get an aisle seat toward the front?**
 5. Vé này có đổi ngày được không, phòng trường hợp lịch tôi thay đổi? → **Is this ticket changeable, just in case my plans change?**
@@ -79,7 +79,7 @@
   - **`I already checked in online—I just need to drop off this bag.`** `[Bản xứ hay dùng]` — *Tôi đã check-in online rồi — tôi chỉ cần gửi cái vali này thôi.* *(Rất hay dùng ở các sân bay hiện đại)*
   - **`Just the one checked bag and this backpack as my carry-on.`** `[Thân mật / Trung tính]` — *Chỉ một kiện ký gửi này và chiếc ba lô này làm hành lý xách tay thôi.*
   - **`Will my luggage be checked all the way through to London?`** `[Lịch sự / Thực chiến]` — *Hành lý của tôi có được chuyển thẳng tới London luôn không?* *(Cực kỳ hữu ích khi bay nối chuyến)*
-  - **`Could you slap a "fragile" sticker on this one, please?`** `[Thân mật / Bản xứ hay dùng]` — *Bạn dán giúp tôi nhãn "hàng dễ vỡ" lên kiện này nhé?* *("slap a sticker on" = dán nhanh một cái nhãn, rất tự nhiên)*
+  - **`Could you slap a "fragile" sticker on this one, please?`** `[Thân mật / Bản xứ hay dùng]` — *Bạn dán giúp tôi nhãn "hàng dễ vỡ" lên kiện này nhé?* *("slap a sticker on" = dán nhanh một cái nhãn — rất thân mật; để an toàn/lịch sự hơn ở mọi tình huống, dùng `put a "fragile" sticker on`)*
 - **Xử lý quá cân & hỏi cổng ra máy bay:**
   - **`Oh, is it over the limit? Let me shift a couple of things into my carry-on.`** `[Trung tính]` — *Ồ, bị quá cân rồi à? Để tôi chuyển vài món sang hành lý xách tay nhé.* *(shift = chuyển bớt sang)*
   - **`Do I need to take my laptop out at security?`** `[Trung tính]` — *Qua cửa an ninh tôi có cần lấy laptop ra khỏi túi không?*
@@ -97,10 +97,10 @@
 - **B (Khách):** Awesome, thanks a ton! Have a good one. *(Tuyệt vời, cảm ơn bạn nhiều lắm! Chúc một ngày tốt lành nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Go ahead and pop it on the scale`** → nghe như **`Go-əhead-ən pop-i-don thə scale`** `/ɡoʊəˈhedən ˈpɑːpɪɾɑːn ðə skeɪl/` — *"and" giảm thành âm mũi /ən/; "pop it on" nối liền mượt thành "pop-i-don". "Pop" ở đây nghĩa là "đặt nhẹ lên", người Anh và Mỹ đều dùng suốt.*
-- **`Mind if I take a couple of sweaters out?`** → nghe như **`Min-difai tay-kə kup-lə swe-der-zout?`** `/maɪndɪfaɪ teɪkə ˈkʌplə ˈsweɾəzaʊt/` — *"a couple of" luôn bị nuốt âm /v/ thành "a coupla" /ə ˈkʌplə/.*
-- **`Here's your boarding pass`** → nghe như **`Heer-zhər boarding pass`** `/hɪəʒə ˈbɔːrdɪŋ pæs/` — *Âm /z/ cuối "here's" gặp /j/ đầu "your" tạo ra âm đồng hóa /ʒ/ (giống chữ "gi" nặng trong tiếng Anh).*
-- **`Just around the corner`** → nghe như **`Jus-tə-roun thə corner`** `/dʒʌstəˈraʊn ðə ˈkɔːrnər/` — *Âm /d/ cuối "around" biến mất khi nối sang "the".*
+- **`Go ahead and pop it on the scale`** → nghe như **`Go-əhead-ən pop-i-don thə scale`** (`/ɡoʊəˈhɛdən ˈpɑːpɪɾɑːn ðə skeɪl/`) — *"and" giảm thành âm mũi /ən/; "pop it on" nối liền mượt thành "pop-i-don". "Pop" ở đây nghĩa là "đặt nhẹ lên", người Anh và Mỹ đều dùng suốt.*
+- **`Mind if I take a couple of sweaters out?`** → nghe như **`Min-difai tay-kə kup-lə swe-der-zout?`** (`/maɪndɪfaɪ teɪkə ˈkʌplə ˈsweɾərzaʊt/`) — *"a couple of" luôn bị nuốt âm /v/ thành "a coupla" /ə ˈkʌplə/.*
+- **`Here's your boarding pass`** → nghe như **`Heer-zhər boarding pass`** (`/hɪrʒər ˈbɔːrdɪŋ pæs/`) — *Âm /z/ cuối "here's" gặp /j/ đầu "your" tạo ra âm đồng hóa /ʒ/ (giống chữ "gi" nặng trong tiếng Anh).*
+- **`Just around the corner`** → nghe như **`Jus-tə-roun thə corner`** (`/dʒʌstəˈraʊn ðə ˈkɔːrnər/`) — *Âm /d/ cuối "around" biến mất khi nối sang "the".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Nói "luggage" ở dạng số nhiều là "luggages" hay "baggages"** → ✅ **Dùng `luggage` / `baggage` (không đếm được) hoặc đếm bằng `bags` / `pieces of luggage`** — *Ví dụ: "I have two bags to check" (không bao giờ nói "two luggages").*
@@ -155,10 +155,10 @@
 - **A (Sĩ quan nhập cảnh):** Alright, look into the camera for me... and four fingers on the scanner. You're all set—welcome to Chicago! *(Rồi, nhìn vào camera giúp tôi... và đặt 4 ngón tay lên máy quét nhé. Xong rồi đấy — chào mừng đến Chicago!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What's the purpose of your visit?`** → nghe như **`Whəts thə purpə-səv yər vizit?`** `/wʌts ðə ˈpɜːrpəsəv jər ˈvɪzɪt/` — *"purpose of" nối mượt chữ /s/ sang /əv/, "your" đọc lướt nhẹ thành /jər/.*
-- **`How long are you planning on staying?`** → nghe như **`How long-ə-yə plannin-gon staying?`** `/haʊ lɒŋəjə ˈplænɪŋɑːn ˈsteɪɪŋ/` — *"are you" hầu như nuốt hẳn thành /əjə/; "planning on" nối liền âm /ŋ/ sang /ɑːn/.*
-- **`Where'll you be staying?`** → nghe như **`Whe-rəl yə be staying?`** `/werəl jə biː ˈsteɪɪŋ/` — *"Where will" rút thành "Where'll" đọc rất nhanh, người mới nghe dễ tưởng là "well".*
-- **`You're all set`** → nghe như **`Yə-rall set`** `/jərɔːl set/` — *Cụm cực phổ biến ở Mỹ nghĩa là "Bạn xong hết rồi đấy / Mọi thứ ổn thỏa rồi", đọc nối âm /r/ sang "all".*
+- **`What's the purpose of your visit?`** → nghe như **`Whəts thə purpə-səv yər vizit?`** (`/wʌts ðə ˈpɜːrpəsəv jər ˈvɪzɪt/`) — *"purpose of" nối mượt chữ /s/ sang /əv/, "your" đọc lướt nhẹ thành /jər/.*
+- **`How long are you planning on staying?`** → nghe như **`How long-ə-yə plannin-gon staying?`** (`/haʊ lɔːŋəjə ˈplænɪŋɑːn ˈsteɪɪŋ/`) — *"are you" hầu như nuốt hẳn thành /əjə/; "planning on" nối liền âm /ŋ/ sang /ɑːn/.*
+- **`Where'll you be staying?`** → nghe như **`Whe-rəl yə be staying?`** (`/wɛrəl jə biː ˈsteɪɪŋ/`) — *"Where will" rút thành "Where'll" đọc rất nhanh, người mới nghe dễ tưởng là "well".*
+- **`You're all set`** → nghe như **`Yə-rall set`** (`/jərɔːl sɛt/`) — *Cụm cực phổ biến ở Mỹ nghĩa là "Bạn xong hết rồi đấy / Mọi thứ ổn thỏa rồi", đọc nối âm /r/ sang "all".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Đùa giỡn với nhân viên hải quan (ví dụ: đùa về bom, hàng cấm, hay ở lậu)** → ✅ **Trả lời ngắn gọn, nghiêm túc, đúng trọng tâm và tuyệt đối KHÔNG đùa** — *An ninh sân bay phương Tây có quy định "zero tolerance" (không khoan nhượng); một câu đùa vu vơ có thể khiến bạn bị giữ lại thẩm vấn hàng giờ.*
@@ -211,15 +211,16 @@
 - **B (Khách):** Brilliant, thanks so much! *(Tuyệt vời, cảm ơn bạn nhiều lắm!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Let me look that up`** → nghe như **`Lemme look tha-dup`** `/ˈlemi lʊk ðæɾʌp/` — *"look that up" = tra cứu trên máy tính; "that up" nối âm thành "tha-dup".*
-- **`Credit card for incidentals`** → nghe như **`Credi-card fər in-si-den-dls`** `/ˈkredɪt kɑːrd fər ˌɪnsɪˈdenɾəlz/` — *Thuật ngữ khách sạn cực hay gặp! "Incidentals" = các chi phí phát sinh như minibar, giặt ủi, room service; lễ tân quẹt thẻ giữ tiền cọc (hold) chứ không trừ luôn.*
-- **`It sure is!`** → nghe như **`It shə-riz!`** `/ɪt ʃʊrɪz/` — *Cách khẳng định cực kỳ thân thiện kiểu Mỹ, nối âm /r/ sang "is".*
-- **`Down the hall to your right`** → nghe như **`Down thə hall tə yə right`** `/daʊn ðə hɔːl tə jə raɪt/` — *"to your" giảm âm rất nhẹ thành /tə jə/.*
+- **`Let me look that up`** → nghe như **`Lemme look tha-dup`** (`/ˈlɛmi lʊk ðæɾʌp/`) — *"look that up" = tra cứu trên máy tính; "that up" nối âm thành "tha-dup".*
+- **`Credit card for incidentals`** → nghe như **`Credi'-card fər in-si-den-əlz`** (`/ˈkrɛdɪʔ kɑːrd fər ˌɪnsɪˈdɛnəlz/`) — *Âm /t/ cuối "credit" chặn họng nhẹ `/ʔ/` trước /k/, còn âm /t/ sau /n/ trong "incidentals" bị nuốt hẳn (không bật /t/ và không biến thành /nɾ/). "Incidentals" là chi phí phát sinh (minibar, giặt ủi, room service); lễ tân quẹt thẻ giữ tiền cọc (hold) chứ không trừ luôn.*
+- **`It sure is!`** → nghe như **`It shə-riz!`** (`/ɪt ʃʊrɪz/`) — *Cách khẳng định cực kỳ thân thiện kiểu Mỹ, nối âm /r/ sang "is".*
+- **`Down the hall to your right`** → nghe như **`Down thə hall tə yər right`** (`/daʊn ðə hɔːl tə jər raɪt/`) — *"to your" giảm âm rất nhẹ thành /tə jər/.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Hoảng hốt khi lễ tân đòi thẻ tín dụng dù đã trả tiền phòng online ("I already paid!")** → ✅ **Hiểu khái niệm `deposit / incidentals` và hỏi nhẹ `Is that just a refundable hold for incidentals?`** — *Hầu hết khách sạn 3–5 sao quốc tế đều cần thẻ để khóa tạm một khoản cọc phòng hư hại/minibar và sẽ hoàn lại sau khi check-out.*
 - ❌ **Nhầm lẫn "twin room" và "double room"** → ✅ **Nói rõ `a room with two single beds` (twin) hay `one big bed` (double/queen/king)** — *Người Việt hay nghĩ "double" là 2 giường, thực tế "double" là 1 giường đôi cho 2 người!*
 - ❌ **Gọi "complimentary" là "khen ngợi"** → ✅ **Hiểu `complimentary` trong khách sạn/máy bay nghĩa là `miễn phí` (free)** — *Ví dụ: "complimentary water / complimentary breakfast".*
+- 💡 **Mẹo văn hóa đánh số tầng Mỹ vs. Anh/Úc:** **Ở Mỹ: `1st floor` = tầng trệt (sảnh lễ tân), `2nd floor` = tầng 2; còn ở Anh/Úc/Châu Âu: `Ground floor (G)` = tầng trệt, `1st floor` = tầng 2** — *Tránh cảnh ở London hay Sydney bấm số 1 trong thang máy để tìm lễ tân mà lại lên nhầm tầng 2!*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Chào bạn, tôi muốn nhận phòng, tôi có đặt trước dưới tên Linh Pham. → **Hi, I'm checking in—I have a reservation under Linh Pham.**
@@ -258,20 +259,20 @@
   - **`Could you send someone up from maintenance to take a look?`** `[Trung tính]` — *Bạn cho nhân viên kỹ thuật lên xem giúp tôi được không?* *(maintenance = bộ phận bảo trì/kỹ thuật)*
 
 ### Hội thoại mẫu sát đời thật
-- **A (Khách):** Hi, sorry to bother you—I just checked into room 304, and there's a bit of an issue with the room. *(Chào bạn, xin lỗi làm phiền — tôi vừa nhận phòng 304, mà phòng đang có chút trục trặc.)*
+- **A (Khách):** Hi, sorry to bother you—I just checked into room 304, and there are a couple of issues with the room. *(Chào bạn, xin lỗi làm phiền — tôi vừa nhận phòng 304, mà phòng đang có vài trục trặc.)*
 - **B (Lễ tân):** Oh no, I'm sorry to hear that. What seems to be the problem? *(Ôi không, rất tiếc khi nghe vậy. Phòng bị sao thế ạ?)*
-- **A (Khách):** Well, first off, the AC is making this really loud rattling noise and barely blowing cold air. Plus, it's right next to the elevator, so it's pretty noisy. *(À, đầu tiên là cái điều hòa cứ kêu lạch cạch to lắm mà chẳng thổi ra hơi lạnh mấy. Thêm nữa phòng sát thang máy nên khá ồn.)*
-- **B (Lễ tân):** Ah, that's definitely not what we want. Let me see if I can get someone from maintenance up there, or—actually, would you rather just switch rooms? *(À, chắc chắn không thể để vậy được rồi. Để tôi xem có gọi kỹ thuật lên được không, hay là — thực ra bạn có muốn đổi sang phòng khác luôn không?)*
-- **A (Khách):** Honestly, if you've got another room available on a higher floor, switching would be amazing. *(Thật lòng thì nếu bạn còn phòng khác ở tầng cao hơn, đổi phòng được thì tuyệt quá.)*
-- **B (Lễ tân):** Give me two seconds... Yep, I can move you to 912—it's at the far end of the hall, super quiet, and we've got a slightly better view too. *(Đợi tôi hai giây nhé... Rồi, tôi chuyển bạn lên phòng 912 nhé — ở cuối hành lang, siêu yên tĩnh, mà view cũng đẹp hơn một chút nữa.)*
+- **A (Khách):** Well, first off, the key card lock keeps blinking red—it took me five tries just to get the door open. On top of that, there's no hot water in the shower at all, just freezing cold. *(À, đầu tiên là cái khóa thẻ từ cứ nhấp nháy đèn đỏ suốt — tôi quẹt tới năm lần mới mở được cửa. Thêm nữa, vòi sen không có chút nước nóng nào cả, lạnh buốt luôn.)*
+- **B (Lễ tân):** Ugh, that's definitely not what you want after a long flight! I can send maintenance up to check the lock and the water heater, or—honestly, would you rather just switch rooms? *(Ôi, chắc chắn không ai muốn gặp chuyện đó sau chuyến bay dài cả! Tôi có thể gọi kỹ thuật lên kiểm tra khóa và bình nóng lạnh, hay là — thật lòng bạn có muốn đổi sang phòng khác luôn không?)*
+- **A (Khách):** Honestly, if you've got another room ready, switching would be amazing—I'm dying for a hot shower. *(Thật lòng thì nếu bạn còn phòng khác sẵn sàng rồi, đổi phòng được thì tuyệt quá — tôi chỉ thèm tắm nước nóng ngay lúc này thôi.)*
+- **B (Lễ tân):** Give me two seconds... Yep, I can move you to 912 on the ninth floor—everything's freshly inspected, and it's a slight upgrade with a nicer view too. *(Đợi tôi hai giây nhé... Rồi, tôi chuyển bạn lên phòng 912 ở tầng 9 nhé — mọi thứ mới được kiểm tra xong xuôi, mà còn được nâng hạng nhẹ với view đẹp hơn nữa.)*
 - **A (Khách):** Oh, you're a lifesaver! Thank you so much for sorting that out so quickly. *(Ôi, bạn đúng là cứu tinh! Cảm ơn nhiều vì đã xử lý nhanh như vậy nhé.)*
-- **B (Lễ tân):** My pleasure! Let me code your new keys right now. *(Rất hân hạnh ạ! Để tôi kích hoạt thẻ phòng mới cho bạn ngay đây.)*
+- **B (Lễ tân):** My pleasure! Let me code your new key cards right now, and I'll make sure they actually work this time! *(Rất hân hạnh ạ! Để tôi kích hoạt thẻ phòng mới cho bạn ngay đây, và lần này đảm bảo quẹt ăn ngay luôn!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`What seems to be the problem?`** → nghe như **`Whət seems-tə be thə problem?`** `/wʌt siːmztə biː ðə ˈprɑːbləm/` — *Câu kinh điển của nhân viên dịch vụ; "to" giảm âm thành /tə/ dính sát vào "seems".*
-- **`First off`** → nghe như **`Fərs-toff`** `/fɜːrstɒf/` — *Cụm mở ý cực tự nhiên thay cho "Firstly" cứng nhắc; nối âm /t/ sang "off".*
-- **`Give me two seconds`** → nghe như **`Gimme two seconds`** `/ˈɡɪmi tuː ˈsekəndz/` — *"Give me" luôn rút thành "gimme" trong văn nói thân thiện; nghĩa bóng là "đợi chút xíu".*
-- **`Sorting that out`** → nghe như **`Sor-ding tha-dout`** `/ˈsɔːrɾɪŋ ðæɾaʊt/` — *Cả hai âm /t/ ở "sorting" và "that" đều biến thành âm vỗ lưỡi /ɾ/ trong tiếng Anh-Mỹ.*
+- **`What seems to be the problem?`** → nghe như **`Whət seems-tə be thə problem?`** (`/wʌt siːmztə biː ðə ˈprɑːbləm/`) — *Câu kinh điển của nhân viên dịch vụ; "to" giảm âm thành /tə/ dính sát vào "seems".*
+- **`First off`** → nghe như **`Fərs-toff`** (`/fɜːrstɔːf/`) — *Cụm mở ý cực tự nhiên thay cho "Firstly" cứng nhắc; nối âm /t/ sang "off".*
+- **`Give me two seconds`** → nghe như **`Gimme two seconds`** (`/ˈɡɪmi tuː ˈsɛkəndz/`) — *"Give me" luôn rút thành "gimme" trong văn nói thân thiện; nghĩa bóng là "đợi chút xíu".*
+- **`Sorting that out`** → nghe như **`Sor-ding tha-dout`** (`/ˈsɔːrɾɪŋ ðæɾaʊt/`) — *Cả hai âm /t/ ở "sorting" và "that" đều biến thành âm vỗ lưỡi /ɾ/ trong tiếng Anh-Mỹ.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Im lặng chịu đựng vì ngại phàn nàn, hoặc ngược lại nổi nóng quát nhân viên** → ✅ **Dùng công thức "Mềm vỏ, chắc lõi": `Sorry to bother you / I hate to complain, but...` + nêu rõ thực tế + đề xuất giải pháp (`Would it be possible to...?`)** — *Trong văn hóa dịch vụ phương Tây, phản hồi văn minh giúp bạn thường nhận được nâng hạng phòng miễn phí hoặc voucher đền bù.*
@@ -294,4 +295,4 @@
   - [ ] Phân biệt được `checked baggage` (ký gửi) vs. `carry-on` (xách tay), và biết cách xử lý khi quá cân hoặc hỏi hành lý chuyển thẳng (`checked all the way through`).
   - [ ] Trả lời ngắn gọn, tự tin các câu hỏi hải quan về mục đích chuyến đi, thời gian lưu trú và biết cụm `Nothing to declare`.
   - [ ] Biết cách check-in/check-out khách sạn (`under the name...`, `incidentals`, `late check-out`) và phàn nàn lịch sự khi gặp sự cố (`Sorry to bother you, but...`, `switch rooms`).
-- **Thử thách Role-play 2 phút:** Bạn vừa hạ cánh xuống sân bay ở Sydney sau một chuyến bay bị trễ 2 tiếng. Hãy tự đóng vai và nói liên tục bằng tiếng Anh qua 3 chặng nhỏ: (1) Qua hải quan trả lời mục đích du lịch 7 ngày và khai báo có mang 1 gói cà phê Việt Nam; (2) Ra băng chuyền không thấy vali nên đến quầy Lost & Found nhờ tìm và gửi về khách sạn; (3) Đến khách sạn lúc 10 giờ tối, check-in dưới tên bạn, hỏi giờ ăn sáng và xin đổi phòng vì phòng cũ bị hỏng điều hòa.
+- **Thử thách Role-play 2 phút:** Bạn vừa hạ cánh xuống sân bay ở Sydney sau một chuyến bay bị trễ 2 tiếng. Hãy tự đóng vai và nói liên tục bằng tiếng Anh qua 3 chặng nhỏ: (1) Qua hải quan trả lời mục đích du lịch 7 ngày và khai báo có mang 1 gói cà phê Việt Nam; (2) Ra băng chuyền không thấy vali nên đến quầy Baggage Services (dịch vụ hành lý của hãng) nhờ tìm và gửi về khách sạn; (3) Đến khách sạn lúc 10 giờ tối, check-in dưới tên bạn, hỏi giờ ăn sáng và xin đổi phòng vì phòng cũ bị lỗi khóa thẻ từ và vòi sen mất nước nóng.

@@ -102,7 +102,7 @@
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`a bit of a mix-up`** → nghe như **`/ə ˈbɪɾəvə ˈmɪksʌp/` ("a bi-duv-a mix-up")** — *`bit of a` đọc cực nhanh dính thành `bi-duv-a`, còn `mix-up` nối `/s/` sang `up`.*
 - **`right out of the box`** → nghe như **`/raɪˈɾaʊɾə ðə bɑːks/` ("rye-dou-da the box")** — *Cụm thành ngữ rất hay dùng cho đồ công nghệ/mua sắm ("vừa khui hộp ra đã..."); hai âm `/t/` thành `/ɾ/` và `of` mất `/v/`.*
-- **`that's definitely on us`** → nghe như **`/ðæts ˈdɛfɪnətli ɑːn ʌs/` ("that's def-nitly on-us")** — *`definitely` trong tốc độ nói thật thường nuốt bớt một âm tiết còn `def-nit-ly`; `on us` = lỗi/chi phí bên chúng tôi chịu.*
+- **`that's definitely on us`** → nghe như **`/ðæts ˈdɛfnətli ɑːn ʌs/` ("that's def-nitly on-us")** — *`definitely` trong tốc độ nói thật thường nuốt bớt một âm tiết còn `def-nit-ly`; `on us` = lỗi/chi phí bên chúng tôi chịu.*
 - **`drop it off`** → nghe như **`/ˈdrɑːpɪɾɔːf/` ("droppid-off")** — *Nối liền cả ba từ `drop-it-off` khi nói về việc mang gói hàng ra gửi tại điểm giao nhận.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -139,7 +139,7 @@
   - **`Sorry to hold up the line—let me just pay with a backup card.`** `[Lịch sự / Công sở]` — *Xin lỗi làm kẹt hàng nha—để mình thanh toán bằng thẻ dự phòng vậy.* *(Cực kỳ tinh tế khi đằng sau đang có người xếp hàng)*
 - **Sự cố eSIM, sóng di động & Wi-Fi:**
   - **`My eSIM's active, but it's not picking up any data.`** `[Trung tính]` — *eSIM của mình bật rồi mà chẳng bắt được mạng gì cả.* *(Nêu rõ triệu chứng để nhân viên hỗ trợ)*
-  - **`Have you tried toggling Airplane Mode on and off?`** `[Bản xứ hay dùng]` — *Bạn thử bật rồi tắt Chế độ máy bay chưa?* *(`toggle` = gạt nút bật/tắt)*
+  - **`Let me try toggling Airplane Mode on and off.`** `[Bản xứ hay dùng]` — *Để mình thử bật rồi tắt Chế độ máy bay xem sao.* *(`toggle` = gạt nút bật/tắt)*
   - **`The Wi-Fi keeps dropping out—is there a login page that's supposed to pop up?`** `[Trung tính]` — *Wi-Fi cứ rớt suốt—có phải nó phải hiện lên một trang đăng nhập không nhỉ?* *(Rất hay gặp ở Wi-Fi sân bay/khách sạn)*
 - **Lỗi ứng dụng & điện thoại hằng ngày:**
   - **`The app keeps freezing up right at checkout.`** `[Trung tính]` — *Cái app cứ đến đúng bước thanh toán là treo cứng.* *(Rõ ràng, dễ chẩn đoán)*
@@ -153,10 +153,10 @@
 - **B (Bạn):** Sure—oh, wait, my bank probably flagged it since I just landed from overseas. Let me check the app real quick... ugh, great, my eSIM isn't picking up any data in here. *(Được—à khoan, chắc ngân hàng mình chặn vì mình mới bay từ nước ngoài sang. Để mình mở app xem xíu... ôi trời, hay thật, eSIM vào trong quán này mất sạch sóng mạng rồi.)*
 - **A (Thu ngân):** No stress at all! We've got free Wi-Fi—just connect to "BeanHouse_Guest," no password needed. *(Đừng lo gì hết! Quán có Wi-Fi miễn phí—bạn cứ kết nối "BeanHouse_Guest", không cần mật khẩu đâu.)*
 - **B (Bạn):** Lifesaver! Hang on... okay, the notification just popped up. Approved! Sorry to hold up the line—mind running it one more time? *(Cứu tinh luôn! Chờ mình xíu... rồi, thông báo hiện lên rồi. Bấm duyệt xong! Xin lỗi làm kẹt hàng quá—bạn cho chạy lại máy lần nữa nhé?)*
-- **A (Thu ngân):** Boom, went right through! Have a good one! *(Xong phim, qua cái rụp rồi! Chúc bạn ngày vui nhé!)*
+- **A (Thu ngân):** Boom, went right through! Have a good one! *(Xong xuôi / Ngon lành, qua cái rụp rồi! Chúc bạn ngày vui nhé!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`didn't go through`** → nghe như **`/ˈdɪdn̩ ɡoʊ θruː/` ("didn go through")** — *Âm `/t/` nuốt nhẹ; còn lúc thành công người bản xứ nói **`went right through`** (`/wɛn raɪʔ θruː/`).*
+- **`went right through`** → nghe như **`/wɛn raɪʔ θruː/` ("wen rye-through")** — *Âm `/t/` cuối `went` lược nhẹ và `/t/` cuối `right` chặn hơi (glottal stop `/ʔ/`), nối mượt sang `through` — nghĩa là "giao dịch qua cái rụp".*
 - **`Do you wanna try`** → nghe như **`/dʒə ˈwɑːnə traɪ/` ("ja wanna try")** — *`Do you` trong câu nói nhanh thường rút ngắn thành đúng 1 âm tiết `ja` hoặc `d'ya`.*
 - **`picking up any data`** → nghe như **`/ˈpɪkɪŋ ʌp ˈɛni ˈdeɪɾə/` ("picking up-penny day-da")** — *`up` nối sang `any`; lưu ý người Mỹ hay đọc `data` là `/ˈdeɪɾə/` (day-da) hoặc `/ˈdæɾə/`, còn người Anh đọc `/ˈdeɪtə/`.*
 - **`hold up the line`** → nghe như **`/hoʊldʌp ðə laɪn/` ("hol-dup the line")** — *`hold` nối liền `up` thành `hol-dup`, nghĩa là làm chậm hàng người đang xếp phía sau.*
@@ -203,21 +203,21 @@
   - **`Unfortunately, I need to cancel my appointment—is there a cancellation fee if I give 24 hours' notice?`** `[Lịch sự / Công sở]` — *Tiếc quá mình phải hủy lịch hẹn rồi—nếu báo trước 24 tiếng thì có bị mất phí hủy không nhỉ?* *(Rất thực tế ở Mỹ/Anh/Úc vì nhiều nơi thu phí hủy sát giờ)*
 
 ### Hội thoại mẫu sát đời thật
-- **A (Lễ tân phòng khám):** Clearview Dental, this is Hannah speaking. How can I help? *(Nha khoa Clearview xin nghe, mình là Hannah. Mình giúp gì được bạn?)*
-- **B (Bạn):** Hi Hannah! I've got a cleaning scheduled for this Wednesday at 10 AM, under Minh Nguyen. Something came up at work, so I need to reschedule. *(Chào Hannah! Mình có lịch lấy cao răng lúc 10 giờ sáng thứ Tư này, tên Minh Nguyen. Bên công ty có việc đột xuất nên mình cần đổi lịch.)*
-- **A (Lễ tân):** No problem at all—thanks for giving us a heads-up! When works better for you? *(Không sao cả—cảm ơn bạn đã báo sớm nhé! Hôm nào thì tiện hơn cho bạn?)*
+- **A (Nhân viên Văn phòng Hộ chiếu):** Metro Passport Services, this is Hannah speaking. How can I help you today? *(Văn phòng Dịch vụ Hộ chiếu Metro xin nghe, mình là Hannah. Hôm nay mình giúp gì được bạn?)*
+- **B (Bạn):** Hi Hannah! I've got an appointment for a passport renewal this Wednesday at 10 AM, under Minh Nguyen. Something came up at work, so I need to reschedule. *(Chào Hannah! Mình có lịch hẹn gia hạn hộ chiếu lúc 10 giờ sáng thứ Tư này, tên Minh Nguyen. Bên công ty có việc đột xuất nên mình cần đổi lịch.)*
+- **A (Nhân viên):** No problem at all—thanks for giving us a heads-up! When works better for you? *(Không sao cả—cảm ơn bạn đã báo sớm nhé! Hôm nào thì tiện hơn cho bạn?)*
 - **B (Bạn):** What's the earliest opening you have next week, ideally in the late afternoon? *(Khung giờ trống sớm nhất tuần sau bên bạn là khi nào nhỉ, lý tưởng nhất là tầm cuối giờ chiều ấy?)*
-- **A (Lễ tân):** Let's see... I've got a 4:30 PM slot open next Tuesday. Does that work? *(Để mình xem... mình có trống khung 4:30 chiều thứ Ba tuần sau. Giờ đó ổn không bạn?)*
-- **B (Bạn):** Tuesday at 4:30 is perfect. Oh, quick question—I just switched insurance to Delta Dental. Do you guys take that, and do I need to bring the physical card? *(4:30 thứ Ba quá đẹp luôn. À hỏi nhanh chút—mình mới đổi bảo hiểm sang Delta Dental. Bên bạn có nhận hãng đó không, và mình có cần mang thẻ cứng không?)*
-- **A (Lễ tân):** Yep, we're in-network with Delta! A digital copy on your phone is totally fine, just make sure you bring a photo ID as well. *(Có nha, bên mình liên kết trực tiếp với Delta luôn! Bản điện tử trên điện thoại hoàn toàn ổn, chỉ cần nhớ mang thêm giấy tờ tùy thân có ảnh nhé.)*
-- **B (Bạn):** Awesome, and there's no rescheduling fee since it's more than 48 hours out, right? *(Tuyệt, và không mất phí đổi lịch vì mình báo trước hơn 48 tiếng đúng không bạn?)*
-- **A (Lễ tân):** None at all. You're all set for Tuesday! *(Không mất đồng nào nhé. Chốt lịch thứ Ba cho bạn rồi nha!)*
+- **A (Nhân viên):** Let's see... I've got a 4:15 PM slot open next Tuesday. Does that work? *(Để mình xem... mình có trống khung 4:15 chiều thứ Ba tuần sau. Giờ đó ổn không bạn?)*
+- **B (Bạn):** Tuesday at 4:15 is perfect. Quick question—is there a form I should fill out beforehand, and will a digital copy of my proof of address work, or do you need the original? *(4:15 thứ Ba quá đẹp luôn. Hỏi nhanh chút—có mẫu đơn nào mình nên điền trước ở nhà không, và bản chụp giấy xác nhận địa chỉ trên điện thoại có được không hay bên bạn cần bản gốc?)*
+- **A (Nhân viên):** Definitely fill out the renewal form online beforehand to save time. For proof of address, a printed copy is totally fine, though we do need your original current passport and a physical photo ID. *(Chắc chắn bạn nên điền trước mẫu gia hạn online cho tiết kiệm thời gian nhé. Giấy xác nhận địa chỉ thì bản in là hoàn toàn ổn, nhưng tụi mình cần bản gốc hộ chiếu hiện tại và giấy tờ tùy thân có ảnh bản cứng nhé.)*
+- **B (Bạn):** Got it. Oh, and what's the turnaround time for standard renewal right now, in case I don't want to pay extra out of pocket for expedited service? *(Rõ rồi. À, thời gian xử lý gia hạn tiêu chuẩn hiện tại mất khoảng bao lâu nhỉ, phòng trường hợp mình không muốn tự trả thêm tiền túi cho gói làm nhanh?)*
+- **A (Nhân viên):** Standard processing is running about four to six weeks, and there's no rescheduling fee since you gave more than 24 hours' notice. You're all set for Tuesday! *(Xử lý tiêu chuẩn hiện tầm bốn đến sáu tuần, và không mất phí đổi lịch vì bạn báo trước hơn 24 tiếng nhé. Chốt lịch thứ Ba cho bạn rồi nha!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Something came up`** → nghe như **`/ˈsʌmθɪŋ keɪˈmʌp/` ("something cay-mup")** — *`came` nối phụ âm `/m/` sang `up` thành `cay-mup`.*
 - **`What's the earliest opening`** → nghe như **`/wʌts ði ˈɜːrliəst ˈoʊpnɪŋ/` ("what's thee earlies-topening")** — *`opening` thường đọc 2 âm tiết `ope-ning` thay vì 3 âm tiết `o-pe-ning`, nối âm `/t/` từ `earliest` sang.*
-- **`fill out beforehand`** → nghe như **`/fɪˈlaʊt bɪˈfɔːrhænd/` ("fi-lout beforehand")** — *`fill` nối liền vào `out` thành `fi-lout`.*
-- **`out of pocket`** → nghe như **`/ˈaʊɾə ˈpɑːkɪt/` ("ou-da pocket")** — *`out of` đọc nhanh y như `outta`, nghe rất quen thuộc khi nói về viện phí/bảo hiểm.*
+- **`fill out beforehand`** → nghe như **`/fɪˈlaʊʔ bɪˈfɔːrhænd/` ("fi-lout beforehand")** — *`fill` nối liền vào `out` thành `fi-lout`, âm `/t/` cuối `out` chặn hơi nhẹ trước `/b/`.*
+- **`out of pocket`** → nghe như **`/ˈaʊɾə ˈpɑːkɪʔ/` ("ou-da pocket")** — *`out of` đọc nhanh y như `outta`, rất hay dùng khi nói về khoản chi phí phải tự bỏ tiền túi.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Dùng `appointment` cho đi chơi với bạn bè, hoặc dùng `date` cho đi khám bác sĩ** → ✅ **Hành chính/bác sĩ/ngân hàng/cắt tóc dùng `appointment`; gặp bạn bè dùng `plans / catch up`; hẹn hò yêu đương mới dùng `date`** — *Nói `I have a date with my doctor` sẽ khiến người bản xứ bật cười vì tưởng bạn đang hẹn hò với bác sĩ!*
@@ -255,7 +255,7 @@
   - **`Tap the little [gear / share / three-dot] icon in the corner.`** `[Bản xứ hay dùng]` — *Chạm vào biểu tượng [bánh răng / chia sẻ / ba chấm] nhỏ ở góc ấy.* *(Gọi tên hình dáng biểu tượng giúp ai cũng tìm ra trong 1 giây)*
   - **`Scroll all the way down until you see [Data Roaming].`** `[Trung tính]` — *Cuộn xuống tận dưới cùng cho tới khi thấy mục [Chuyển vùng dữ liệu].* *(Luôn nêu rõ "dấu mốc" để họ dừng cuộn)*
   - **`Go ahead and toggle that switch on—it should turn green.`** `[Bản xứ hay dùng]` — *Cứ gạt cái nút đó bật lên đi—nó sẽ chuyển sang màu xanh lá.* *(Thêm phản hồi hình ảnh `turn green` để họ biết mình bấm đúng)*
-  - **`Hit "Allow" when the little pop-up comes up.`** `[Thân mật]` — *Bấm "Cho phép" lúc cái khung nhỏ nó bật lên nhé.* *(`hit` = bấm nhanh một nút/lệnh)*
+  - **`Hit "Allow" when the little prompt pops up.`** `[Thân mật]` — *Bấm "Cho phép" lúc cái khung nhỏ nó bật lên nhé.* *(`hit` = bấm nhanh một nút/lệnh; `prompt pops up` tự nhiên, tránh lặp chữ)*
 - **Kiểm tra tiến độ & chốt lại:**
   - **`See where it says [Add to Wallet]? Tap that.`** `[Bản xứ hay dùng]` — *Thấy chỗ nó ghi [Thêm vào Ví] không? Chạm vào đấy.* *(Cực kỳ hiệu quả khi chỉ dẫn từ xa qua điện thoại)*
   - **`Awesome—give it a sec to load... and boom, you're all set!`** `[Thân mật]` — *Tuyệt—chờ nó tải một giây... rồi xong xuôi hết rồi đó!* *(Tạo cảm giác nhẹ nhõm, vui vẻ)*
@@ -267,14 +267,14 @@
 - **B (Bạn):** Now tap "Cellular"—or "Mobile Service," depending on your phone—and you should see your travel eSIM listed under SIMs. *(Giờ chạm vào "Di động"—hoặc "Dịch vụ di động" tùy máy—xong bạn sẽ thấy cái eSIM du lịch nằm dưới mục SIM ấy.)*
 - **A (Bạn đồng hành):** Yep, I see "Travel eSIM." Am I supposed to tap that? *(Thấy rồi, chữ "Travel eSIM". Mình bấm vào đó đúng không?)*
 - **B (Bạn):** Exactly. Tap it, toggle "Turn On This Line" on, and then scroll down a tiny bit and switch "Data Roaming" on too—both should turn green. *(Chuẩn luôn. Bấm vào, gạt nút "Bật đường dây này" lên, xong cuộn xuống một xíu bật luôn "Chuyển vùng dữ liệu"—cả hai đều phải chuyển xanh nhé.)*
-- **A (Bạn đồng hành):** Done! Oh, a little pop-up just came up asking about my default line. *(Xong rồi! À, vừa có khung thông báo bật lên hỏi về đường dây mặc định.)*
+- **A (Bạn đồng hành):** Done! Oh, a little prompt just popped up asking about my default line. *(Xong rồi! À, vừa có khung thông báo bật lên hỏi về đường dây mặc định.)*
 - **B (Bạn):** Just hit "Keep Primary" for calls and select the travel eSIM for data. Give it like ten seconds to pick up a signal... *(Cứ bấm "Giữ SIM chính" cho cuộc gọi rồi chọn eSIM du lịch cho dữ liệu mạng. Chờ tầm 10 giây cho nó bắt sóng...)*
 - **A (Bạn đồng hành):** Oh! 5G just popped up! Thank you so much! *(Ồ! Chữ 5G hiện lên rồi nè! Cảm ơn bạn nhiều lắm!)*
 - **B (Bạn):** Boom, you're all set! *(Xong xuôi luôn rồi đó!)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`walk me through`** → nghe như **`/wɔːk mi θruː/` ("walk me through")** — *Lưu ý chữ `l` trong `walk` câm hoàn toàn (không đọc là `wo-lờ-k`), cụm này nhấn vào `walk` và `through`.*
-- **`could you walk me through`** → nghe như **`/ˈkʊdʒə wɔːk mi θruː/` ("cudja walk me through")** — *`could you` nối thành `cudja` siêu mượt.*
+- **`could you walk me through`** → nghe như **`/ˈkʊdʒə wɔːk mi θruː/` ("cudja walk me through")** — *`could you` nối thành `cudja` siêu mượt; lưu ý chữ `l` trong `walk` câm hoàn toàn (không đọc là `wo-lờ-k`), trọng âm nhấn vào `walk` và `through`.*
+- **`scroll down a tiny bit`** → nghe như **`/skroʊl ˈdaʊnə ˈtaɪni bɪʔ/` ("scroll dow-na tiny bit")** — *`down` nối phụ âm `/n/` sang `a` thành `dow-na`, âm `/t/` cuối `bit` chặn hơi nhẹ (glottal stop `/ʔ/`).*
 - **`See where it says`** → nghe như **`/siː wɛrɪt sɛz/` ("see where-it sez")** — *`where it` nối âm `/r/` liền mạch; lưu ý `says` đọc là `/sɛz/` (sez), không đọc là `sây-z`.*
 - **`Give it a sec`** → nghe như **`/ˈɡɪvɪɾə sɛk/` ("gi-vi-da sec")** — *Nối liên hoàn `give-it-a` thành `gi-vi-da`, rất phổ biến khi bảo ai chờ máy chạy.*
 
@@ -288,7 +288,7 @@
 2. Đầu tiên chạm vào biểu tượng ba chấm nhỏ ở góc trên bên phải nhé. → **First, tap the little three-dot icon in the top-right corner.**
 3. Cuộn xuống tận dưới cùng cho tới khi thấy mục "Quyền riêng tư" nhé. → **Scroll all the way down until you see "Privacy."**
 4. Gạt cái nút đó bật lên—nó chuyển sang màu xanh lá là đúng rồi. → **Toggle that switch on—it should turn green.**
-5. Bấm "Cho phép" khi khung thông báo bật lên nhé... rồi xong xuôi hết rồi đó! → **Hit "Allow" when the pop-up comes up... and boom, you're all set!**
+5. Bấm "Cho phép" khi khung thông báo bật lên nhé... rồi xong xuôi hết rồi đó! → **Hit "Allow" when the pop-up appears... and boom, you're all set!**
 
 ---
 

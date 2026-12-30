@@ -43,14 +43,14 @@
 - **B (Hùng):** Oh nice, that's a solid deal! Yeah, I'd definitely love to try the dark gray ones on. *(Ồ ngon lành, giá hời phết đấy! Vậy cho mình thử đôi màu xám đậm luôn nha.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`Finding everything okay`** → nghe như **`/faɪndɪŋ ɛvriθɪŋ oʊkeɪ/` — "findin' evry-thing okay"** — *Trong thực tế nhân viên lược hẳn chủ ngữ "Are you" ở đầu câu; `everything` rút từ 3 âm tiết còn 2 ("evry-thing").*
+- **`Finding everything okay`** → nghe như **`/faɪndɪn ɛvriθɪŋ oʊkeɪ/` — "findin' evry-thing okay"** — *Trong thực tế nhân viên lược hẳn chủ ngữ "Are you" ở đầu câu, đuôi `-ing` của `finding` lướt nhẹ thành `/n/`; `everything` rút từ 4 âm tiết (`ev-e-ry-thing`) còn 3 âm tiết (`ev-ry-thing`).*
 - **`I've got my eye on`** → nghe như **`/aɪv gɑːʔ maɪ aɪ ɑːn/` — "I've go' my eye-on"** — *`got` chặn âm `/t/` cuối; `eye on` nối liền bằng âm lướt `/j/` ("eye-yon").*
 - **`sold out of`** → nghe như **`/soʊld aʊɾəv/` — "sold ou-duv"** — *`out of` nối mạnh với flap T thành "ou-duv" hoặc "oudda".*
 - **`try the dark gray ones on`** → nghe như **`/traɪ ðə dɑːrk greɪ wʌnz ɑːn/` — "try the dark gray wunz-on"** — *Âm `/z/` cuối `ones` nối sang `on` thành "wunz-on".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **Do you have this shirt with red color?** → ✅ **Does this come in red?** — *Người bản xứ KHÔNG nói `red color` / `blue color` vì bản thân `red`, `blue` đã là màu rồi, và luôn dùng giới từ **`in`**, không dùng `with`.*
-- ❌ **How much is it? — 96 dollars. (nhưng ra quầy thanh toán thành 104 đô rồi tưởng bị lừa)** → ✅ **Is that before or after tax?** — *Lưu ý văn hóa cực quan trọng: ở **Mỹ và Canada**, giá ghi trên tem luôn là giá **CHƯA bao gồm thuế bán hàng (sales tax)**, ra quầy mới cộng thêm 5–10%. Ở châu Âu/Anh/Úc/Việt Nam thì giá niêm yết đã gồm thuế (VAT/GST).*
+- ❌ **How much is it? — 96 dollars. (nhưng ra quầy thanh toán thành 104 đô rồi tưởng bị lừa)** → ✅ **Is that before or after tax?** — *Lưu ý văn hóa cực quan trọng: ở **Mỹ và Canada**, giá ghi trên tem luôn là giá **CHƯA bao gồm thuế bán hàng (sales tax)**, ra quầy mới cộng thêm 5%–15% tùy bang/tỉnh (trừ vài bang miễn thuế ở Mỹ như Oregon, Delaware). Ở châu Âu/Anh/Úc/Việt Nam thì giá niêm yết đã gồm thuế (VAT/GST).*
 - ❌ **I want size L.** → ✅ **Could I try a large, please?** — *Trong khẩu ngữ, người bản xứ đọc tên đầy đủ của size quần áo là **`small`**, **`medium`**, **`large`**, **`extra large`** (hay viết tắt là `XL` đọc "ex-el") chứ ít khi nói chữ cái "size M / size L" như tiếng Việt.*
 
 ### Bảng nhẩm phản xạ (Việt → Anh)
@@ -91,7 +91,7 @@
 
 ### Hội thoại mẫu sát đời thật
 - **A (Khách - Nhi):** Excuse me, mind if I try this blazer on? Where are the fitting rooms? *(Bạn ơi, mình thử cái áo blazer này được không? Phòng thử đồ ở đâu thế?)*
-- **B (Nhân viên):** Right around the corner to your left — I'll unlock a stall for you! Just holler if you need another size. *(Ngay góc quẹo bên trái bạn nhé — để mình mở khóa phòng cho bạn! Cần đổi size nào cứ gọi mình nhé.)*
+- **B (Nhân viên):** Right around the corner to your left — I'll unlock a fitting room for you! Just holler if you need another size. *(Ngay góc quẹo bên trái bạn nhé — để mình mở khóa phòng cho bạn! Cần đổi size nào cứ gọi mình nhé.)*
 - *(2 phút sau, Nhi bước ra soi gương)*
 - **B (Nhân viên):** How's that one working out for you? *(Chiếc đó mặc lên thấy sao bạn?)*
 - **A (Nhi):** Hmm, I love the color, honestly, but it feels a bit snug around the shoulders. I think this brand runs a little small. Could I try sizing up to a medium? *(Ừm, nói thật là mình mê màu này lắm, cơ mà phần vai hơi bị kích một chút. Hình như phom hãng này hơi nhỏ. Bạn cho mình thử lên size M được không?)*
@@ -102,7 +102,7 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`Right around the corner`** → nghe như **`/raɪɾəraʊn ðə kɔːrnər/` — "righ-daroun' the corner"** — *`Right around` nối âm `/t/` thành flap T `/ɾ/` ("righ-daround"); âm `/d/` cuối `around` nuốt nhẹ trước `the`.*
-- **`How's that one working out`** → nghe như **`/haʊz ðæt wʌn wɜːrkɪŋ aʊt/` — "howz that one workin'-out"** — *`working out` nối liền và lướt đuôi `-ing` thành `-in'`.*
+- **`How's that one working out`** → nghe như **`/haʊz ðæt wʌn wɜːrkɪn aʊt/` — "howz that one workin'-out"** — *`working out` nối liền và lướt đuôi `-ing` thành `-in'` (`/n/`).*
 - **`on the fitted side`** → nghe như **`/ɑːn ðə fɪɾɪd saɪd/` — "on the fiddid side"** — *`fitted` giọng Mỹ đọc với âm flap T thành "fiddid".*
 - **`holds up way better`** → nghe như **`/hoʊldzʌp weɪ bɛɾər/` — "holdz-up way bedder"** — *`holds up` nối liền thành "holdz-up"; `better` đọc flap T thành "bedder".*
 
@@ -275,7 +275,7 @@
 - **`about ten days ago`** → nghe như **`/əbaʊʔ tɛn deɪzəgoʊ/` — "abou' ten dayz-ago"** — *Âm `/t/` cuối `about` bị chặn hơi trước `/t/` của `ten`; `days ago` nối âm `/z/` sang `/ə/`.*
 - **`right out of the box`** → nghe như **`/raɪɾaʊɾə ðə bɑːks/` — "righ-dou-da the box"** — *`right out of` lướt liên tiếp hai âm flap T `/ɾ/` thành "righ-dou-da" cực nhanh.*
 - **`got a lemon`** → nghe như **`/gɑːɾə lɛmən/` — "godda lemon"** — *`got a` đọc thành "godda"; **`a lemon`** là tiếng lóng bản xứ siêu phổ biến chỉ món hàng (đặc biệt là xe cộ, đồ điện tử) mới mua đã bị lỗi kỹ thuật.*
-- **`sort it out / swap it out`** → nghe như **`/swɑːpɪɾaʊt/` — "swop-id-out"** — *Âm `/t/` cuối `it` biến thành flap T nối liền với `out`.*
+- **`swap it out`** → nghe như **`/swɑːpɪɾaʊt/` — "swop-id-out"** — *Âm `/t/` cuối `it` biến thành flap T `/ɾ/` nối liền với `out`.*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **This machine is broken, compensate me!** → ✅ **This stopped working within a week — could I get a replacement or a full refund?** — *Từ `compensate` nghe rất nặng nề như đòi bồi thường pháp lý; trong mua sắm thông thường chỉ cần nói **`replacement`** (đổi mới), **`refund`** (hoàn tiền), hoặc **`store credit`** (phiếu mua hàng).*
@@ -285,7 +285,7 @@
 ### Bảng nhẩm phản xạ (Việt → Anh)
 1. Chính sách đổi trả bên mình thế nào bạn? Hàng giảm giá này có được đổi size nếu mặc không vừa không? → **What's your return policy? Can I exchange this sale item if it doesn't fit?**
 2. Mình muốn trả lại món này để hoàn tiền về đúng thẻ ban đầu nhé — mình còn giữ hóa đơn gốc đây. → **I'd like to return this for a refund back to my original card — I still have the receipt.**
-3. Mình mới mua chiếc tai nghe này tuần trước mà nó đã dở chứng rồi — cái này có nằm trong diện bảo hành không bạn? → **I only bought these headphones last week and they're already acting up — is this covered under warranty?**
+3. Mình mới mua chiếc tai nghe này tuần trước mà nó đã dở chứng rồi — cái này có nằm trong diện bảo hành không bạn? → **I only bought these headphones last week and they're already acting up — are they covered under warranty?**
 4. Bạn đổi giúp mình sang một cái mới nguyên hộp được không? → **Could we swap this out for a brand-new one?**
 5. Mình biết không phải lỗi của bạn, mình chỉ mong bạn hỗ trợ giúp mình giải quyết gọn chuyện này thôi. → **I know it's not your fault — I'd just really appreciate your help getting this sorted out.**
 

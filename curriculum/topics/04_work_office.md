@@ -34,18 +34,17 @@
   - **`I'm still getting up to speed on the codebase.`** `[Lịch sự / Công sở]` — *Mình vẫn đang trong quá trình nắm bắt hệ thống code.* *(Cực hữu ích trong 1–2 tháng đầu đi làm)*
 
 ### Hội thoại mẫu sát đời thật
-- **A (Đồng nghiệp mới - Linh):** Hey, I don't think we've met yet — I'm Linh, I just joined last Monday. *(Chào bạn, hình như tụi mình chưa gặp nhau — mình là Linh, mới vào thứ Hai tuần trước.)*
-- **B (Đồng nghiệp - Mark):** Oh, welcome aboard! I'm Mark. Which team are you on? *(Ồ, chào mừng bạn gia nhập nha! Mình là Mark. Bạn ở team nào thế?)*
-- **A (Linh):** Thanks! I'm on the Growth team as a product analyst. I'm still getting up to speed on everything, honestly. *(Cảm ơn nhé! Mình ở team Growth, làm product analyst. Nói thật là mình vẫn đang làm quen với mọi thứ.)*
-- **B (Mark):** Totally normal — the first couple weeks are always a blur. What are you working on right now? *(Bình thường mà — mấy tuần đầu lúc nào chẳng quay cuồng. Hiện tại bạn đang làm mảng nào rồi?)*
-- **A (Linh):** Mostly digging into user retention metrics. My day-to-day is gonna revolve around tracking funnel drop-offs and working closely with the PMs. How about you? *(Chủ yếu là đào sâu vào các chỉ số giữ chân người dùng. Công việc hằng ngày của mình sẽ xoay quanh việc theo dõi tỷ lệ rớt phễu và phối hợp sát với mấy bạn PM. Còn bạn thì sao?)*
-- **B (Mark):** I lead the checkout squad on the engineering side. Right now we're knee-deep in a payment gateway upgrade, so we'll definitely be crossing paths soon! *(Mình lead nhóm thanh toán bên kỹ thuật. Hiện tụi mình đang ngập đầu nâng cấp cổng thanh toán, nên chắc chắn sớm muộn gì tụi mình cũng làm việc chung đấy!)*
-- **A (Linh):** Oh awesome, I'll make sure to reach out once I have some numbers ready. *(Tuyệt quá, khi nào có số liệu mình sẽ chủ động nhắn bạn ngay.)*
-- **B (Mark):** Sounds good! Feel free to ping me on Slack anytime if you need anything. *(Ok nha! Cần gì cứ nhắn mình trên Slack bất cứ lúc nào.)*
+- **A (Đồng nghiệp - Mark):** Hey, you must be Linh — welcome to the team! I'm Mark. Which squad are you on? *(Chào bạn, chắc bạn là Linh đúng không — chào mừng gia nhập team nha! Mình là Mark. Bạn ở nhóm nào thế?)*
+- **B (Đồng nghiệp mới - Linh):** Oh, hi Mark! Thanks so much! I'm on the Growth team as a product analyst — I just joined last Monday, so I'm still getting up to speed on everything, honestly. *(Ồ, chào Mark! Cảm ơn bạn nhiều nhé! Mình ở team Growth, làm product analyst — mới vào thứ Hai tuần trước nên nói thật là mình vẫn đang làm quen với mọi thứ.)*
+- **A (Mark):** Totally normal — the first couple weeks are always a blur. What are you working on right now? *(Bình thường mà — mấy tuần đầu lúc nào chẳng quay cuồng. Hiện tại bạn đang làm mảng nào rồi?)*
+- **B (Linh):** Mostly digging into user retention metrics. My day-to-day is gonna revolve around tracking funnel drop-offs and working closely with the PMs. How about you? *(Chủ yếu là đào sâu vào các chỉ số giữ chân người dùng. Công việc hằng ngày của mình sẽ xoay quanh việc theo dõi tỷ lệ rớt phễu và phối hợp sát với mấy bạn PM. Còn bạn thì sao?)*
+- **A (Mark):** I lead the checkout squad on the engineering side. Right now we're knee-deep in a payment gateway upgrade, so we'll definitely be crossing paths soon! *(Mình lead nhóm thanh toán bên kỹ thuật. Hiện tụi mình đang ngập đầu nâng cấp cổng thanh toán, nên chắc chắn sớm muộn gì tụi mình cũng làm việc chung đấy!)*
+- **B (Linh):** Oh awesome, I'll make sure to reach out once I have some numbers ready. *(Tuyệt quá, khi nào có số liệu mình sẽ chủ động nhắn bạn ngay.)*
+- **A (Mark):** Sounds good! Feel free to ping me on Slack anytime if you need anything. *(Ok nha! Cần gì cứ nhắn mình trên Slack bất cứ lúc nào.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`I don't think we've met yet`** → nghe như **`/aɪ doʊn θɪŋk wiːv mɛtʃɛt/` — "I don' think we've met-chet"** — *Âm `/t/` cuối `don't` bị nuốt; `met` + `yet` đồng hóa `/t/ + /j/` thành `/tʃ/` ("chet").*
-- **`What are you working on`** → nghe như **`/wʌɾəjə wɜːrkɪŋ ɑːn/` — "whaddaya workin' on"** — *`What are you` rút gọn cực nhanh thành "whaddaya"; đuôi `-ing` trong lời nói tự nhiên hay nhẹ thành `-in'`.*
+- **`getting up to speed`** → nghe như **`/ɡɛɾɪn ʌp tə spiːd/` — "geddin' up ta speed"** — *Âm `/t/` giữa nguyên âm trong `getting` biến thành flap T `/ɾ/`, đuôi `-ing` lướt thành `/n/`, còn `to` giảm thành `/tə/` ("ta").*
+- **`What are you working on`** → nghe như **`/wʌɾəjə wɜːrkɪn ɑːn/` — "whaddaya workin' on"** — *`What are you` rút gọn cực nhanh thành "whaddaya"; đuôi `-ing` trong lời nói tự nhiên hay nhẹ thành `-in'` (`/n/`).*
 - **`is gonna revolve around`** → nghe như **`/ɪz gənə rɪˈvɑːlv əˈraʊnd/` — "iz gunna revolv-around"** — *`going to` đọc lướt thành `gonna`; âm `/v/` cuối `revolve` nối mượt sang nguyên âm đầu của `around`.*
 - **`couple weeks`** → nghe như **`/kʌpl wiːks/` — "cupple weeks"** — *Trong tiếng Anh-Mỹ khẩu ngữ, người bản xứ thường bỏ hẳn chữ `of` trong `a couple of weeks`.*
 
@@ -102,9 +101,9 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`tell me a bit about`** → nghe như **`/tɛl mi ə bɪɾəbaʊt/` — "tell me a bid-about"** — *Âm `/t/` của `bit` đứng giữa hai nguyên âm biến thành âm vỗ lưỡi `/ɾ/` (flap T) giống chữ `đ` nhẹ, nối liền sang `about`.*
-- **`what did you end up`** → nghe như **`/wʌdʒu ɛndʌp/` — "whadju end-up"** — *`what did you` trong tốc độ thật rút gọn cực mạnh thành "whadju" hoặc "whaddaya".*
+- **`what did you end up`** → nghe như **`/wʌdʒə ɛndʌp/` — "whadju / whadja end-up"** — *`what did you` trong tốc độ thật rút gọn cực mạnh thành "whadju" hoặc "whadja" (`/wʌdʒə/`).*
 - **`could you walk me through`** → nghe như **`/kʊdʒə wɔːk mi θruː/` — "couldja walk me through"** — *`could` + `you` đồng hóa `/d/ + /j/` thành `/dʒ/` ("couldja").*
-- **`first 90 days`** → nghe như **`/fɜːrs naɪnɾi deɪz/` — "firs' nine-dy days"** — *Âm `/t/` cuối `first` bị nuốt khi đứng trước phụ âm `/n/`; âm `/t/` trong `ninety` giọng Mỹ thường đọc lướt thành `/ɾ/` hoặc nuốt nhẹ ("nine-dy").*
+- **`first 90 days`** → nghe như **`/fɜːrs ˈnaɪni deɪz/` — "firs' nine-ee days"** — *Âm `/t/` cuối `first` bị nuốt khi đứng trước phụ âm `/n/`; âm `/t/` sau `/n/` trong `ninety` giọng Mỹ thường bị nuốt hẳn, nghe thành "nine-ee".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
 - ❌ **I am a hard-working person, I can work under high pressure.** → ✅ **I'm comfortable owning tight turnarounds — for instance, last quarter I...** — *Tự khen chung chung bằng tính từ suông không có sức thuyết phục trong phỏng vấn phương Tây. Nguyên tắc vàng là "Show, don't tell" — đưa ví dụ cụ thể thay vì liệt kê tính từ.*
@@ -155,7 +154,7 @@
 - **A (Sarah):** Gotcha, I'll follow up with Jenny right after this call and loop you in. Anything else? *(Hiểu rồi, ngay sau cuộc họp này mình sẽ nhắc Jenny và kéo bạn vào trao đổi chung luôn. Còn gì nữa không?)*
 - **B (Minh):** Nope, that's pretty much it — no other blockers on my end. I'll pass it over to Alex. *(Không, cơ bản vậy thôi — phía mình không còn vướng gì khác. Mình chuyển lượt cho Alex nhé.)*
 - **C (Alex):** Thanks Minh! Yesterday I ran into a weird caching issue that ate up most of my afternoon, so the analytics endpoint might slip to tomorrow morning. Minh, mind if we take a quick look offline after stand-up? *(Cảm ơn Minh! Hôm qua mình đụng phải lỗi bộ nhớ đệm khá dị, ngốn hết cả buổi chiều, nên phần endpoint phân tích có thể trễ sang sáng mai. Minh ơi, lát họp xong mình với bạn xem nhanh riêng chút được không?)*
-- **B (Minh):** Yeah, totally — just shoot me a huddle invite whenever you're ready. *(Được quá đi chứ — lúc nào sẵn sàng cứ gửi lời mời gọi nhanh cho mình nhé.)*
+- **B (Minh):** Yeah, totally — just ping me when you're ready to huddle. *(Được quá đi chứ — lúc nào sẵn sàng cứ nhắn mình để gọi nhanh nhé.)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`wanna kick us off`** → nghe như **`/wɑːnə kɪkəs ɔːf/` — "wanna kick-us-off"** — *`want to` rút thành `wanna`; cả cụm `kick us off` nối liền thành một hơi không ngắt.*
@@ -216,8 +215,8 @@
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
 - **`got a quick sec`** → nghe như **`/gɑːɾə kwɪk sɛk/` — "gotta quick sec"** — *`got a` đọc nhanh thành "gotta" với âm flap T `/ɾ/`; `sec` là cách nói rút gọn cực phổ biến của `second`.*
-- **`wanted to double-check`** → nghe như **`/wɑːnɪɾə dʌbl tʃɛk/` — "wanni-da double-check"** — *`wanted to` trong tốc độ nói nhanh giảm âm `/t/` thành "wanna" hoặc "wanni-da".*
-- **`kind of / sort of / a tiny bit of`** → nghe như **`/ə taɪni bɪɾə/` — "a tiny bidda"** — *`bit of` nối liền và giảm `of` thành `/ə/`, nghe như "bidda".*
+- **`wanted to double-check`** → nghe như **`/ˈwɑːnɪɾə dʌbl tʃɛk/` — "wanni-da double-check"** — *`wanted to` trong tốc độ nói nhanh nuốt `/t/` sau `/n/` và biến `/t/` của `to` thành flap T `/ɾ/`, nghe mượt như "wanni-da".*
+- **`a tiny bit of`** → nghe như **`/ə taɪni bɪɾə/` — "a tiny bidda"** — *`bit of` nối liền với flap T `/ɾ/` và giảm `of` thành `/ə/`, nghe như "bidda".*
 - **`loop him in`** → nghe như **`/luːpɪmɪn/` — "loop-im-in"** — *Âm `/h/` ở đầu `him` bị nuốt hoàn toàn (H-dropping) khi không nhấn trọng âm, nối liền thành một từ "loop-im-in".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
@@ -263,7 +262,7 @@
 
 ### Hội thoại mẫu sát đời thật
 - **A (Tech Lead - Thảo):** Hey everyone, thanks for hopping on. Can everyone see my screen okay? *(Chào mọi người, cảm ơn đã vào họp nhé. Mọi người thấy màn hình mình ổn cả không?)*
-- **B (Stakeholder - Tom):** Yep, loud and clear! *(Thấy rõ lắm nha!)*
+- **B (Stakeholder - Tom):** Yep, looks good! *(Thấy rõ lắm nha!)*
 - **A (Thảo):** Awesome. So today I'm gonna walk you through the new reporting dashboard we built this sprint. Feel free to jump in with questions as I go. *(Tuyệt. Hôm nay mình sẽ dẫn mọi người xem qua bảng báo cáo mới tụi mình làm trong sprint này. Cứ thoải mái hỏi ngang trong lúc mình nói nhé.)*
 - **A (Thảo):** Before, users had to export a CSV just to compare monthly revenue. Now, as you can see here, you can toggle the date range right on the chart and it updates in real time. *(Trước đây người dùng phải xuất file CSV chỉ để so sánh doanh thu tháng. Giờ như mọi người thấy, chỉ cần gạt khung thời gian ngay trên biểu đồ là nó cập nhật tức thì luôn.)*
 - **B (Tom):** Oh, that's way cleaner. Quick question, though — what happens if someone pulls data for a full year? Does it lag at all? *(Ồ, gọn hơn hẳn đấy. Hỏi nhanh chút — nếu ai đó kéo dữ liệu cả một năm thì sao? Có bị giật lag gì không?)*
@@ -272,9 +271,9 @@
 - **A (Thảo):** Totally valid point — let me jot that down right now. Anything else jump out at anyone? *(Góp ý rất chuẩn — để mình ghi lại ngay. Mọi người còn thấy điểm nào cấn nữa không?)*
 
 ### Giải mã nối âm & nói lướt (Nghe tốc độ thật)
-- **`thanks for hopping on`** → nghe như **`/θæŋks fər hɑːpɪŋ ɑːn/` — "thanks fer hoppin'-on"** — *`for` giảm thành `/fər/` ("fer"); `hopping on` nối liền thành một cụm.*
+- **`thanks for hopping on`** → nghe như **`/θæŋks fər hɑːpɪn ɑːn/` — "thanks fer hoppin'-on"** — *`for` giảm thành `/fər/` ("fer"); `hopping on` nối liền và lướt đuôi `-ing` thành `-in'` (`/n/`).*
 - **`what happens if`** → nghe như **`/wʌt hæpənzɪf/` — "what happens-if"** — *Âm `/z/` cuối `happens` nối thẳng sang `if` không có khoảng nghỉ.*
-- **`ironing out`** → nghe như **`/aɪərnɪŋ aʊt/` — "eye-urnin'-out"** — *Chú ý từ `iron` KHÔNG đọc là "ai-rờn" mà đọc là `/ˈaɪərn/` ("ai-ờn", câm chữ `r` theo vị trí viết).*
+- **`ironing out`** → nghe như **`/aɪərnɪn aʊt/` — "eye-urnin'-out"** — *Chú ý từ `iron` KHÔNG đọc là "ai-rờn": giọng Mỹ phát âm `/ˈaɪərn/` (đảo vị trí âm `r` ra sau `/ə/`), chỉ giọng Anh-Anh (`/ˈaɪən/`) mới câm chữ `r`.*
 - **`let me jot that down`** → nghe như **`/lɛmi dʒɑːt ðæt daʊn/` — "lemme jot that down"** — *`let me` trong khẩu ngữ bản xứ 90% được rút gọn thành "lemme".*
 
 ### Bẫy thường gặp của người Việt & Văn hóa giao tiếp
