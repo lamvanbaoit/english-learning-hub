@@ -23,18 +23,18 @@ PILLARS = [
     {
         "id": "p1",
         "icon": "🤝",
-        "label": "Kết nối & Đời sống cá nhân",
+        "label": "Kết nối, Văn hóa & Cá nhân",
         "short": "Kết nối",
-        "topics": [1, 2, 3, 10, 16],
-        "desc": "Chào hỏi, gia đình, sinh hoạt hằng ngày, sở thích và hẹn hò xã giao tự nhiên.",
+        "topics": [1, 2, 3, 10, 16, 21],
+        "desc": "Chào hỏi, gia đình, sinh hoạt, sở thích, hẹn hò, văn hóa lễ hội, quà tặng và giới thiệu quê hương.",
     },
     {
         "id": "p2",
         "icon": "🛍️",
-        "label": "Dịch vụ & Thường nhật",
+        "label": "Dịch vụ, Thường nhật & CSKH",
         "short": "Dịch vụ",
-        "topics": [5, 6, 11, 12, 14],
-        "desc": "Ăn uống nhà hàng, mua sắm, thời tiết, nhà ở và tài chính ngân hàng.",
+        "topics": [5, 6, 11, 12, 14, 20],
+        "desc": "Ăn uống, mua sắm, thời tiết, nhà ở, ngân hàng, khiếu nại CSKH, thủ tục và sự cố công nghệ hằng ngày.",
     },
     {
         "id": "p3",
@@ -46,11 +46,19 @@ PILLARS = [
     },
     {
         "id": "p4",
+        "icon": "🧠",
+        "label": "Ngữ dụng Nền, Cảm xúc & Tư duy",
+        "short": "Ngữ dụng",
+        "topics": [19, 22, 18, 13],
+        "desc": "Cứu nguy hội thoại khi bí từ, mô tả đồ vật, ranh giới lịch sự, sự cố vặt, phản biện và học tập.",
+    },
+    {
+        "id": "p5",
         "icon": "💼",
-        "label": "Công sở, Học tập & Tư duy",
+        "label": "Công sở Toàn cầu & Sự nghiệp",
         "short": "Công sở",
-        "topics": [4, 13, 15, 18],
-        "desc": "Công việc văn phòng/IT, học tập, điện thoại/họp online và thảo luận phản biện.",
+        "topics": [4, 15, 23, 24],
+        "desc": "Từ Junior/Mid đến Senior/Lead: Stand-up, họp online, 1-on-1, Feedback khó, Pushback, BLUF & Q&A.",
     },
 ]
 
@@ -58,6 +66,7 @@ TOPIC_ICONS = {
     1: "👋", 2: "👨‍👩‍👧‍👦", 3: "⏰", 4: "💼", 5: "🍽️", 6: "🛒",
     7: "✈️", 8: "🗺️", 9: "🩺", 10: "🎬", 11: "🌦️", 12: "🏠",
     13: "🎓", 14: "💳", 15: "📞", 16: "💬", 17: "🚨", 18: "💡",
+    19: "🛟", 20: "🛠️", 21: "🎉", 22: "🎭", 23: "🚀", 24: "🎯",
 }
 
 
