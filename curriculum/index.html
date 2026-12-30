@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Giáo Trình Giao Tiếp Bản Xứ (18 Chủ Đề · 90 Tình Huống) — English Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261230-1" />
+  <link rel="stylesheet" href="../shared/theme.css?v=20261227-6" />
+  <script src="../shared/sync.js?v=20261230-1"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a class="btn icon" href="../index.html" title="Về English Learning Hub">🏠</a>
+      <button class="btn icon mobile-only" id="menuBtn" type="button" title="Danh sách chủ đề">☰</button>
+      <span class="brand-title">🗣️ Giáo Trình Giao Tiếp Bản Xứ</span>
+      <span class="badge" id="countBadge">18 chủ đề · 90 tình huống</span>
+    </div>
+    <div class="top-actions">
+      <span id="syncSlot"></span>
+      <button class="btn" id="accentBtn" type="button" title="Đổi giọng đọc Anh-Mỹ / Anh-Anh">🇺🇸 US</button>
+      <button class="btn" id="themeBtn" type="button" title="Đổi giao diện sáng / tối">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <div class="pillar-switch" id="pillarSwitch" role="tablist" aria-label="Lọc theo trụ cột giao tiếp">
+          <button class="pillar-btn active" type="button" data-pillar="all">Tất cả</button>
+          <button class="pillar-btn" type="button" data-pillar="p1" title="Kết nối & Đời sống cá nhân">🤝 Kết nối</button>
+          <button class="pillar-btn" type="button" data-pillar="p2" title="Dịch vụ & Thường nhật">🛍️ Dịch vụ</button>
+          <button class="pillar-btn" type="button" data-pillar="p3" title="Di chuyển, Du lịch & Khẩn cấp">✈️ Di chuyển</button>
+          <button class="pillar-btn" type="button" data-pillar="p4" title="Công sở, Học tập & Tư duy">💼 Công sở</button>
+        </div>
+
+        <input id="search" type="search" placeholder="🔍 Tìm tình huống, cụm bản xứ, nối âm… (phím /)" autocomplete="off" />
+
+        <div class="filters" id="statusFilters">
+          <button class="chip active" type="button" data-filter="all">Tất cả</button>
+          <button class="chip" type="button" data-filter="todo">⚪ Chưa xong</button>
+          <button class="chip" type="button" data-filter="done">✅ Đã xong</button>
+          <button class="chip" type="button" data-filter="fav">⭐</button>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <span id="progressText">0/90 tình huống</span>
+        </div>
+      </div>
+
+      <nav class="list" id="list"></nav>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <main class="main">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <button class="btn roadmap-btn" id="roadmapBtn" type="button" title="Xem tổng quan giáo trình & 5 quy luật nối âm">🎯 Lộ trình</button>
+          <button class="btn" id="prevBtn" type="button" title="Chủ đề trước (←)">← Trước</button>
+          <button class="btn" id="nextBtn" type="button" title="Chủ đề tiếp (→)">Tiếp →</button>
+          <select id="tocSelect" class="toc-select" title="Đi nhanh tới tình huống trong chủ đề" hidden></select>
+        </div>
+        <div class="toolbar-right">
+          <button class="btn" id="hideEnBtn" type="button" title="Ẩn câu tiếng Anh ở bảng nhẩm phản xạ" hidden>🙈 Ẩn đáp án EN</button>
+          <button class="btn" id="favBtn" type="button" title="Đánh dấu chủ đề yêu thích" hidden>☆</button>
+          <button class="btn" id="doneAllBtn" type="button" title="Đánh dấu hoàn thành cả 5 tình huống của chủ đề này" hidden>⚪ Xong chủ đề</button>
+        </div>
+      </div>
+
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js?v=20261230-1"></script>
+  <script src="app.js?v=20261230-1"></script>
+</body>
+</html>
