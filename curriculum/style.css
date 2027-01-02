@@ -370,19 +370,53 @@ select, .btn, .chip {
 .qa-section .qa-answer {
   color: var(--primary);
 }
-body.hide-en .qa-section .qa-answer {
-  filter: blur(6px);
-  user-select: none;
-  cursor: pointer;
-  background: var(--subtle);
-  border-radius: 5px;
-  padding: 0 6px;
-  transition: filter 0.15s;
+.drill-section .answer {
+  color: var(--primary);
 }
-body.hide-en .qa-section .qa-answer.revealed {
-  filter: none;
-  user-select: text;
+
+/* Ẩn toàn bộ tiếng Anh (mọi mục trong bài) khi bật chế độ 🙈 Ẩn tiếng Anh */
+body.hide-en .doc .en-blur {
+  display: inline;
+  background: var(--subtle);
+  border: 1px dashed var(--border-strong);
+  border-radius: 6px;
+  padding: 0 5px;
+  color: transparent !important;
+  text-shadow: 0 0 9px color-mix(in srgb, var(--text) 52%, transparent);
+  cursor: pointer;
+  user-select: none;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: color 0.15s, text-shadow 0.15s, background 0.15s, border-color 0.15s;
+}
+body.hide-en .doc .en-blur * {
+  color: transparent !important;
+  background: transparent !important;
+  text-shadow: inherit;
+}
+body.hide-en .doc .en-blur:hover {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+body.hide-en .doc .en-blur.revealed {
+  color: inherit !important;
+  text-shadow: none;
   background: transparent;
+  border-color: transparent;
+  padding: 0;
+  user-select: auto;
+}
+body.hide-en .doc .en-blur.revealed * {
+  color: inherit !important;
+  text-shadow: none;
+}
+body.hide-en .doc .en-blur.revealed code {
+  background: var(--code-bg) !important;
+  color: var(--code-text) !important;
+}
+body.hide-en .doc .en-blur.revealed:hover {
+  background: var(--primary-soft);
+  border-radius: 4px;
 }
 
 .drill-section ol {
@@ -406,21 +440,6 @@ body.hide-en .qa-section .qa-answer.revealed {
 .drill-section .q { font-weight: 600; color: var(--text); }
 .drill-section .arrow { color: var(--muted); font-weight: 700; }
 .drill-section .answer { color: var(--primary); }
-
-body.hide-en .drill-section .answer {
-  filter: blur(6px);
-  user-select: none;
-  cursor: pointer;
-  background: var(--subtle);
-  border-radius: 5px;
-  padding: 0 6px;
-  transition: filter 0.15s;
-}
-body.hide-en .drill-section .answer.revealed {
-  filter: none;
-  user-select: text;
-  background: transparent;
-}
 
 /* Roadmap grid */
 .roadmap-grid {

@@ -24,6 +24,32 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
 
+  const VN_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
+  const SKIP_TOKENS = new Set([
+    "US", "UK", "AU", "EU", "VN", "IT", "PM", "PMs", "HR", "AI", "UI", "UX", "QA", "PR", "QR",
+    "SIM", "eSIM", "ID", "PIN", "OTP", "2FA", "SMS", "GPS", "ETA", "VIP", "CEO", "VP", "IC",
+    "ROI", "KPI", "OKR", "SLA", "API", "APIs", "URL", "PDF", "FAQ", "DMV", "NHS", "GP", "ER",
+    "ICU", "ATM", "IBAN", "SWIFT", "APR", "VAT", "GST", "BST", "GMT", "UTC", "EST", "PST",
+    "NYC", "AFL", "NRL", "NBA", "NFL", "TV", "BBQ", "BYOB", "RSVP", "BLUF", "SBI", "STAR",
+    "OK", "A1", "A2", "B1", "B2", "C1", "C2", "US/UK", "UK/US", "A1–B1", "A1–B2", "A2–B2",
+    "A2–C1", "B1–B2", "B1–C1", "B2–C1", "1-on-1", "1-on-1s", "401(k)", "Q&A", "Wi-Fi", "Zoom",
+    "Slack", "Teams", "LinkedIn", "Netflix", "YouTube", "Google", "Apple", "Uber", "Grab",
+  ]);
+
+  function isEnglishText(raw) {
+    const s = String(raw || "").trim();
+    if (!s || VN_RE.test(s)) return false;
+    if (!/[A-Za-z]{2,}/.test(s)) return false;
+    const stripped = s.replace(/^[("'“‘[\s]+|[)"'”’\].,!?;:\s]+$/g, "");
+    if (!stripped || SKIP_TOKENS.has(stripped)) return false;
+    // Bỏ qua chuỗi chỉ là mã ngắn kiểu 2–3 ký tự viết hoa (VD: "A/B", "US/AU")
+    if (/^[A-Z0-9/–-]{1,6}$/.test(stripped)) return false;
+    return true;
+  }
+
+  const wrapEn = (html, extraClass) =>
+    `<span class="en-blur${extraClass ? " " + extraClass : ""}" title="Bấm để hiện/ẩn">${html}</span>`;
+
   const TOTAL_SITS = TOPICS.reduce((acc, t) => acc + t.situations.length, 0);
   TOPICS.forEach((t) => {
     t.search = norm(
@@ -35,6 +61,7 @@
   const LS_DONE = "curriculum_done_sits";
   const LS_FAV = "curriculum_favs";
   const LS_CUR = "curriculum_current";
+  const LS_HIDE_EN = "curriculum_hide_en";
 
   const loadSet = (k) => {
     try {
@@ -54,7 +81,16 @@
   let curFilter = "all";
   let query = "";
   let currentId = localStorage.getItem(LS_CUR) || "roadmap";
-  let hideEn = false;
+  let hideEn = localStorage.getItem(LS_HIDE_EN) === "1";
+
+  function applyHideEn() {
+    document.body.classList.toggle("hide-en", hideEn);
+    const btn = $("hideEnBtn");
+    if (btn) {
+      btn.classList.toggle("on", hideEn);
+      btn.textContent = hideEn ? "👁️ Hiện tiếng Anh" : "🙈 Ẩn tiếng Anh";
+    }
+  }
 
   // ---------- Toast ----------
   let toastTimer;
@@ -67,34 +103,165 @@
   }
 
   // ---------- Markdown Renderer ----------
-  function inline(s) {
-    s = esc(s);
-    const codes = [];
-    s = s.replace(/`([^`]+)`/g, (_, c) => {
-      codes.push(c);
-      return `\u0000${codes.length - 1}\u0000`;
+  // blurInlineEn = true -> tự động bọc mọi cụm tiếng Anh trong backtick, ngoặc kép, in nghiêng, in đậm thuần EN
+  function inline(s, blurInlineEn = false) {
+    const raw = String(s || "");
+    const slots = [];
+    const putSlot = (html) => {
+      slots.push(html);
+      return `\u0000${slots.length - 1}\u0000`;
+    };
+
+    // 1. Bảo vệ & bọc inline code (`...`)
+    let tmp = raw.replace(/`([^`]+)`/g, (_, c) => {
+      const codeHtml = `<code>${esc(c)}</code>`;
+      return putSlot(blurInlineEn && isEnglishText(c) ? wrapEn(codeHtml) : codeHtml);
     });
-    s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-    s = s.replace(/~~(.+?)~~/g, "<del>$1</del>");
-    s = s.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
-    s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
-    return s;
+
+    tmp = esc(tmp);
+
+    // 2. Bold (**...**)
+    tmp = tmp.replace(/\*\*(.+?)\*\*/g, (_, inner) => {
+      const plain = inner.replace(/\u0000\d+\u0000/g, "");
+      if (blurInlineEn && !inner.includes("\u0000")) {
+        if (isEnglishText(plain)) {
+          return putSlot(wrapEn(`<strong>${inner}</strong>`));
+        }
+        // Dạng: **This dish is very salty! (khi ý muốn khen đậm đà)**
+        const pm = inner.match(/^(.+?)\s*(\([^()]*\))\s*$/);
+        if (pm && VN_RE.test(pm[2]) && isEnglishText(pm[1])) {
+          return putSlot(`${wrapEn(`<strong>${pm[1]}</strong>`)} <strong>${pm[2]}</strong>`);
+        }
+      }
+      return `<strong>${inner}</strong>`;
+    });
+
+    // 3. Strikethrough
+    tmp = tmp.replace(/~~(.+?)~~/g, "<del>$1</del>");
+
+    // 4. Italic (*...*)
+    tmp = tmp.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, (_, pre, inner) => {
+      const plain = inner.replace(/<[^>]+>|\u0000\d+\u0000/g, "");
+      if (blurInlineEn && !inner.includes("\u0000") && !inner.includes("en-blur") && isEnglishText(plain)) {
+        return pre + putSlot(wrapEn(`<em>${inner}</em>`));
+      }
+      return `${pre}<em>${inner}</em>`;
+    });
+
+    // 5. Cụm tiếng Anh nằm trong dấu ngoặc kép ("...") chưa được bọc
+    if (blurInlineEn) {
+      tmp = tmp.replace(/&quot;([^&]{2,}?)&quot;/g, (full, inner) => {
+        const plain = inner.replace(/<[^>]+>|\u0000\d+\u0000|\[[^\]]*\]/g, "");
+        if (!inner.includes("\u0000") && !inner.includes("en-blur") && isEnglishText(plain)) {
+          return putSlot(`&quot;${wrapEn(inner)}&quot;`);
+        }
+        return full;
+      });
+    }
+
+    // 6. Khôi phục slots
+    return tmp.replace(/\u0000(\d+)\u0000/g, (_, idx) => slots[idx]);
+  }
+
+  // Tách chuỗi có bản dịch tiếng Việt nằm trong *(...)* (hỗ trợ ngoặc đơn lồng nhau)
+  function renderEnWithVnParens(raw, extraClass) {
+    let html = "";
+    let buf = "";
+    const flushEn = () => {
+      const lead = buf.match(/^\s*/)[0];
+      const trail = buf.match(/\s*$/)[0];
+      const core = buf.trim();
+      if (core) {
+        html += lead + (/[A-Za-z]{2,}/.test(core) ? wrapEn(inline(core, false), extraClass) : inline(core, true)) + trail;
+      } else {
+        html += buf;
+      }
+      buf = "";
+    };
+
+    let i = 0;
+    while (i < raw.length) {
+      if (raw[i] === "*" && raw[i + 1] === "(") {
+        let depth = 1;
+        let j = i + 2;
+        while (j < raw.length && depth > 0) {
+          if (raw[j] === "(") depth++;
+          else if (raw[j] === ")") depth--;
+          j++;
+        }
+        if (depth === 0) {
+          const closeEnd = raw[j] === "*" ? j + 1 : j;
+          const inner = raw.slice(i + 2, j - 1);
+          if (VN_RE.test(inner) || closeEnd >= raw.trimEnd().length) {
+            flushEn();
+            html += `<em>(${inline(inner, true)})</em>`;
+            i = closeEnd;
+            continue;
+          }
+        }
+      }
+      buf += raw[i++];
+    }
+    flushEn();
+    return html;
+  }
+
+  function renderCompareCell(cell) {
+    // Tách ghi chú tiếng Việt ở cuối trong (...) nếu có, VD: "Long time no see. (dùng trong cuộc họp trang trọng)"
+    const m = cell.match(/^(.+?)\s*(\([^()]*\))\s*$/);
+    if (m && VN_RE.test(m[2]) && isEnglishText(m[1])) {
+      return wrapEn(inline(m[1], false)) + " " + inline(m[2], true);
+    }
+    if (isEnglishText(cell)) {
+      return wrapEn(inline(cell, false));
+    }
+    return inline(cell, true);
   }
 
   function renderDrillItem(raw) {
     const idx = raw.indexOf("→");
-    if (idx === -1) return inline(raw);
+    if (idx === -1) return inline(raw, true);
     const vi = raw.slice(0, idx).trim();
     const en = raw.slice(idx + 1).trim();
-    return `<span class="q">${inline(vi)}</span><span class="arrow">→</span><span class="answer" title="Bấm để hiện/ẩn">${inline(en)}</span>`;
+    return `<span class="q">${inline(vi, true)}</span><span class="arrow">→</span>${wrapEn(inline(en, false), "answer")}`;
+  }
+
+  function renderDialogueItem(raw) {
+    const m = raw.match(/^(\*\*[^*]+:\*\*)\s*(.+)$/);
+    if (!m) return renderEnWithVnParens(raw);
+    return `${inline(m[1], false)} ${renderEnWithVnParens(m[2])}`;
+  }
+
+  function renderPhoneticsItem(raw) {
+    // Dạng: **`Phrase`** → nghe như **`/ipa/` ("respelling")** — *Giải thích*
+    const m = raw.match(/^(\*\*`[^`]+`\*\*)\s*(→\s*nghe như\s*)(.+?)(\s+—\s+)(.+)$/);
+    if (m) {
+      return `${wrapEn(inline(m[1], false))} ${esc(m[2])}${wrapEn(inline(m[3], false))}${esc(m[4])}${inline(m[5], true)}`;
+    }
+    return inline(raw, true);
+  }
+
+  function renderPhraseSub(sub) {
+    // Dạng: **`English phrase`** `[Tag]` — *Nghĩa Việt* *(Ghi chú)*
+    const m = sub.match(/^(\*\*`[^`]+`\*\*)(.*)$/);
+    if (m) {
+      return `${wrapEn(inline(m[1], false))}${inline(m[2], true)}`;
+    }
+    return inline(sub, true);
+  }
+
+  function renderQaTop(raw) {
+    const m = raw.match(/^(\*\*Q:\*\*)\s*(.+)$/);
+    if (!m) return inline(raw, true);
+    return `${inline(m[1], false)} ${renderEnWithVnParens(m[2])}`;
   }
 
   function renderQaSub(sub) {
     const m = sub.match(/^(\*\*A\d?:\*\*)\s*(.+)$/);
     if (m) {
-      return `${inline(m[1])} <span class="qa-answer" title="Bấm để hiện/ẩn">${inline(m[2])}</span>`;
+      return `${inline(m[1], false)} ${renderEnWithVnParens(m[2], "qa-answer")}`;
     }
-    return inline(sub);
+    return inline(sub, true);
   }
 
   const isTopItem = (l, ordered) => (ordered ? /^\d+\.\s/.test(l) : /^[-*]\s/.test(l));
@@ -142,12 +309,21 @@
     items.forEach((it) => {
       let inner;
       if (mode === "drill") inner = renderDrillItem(it.h);
-      else if (/^\[ \]\s+/.test(it.h)) inner = `<span class="chk-box">☐</span> ` + inline(it.h.slice(4));
-      else if (/^\[x\]\s+/i.test(it.h)) inner = `<span class="chk-box">☑</span> ` + inline(it.h.slice(4));
-      else inner = inline(it.h);
+      else if (mode === "dialogue") inner = renderDialogueItem(it.h);
+      else if (mode === "phonetics") inner = renderPhoneticsItem(it.h);
+      else if (mode === "qa") inner = renderQaTop(it.h);
+      else if (/^\[ \]\s+/.test(it.h)) inner = `<span class="chk-box">☐</span> ` + inline(it.h.slice(4), true);
+      else if (/^\[x\]\s+/i.test(it.h)) inner = `<span class="chk-box">☑</span> ` + inline(it.h.slice(4), true);
+      else inner = inline(it.h, true);
       html += "<li>" + inner;
       if (it.subs.length) {
-        html += "<ul>" + it.subs.map((s) => `<li>${mode === "qa" ? renderQaSub(s) : inline(s)}</li>`).join("") + "</ul>";
+        html += "<ul>" + it.subs.map((s) => {
+          if (mode === "qa") return `<li>${renderQaSub(s)}</li>`;
+          if (mode === "phrases") return `<li>${renderPhraseSub(s)}</li>`;
+          if (mode === "dialogue") return `<li>${renderDialogueItem(s)}</li>`;
+          if (/^\[ \]\s+/.test(s)) return `<li><span class="chk-box">☐</span> ${inline(s.slice(4), true)}</li>`;
+          return `<li>${inline(s, true)}</li>`;
+        }).join("") + "</ul>";
       }
       html += "</li>";
     });
@@ -168,11 +344,11 @@
       .map((c) => c.replace(/\u0001/g, "|").trim());
   }
 
-  function renderMarkdown(src) {
+  function renderMarkdown(src, enableHideEn = true) {
     const lines = src.replace(/\r/g, "").split("\n");
     let html = "";
     let i = 0;
-    let mode = "normal"; // normal | drill | dialogue | qa
+    let mode = "normal"; // normal | compare | phrases | dialogue | phonetics | traps | drill | qa
 
     while (i < lines.length) {
       const line = lines[i];
@@ -182,19 +358,32 @@
       if ((m = line.match(/^(#{1,4})\s+(.*)$/))) {
         const lvl = m[1].length;
         const text = m[2].trim();
+        if (lvl === 1) {
+          mode = "normal";
+          const tm = enableHideEn && text.match(/^(.+?)\s*(\([^()]*\))\s*$/);
+          if (tm && isEnglishText(tm[2])) {
+            html += `<h1>${inline(tm[1], false)} ${wrapEn(inline(tm[2], false))}</h1>`;
+          } else {
+            html += `<h1>${inline(text, false)}</h1>`;
+          }
+          i++;
+          continue;
+        }
         if (lvl === 2) {
           if (/^Bộ Câu Hỏi/.test(text)) {
             mode = "qa";
-            html += `<div class="qa-heading" id="qa-section"><h2>❓ ${inline(text)}</h2></div>`;
+            html += `<div class="qa-heading" id="qa-section"><h2>❓ ${inline(text, false)}</h2></div>`;
             i++;
             continue;
           }
           mode = "normal";
-        } else if (lvl === 1) {
-          mode = "normal";
         } else if (lvl === 3) {
-          if (/Bảng nhẩm/.test(text)) mode = "drill";
+          if (/Sách giáo khoa/.test(text)) mode = "compare";
+          else if (/Cụm câu bản xứ/.test(text)) mode = "phrases";
           else if (/Hội thoại mẫu/.test(text)) mode = "dialogue";
+          else if (/Giải mã nối âm/.test(text)) mode = "phonetics";
+          else if (/Bẫy thường gặp/.test(text)) mode = "traps";
+          else if (/Bảng nhẩm/.test(text)) mode = "drill";
           else if (mode !== "qa") mode = "normal";
         }
 
@@ -203,11 +392,11 @@
           const sitId = "sit-" + sitMatch[1].replace(".", "-");
           const isDone = doneSits.has(sitId);
           html += `<div class="sit-heading ${isDone ? "is-done" : ""}" id="${sitId}">
-            <h2>${inline(text)}</h2>
+            <h2>${inline(text, false)}</h2>
             <button class="btn sit-done-btn ${isDone ? "on" : ""}" type="button" data-sit-done="${sitId}">${isDone ? "✅ Đã thuộc" : "⚪ Đánh dấu xong"}</button>
           </div>`;
         } else {
-          html += `<h${lvl}>${inline(text)}</h${lvl}>`;
+          html += `<h${lvl}>${inline(text, false)}</h${lvl}>`;
         }
         i++;
         continue;
@@ -225,7 +414,7 @@
           buf.push(lines[i].replace(/^\s*>\s?/, "").trim());
           i++;
         }
-        html += `<blockquote>${buf.filter(Boolean).map(inline).join("<br>")}</blockquote>`;
+        html += `<blockquote>${buf.filter(Boolean).map((l) => inline(l, enableHideEn)).join("<br>")}</blockquote>`;
         continue;
       }
 
@@ -240,14 +429,20 @@
           if (/^\s*\|?\s*:?-{2,}/.test(r)) return;
           const cells = splitRow(r);
           const tag = idx === 0 ? "th" : "td";
-          t += "<tr>" + cells.map((c) => `<${tag}>${inline(c).replace(/&lt;br&gt;/g, "<br>")}</${tag}>`).join("") + "</tr>";
+          t += "<tr>" + cells.map((c, ci) => {
+            let cellHtml;
+            if (idx === 0 || !enableHideEn) cellHtml = inline(c, false);
+            else if (mode === "compare" && ci < 2) cellHtml = renderCompareCell(c);
+            else cellHtml = inline(c, true);
+            return `<${tag}>${cellHtml.replace(/&lt;br&gt;/g, "<br>")}</${tag}>`;
+          }).join("") + "</tr>";
         });
         html += t + "</table></div>";
         continue;
       }
 
       if (/^\d+\.\s/.test(line) || /^[-*]\s/.test(line)) {
-        const r = parseList(lines, i, mode);
+        const r = parseList(lines, i, enableHideEn ? mode : "normal");
         html += r.html;
         i = r.i;
         continue;
@@ -262,7 +457,7 @@
         buf.push(lines[i].trim());
         i++;
       }
-      if (buf.length) html += `<p>${buf.map(inline).join("<br>")}</p>`;
+      if (buf.length) html += `<p>${buf.map((l) => inline(l, enableHideEn)).join("<br>")}</p>`;
       else i++;
     }
     return html;
@@ -367,7 +562,7 @@
       }).join("")}</div>`;
     });
 
-    content.innerHTML = `<div class="doc">${renderMarkdown(INTRO_MD)}<hr>${cardsHtml}</div>`;
+    content.innerHTML = `<div class="doc">${renderMarkdown(INTRO_MD, false)}<hr>${cardsHtml}</div>`;
     content.scrollTop = 0;
     renderSidebar();
   }
@@ -390,7 +585,7 @@
       (t.qaCount ? `<option value="qa-section">❓ Bộ Câu Hỏi Thường Hỏi (${t.qaCount} Q&amp;A)</option>` : "");
 
     $("hideEnBtn").hidden = false;
-    $("hideEnBtn").classList.toggle("on", hideEn);
+    applyHideEn();
     $("favBtn").hidden = false;
     $("favBtn").textContent = favs.has(t.id) ? "★ Yêu thích" : "☆ Yêu thích";
     $("favBtn").classList.toggle("fav-on", favs.has(t.id));
@@ -400,7 +595,7 @@
     $("doneAllBtn").textContent = allDone ? "✅ Đã xong chủ đề" : "⚪ Xong cả 5 tình huống";
     $("doneAllBtn").classList.toggle("on", allDone);
 
-    content.innerHTML = `<div class="doc">${renderMarkdown(t.md)}</div>`;
+    content.innerHTML = `<div class="doc">${renderMarkdown(t.md, true)}</div>`;
     renderSidebar();
 
     if (jumpSitId) {
@@ -459,9 +654,12 @@
 
   $("hideEnBtn").onclick = () => {
     hideEn = !hideEn;
-    document.body.classList.toggle("hide-en", hideEn);
-    $("hideEnBtn").classList.toggle("on", hideEn);
-    toast(hideEn ? "Đã ẩn đáp án EN (Q&A + Phản xạ) — bấm để hé lộ" : "Đã hiện tất cả đáp án EN");
+    localStorage.setItem(LS_HIDE_EN, hideEn ? "1" : "0");
+    if (!hideEn) {
+      document.querySelectorAll(".en-blur.revealed").forEach((el) => el.classList.remove("revealed"));
+    }
+    applyHideEn();
+    toast(hideEn ? "Đã ẩn toàn bộ tiếng Anh — bấm vào từng cụm để hé lộ" : "Đã hiện toàn bộ tiếng Anh");
   };
 
   $("favBtn").onclick = () => {
@@ -526,8 +724,8 @@
       return;
     }
 
-    const ans = e.target.closest(".drill-section .answer, .qa-section .qa-answer");
-    if (ans && hideEn) { ans.classList.toggle("revealed"); return; }
+    const blurEl = e.target.closest(".en-blur");
+    if (blurEl && hideEn) { blurEl.classList.toggle("revealed"); return; }
 
     const jumpBtn = e.target.closest("[data-jump-topic]");
     if (jumpBtn) {
@@ -556,11 +754,14 @@
   window.addEventListener("sync:applied", () => {
     doneSits = loadSet(LS_DONE);
     favs = loadSet(LS_FAV);
+    hideEn = localStorage.getItem(LS_HIDE_EN) === "1";
+    applyHideEn();
     if (currentId === "roadmap") renderRoadmap();
     else renderTopic(currentId);
   });
 
   // ---------- Init ----------
+  applyHideEn();
   const hash = (location.hash || "").slice(1);
   if (hash && hash !== "roadmap" && TOPICS.some((t) => t.id === hash)) {
     renderTopic(hash);
