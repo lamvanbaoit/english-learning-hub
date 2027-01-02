@@ -284,6 +284,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Hey, how's it going? *(Chào nhé, dạo này sao rồi?)*
+   - **A:** **Pretty good, thanks! How about you?** *(Cũng ổn lắm, cảm ơn nhé! Còn bạn thì sao?)*
+   - **A2:** **Can't complain! Busy as always — how's your day going?** *(Không có gì phàn nàn cả! Bận như mọi khi thôi — hôm nay của bạn thế nào?)*
+2. **Q:** What's up? *(Có gì mới không? / Sao rồi?)*
+   - **A:** **Not much, just grabbing some coffee. You?** *(Chẳng có gì mới, mình đang đi lấy ly cà phê thôi. Còn cậu?)*
+   - **A2:** **Same old, same old! How've you been?** *(Vẫn vậy thôi à! Dạo gần đây cậu sao rồi?)*
+3. **Q:** So, what do you do? *(Thế bạn làm nghề gì vậy?)*
+   - **A:** **I work in tech — I'm a product designer over at a startup here in town.** *(Mình làm bên mảng công nghệ — làm thiết kế sản phẩm ở một startup ngay trong thành phố.)*
+   - **A2:** **I'm in marketing, mostly handling digital campaigns. What about you?** *(Mình làm marketing, chủ yếu phụ trách các chiến dịch số. Còn bạn?)*
+4. **Q:** Where are you from? *(Bạn đến từ đâu thế?)*
+   - **A:** **I'm originally from Vietnam, though I've been based in Singapore for about two years.** *(Gốc mình ở Việt Nam, nhưng mình sống và làm việc ở Singapore được khoảng 2 năm rồi.)*
+   - **A2:** **I grew up in Hanoi, then moved down to Saigon for work.** *(Mình lớn lên ở Hà Nội, rồi chuyển vào Sài Gòn làm việc.)*
+5. **Q:** What brings you to the event tonight? *(Điều gì đưa bạn tới sự kiện tối nay vậy?)*
+   - **A:** **I'm just looking to meet more folks in the industry and see what everyone's working on.** *(Mình chỉ muốn gặp gỡ thêm anh em trong ngành và xem mọi người đang làm gì thôi.)*
+   - **A2:** **My colleague dragged me along, honestly — glad she did, though!** *(Nói thật là đồng nghiệp rủ rê mình đi cùng — cơ mà mừng là đã đi đấy!)*
+6. **Q:** How was your weekend? Get up to anything fun? *(Cuối tuần vừa rồi của bạn thế nào? Có làm gì vui không?)*
+   - **A:** **Pretty chill, honestly — just caught up with some friends and got some rest. How about yours?** *(Khá thư thả thôi — mình chỉ gặp gỡ mấy đứa bạn rồi nghỉ ngơi. Còn cuối tuần của bạn?)*
+   - **A2:** **Nothing major, just catching up on sleep and binging a new show. You?** *(Không có gì lớn đâu, chỉ ngủ bù với cày một bộ phim mới. Còn cậu?)*
+7. **Q:** Got any plans for the weekend? *(Cuối tuần này có kế hoạch gì chưa?)*
+   - **A:** **Thinking about doing a quick day trip if the weather holds up. What about you?** *(Đang tính đi chơi trong ngày nếu trời đẹp. Còn bạn thì sao?)*
+   - **A2:** **Honestly, zero plans — and I'm weirdly excited about it!** *(Thật lòng là chưa có kế hoạch gì cả — mà lại thấy háo hức lạ thường!)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** How's your week shaping up so far? *(Tuần này của bạn tới giờ diễn biến sao rồi?)*
+   - **Mẹo dùng:** Cực hợp để mở small talk trước cuộc họp hoặc lúc pha cà phê giữa tuần; người bản xứ thường đáp bằng nhịp độ công việc (*"Pretty hectic"* hoặc *"Cruising along"*).
+2. **Q:** Are you from around here, or did you move here for work? *(Bạn là người ở đây luôn hay chuyển tới đây làm việc vậy?)*
+   - **Mẹo dùng:** Hỏi câu này ngay sau khi làm quen để mở ra câu chuyện quê quán và trải nghiệm sống; họ thường kể khá hào hứng về nơi mình lớn lên.
+3. **Q:** Hey, have you met [Name]? *(Này, bạn đã gặp [Tên] chưa?)*
+   - **Mẹo dùng:** Dùng khi muốn chủ động làm cầu nối giới thiệu đồng nghiệp hoặc bạn bè đứng cạnh; đối phương thường đáp *"I don't think we have!"* rồi bắt tay làm quen ngay.
+4. **Q:** Sorry, did I pronounce your name right? *(Xin lỗi, mình đọc tên bạn vậy đúng chưa nhỉ?)*
+   - **Mẹo dùng:** Hỏi ngay lần đầu gặp người có tên lạ hoặc tên nước ngoài để ghi điểm tinh tế; họ sẽ rất vui vẻ chỉnh lại hoặc khen *"Spot on!"*.
+5. **Q:** Are you on LinkedIn? I'd love to stay in touch! *(Bạn có dùng LinkedIn không? Mình rất muốn giữ liên lạc!)*
+   - **Mẹo dùng:** Dùng ngay trước khi tạm biệt ở sự kiện networking hay tiệc công ty; người bản xứ thường đáp *"Yeah, for sure!"* và mở mã QR kết nối liền.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 01
 
 - **Checklist tự kiểm tra:**

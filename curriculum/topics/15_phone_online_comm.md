@@ -291,6 +291,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** May I ask who's calling, and what this is regarding? *(Cho mình hỏi ai đang gọi đến và bạn cần trao đổi về việc gì ạ?)*
+   - **A:** **Sure, this is Minh calling from Nova Tech regarding tomorrow's delivery.** *(Được chứ, mình là Minh gọi từ Nova Tech về đơn giao hàng ngày mai.)*
+   - **A2:** **Hi, it's Minh Nguyen — I'm just following up on the invoice I sent over Tuesday.** *(Chào bạn, mình là Minh Nguyễn — mình gọi hỏi thăm lại về hóa đơn đã gửi hôm thứ Ba.)*
+2. **Q:** Did I catch you at a bad time? *(Mình gọi có đúng lúc bạn đang bận không?)*
+   - **A:** **Not at all, I've got a few minutes — what's up?** *(Không bận chút nào, mình rảnh vài phút đây — có chuyện gì thế?)*
+   - **A2:** **Actually, I'm just walking into a meeting — can I give you a quick call back in an hour?** *(Thực ra mình đang chuẩn bị bước vào cuộc họp mất rồi — tầm một tiếng nữa mình gọi lại nhanh cho bạn được không?)*
+3. **Q:** She's tied up in a meeting right now — would you like to leave a message? *(Cô ấy đang kẹt họp lúc này rồi — bạn có muốn để lại lời nhắn không?)*
+   - **A:** **Yes, please! Could you just let her know I called and ask her to ring me back when she's free?** *(Có nhé! Bạn chỉ cần báo cô ấy là mình có gọi và rảnh thì gọi lại giúp mình nhé.)*
+   - **A2:** **No worries, I'll just shoot her a quick email instead. Thanks anyway!** *(Không sao đâu, để mình gửi nhanh cho cô ấy cái email vậy. Cảm ơn bạn nhé!)*
+4. **Q:** Sorry, you're breaking up a bit — could you spell that email out for me? *(Xin lỗi, tiếng bạn hơi bị giật — bạn đánh vần lại địa chỉ email đó giúp mình được không?)*
+   - **A:** **Sure, all lowercase: `minh` dot `le` underscore `92` at `gmail` dot `com` — that's M as in Mary.** *(Được chứ, viết thường hết nhé: `minh` chấm `le` gạch dưới `92` a-còng `gmail` chấm `com` — chữ M như Mary ấy.)*
+   - **A2:** **My bad, I've got awful reception here! Let me text it over to you right after we hang up.** *(Lỗi mình, sóng ở đây tệ quá! Để cúp máy xong mình nhắn tin gửi qua cho bạn ngay cho chắc.)*
+5. **Q:** Can everyone hear me okay and see my screen? *(Mọi người nghe mình rõ và thấy màn hình mình chia sẻ chưa?)*
+   - **A:** **Yep, loud and clear — and your screen looks great!** *(Rõ mồn một luôn — màn hình thấy nét lắm!)*
+   - **A2:** **We can hear you fine, though your screen's still loading on my end.** *(Nghe tiếng thì ổn rồi, nhưng bên mình màn hình vẫn đang quay tải.)*
+6. **Q:** Do you have anything to add before we wrap up the call? *(Trước khi kết thúc cuộc họp bạn có muốn bổ sung gì thêm không?)*
+   - **A:** **Nope, I'm all good on my end — thanks for putting this together!** *(Không đâu, bên mình rõ hết rồi — cảm ơn bạn đã tổ chức buổi họp nhé!)*
+   - **A2:** **Actually, one quick thing — could you drop that link in the chat before we hop off?** *(Thực ra còn một ý nhỏ — bạn thả giùm cái link đó vào khung chat trước khi tụi mình thoát họp được không?)*
+7. **Q:** Just circling back on my email — any updates on your end? *(Mình quay lại hỏi thăm email trước xíu — bên bạn có cập nhật gì mới chưa?)*
+   - **A:** **So sorry for the delay! I'm putting the finishing touches on it and will get it over to you by EOD.** *(Xin lỗi phản hồi hơi trễ nhé! Mình đang chỉnh nốt mấy chi tiết cuối và sẽ gửi qua trước cuối ngày.)*
+   - **A2:** **Thanks for the nudge — still waiting on one sign-off, so I should have an update for you tomorrow morning.** *(Cảm ơn đã nhắc nhé — mình vẫn đang chờ duyệt thêm một khâu nữa nên sáng mai sẽ báo lại bạn.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Hey, do you have a quick two minutes, or should I call back later? *(Này, bạn có rảnh tầm hai phút không, hay để lát nữa mình gọi lại?)*
+   - **Mẹo dùng:** Nói ngay 5 giây đầu khi gọi điện đột xuất; người bản xứ rất trân trọng phép lịch sự này và sẽ nói thẳng `"Go ahead!"` hoặc hẹn giờ gọi lại cực rõ.
+2. **Q:** When's a good time to reach you tomorrow? *(Ngày mai tầm mấy giờ thì tiện gọi cho bạn nhỉ?)*
+   - **Mẹo dùng:** Dùng khi đối phương báo đang bận không nghe máy được; họ thường chốt một khung giờ cụ thể để cả hai không bị chơi trò gọi nhỡ qua lại (`phone tag`).
+3. **Q:** Is that an "M" as in Mary, or an "N" as in Nancy? *(Chữ đó là "M" như Mary hay "N" như Nancy ạ?)*
+   - **Mẹo dùng:** Hỏi ngay khi nghe đánh vần tên, mã đặt chỗ hoặc email qua đường dây rè; đối phương sẽ xác nhận cực nhanh và đọc lại chuẩn xác từng ký tự.
+4. **Q:** Sorry to jump in — could I quickly chime in on that point? *(Xin lỗi đã xen ngang — mình có thể góp nhanh một ý vào chỗ đó được không?)*
+   - **Mẹo dùng:** Cứu cánh khi họp Zoom/Teams mà cuộc thảo luận đang trôi rất nhanh; người đang nói thường dừng lại thân thiện `"Oh, yeah, go for it!"` mà không hề thấy bị cắt lời vô duyên.
+5. **Q:** Does Friday afternoon work for you, or do you need more time on your end? *(Chiều thứ Sáu bạn có kịp không, hay bên bạn cần thêm thời gian?)*
+   - **Mẹo dùng:** Dùng trong tin nhắn Slack/email thay cho từ `ASAP` dễ gây áp lực; đồng nghiệp thường phản hồi rất thiện chí và chốt đúng thời điểm họ giao được việc.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 15
 
 - **Checklist tự kiểm tra:**

@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Cấu Trúc 5 Trụ Cột — 24 Chủ Đề · 120 Tình Huống (600 Câu Phản Xạ)
+## 1. Cấu Trúc 5 Trụ Cột — 24 Chủ Đề · 120 Tình Huống (288 Câu Hỏi Q&A · 600 Câu Phản Xạ)
 
 | Trụ cột | Chủ đề | Số tình huống | Trọng tâm áp dụng |
 |---|---|---:|---|
@@ -56,6 +56,6 @@ Thay vì im lặng gật đầu hoặc dịch thẳng mệnh lệnh tiếng Vi�
 
 1. **So sánh tư duy (2 phút):** Đọc bảng **Sách giáo khoa vs. Người bản xứ nói thật** và **Bẫy người Việt**.
 2. **Nạp 3–5 cụm cốt lõi (4 phút):** Chọn cụm hợp phong cách của bạn, đọc to có ngữ điệu.
-3. **Shadowing + Giải mã nối âm (5 phút):** Bấm **🔊 Nghe** từng lượt hội thoại, nhại lại tốc độ thật (thử cả giọng **US** và **UK**).
-4. **Ép phản xạ Việt → Anh (5 phút):** Bật **🙈 Ẩn đáp án EN**, bật ra câu tiếng Anh trong dưới 3 giây trước khi mở kiểm tra.
+3. **Đọc to hội thoại + Giải mã nối âm (5 phút):** Đọc thành tiếng từng lượt hội thoại, chú ý các chỗ nối âm/nuốt âm tốc độ thật.
+4. **Luyện Bộ Câu Hỏi Thường Hỏi (Q&A) & Phản xạ (5 phút):** Bấm **❓ Câu hỏi Q&A** và bật **🙈 Ẩn đáp án EN**, tự trả lời từng câu hỏi tiếng Anh trong dưới 3–5 giây rồi mở gợi ý kiểm tra.
 5. **Role-play 2 phút cuối chủ đề:** Tự đóng vai kịch bản tổng hợp cuối bài sau khi xong 5 tình huống.

@@ -323,41 +323,67 @@ select, .btn, .chip {
 .doc th { background: var(--subtle); font-weight: 700; font-size: 0.83rem; color: var(--text); }
 .doc tr:last-child td { border-bottom: 0; }
 
-/* Speak buttons & drills */
-.say-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-left: 6px;
-  padding: 1px 6px;
-  font-size: 0.78rem;
-  border-radius: 6px;
-  border: 1px solid var(--border);
-  background: var(--subtle);
-  color: var(--text);
-  cursor: pointer;
-  vertical-align: middle;
-}
-.say-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
-
+/* Dialogue & Q&A & Drills */
 .dialogue-block {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 10px 14px 12px;
+  padding: 12px 16px;
   margin: 8px 0 14px;
 }
-.dialogue-bar {
+.dialogue-list ul { margin: 0 0 0 18px; }
+.dialogue-list li { padding: 3px 4px; }
+.chk-box { color: var(--primary); font-weight: 700; margin-right: 2px; }
+
+.qa-heading {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  margin-bottom: 6px;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 34px 0 14px;
+  padding: 12px 14px;
+  background: var(--amber-soft);
+  border: 1px solid color-mix(in srgb, var(--amber) 35%, var(--border));
+  border-left: 4px solid var(--amber);
+  border-radius: 12px;
+  scroll-margin-top: 16px;
 }
-.play-dlg-btn { font-size: 0.78rem; padding: 4px 10px; border-radius: 999px; }
-.dialogue-list ul { margin: 0 0 0 18px; }
-.dialogue-list li { padding: 4px 6px; border-radius: 8px; transition: background 0.15s; }
-.dialogue-list li.speaking { background: var(--primary-soft); }
-.chk-box { color: var(--primary); font-weight: 700; margin-right: 2px; }
+.qa-heading h2 { margin: 0; padding: 0; border: 0; font-size: 1.12rem; color: var(--amber); }
+
+.qa-section ol {
+  list-style: none;
+  margin-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.qa-section > ol > li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 10px 14px;
+  margin: 0;
+}
+.qa-section > ol > li > ul {
+  margin: 6px 0 0 18px;
+}
+.qa-section .qa-answer {
+  color: var(--primary);
+}
+body.hide-en .qa-section .qa-answer {
+  filter: blur(6px);
+  user-select: none;
+  cursor: pointer;
+  background: var(--subtle);
+  border-radius: 5px;
+  padding: 0 6px;
+  transition: filter 0.15s;
+}
+body.hide-en .qa-section .qa-answer.revealed {
+  filter: none;
+  user-select: text;
+  background: transparent;
+}
 
 .drill-section ol {
   list-style: none;

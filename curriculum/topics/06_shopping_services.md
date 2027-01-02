@@ -291,6 +291,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Hey there! Finding everything okay so far? *(Chào bạn! Nãy giờ bạn tìm đồ ổn cả chứ?)*
+   - **A:** **I'm just browsing for now, thanks — I'll let you know if I need a hand!** *(Mình mới chỉ xem qua thôi, cảm ơn nhé — cần gì mình sẽ gọi bạn!)*
+   - **A2:** **Actually, yeah — do you happen to carry this jacket in black?** *(Thật ra có chút việc — bên bạn có mẫu áo khoác này màu đen không?)*
+2. **Q:** How's that fit working out for you? Need another size? *(Chiếc đó mặc lên thấy sao bạn? Có cần đổi size khác không?)*
+   - **A:** **It fits like a glove — I'll definitely take this one!** *(Vừa như in luôn — mình chốt lấy chiếc này nhé!)*
+   - **A2:** **It's a bit snug around the shoulders — could you grab me a size up?** *(Hơi kích phần vai một chút — bạn lấy giúp mình lớn hơn một size được không?)*
+3. **Q:** Do you have a rewards account with us? *(Bạn có tài khoản tích điểm thành viên ở đây không?)*
+   - **A:** **No, I'm just visiting, so I'll skip the rewards, thanks!** *(Không, mình chỉ đi du lịch thôi nên bỏ qua tích điểm nhé, cảm ơn bạn!)*
+   - **A2:** **Yeah, it's under my phone number — let me punch it in.** *(Có nhé, đăng ký theo số điện thoại của mình — để mình bấm vào.)*
+4. **Q:** Would you like a bag today? *(Hôm nay bạn có cần lấy túi không?)*
+   - **A:** **No bag needed, thanks — I brought my own tote!** *(Không cần túi đâu, cảm ơn nhé — mình mang sẵn túi vải rồi!)*
+   - **A2:** **Yes, please — just a small one is fine.** *(Có bạn ơi — lấy túi cỡ nhỏ thôi là được rồi.)*
+5. **Q:** Would you like your receipt printed or emailed? *(Bạn muốn in hóa đơn giấy hay gửi qua email?)*
+   - **A:** **Just a paper receipt, please — and could I get a gift receipt for the scarf too?** *(Cho mình hóa đơn giấy nhé — với in thêm hóa đơn quà tặng cho chiếc khăn giúp mình được không?)*
+   - **A2:** **Email receipt is totally fine, thanks!** *(Gửi qua email là được rồi, cảm ơn bạn!)*
+6. **Q:** Did you want a refund back to your card, or would you like to exchange it? *(Bạn muốn hoàn tiền về thẻ hay muốn đổi sang cái khác ạ?)*
+   - **A:** **I'd prefer a full refund back to my original card, if possible.** *(Nếu được thì mình muốn hoàn đủ tiền về đúng thẻ ban đầu nhé.)*
+   - **A2:** **I'm happy to swap it out for a brand-new one, as long as the warranty resets from today.** *(Mình vui vẻ đổi lấy cái mới nguyên thôi, miễn là thời hạn bảo hành tính lại từ hôm nay.)*
+7. **Q:** Would you like to pay in USD or your home currency? *(Bạn muốn thanh toán bằng đô la Mỹ hay tiền tệ nước bạn?)*
+   - **A:** **Local currency, please — USD is great.** *(Tiền tệ địa phương nhé — tính bằng USD cho mình.)*
+   - **A2:** **Definitely USD, thanks!** *(Chắc chắn là USD rồi, cảm ơn bạn!)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Could you check if you have a size 9.5 left in the back? *(Bạn kiểm tra giúp xem trong kho sau còn đôi nào size 9 rưỡi không nhé?)*
+   - **Mẹo dùng:** Hỏi ngay khi không thấy size hoặc màu mình cần trên kệ trưng bày; nhân viên sẽ quét mã vạch kiểm tra tồn kho (`in the back`) hoặc xem chi nhánh gần đó còn không.
+2. **Q:** In your honest opinion, is the newer model really worth the extra money? *(Theo cảm nhận thật của bạn, đời mới có thực sự đáng bỏ thêm tiền không?)*
+   - **Mẹo dùng:** Cực hiệu quả khi phân vân giữa hai phiên bản đồ công nghệ hay gia dụng; nhân viên thường chia sẻ thật lòng mẫu nào đáng tiền hơn (*better bang for your buck*).
+3. **Q:** Are you guys running any promos right now, or do you do price matching? *(Hiện tại bên bạn có chạy ưu đãi nào không, hay có chính sách khớp giá không?)*
+   - **Mẹo dùng:** Hỏi nhẹ trước khi thanh toán ở các chuỗi bán lẻ lớn tại Mỹ/Úc; nếu bạn thấy giá chính hãng trên mạng rẻ hơn, họ thường khớp giá ngay tại quầy.
+4. **Q:** Do you guys take Apple Pay, or is it cash only? *(Bên bạn có nhận Apple Pay không, hay chỉ nhận tiền mặt thôi?)*
+   - **Mẹo dùng:** Hỏi trước ở tiệm nhỏ, quán cà phê hoặc chợ để tránh lúng túng lúc thanh toán; họ sẽ chỉ ngay bạn cần chạm thẻ (`tap`), cắm chip (`insert`) hay trả tiền mặt.
+5. **Q:** What's your return policy — is this final sale, or can I exchange it if it doesn't fit? *(Chính sách đổi trả bên mình thế nào — hàng này bán đứt hay mặc không vừa vẫn đổi được?)*
+   - **Mẹo dùng:** Luôn hỏi câu này trước khi mua đồ sale hoặc mua làm quà; nhân viên sẽ nói rõ hạn đổi trả (thường 14–30 ngày) và liệu hàng giảm giá có bị đánh dấu `final sale` không.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 06
 
 - **Checklist tự kiểm tra:**

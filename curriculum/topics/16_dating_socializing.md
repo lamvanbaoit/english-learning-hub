@@ -289,6 +289,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** So, how do you know the host? *(Thế bạn quen chủ tiệc thế nào đấy?)*
+   - **A:** **We actually used to work together a couple of years ago — how about you?** *(Bọn mình thực ra từng làm chung hồi vài năm trước — còn bạn thì sao?)*
+   - **A2:** **I'm a friend of a friend, honestly! Sarah dragged me along tonight.** *(Thật ra mình là bạn của bạn ấy! Sarah rủ rê lôi mình đi chung tối nay.)*
+2. **Q:** First time at this place, or are you a regular? *(Lần đầu bạn ghé quán này hay là khách quen rồi?)*
+   - **A:** **I'm kind of a regular on weekends — their cold brew is unbeatable.** *(Cuối tuần nào mình cũng hay cắm chốt ở đây — cold brew ở đây đỉnh không đối thủ luôn.)*
+   - **A2:** **First time, actually! A coworker swore by this spot, so I figured I'd check it out.** *(Lần đầu luôn ấy! Đồng nghiệp khen quán này nức nở nên mình ghé thử xem sao.)*
+3. **Q:** What do you usually get up to outside of work? *(Ngoài giờ làm bạn thường hay làm gì giải trí thế?)*
+   - **A:** **I'm pretty big on getting outdoors — hiking, grabbing coffee in new neighborhoods, that kind of thing.** *(Mình mê ra ngoài lắm — leo núi, tìm quán cà phê ở mấy khu mới, đại khái kiểu vậy.)*
+   - **A2:** **Honestly, I'm a bit of a foodie, so I spend most weekends hunting down good ramen spots.** *(Thật lòng mình hơi ham ăn một chút, nên cuối tuần toàn đi săn mấy quán ramen ngon.)*
+4. **Q:** Love your jacket! Where'd you get it? *(Mê cái áo khoác của bạn quá! Bạn mua ở đâu thế?)*
+   - **A:** **Aw, thank you! That's so sweet of you to say — I actually found it at a vintage shop downtown.** *(Ôi cảm ơn nha! Bạn nói vậy dễ thương quá — thực ra mình săn được ở một tiệm đồ vintage dưới trung tâm đấy.)*
+   - **A2:** **Thanks! I got it on sale last winter — best impulse buy ever.** *(Cảm ơn bạn! Mình mua hồi giảm giá mùa đông năm ngoái — pha mua bốc đồng đỉnh nhất luôn.)*
+5. **Q:** What does your week look like — wanna grab coffee or a drink sometime? *(Tuần này lịch bạn sao — hôm nào đi làm ly cà phê hay uống gì đó nhé?)*
+   - **A:** **I'd love to! Friday evening works great for me if you're free.** *(Mình thích lắm! Tối thứ Sáu cực ổn với mình nếu bạn rảnh.)*
+   - **A2:** **That's super sweet of you to ask, honestly, I'm just swamped this week — can I take a rain check for next week?** *(Bạn rủ vậy dễ thương quá, thật lòng là tuần này mình bận ngập đầu — để mình khất sang tuần sau nhé?)*
+6. **Q:** Are you more of a planner, or do you just go with the flow? *(Bạn là kiểu hay lên kế hoạch sẵn hay kiểu tùy cơ ứng biến?)*
+   - **A:** **Definitely go-with-the-flow — if I schedule every hour, it starts feeling like a job.** *(Chắc chắn là tùy hứng rồi — lên lịch từng tiếng một thì thấy y như đi làm ấy.)*
+   - **A2:** **A bit of both, honestly! I plan the big stuff like flights, then totally wing the rest.** *(Thực ra nửa nọ nửa kia! Mấy thứ lớn như vé máy bay thì mình lên lịch kỹ, còn lại tới đâu hay tới đó.)*
+7. **Q:** Hey, a bunch of us are heading to another bar — wanna tag along? *(Này, mấy đứa tụi mình sắp đi tăng hai qua quán bar khác — đi ké cho vui không?)*
+   - **A:** **I'm down! Give me two seconds to settle my tab.** *(Chơi luôn! Đợi mình hai giây thanh toán hóa đơn đã.)*
+   - **A2:** **Aw, thanks for the invite! I've got an early morning tomorrow, so I'm gonna sit this one out.** *(Ồ cảm ơn đã rủ nha! Sáng mai mình phải dậy sớm nên kèo này chắc mình xin rút.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** What brings you here tonight? *(Điều gì đưa bạn đến sự kiện tối nay thế?)*
+   - **Mẹo dùng:** Câu mở lời cực duyên ở hội thảo, tiệc bạn bè hoặc meetup sau khi giới thiệu tên; đối phương sẽ kể ngay mối liên hệ hoặc mục đích đi sự kiện để bạn bám theo hỏi tiếp.
+2. **Q:** Do you have anything fun coming up? *(Sắp tới bạn có kế hoạch gì vui không?)*
+   - **Mẹo dùng:** Hỏi khi câu chuyện đang chững lại giữa buổi hẹn hoặc xã giao; bản xứ rất thích câu này vì nó dễ mở ra chuyện du lịch, concert hay dự định sắp tới.
+3. **Q:** Does Thursday around 7 work for you, or is another day easier? *(Thứ Năm tầm 7 giờ bạn có tiện không, hay hôm khác dễ sắp xếp hơn?)*
+   - **Mẹo dùng:** Dùng khi chốt lịch hẹn sau khi họ đã đồng ý đi chơi; đưa ra 1 mốc cụ thể kèm lối mở giúp đối phương chốt ngay hoặc đề xuất ngày họ rảnh thật sự.
+4. **Q:** Should we meet there, or do you want me to pick you up? *(Mình gặp nhau ở quán hay bạn muốn mình qua đón?)*
+   - **Mẹo dùng:** Hỏi trước buổi hẹn tối để thể hiện sự chu đáo mà vẫn tôn trọng ranh giới; trong buổi hẹn đầu, nhiều người bản xứ sẽ chọn tự gặp tại quán (`meet there`) cho thoải mái.
+5. **Q:** I'd love to stay in touch — are you on Instagram, or is texting better? *(Mình rất muốn giữ liên lạc — bạn hay dùng Instagram hay nhắn tin trực tiếp tiện hơn?)*
+   - **Mẹo dùng:** Hỏi vào cuối cuộc trò chuyện ăn ý thay vì đòi thẳng số điện thoại; đối phương sẽ vui vẻ chọn kênh họ thoải mái nhất và thường kết bằng `"Let's definitely catch up soon!"`.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 16
 
 - **Checklist tự kiểm tra:**

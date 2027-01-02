@@ -291,6 +291,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** When are you looking to move in, and how long of a lease are you after? *(Bạn định khi nào dọn vào, và muốn ký hợp đồng thuê bao lâu?)*
+   - **A:** **Ideally the first of next month, and I'm totally fine with a 12-month lease.** *(Lý tưởng nhất là mùng 1 tháng sau, và mình hoàn toàn ổn với hợp đồng 12 tháng.)*
+   - **A2:** **I'm pretty flexible on the move-in date, though I'd prefer a 6-month lease to start.** *(Ngày dọn vào thì mình khá linh hoạt, nhưng ban đầu mình muốn hợp đồng 6 tháng trước.)*
+2. **Q:** How's the new place? What's the neighborhood like? *(Nhà mới thế nào rồi? Khu quanh đó ra sao?)*
+   - **A:** **Loving it so far! It's on the smaller side, but super cozy and gets tons of natural light.** *(Tới giờ mê lắm! Hơi nhỏ chút nhưng cực ấm cúng và đón nhiều ánh sáng tự nhiên.)*
+   - **A2:** **Super convenient—everything's within walking distance, and my commute is only 15 minutes now!** *(Tiện cực kỳ — mọi thứ trong tầm đi bộ hết, mà quãng đường đi làm giờ chỉ còn 15 phút thôi!)*
+3. **Q:** Would tomorrow morning between 9 and 11 work for our maintenance guy to swing by? *(Sáng mai từ 9 đến 11 giờ anh kỹ thuật ghé qua có tiện cho bạn không?)*
+   - **A:** **Tomorrow morning works great—I'm working from home, so just have him buzz unit 804.** *(Sáng mai quá tiện luôn — mình làm việc ở nhà nên cứ bảo anh ấy bấm chuông căn 804 nhé.)*
+   - **A2:** **I'll be at the office then, but you have my permission to let him in while I'm out.** *(Giờ đó mình ở công ty rồi, nhưng mình đồng ý để bạn cho anh ấy vào sửa lúc mình đi vắng nhé.)*
+4. **Q:** Oh, hey—didn't you just move in next door? How're you settling in? *(Ồ, chào bạn — bạn mới dọn sang căn bên cạnh đúng không? Ổn định chỗ ở tới đâu rồi?)*
+   - **A:** **Yep, I'm Minh! Still surrounded by boxes, honestly, but loving the building so far.** *(Đúng rồi, mình là Minh! Thật ra vẫn đang ngập trong đống thùng đồ, nhưng rất thích tòa nhà này.)*
+   - **A2:** **Pretty well, thanks! Everyone here's been super friendly—let me know if you ever need anything!** *(Khá ổn, cảm ơn bạn! Mọi người ở đây thân thiện ghê — lúc nào cần gì cứ ới mình nhé!)*
+5. **Q:** Hey, would you mind holding onto a package for me if it shows up today? *(Này, hôm nay có đơn hàng giao — bạn giữ hộ mình một lát được không?)*
+   - **A:** **Not at all! I'm home all afternoon, so I'll text you as soon as it arrives.** *(Không sao đâu! Cả chiều mình ở nhà, hàng tới phát mình nhắn bạn liền.)*
+   - **A2:** **Sure thing—just shoot me a message when you're back and you can swing by to grab it.** *(Được thôi — lúc nào về cứ nhắn mình rồi ghé qua lấy nhé.)*
+6. **Q:** Welcome in! What are we doing with your hair today? *(Mời vào! Hôm nay tụi mình làm kiểu gì cho tóc bạn đây?)*
+   - **A:** **Just looking for a quick trim—nothing too drastic, maybe take half an inch off the top.** *(Mình chỉ muốn tỉa gọn chút thôi — đừng cắt thay đổi mạnh quá, phần trên cắt bớt tầm nửa inch nhé.)*
+   - **A2:** **I brought a reference photo—could we keep it short on the sides and thin it out a little on top?** *(Mình có mang ảnh mẫu — cắt ngắn hai bên và tỉa mỏng bớt phần trên một chút được không?)*
+7. **Q:** Do you need this by a certain day, or is regular turnaround fine? *(Bạn có cần lấy đồ gấp vào ngày cụ thể nào không, hay thời gian thông thường là được?)*
+   - **A:** **Regular turnaround's totally fine—what day would it be ready for pickup?** *(Thời gian thông thường là ổn rồi — hôm nào thì mình qua lấy được nhỉ?)*
+   - **A2:** **Actually, I've got a wedding on Friday—any chance you offer same-day or next-day service?** *(Thật ra thứ Sáu mình có đám cưới — tiệm có dịch vụ lấy trong ngày hoặc ngày mai không?)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Are utilities included in the rent, or roughly how much do they run per month? *(Tiền điện nước có bao gồm trong giá thuê không, hay trung bình tốn khoảng bao nhiêu mỗi tháng?)*
+   - **Mẹo dùng:** Luôn hỏi khi đi xem nhà để tránh chi phí ẩn; chủ nhà hoặc môi giới thường tách rõ phần nào đã bao (như nước, rác) và ước lượng tiền điện theo mùa.
+2. **Q:** How much is the security deposit, and how much notice do I need to give before moving out? *(Tiền cọc bao nhiêu, và mình cần báo trước bao lâu khi muốn chuyển đi?)*
+   - **Mẹo dùng:** Hỏi trước khi ký hợp đồng thuê (*lease*) để nắm rõ quyền hoàn cọc; thông thường mức cọc là 1 tháng tiền nhà và thời hạn báo trước là 30 hoặc 60 ngày.
+3. **Q:** Could you send a plumber / technician over to take a look—it's kind of urgent since water's pooling? *(Bạn cử thợ sửa ống nước / kỹ thuật qua kiểm tra giúp mình được không — hơi gấp vì nước đang đọng trên sàn rồi?)*
+   - **Mẹo dùng:** Dùng khi báo sự cố nghiêm trọng cho chủ nhà hoặc ban quản lý; việc nêu rõ mức độ gấp giúp họ ưu tiên xếp thợ ngay thay vì để sang tuần sau.
+4. **Q:** Hey, hate to be that neighbor, but any chance you could turn the music down a notch? *(Này, ngại làm hàng xóm khó tính lắm, nhưng bạn vặn nhỏ nhạc xuống chút xíu được không?)*
+   - **Mẹo dùng:** Dùng khi cần nhắc tiếng ồn ban đêm; cách mở lời mềm kèm lý do cá nhân (`early morning tomorrow` / `walls are thin`) thường khiến hàng xóm xin lỗi và vặn nhỏ ngay lập tức.
+5. **Q:** There's a coffee stain right here—do you think you can get it out, and how much would it run? *(Ngay đây có vết cà phê — bên mình có tẩy sạch được không, và chi phí tầm bao nhiêu?)*
+   - **Mẹo dùng:** Hỏi rõ tại tiệm giặt khô trước khi gửi áo đắt tiền; nhân viên sẽ kiểm tra chất liệu vải và báo trước khả năng tẩy sạch cùng tổng chi phí.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 12
 
 - **Checklist tự kiểm tra:**

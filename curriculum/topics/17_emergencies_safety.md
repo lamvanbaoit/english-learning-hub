@@ -289,6 +289,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** 911, what's your emergency — and where are you located? *(911 xin nghe, tình huống khẩn cấp của bạn là gì — và bạn đang ở đâu?)*
+   - **A:** **I need an ambulance right away! Someone just collapsed at the corner of 4th and Pine, right outside the pharmacy.** *(Tôi cần xe cấp cứu ngay! Có người vừa ngã gục ở góc đường 4 và đường Pine, ngay trước hiệu thuốc.)*
+   - **A2:** **I need the police — there's been a car crash on Highway 101 northbound, right near Exit 14.** *(Tôi cần cảnh sát — vừa xảy ra tai nạn ô tô ở làn hướng Bắc cao tốc 101, ngay gần lối ra 14.)*
+2. **Q:** Are you in a safe place right now? *(Hiện tại bạn đang ở chỗ an toàn chứ?)*
+   - **A:** **Yes, I'm safe right now — I stepped inside a café across the street.** *(Vâng, hiện tại tôi an toàn rồi — tôi đã bước vào một quán cà phê bên kia đường.)*
+   - **A2:** **Not really, there's heavy smoke in the hallway, so I'm heading down the stairs now.** *(Không hẳn, hành lang đang nhiều khói lắm nên tôi đang chạy xuống cầu thang bộ ngay đây.)*
+3. **Q:** Is he conscious? Is he breathing? *(Ông ấy còn tỉnh không? Còn thở không?)*
+   - **A:** **He's breathing, yeah, but he's not responding when I talk to him.** *(Ông ấy vẫn thở, nhưng tôi gọi thì không phản hồi.)*
+   - **A2:** **He's conscious and talking, just in a lot of pain and bleeding from his forehead.** *(Ông ấy vẫn tỉnh và nói chuyện được, chỉ đang rất đau và chảy máu ở trán.)*
+4. **Q:** Did she hit her head or lose consciousness at all? *(Cô ấy có bị đập đầu hay bất tỉnh lúc nào không?)*
+   - **A:** **No, she stayed conscious the whole time — she landed on her right wrist and it's swelling up.** *(Không, cô ấy tỉnh táo suốt — cô ấy chống cổ tay phải xuống và chỗ đó đang sưng lên rồi.)*
+   - **A2:** **Yeah, she slipped on the wet floor and hit her head pretty hard, and she seems really dizzy now.** *(Có, cô ấy trượt chân trên sàn ướt đập đầu khá mạnh, và giờ trông chóng mặt lắm.)*
+5. **Q:** Can you tell me what was inside the bag, and roughly when it went missing? *(Bạn cho tôi biết trong túi có những gì, và bị mất vào khoảng lúc nào được không?)*
+   - **A:** **My Vietnamese passport, a black wallet with two bank cards, and my phone — I think I got pickpocketed about twenty minutes ago at the station.** *(Hộ chiếu Việt Nam của tôi, một chiếc ví đen có hai thẻ ngân hàng và điện thoại — tôi nghĩ mình bị móc túi khoảng 20 phút trước ở nhà ga.)*
+   - **A2:** **Just my wallet with my ID and credit cards — I accidentally left it in a cab around 3 PM.** *(Chỉ có ví đựng giấy tờ tùy thân với thẻ tín dụng thôi — tôi vô tình để quên trên taxi tầm 3 giờ chiều.)*
+6. **Q:** Have you already filed a police report and canceled your cards? *(Bạn đã trình báo cảnh sát và hủy thẻ ngân hàng chưa?)*
+   - **A:** **Yes, I already called my bank to freeze the cards, and I have a printed copy of the police report with the reference number.** *(Rồi ạ, tôi đã gọi ngân hàng khóa thẻ và có bản in biên bản cảnh sát kèm mã hồ sơ đây.)*
+   - **A2:** **I froze my cards on the app, and I'm on my way to the police station right now to file a report.** *(Tôi đã khóa thẻ trên ứng dụng rồi, và giờ đang trên đường qua đồn cảnh sát để lập biên bản.)*
+7. **Q:** Hey, are you okay? Do you need me to call someone for you? *(Này, bạn có ổn không? Bạn có cần tôi gọi giúp ai không?)*
+   - **A:** **Thank you so much — I think I just twisted my ankle. Could you help me get to that bench?** *(Cảm ơn bạn nhiều lắm — chắc tôi chỉ bị trẹo mắt cá chân thôi. Bạn dìu tôi qua băng ghế kia được không?)*
+   - **A2:** **Actually, yes — my phone's dead and I don't feel safe out here. Could I wait inside here and call a cab?** *(Thực ra là có — điện thoại tôi hết pin mà ngoài kia tôi thấy không an toàn. Tôi đứng đợi trong này gọi taxi được không?)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** I'm staying on the line — how long till the paramedics get here, and is there anything I should do right now? *(Tôi vẫn giữ máy đây — bao lâu nữa đội cấp cứu tới, và ngay lúc này tôi cần làm gì không?)*
+   - **Mẹo dùng:** Hỏi tổng đài viên sau khi đã báo xong vị trí và tình trạng nạn nhân; họ sẽ báo thời gian dự kiến (`ETA`) và hướng dẫn bước sơ cứu an toàn như băng ép cầm máu hoặc giữ nạn nhân nằm yên.
+2. **Q:** Could I get a written copy of the police report and the reference number for my embassy and insurance? *(Tôi có thể xin bản sao biên bản cảnh sát và mã hồ sơ để nộp cho đại sứ quán và bảo hiểm không?)*
+   - **Mẹo dùng:** Nhất định phải hỏi khi trình báo mất hộ chiếu hay tài sản giá trị; cảnh sát sẽ in giấy xác nhận chính thức thay vì chỉ ghi nhận miệng.
+3. **Q:** Do I need to book an online appointment, or can I walk in since my flight's in two days? *(Tôi có cần đặt lịch hẹn online không, hay có thể đến trực tiếp vì hai ngày nữa tôi bay rồi?)*
+   - **Mẹo dùng:** Hỏi khi gọi đường dây khẩn cấp đại sứ quán/lãnh sự quán; với ca mất hộ chiếu sát ngày bay, họ thường hướng dẫn giờ đến trực tiếp (`walk-in`) và danh sách giấy tờ cần mang.
+4. **Q:** Is there any way to expedite this, and do you take card or cash only? *(Có cách nào xử lý gấp giúp tôi không, và bên mình nhận thẻ hay chỉ tiền mặt ạ?)*
+   - **Mẹo dùng:** Hỏi trước khi tới làm giấy thông hành khẩn cấp để tránh mất thêm nửa ngày đi rút tiền mặt đúng mệnh giá; cán bộ lãnh sự sẽ báo rõ lệ phí và thời gian trả kết quả thực tế.
+5. **Q:** Hey, you in the blue jacket — could you call 911 right now while I stay with him? *(Này, anh mặc áo khoác xanh — anh gọi 911 ngay giúp tôi trong lúc tôi ở lại trông ông ấy được không?)*
+   - **Mẹo dùng:** Khi có sự cố nơi đông người, luôn chỉ đích danh một người cụ thể thay vì kêu chung chung; người được gọi sẽ lập tức phản xạ `"On it!"` và hành động ngay.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 17
 
 - **Checklist tự kiểm tra:**

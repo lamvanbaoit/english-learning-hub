@@ -23,13 +23,6 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
-  const stripMd = (s) =>
-    String(s || "")
-      .replace(/`([^`]+)`/g, "$1")
-      .replace(/\*\*([^*]+)\*\*/g, "$1")
-      .replace(/\*([^*]+)\*/g, "$1")
-      .replace(/~~([^~]+)~~/g, "$1")
-      .trim();
 
   const TOTAL_SITS = TOPICS.reduce((acc, t) => acc + t.situations.length, 0);
   TOPICS.forEach((t) => {
@@ -42,7 +35,6 @@
   const LS_DONE = "curriculum_done_sits";
   const LS_FAV = "curriculum_favs";
   const LS_CUR = "curriculum_current";
-  const LS_ACCENT = "curriculum_accent";
 
   const loadSet = (k) => {
     try {
@@ -58,7 +50,6 @@
 
   let doneSits = loadSet(LS_DONE);
   let favs = loadSet(LS_FAV);
-  let accent = localStorage.getItem(LS_ACCENT) || "en-US";
   let curPillar = "all";
   let curFilter = "all";
   let query = "";
@@ -73,99 +64,6 @@
     t.classList.add("show");
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => t.classList.remove("show"), 1900);
-  }
-
-  // ---------- Speech (TTS) & Full Dialogue Player ----------
-  let activePlayBtn = null;
-  let playCancelled = false;
-
-  function stopPlayback() {
-    playCancelled = true;
-    if ("speechSynthesis" in window) speechSynthesis.cancel();
-    if (activePlayBtn) {
-      activePlayBtn.textContent = "▶️ Nghe cả đoạn hội thoại";
-      activePlayBtn.classList.remove("on");
-      activePlayBtn = null;
-    }
-    document.querySelectorAll(".dialogue-list li.speaking").forEach((el) => el.classList.remove("speaking"));
-  }
-
-  function pickVoice(slot) {
-    if (!("speechSynthesis" in window)) return null;
-    const all = speechSynthesis.getVoices() || [];
-    const target = accent.toLowerCase();
-    const matched = all.filter((v) => (v.lang || "").toLowerCase().replace("_", "-").startsWith(target));
-    if (!matched.length) return null;
-    return matched[slot % matched.length];
-  }
-
-  function say(text, voiceSlot) {
-    if (!("speechSynthesis" in window)) {
-      toast("Trình duyệt không hỗ trợ đọc giọng nói.");
-      return;
-    }
-    stopPlayback();
-    const clean = stripMd(text).replace(/\s*\/\s*/g, ", ").replace(/\[[^\]]+\]/g, "").trim();
-    if (!clean) return;
-    const u = new SpeechSynthesisUtterance(clean);
-    u.lang = accent;
-    u.rate = 0.94;
-    if (typeof voiceSlot === "number") {
-      const v = pickVoice(voiceSlot);
-      if (v) u.voice = v;
-    }
-    speechSynthesis.speak(u);
-  }
-
-  function playDialogue(btn) {
-    if (!("speechSynthesis" in window)) {
-      toast("Trình duyệt không hỗ trợ đọc giọng nói.");
-      return;
-    }
-    if (activePlayBtn === btn) {
-      stopPlayback();
-      return;
-    }
-    stopPlayback();
-    const box = btn.closest(".dialogue-block");
-    if (!box) return;
-    const rows = [...box.querySelectorAll("li")].map((li, idx) => {
-      const b = li.querySelector("[data-say]");
-      return b ? { li, text: b.dataset.say, slot: idx % 2 } : null;
-    }).filter(Boolean);
-    if (!rows.length) return;
-
-    playCancelled = false;
-    activePlayBtn = btn;
-    btn.textContent = "⏹️ Dừng nghe";
-    btn.classList.add("on");
-
-    let idx = 0;
-    function next() {
-      if (playCancelled || idx >= rows.length) {
-        stopPlayback();
-        return;
-      }
-      const item = rows[idx++];
-      document.querySelectorAll(".dialogue-list li.speaking").forEach((el) => el.classList.remove("speaking"));
-      item.li.classList.add("speaking");
-      item.li.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      const u = new SpeechSynthesisUtterance(item.text);
-      u.lang = accent;
-      u.rate = 0.94;
-      const v = pickVoice(item.slot);
-      if (v) u.voice = v;
-      u.onend = () => {
-        if (!playCancelled) setTimeout(next, 500);
-      };
-      u.onerror = () => stopPlayback();
-      speechSynthesis.speak(u);
-    }
-    next();
-  }
-
-  function updateAccentBtn() {
-    $("accentBtn").textContent = accent === "en-GB" ? "🇬🇧 UK" : "🇺🇸 US";
   }
 
   // ---------- Markdown Renderer ----------
@@ -183,53 +81,20 @@
     return s;
   }
 
-  const VN_CHAR_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
-
-  function extractDialogueEnglish(raw) {
-    // Bỏ tên người nói: **A (vai):**
-    let s = raw.replace(/^\*\*[^*]+:\*\*\s*/, "");
-    // Bỏ toàn bộ đoạn chú thích / bản dịch tiếng Việt nằm trong *(...)* (kể cả có ngoặc đơn lồng nhau bên trong)
-    let out = "";
-    let i = 0;
-    while (i < s.length) {
-      if (s[i] === "*" && s[i + 1] === "(") {
-        let depth = 1;
-        let j = i + 2;
-        while (j < s.length && depth > 0) {
-          if (s[j] === "(") depth++;
-          else if (s[j] === ")") depth--;
-          j++;
-        }
-        const closeStar = s[j] === "*" ? j + 1 : j;
-        const inner = s.slice(i + 2, j - 1);
-        // Nếu là chú thích diễn xuất hoặc bản dịch tiếng Việt -> lược bỏ khỏi lời đọc tiếng Anh
-        if (VN_CHAR_RE.test(inner) || closeStar >= s.trimEnd().length) {
-          i = closeStar;
-          continue;
-        }
-      }
-      out += s[i++];
-    }
-    // Dọn dấu gạch ngang thừa nếu trước đó có chú thích giữa câu (VD: "— *(tiếng rè)* ...")
-    out = out.replace(/\s+[—–-]\s+\.\.\./g, " ").replace(/\s{2,}/g, " ").trim();
-    return stripMd(out);
-  }
-
   function renderDrillItem(raw) {
     const idx = raw.indexOf("→");
     if (idx === -1) return inline(raw);
     const vi = raw.slice(0, idx).trim();
     const en = raw.slice(idx + 1).trim();
-    const enClean = stripMd(en);
-    return `<span class="q">${inline(vi)}</span><span class="arrow">→</span><span class="answer" title="Bấm để hiện/ẩn">${inline(en)}</span><button class="say-btn" type="button" data-say="${esc(enClean)}" title="Nghe câu mẫu">🔊</button>`;
+    return `<span class="q">${inline(vi)}</span><span class="arrow">→</span><span class="answer" title="Bấm để hiện/ẩn">${inline(en)}</span>`;
   }
 
-  function renderDialogueItem(raw) {
-    const enClean = extractDialogueEnglish(raw);
-    const btn = enClean && /[A-Za-z]{2,}/.test(enClean)
-      ? `<button class="say-btn" type="button" data-say="${esc(enClean)}" title="Nghe lượt thoại">🔊</button>`
-      : "";
-    return inline(raw) + btn;
+  function renderQaSub(sub) {
+    const m = sub.match(/^(\*\*A\d?:\*\*)\s*(.+)$/);
+    if (m) {
+      return `${inline(m[1])} <span class="qa-answer" title="Bấm để hiện/ẩn">${inline(m[2])}</span>`;
+    }
+    return inline(sub);
   }
 
   const isTopItem = (l, ordered) => (ordered ? /^\d+\.\s/.test(l) : /^[-*]\s/.test(l));
@@ -277,27 +142,19 @@
     items.forEach((it) => {
       let inner;
       if (mode === "drill") inner = renderDrillItem(it.h);
-      else if (mode === "dialogue") inner = renderDialogueItem(it.h);
       else if (/^\[ \]\s+/.test(it.h)) inner = `<span class="chk-box">☐</span> ` + inline(it.h.slice(4));
       else if (/^\[x\]\s+/i.test(it.h)) inner = `<span class="chk-box">☑</span> ` + inline(it.h.slice(4));
       else inner = inline(it.h);
       html += "<li>" + inner;
       if (it.subs.length) {
-        html += "<ul>" + it.subs.map((s) => {
-          const phraseMatch = s.match(/^\*\*`([^`]+)`\*\*/);
-          const speakBtn = phraseMatch
-            ? `<button class="say-btn" type="button" data-say="${esc(phraseMatch[1])}" title="Nghe cụm từ">🔊</button>`
-            : "";
-          return `<li>${inline(s)}${speakBtn}</li>`;
-        }).join("") + "</ul>";
+        html += "<ul>" + it.subs.map((s) => `<li>${mode === "qa" ? renderQaSub(s) : inline(s)}</li>`).join("") + "</ul>";
       }
       html += "</li>";
     });
     html += `</${tag}>`;
     if (mode === "drill") html = `<div class="drill-section">${html}</div>`;
-    else if (mode === "dialogue") {
-      html = `<div class="dialogue-block"><div class="dialogue-bar"><button class="btn play-dlg-btn" type="button" data-play-dialogue="1">▶️ Nghe cả đoạn hội thoại</button></div><div class="dialogue-list">${html}</div></div>`;
-    }
+    else if (mode === "qa") html = `<div class="qa-section">${html}</div>`;
+    else if (mode === "dialogue") html = `<div class="dialogue-block"><div class="dialogue-list">${html}</div></div>`;
     return { html, i };
   }
 
@@ -315,7 +172,7 @@
     const lines = src.replace(/\r/g, "").split("\n");
     let html = "";
     let i = 0;
-    let mode = "normal"; // normal | drill | dialogue
+    let mode = "normal"; // normal | drill | dialogue | qa
 
     while (i < lines.length) {
       const line = lines[i];
@@ -325,11 +182,20 @@
       if ((m = line.match(/^(#{1,4})\s+(.*)$/))) {
         const lvl = m[1].length;
         const text = m[2].trim();
-        if (lvl <= 2) mode = "normal";
-        else if (lvl === 3) {
+        if (lvl === 2) {
+          if (/^Bộ Câu Hỏi/.test(text)) {
+            mode = "qa";
+            html += `<div class="qa-heading" id="qa-section"><h2>❓ ${inline(text)}</h2></div>`;
+            i++;
+            continue;
+          }
+          mode = "normal";
+        } else if (lvl === 1) {
+          mode = "normal";
+        } else if (lvl === 3) {
           if (/Bảng nhẩm/.test(text)) mode = "drill";
           else if (/Hội thoại mẫu/.test(text)) mode = "dialogue";
-          else mode = "normal";
+          else if (mode !== "qa") mode = "normal";
         }
 
         const sitMatch = lvl === 2 && text.match(/^Tình huống\s+(\d+\.\d+):\s*(.+)$/);
@@ -474,10 +340,10 @@
   }
 
   function renderRoadmap() {
-    stopPlayback();
     currentId = "roadmap";
     localStorage.setItem(LS_CUR, "roadmap");
     $("roadmapBtn").classList.add("active");
+    $("qaBtn").hidden = true;
     $("tocSelect").hidden = true;
     $("hideEnBtn").hidden = true;
     $("favBtn").hidden = true;
@@ -491,11 +357,12 @@
       cardsHtml += `<div class="roadmap-grid">${items.map((t) => {
         const dc = topicDoneCount(t);
         const tot = t.situations.length;
+        const qaPill = t.qaCount ? `<span class="pill">${t.qaCount} Q&amp;A</span>` : "";
         return `<button class="topic-card" type="button" data-topic="${t.id}">
           <div class="head"><span style="font-size:1.25rem">${t.icon}</span><span class="pill ${dc === tot && tot ? "ok" : ""}">${dc}/${tot} tình huống</span></div>
           <div class="ttl">${String(t.num).padStart(2, "0")}. ${esc(t.title)}</div>
           <div class="en">${esc(t.enTitle)}</div>
-          <div class="meta"><span class="pill">${esc(t.level)}</span><span class="pill">${t.drillCount} phản xạ</span></div>
+          <div class="meta"><span class="pill">${esc(t.level)}</span>${qaPill}<span class="pill">${t.drillCount} phản xạ</span></div>
         </button>`;
       }).join("")}</div>`;
     });
@@ -506,7 +373,6 @@
   }
 
   function renderTopic(id, jumpSitId) {
-    stopPlayback();
     const t = TOPICS.find((x) => x.id === id);
     if (!t) { renderRoadmap(); return; }
     currentId = t.id;
@@ -516,10 +382,12 @@
     }
 
     $("roadmapBtn").classList.remove("active");
+    $("qaBtn").hidden = !t.qaCount;
     const toc = $("tocSelect");
     toc.hidden = false;
-    toc.innerHTML = `<option value="">📑 Nhảy tới tình huống (${t.situations.length})…</option>` +
-      t.situations.map((s) => `<option value="${s.id}">${doneSits.has(s.id) ? "✅ " : ""}${esc(s.code)} · ${esc(s.title)}</option>`).join("");
+    toc.innerHTML = `<option value="">📑 Nhảy tới mục (${t.situations.length} tình huống)…</option>` +
+      t.situations.map((s) => `<option value="${s.id}">${doneSits.has(s.id) ? "✅ " : ""}${esc(s.code)} · ${esc(s.title)}</option>`).join("") +
+      (t.qaCount ? `<option value="qa-section">❓ Bộ Câu Hỏi Thường Hỏi (${t.qaCount} Q&amp;A)</option>` : "");
 
     $("hideEnBtn").hidden = false;
     $("hideEnBtn").classList.toggle("on", hideEn);
@@ -566,13 +434,6 @@
   };
 
   // ---------- Events ----------
-  $("accentBtn").onclick = () => {
-    accent = accent === "en-US" ? "en-GB" : "en-US";
-    localStorage.setItem(LS_ACCENT, accent);
-    updateAccentBtn();
-    toast(accent === "en-GB" ? "Đã chuyển giọng Anh-Anh (UK)" : "Đã chuyển giọng Anh-Mỹ (US)");
-  };
-
   $("menuBtn").onclick = () => document.body.classList.toggle("menu-open");
   $("sidebarBackdrop").onclick = () => document.body.classList.remove("menu-open");
 
@@ -583,6 +444,10 @@
   };
   $("prevBtn").onclick = () => stepTopic(-1);
   $("nextBtn").onclick = () => stepTopic(1);
+  $("qaBtn").onclick = () => {
+    const el = document.getElementById("qa-section");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
 
   $("tocSelect").onchange = (e) => {
     const sid = e.target.value;
@@ -596,7 +461,7 @@
     hideEn = !hideEn;
     document.body.classList.toggle("hide-en", hideEn);
     $("hideEnBtn").classList.toggle("on", hideEn);
-    toast(hideEn ? "Đã ẩn đáp án EN — bấm vào câu để hé lộ" : "Đã hiện tất cả đáp án EN");
+    toast(hideEn ? "Đã ẩn đáp án EN (Q&A + Phản xạ) — bấm để hé lộ" : "Đã hiện tất cả đáp án EN");
   };
 
   $("favBtn").onclick = () => {
@@ -639,12 +504,6 @@
   });
 
   document.addEventListener("click", (e) => {
-    const playBtn = e.target.closest("[data-play-dialogue]");
-    if (playBtn) { playDialogue(playBtn); return; }
-
-    const sayBtn = e.target.closest("[data-say]");
-    if (sayBtn) { say(sayBtn.dataset.say); return; }
-
     const sitDoneBtn = e.target.closest("[data-sit-done]");
     if (sitDoneBtn) {
       const sid = sitDoneBtn.dataset.sitDone;
@@ -667,7 +526,7 @@
       return;
     }
 
-    const ans = e.target.closest(".drill-section .answer");
+    const ans = e.target.closest(".drill-section .answer, .qa-section .qa-answer");
     if (ans && hideEn) { ans.classList.toggle("revealed"); return; }
 
     const jumpBtn = e.target.closest("[data-jump-topic]");
@@ -702,7 +561,6 @@
   });
 
   // ---------- Init ----------
-  updateAccentBtn();
   const hash = (location.hash || "").slice(1);
   if (hash && hash !== "roadmap" && TOPICS.some((t) => t.id === hash)) {
     renderTopic(hash);

@@ -291,6 +291,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Hi, welcome in! Do you have a reservation, or just walking in? *(Chào bạn, mời vào! Bạn đã đặt bàn trước chưa hay đi thẳng vào?)*
+   - **A:** **Hi! We have a reservation under Minh for seven o'clock.** *(Chào bạn! Tụi mình có đặt bàn tên Minh lúc 7 giờ.)*
+   - **A2:** **No booking, just two of us — how long's the wait?** *(Chưa đặt trước, tụi mình đi hai người thôi — phải đợi khoảng bao lâu thế bạn?)*
+2. **Q:** Have you had a chance to look over the menu, or do you need a few more minutes? *(Mọi người đã kịp xem thực đơn chưa, hay cần thêm vài phút nữa?)*
+   - **A:** **Could we have a couple more minutes, please? Still deciding!** *(Cho tụi mình thêm vài phút nhé? Vẫn đang phân vân chút!)*
+   - **A2:** **We're all set to order, actually! I'll go with the grilled salmon.** *(Thật ra tụi mình sẵn sàng gọi món rồi! Mình chọn món cá hồi nướng nhé.)*
+3. **Q:** Still or sparkling water for the table? *(Bàn mình dùng nước thường hay nước có ga ạ?)*
+   - **A:** **Just tap water is totally fine, thanks!** *(Chỉ cần nước lọc thường thôi là ổn rồi, cảm ơn bạn!)*
+   - **A2:** **One sparkling with lime, and still water for everyone else, please.** *(Cho một nước có ga kèm chanh, còn mọi người khác uống nước thường nhé.)*
+4. **Q:** How would you like your steak cooked? *(Bạn muốn bít tết chín ở mức nào ạ?)*
+   - **A:** **Medium-rare, please.** *(Cho mình tái vừa nhé.)*
+   - **A2:** **Medium — and could I get the sauce on the side?** *(Chín vừa nhé — với cho mình để nước sốt riêng ra chén nhỏ được không?)*
+5. **Q:** Any food allergies or dietary restrictions I should know about? *(Mọi người có dị ứng thực phẩm hay kiêng ăn món gì cần báo bếp không ạ?)*
+   - **A:** **Yeah, just to be safe, I'm allergic to peanuts.** *(Có bạn, nói trước cho an toàn là mình bị dị ứng đậu phộng.)*
+   - **A2:** **None at all — we're pretty easy!** *(Không có đâu bạn — tụi mình dễ ăn lắm!)*
+6. **Q:** How's everything tasting over here? *(Đồ ăn bên bàn mình dùng thấy ổn cả chứ ạ?)*
+   - **A:** **Everything's amazing — really hits the spot, thanks!** *(Món nào cũng đỉnh luôn — ăn đúng đã, cảm ơn bạn nhé!)*
+   - **A2:** **Really good, thanks! Actually, whenever you get a sec, could we grab some hot sauce?** *(Ngon lắm, cảm ơn bạn! À lúc nào tiện cho tụi mình xin thêm chút tương ớt nhé?)*
+7. **Q:** Did you want that all on one check, or split up? *(Mọi người tính chung một hóa đơn hay tách riêng ạ?)*
+   - **A:** **All on one check is fine — I've got this one!** *(Tính chung một hóa đơn thôi — bữa này mình mời!)*
+   - **A2:** **Could we split it across two cards, please?** *(Bên bạn cà chia hóa đơn này ra hai thẻ giúp tụi mình được không?)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** What are you guys known for here? *(Quán mình nổi tiếng nhất món gì thế bạn?)*
+   - **Mẹo dùng:** Hỏi khi lần đầu tới quán và chưa biết chọn gì; nhân viên phục vụ rất thích câu này và sẽ chỉ ngay 1–2 món "tủ" bán chạy nhất.
+2. **Q:** How spicy is it? Could you dial it down to mild? *(Món này cay cỡ nào bạn? Chỉnh xuống mức cay nhẹ giúp mình được không?)*
+   - **Mẹo dùng:** Dùng khi gọi món Thái, Ấn, Tứ Xuyên hoặc món Việt cho bạn nước ngoài; quán thường sẽ báo rõ có điều chỉnh độ cay được hay không.
+3. **Q:** Could you hold the cilantro and put the dressing on the side? *(Bạn đừng cho rau mùi và để nước sốt riêng ra giúp mình nhé?)*
+   - **Mẹo dùng:** Hỏi khi muốn tùy chỉnh món theo khẩu vị hoặc tránh nguyên liệu không ăn được; nhân viên phương Tây cực quen với yêu cầu này và thường đáp *"You got it!"*.
+4. **Q:** Could I get a to-go box for the rest of this? *(Cho mình xin hộp mang phần còn thừa này về nhé?)*
+   - **Mẹo dùng:** Cực bình thường và văn minh ở Mỹ/Úc khi phần ăn quá lớn (ở Anh có thể dùng *takeaway box*); phục vụ sẽ mang hộp ra hoặc đóng gói sẵn cho bạn.
+5. **Q:** Is gratuity already included on this bill? *(Hóa đơn này đã bao gồm phí dịch vụ/tiền boa chưa bạn?)*
+   - **Mẹo dùng:** Hỏi khéo trước khi thanh toán (đặc biệt khi đi nhóm đông ở Mỹ/Anh) để tránh boa trùng hai lần; nhân viên sẽ chỉ rõ dòng `Service charge / Gratuity` nếu có.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 05
 
 - **Checklist tự kiểm tra:**

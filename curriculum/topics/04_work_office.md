@@ -290,6 +290,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Which team are you on, and what's your day-to-day like? *(Bạn ở team nào, và công việc hằng ngày của bạn ra sao?)*
+   - **A:** **I'm on the Product team — my day-to-day mostly revolves around user research and working closely with engineering.** *(Mình ở team Sản phẩm — việc hằng ngày chủ yếu xoay quanh nghiên cứu người dùng và phối hợp sát với bên kỹ thuật.)*
+   - **A2:** **I'm a backend dev on the checkout squad. Right now we're knee-deep in a payment upgrade.** *(Mình làm lập trình backend ở nhóm thanh toán. Hiện tụi mình đang ngập đầu nâng cấp hệ thống thanh toán.)*
+2. **Q:** Could you tell me a bit about your background? *(Bạn có thể chia sẻ một chút về kinh nghiệm của mình không?)*
+   - **A:** **To give you the quick version, I've spent the last five years in B2B SaaS, mostly leading product launches.** *(Tóm gọn lại thì 5 năm qua tôi làm mảng B2B SaaS, chủ yếu dẫn dắt các đợt ra mắt sản phẩm.)*
+   - **A2:** **My background is mostly in data analytics for e-commerce, and lately I've been focusing on retention.** *(Nền tảng của tôi chủ yếu là phân tích dữ liệu cho thương mại điện tử, gần đây tập trung vào mảng giữ chân khách hàng.)*
+3. **Q:** What's on your plate today? Any blockers? *(Hôm nay bạn làm những gì? Có vướng mắc nào không?)*
+   - **A:** **Yesterday I wrapped up the login fix, and today I'm moving on to the search filter — no blockers on my end.** *(Hôm qua mình chốt xong lỗi đăng nhập, hôm nay mình chuyển sang bộ lọc tìm kiếm — phía mình không có vướng mắc gì.)*
+   - **A2:** **I'm picking up the dashboard ticket, though I'm slightly blocked on the final copy from Marketing.** *(Mình đang nhận ticket dashboard, cơ mà hơi bị kẹt phần nội dung chữ chốt từ bên Marketing.)*
+4. **Q:** Are we still on track for Friday's release? *(Tụi mình vẫn đúng tiến độ cho bản phát hành thứ Sáu chứ?)*
+   - **A:** **Yep, looking solid so far — we're just running a final round of QA to catch any edge cases.** *(Dạ vâng, tới giờ khá ổn — tụi mình chỉ đang chạy vòng kiểm thử cuối để bắt các trường hợp ngoại lệ.)*
+   - **A2:** **Just a heads-up, we ran into a caching issue yesterday, so it might slip to Monday morning.** *(Báo trước xíu là hôm qua tụi mình đụng lỗi bộ nhớ đệm, nên có thể sẽ trễ sang sáng thứ Hai.)*
+5. **Q:** Why are you looking to leave your current role? *(Tại sao bạn muốn rời vị trí hiện tại?)*
+   - **A:** **I've learned a ton where I am, and now I'm looking for a role with more ownership and room to grow.** *(Tôi đã học được rất nhiều ở chỗ cũ, và giờ đang tìm một vị trí có nhiều quyền chủ động và dư địa phát triển hơn.)*
+   - **A2:** **I'm ready for a new challenge — what really drew me to this role is the chance to build things from the ground up.** *(Tôi sẵn sàng cho thử thách mới — điều thật sự thu hút tôi ở vị trí này là cơ hội xây dựng sản phẩm từ con số không.)*
+6. **Q:** Do you have any questions for me about the team or the role? *(Bạn có câu hỏi nào cho tôi về team hay vị trí này không?)*
+   - **A:** **Yeah, definitely — what does success look like in the first 90 days?** *(Dạ có chứ — trong 90 ngày đầu, kết quả thế nào sẽ được coi là thành công ạ?)*
+   - **A2:** **I'd love to hear more about how the team collaborates across time zones.** *(Tôi rất muốn nghe thêm về cách team mình phối hợp làm việc giữa các múi giờ khác nhau.)*
+7. **Q:** What's the status on the production issue? Do we have an ETA? *(Tình hình sự cố trên bản chạy thật sao rồi? Có thời gian dự kiến xử lý xong không?)*
+   - **A:** **We rolled back the latest release to stop the bleeding, and we're still digging into the root cause.** *(Tụi mình đã hoàn tác bản phát hành mới nhất để chặn thiệt hại lan rộng, và vẫn đang đào sâu tìm nguyên nhân gốc.)*
+   - **A2:** **We have a workaround in place right now, and a permanent fix should go out within the hour.** *(Tụi mình đã có giải pháp tạm thời rồi, còn bản vá dứt điểm dự kiến sẽ lên trong vòng một tiếng nữa.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Just to make sure we're on the same page — is this a must-have or a nice-to-have? *(Để chắc là tụi mình hiểu giống nhau — phần này là bắt buộc phải có hay có thêm thì tốt?)*
+   - **Mẹo dùng:** Hỏi PM hoặc sếp ngay khi nhận yêu cầu nhiều chi tiết để biết thứ tự ưu tiên; họ thường đánh giá cao sự thực tế và chốt rõ phạm vi ngay.
+2. **Q:** Hey, do you have five minutes to pair on a weird error I'm hitting? *(Này, bạn rảnh 5 phút không ngồi xem chung giúp mình một lỗi khá lạ với?)*
+   - **Mẹo dùng:** Nêu rõ thời gian ngắn (`five minutes`) kèm những gì bạn đã tự thử trước; đồng nghiệp thường đáp *"Sure, hop on a huddle!"* hoặc hẹn khung giờ rảnh ngay sau đó.
+3. **Q:** Mind if we take this offline after stand-up? *(Lát họp nhanh xong tụi mình tách ra bàn riêng vụ này được không?)*
+   - **Mẹo dùng:** Dùng khi thảo luận chi tiết kỹ thuật bắt đầu kéo dài quá lâu trong cuộc họp chung; Scrum Master và cả team sẽ cực kỳ cảm kích vì tiết kiệm thời gian cho mọi người.
+4. **Q:** Can everyone see my screen okay? *(Mọi người thấy màn hình của mình ổn cả chứ?)*
+   - **Mẹo dùng:** Luôn hỏi câu kiểm tra ngắn này trước khi bắt đầu demo hoặc thuyết trình online; chờ nghe *"Yep, looks good!"* rồi mới đi vào nội dung chính.
+5. **Q:** I'd love to get your thoughts — anything jump out at you? *(Mình rất muốn nghe ý kiến mọi người — có điểm nào khiến mọi người chú ý hay thấy cấn không?)*
+   - **Mẹo dùng:** Dùng cuối buổi demo hoặc review thay cho câu *"Any comments?"* khô khan; cách hỏi cởi mở này giúp đồng nghiệp và khách hàng góp ý xây dựng hơn hẳn.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 04
 
 - **Checklist tự kiểm tra:**

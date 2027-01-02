@@ -292,6 +292,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** So, what do you usually get up to outside of work? *(Thế ngoài giờ làm bạn hay làm gì?)*
+   - **A:** **I've been really into pour-over coffee lately, and I try to go for a run a few times a week.** *(Gần đây mình đang rất mê cà phê pour-over, với cố gắng đi chạy vài buổi mỗi tuần.)*
+   - **A2:** **Honestly, weeknights I mostly just veg out and catch up on YouTube—nothing too exciting!** *(Thật ra tối trong tuần mình chủ yếu nằm ườn xem bù YouTube thôi — chẳng có gì quá đặc sắc!)*
+2. **Q:** Got any fun plans for the weekend? *(Cuối tuần này có kế hoạch gì vui không?)*
+   - **A:** **Nothing set in stone yet—probably just gonna keep it low-key and catch up on sleep.** *(Chưa chốt chắc gì đâu — chắc nghỉ ngơi nhẹ nhàng và ngủ bù thôi.)*
+   - **A2:** **Yeah, I'm going hiking with a few friends on Sunday morning! What about you?** *(Có chứ, sáng Chủ nhật mình đi leo núi với mấy đứa bạn! Còn bạn thì sao?)*
+3. **Q:** Hey, are you up for grabbing a coffee or catching a movie Friday night? *(Này, tối thứ Sáu có hứng đi làm ly cà phê hay xem phim không?)*
+   - **A:** **Count me in! I've been dying to see that new sci-fi movie.** *(Cho mình một suất nhé! Mình hóng bộ phim khoa học viễn tưởng mới đó mãi.)*
+   - **A2:** **I'd love to, but I'm swamped this week—can I take a rain check for next Friday?** *(Mình rất muốn đi, nhưng tuần này bận tối mắt rồi — cho mình khất sang thứ Sáu tuần sau nhé?)*
+4. **Q:** Did you end up watching that show I recommended? Worth the watch? *(Cuối cùng bạn có xem bộ phim mình giới thiệu không? Đáng xem chứ?)*
+   - **A:** **Totally! The first episode was a bit of a slow burn, then I was completely hooked.** *(Quá đáng luôn! Tập đầu nhịp hơi chậm chút, xong là mình dính chặt màn hình luôn.)*
+   - **A2:** **I gave it a shot, though honestly it wasn't really my cup of tea—I can see why people like it, though.** *(Mình có xem thử rồi, cơ mà thật lòng không hợp gu mình lắm — dù vẫn hiểu sao mọi người thích.)*
+5. **Q:** Are you into sports at all, or do you work out much? *(Bạn có thích thể thao chút nào không, hay có hay tập luyện không?)*
+   - **A:** **I try to hit the gym three times a week, mostly strength training, and play badminton on Sundays.** *(Mình cố đi gym 3 buổi một tuần, chủ yếu tập tạ, còn Chủ nhật thì đánh cầu lông.)*
+   - **A2:** **I've been slacking off big time lately—really need to get back in shape!** *(Dạo này mình lười chảy thây ra — phải lấy lại vóc dáng gấp thôi!)*
+6. **Q:** My badminton club's having an open session Saturday—wanna tag along? *(Thứ Bảy CLB cầu lông của mình có buổi giao lưu mở — đi cùng không?)*
+   - **A:** **Wait, that sounds right up my alley! Shoot me the details!** *(Khoan, nghe đúng gu mình luôn ấy! Nhắn mình thông tin chi tiết nhé!)*
+   - **A2:** **Put me down as a "maybe" for now—I'll double-check my schedule and text you tonight.** *(Tạm ghi mình là "có thể" nhé — tối nay mình xem lại lịch rồi nhắn bạn.)*
+7. **Q:** What kind of music or podcasts have you been into lately? *(Gần đây bạn đang mê thể loại nhạc hay podcast nào thế?)*
+   - **A:** **I'm big on indie pop—I've literally had this one album on repeat all week.** *(Mình ghiền nhạc indie pop lắm — cả tuần nay mở nghe đi nghe lại đúng một album luôn.)*
+   - **A2:** **Mostly true-crime podcasts while I commute—they're a great way to take my mind off work.** *(Chủ yếu là podcast phá án lúc đi làm — nghe vậy giúp quên sạch chuyện công việc luôn.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** What do you usually do to unwind after a crazy week? *(Sau một tuần bận rộn bạn hay làm gì để xả hơi?)*
+   - **Mẹo dùng:** Dùng để hỏi ngược lại thay cho câu sách giáo khoa `"What is your hobby?"`; người bản xứ thường bật mí ngay sở thích thật như nấu ăn, đi dạo hay cày phim.
+2. **Q:** Have you watched or read anything good lately? *(Gần đây bạn có xem phim hay đọc cuốn sách nào hay không?)*
+   - **Mẹo dùng:** Câu mở chuyện "bách phát bách trúng" trong giờ nghỉ trưa hoặc hẹn cà phê; đối phương thường hào hứng gợi ý ngay 1–2 cái tên để bạn nối mạch trò chuyện.
+3. **Q:** Wanna grab a quick bite beforehand so we're not starving? *(Có muốn đi ăn nhẹ gì trước không cho đỡ đói?)*
+   - **Mẹo dùng:** Hỏi sau khi đã chốt kèo đi xem phim hoặc xem ca nhạc buổi tối; rất tự nhiên để kéo dài buổi hẹn và chọn quán gần rạp.
+4. **Q:** Is it pretty beginner-friendly? I haven't played in ages, so I'm a bit rusty! *(Chỗ đó có thân thiện với người mới không? Lâu lắm rồi mình chưa chơi nên tay nghề hơi lụt!)*
+   - **Mẹo dùng:** Hỏi khi được rủ vào CLB thể thao hoặc nhóm board game; câu đùa tự nhận `"a bit rusty"` giúp phá tan áp lực và đối phương thường trấn an ngay `"No pressure at all!"`.
+5. **Q:** Can I take a rain check—how's next week looking for you? *(Cho mình khất dịp khác nhé — tuần sau lịch bạn thế nào?)*
+   - **Mẹo dùng:** Dùng ngay khi phải từ chối lời mời vì bận thật sự; việc chủ động hỏi luôn tuần sau cho thấy bạn thật lòng muốn gặp chứ không phải từ chối xã giao.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 10
 
 - **Checklist tự kiểm tra:**

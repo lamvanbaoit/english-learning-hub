@@ -282,6 +282,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Are you more of a morning person or a night owl? *(Bạn thuộc kiểu người dậy sớm hay cú đêm hơn?)*
+   - **A:** **Definitely a night owl — I'm basically useless before my first cup of coffee.** *(Chắc chắn là cú đêm rồi — trước ly cà phê đầu tiên mình gần như vô dụng luôn.)*
+   - **A2:** **I used to be a night owl, but lately I've been trying to get up earlier to hit the gym.** *(Hồi trước mình là cú đêm, nhưng dạo này đang tập dậy sớm hơn để đi gym.)*
+2. **Q:** What does a typical day look like for you? *(Một ngày bình thường của bạn diễn ra như thế nào?)*
+   - **A:** **My mornings are usually packed with meetings, so I try to squeeze in deep work after lunch and log off around six.** *(Buổi sáng của mình thường kín mít lịch họp, nên mình cố tranh thủ làm việc tập trung sau bữa trưa rồi tan làm tầm 6 giờ.)*
+   - **A2:** **Pretty routine — coffee first thing, work till five, whip up something quick for dinner, then wind down with a show.** *(Khá đều đặn — mở mắt ra là cà phê, làm tới 5 giờ, nấu nhanh bữa tối rồi xả hơi bằng một tập phim.)*
+3. **Q:** Excuse me, do you happen to have the time? *(Xin lỗi, bạn có biết bây giờ mấy giờ không?)*
+   - **A:** **Yeah, it's just past three — about 3:05.** *(Có chứ, hơn 3 giờ một chút — tầm 3 giờ 5 phút.)*
+   - **A2:** **It's almost a quarter to four.** *(Sắp 4 giờ kém 15 rồi bạn.)*
+4. **Q:** When works best for you? *(Khi nào thì tiện nhất cho bạn?)*
+   - **A:** **I'm completely booked up until Wednesday, but Thursday afternoon's wide open.** *(Mình kín lịch tới hết thứ Tư, nhưng chiều thứ Năm thì trống hoàn toàn.)*
+   - **A2:** **Anytime after 2 p.m. tomorrow works on my end.** *(Ngày mai lúc nào sau 2 giờ chiều bên mình cũng ổn hết.)*
+5. **Q:** Just checking in — are we still on for tomorrow? *(Nhắn hỏi lại chút — ngày mai tụi mình vẫn giữ lịch bình thường chứ?)*
+   - **A:** **Yep, still on! See you at seven-ish.** *(Ừ, vẫn giữ lịch nhé! Gặp nhau tầm khoảng 7 giờ.)*
+   - **A2:** **Actually, something just came up — any chance we could push it back by an hour?** *(Thật ra tự dưng có việc đột xuất — tụi mình lùi lại một tiếng có được không?)*
+6. **Q:** Would you mind keeping an eye on my stuff for a sec? *(Bạn để mắt trông đồ giúp mình một giây được không?)*
+   - **A:** **Not at all! Go right ahead.** *(Không phiền chút nào! Bạn cứ tự nhiên đi nhé.)*
+   - **A2:** **Sure thing, take your time!** *(Chắc chắn rồi, cứ thong thả nhé!)*
+7. **Q:** Need a hand with that? *(Cần mình phụ một tay với cái đó không?)*
+   - **A:** **Oh, you're a lifesaver — thanks so much!** *(Ôi, bạn đúng là cứu tinh — cảm ơn nhiều lắm!)*
+   - **A2:** **I think I've got it, thanks so much for asking though!** *(Mình xoay xở được rồi, cảm ơn bạn đã hỏi thăm nhé!)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Wait, is that 9 a.m. your time or my time? *(Khoan đã, đó là 9 giờ sáng theo giờ bên bạn hay giờ bên mình?)*
+   - **Mẹo dùng:** Hỏi ngay khi chốt lịch với đồng nghiệp hoặc đối tác khác múi giờ; họ thường cười *"Good catch!"* và xác nhận lại kèm tên múi giờ cụ thể.
+2. **Q:** Any chance we could push it back by half an hour? *(Liệu tụi mình có thể lùi lịch lại nửa tiếng được không?)*
+   - **Mẹo dùng:** Dùng khi có việc đột xuất hoặc sắp đến trễ; nếu bận họ sẽ đề xuất khung giờ khác, còn tiện họ sẽ đáp *"No problem, 3:30 works!"*.
+3. **Q:** Would you mind taking a quick look at this when you get a chance? *(Lúc nào tiện bạn xem lướt qua cái này giúp mình được không?)*
+   - **Mẹo dùng:** Dùng để nhờ vả đồng nghiệp mà không tạo cảm giác hối thúc; họ thường đáp *"Not at all, I'll check it after lunch"*.
+4. **Q:** Do you mind if I sit here? *(Bạn có phiền nếu mình ngồi đây không?)*
+   - **Mẹo dùng:** Cực hữu ích ở quán cà phê, phòng họp hoặc trên tàu xe đông người; nhớ rằng họ đáp *"No, not at all"* nghĩa là bạn cứ ngồi thoải mái.
+5. **Q:** I'll cook if you do the dishes — fair trade? *(Mình nấu cơm còn cậu rửa bát nhé — kèo công bằng chưa?)*
+   - **Mẹo dùng:** Hỏi bạn cùng phòng hoặc người thân để chia việc nhà nhẹ nhàng, vui vẻ; đối phương thường bật cười đáp *"Deal!"* hoặc *"Sounds fair to me!"*.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 03
 
 - **Checklist tự kiểm tra:**

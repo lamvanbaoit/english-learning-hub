@@ -282,6 +282,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** What's your take on this? Are you leaning one way or the other? *(Góc nhìn của bạn về vụ này thế nào? Bạn đang nghiêng về phương án nào hơn?)*
+   - **A:** **Personally, I'm leaning towards Option A — for one thing, it's faster to roll out, and on top of that, it's way cheaper.** *(Cá nhân mình nghiêng về phương án A — thứ nhất là triển khai nhanh hơn, thêm nữa là rẻ hơn hẳn.)*
+   - **A2:** **Honestly, I'm still a bit on the fence — I can see strong points on both sides.** *(Thật lòng là mình vẫn hơi phân vân — bên nào mình cũng thấy có cái lý rất vững.)*
+2. **Q:** Do you agree with that, or do you see it differently? *(Bạn có đồng ý với ý đó không, hay bạn nhìn nhận khác đi?)*
+   - **A:** **You're spot on — couldn't agree more, honestly.** *(Bạn nói chuẩn không cần chỉnh — thật sự không thể đồng ý hơn được nữa.)*
+   - **A2:** **I see where you're coming from, though I look at it a bit differently because of our tight timeline.** *(Mình hiểu góc nhìn của bạn, nhưng mình nhìn chuyện này hơi khác một chút vì tiến độ bên mình khá gấp.)*
+3. **Q:** What would you do if you were in my shoes? *(Nếu bạn ở trong hoàn cảnh của mình thì bạn sẽ làm sao?)*
+   - **A:** **If I were in your shoes, I'd probably weigh up what matters more right now: stability or fast growth.** *(Nếu là mình trong vị trí của bạn, chắc mình sẽ cân nhắc xem lúc này thứ gì quan trọng hơn: sự ổn định hay phát triển nhanh.)*
+   - **A2:** **Have you thought about negotiating the offer before deciding? Worst they can say is no!** *(Bạn đã nghĩ thử tới việc thương lượng lại offer trước khi chốt chưa? Cùng lắm họ nói không thôi!)*
+4. **Q:** Is there any wiggle room on the budget or the deadline? *(Liệu có chút linh hoạt nào về ngân sách hay hạn chót không?)*
+   - **A:** **The budget's pretty much a hard cap, though we've definitely got some wiggle room on the timeline.** *(Ngân sách thì gần như là trần cứng rồi, nhưng tiến độ thì chắc chắn linh hoạt được.)*
+   - **A2:** **Friday's super tight, honestly — what if I send you a rough draft Friday and the final version Monday morning?** *(Thứ Sáu thì căng lắm — hay để mình gửi bạn bản nháp vào thứ Sáu rồi bản chốt sáng thứ Hai nhé?)*
+5. **Q:** What's the catch — it sounds almost too good to be true? *(Có điểm vướng gì ẩn sau không — nghe cứ như ngon quá mức thật vậy?)*
+   - **A:** **The only catch is it takes twice as long to set up, though it saves a ton of time in the long run.** *(Điểm vướng duy nhất là khâu thiết lập ban đầu tốn thời gian gấp đôi, nhưng về lâu dài lại tiết kiệm được cả đống công.)*
+   - **A2:** **No hidden catch, really — it's just a trade-off between paying less upfront and having fewer custom features.** *(Không có bẫy ẩn gì đâu — chỉ là sự đánh đổi giữa việc trả ít tiền ban đầu và có ít tính năng tùy chỉnh hơn thôi.)*
+6. **Q:** Wait — you're not gonna leave me hanging, what happened next? *(Khoan — đừng bỏ lửng giữa chừng thế, rồi chuyện gì xảy ra tiếp?)*
+   - **A:** **Long story short, I sprinted to the other terminal and literally made the gate two minutes before they closed the doors!** *(Nói ngắn gọn là mình chạy nước rút sang nhà ga kia và kịp tới cửa lên máy bay đúng hai phút trước khi đóng cửa!)*
+   - **A2:** **To make matters worse, my phone died right then — luckily a kind stranger let me use theirs, so it all worked out in the end.** *(Đã thế tệ hơn nữa là điện thoại mình sập nguồn đúng lúc đó — may gặp người lạ tốt bụng cho mượn máy nên cuối cùng mọi chuyện cũng ổn.)*
+7. **Q:** So are we all on the same page with this plan? *(Vậy tụi mình đã thống nhất khớp nhau hết về kế hoạch này chưa?)*
+   - **A:** **Yep, sounds like a fair deal — let's lock it in!** *(Rồi, nghe quá công bằng luôn — chốt vậy nhé!)*
+   - **A2:** **Almost — just to double-check, I'm handling the slides and you're taking the data summary, right?** *(Gần rồi — xác nhận lại xíu là mình lo phần slide còn bạn nhận phần tổng hợp số liệu, đúng không?)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Do you want advice right now, or do you just need to vent? *(Lúc này bạn muốn mình góp ý giải pháp, hay chỉ muốn xả bực tâm sự thôi?)*
+   - **Mẹo dùng:** Hỏi trước khi đưa lời khuyên cho bạn bè hoặc đồng nghiệp đang bực bội; người bản xứ đánh giá cực cao EQ của câu này và sẽ nói thẳng họ cần nghe bạn đồng cảm hay cần hiến kế.
+2. **Q:** What's the top priority here — the budget, the quality, or the deadline? *(Ưu tiên số một ở đây là gì — ngân sách, chất lượng hay hạn chót?)*
+   - **Mẹo dùng:** Hỏi khi thương lượng bị bế tắc vì yêu cầu quá cao; đối phương buộc phải chọn yếu tố quan trọng nhất, mở đường cho bạn đề xuất đánh đổi (`trade-off`) hợp lý.
+3. **Q:** What if we met halfway and tried a smaller pilot first? *(Thế nếu tụi mình nhượng bộ ở mức giữa và chạy thử nghiệm quy mô nhỏ trước thì sao?)*
+   - **Mẹo dùng:** Dùng khi hai bên bất đồng lớn về một quyết định rủi ro; đề xuất bản thử nghiệm (`pilot`) giúp hạ nhiệt căng thẳng và rất dễ được duyệt.
+4. **Q:** How does that sound on your end — anything we might be overlooking? *(Bên bạn nghe phương án đó có ổn không — mình có đang bỏ sót điểm nào không nhỉ?)*
+   - **Mẹo dùng:** Hỏi sau khi bạn vừa trình bày quan điểm hoặc giải pháp trong họp; thể hiện sự cầu thị và mời mọi người cùng hoàn thiện phương án thay vì phản đối.
+5. **Q:** Just to make sure we're on the same page, should I send a quick recap email after this? *(Để chắc chắn hai bên khớp nhau hết nhé, xong buổi này mình gửi nhanh một email tóm tắt nha?)*
+   - **Mẹo dùng:** Hỏi vào cuối mọi cuộc thương lượng hoặc họp chốt việc; đối phương thường rất mừng (`"Yes, please!"`) và bạn có ngay văn bản đối chiếu tránh hiểu nhầm về sau.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 18
 
 - **Checklist tự kiểm tra:**

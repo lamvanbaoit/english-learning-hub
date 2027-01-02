@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261230-2" />
+  <link rel="stylesheet" href="style.css?v=20270101-1" />
   <link rel="stylesheet" href="../shared/theme.css?v=20261227-6" />
   <script src="../shared/sync.js?v=20261230-1"></script>
 </head>
@@ -21,7 +21,6 @@
     </div>
     <div class="top-actions">
       <span id="syncSlot"></span>
-      <button class="btn" id="accentBtn" type="button" title="Đổi giọng đọc Anh-Mỹ / Anh-Anh">🇺🇸 US</button>
       <button class="btn" id="themeBtn" type="button" title="Đổi giao diện sáng / tối">🌙</button>
     </div>
   </header>
@@ -64,10 +63,11 @@
           <button class="btn roadmap-btn" id="roadmapBtn" type="button" title="Xem tổng quan giáo trình & 5 quy luật nối âm">🎯 Lộ trình</button>
           <button class="btn" id="prevBtn" type="button" title="Chủ đề trước (←)">← Trước</button>
           <button class="btn" id="nextBtn" type="button" title="Chủ đề tiếp (→)">Tiếp →</button>
+          <button class="btn" id="qaBtn" type="button" title="Nhảy nhanh tới Bộ Câu Hỏi Thường Hỏi (Q&A)" hidden>❓ Câu hỏi Q&A</button>
           <select id="tocSelect" class="toc-select" title="Đi nhanh tới tình huống trong chủ đề" hidden></select>
         </div>
         <div class="toolbar-right">
-          <button class="btn" id="hideEnBtn" type="button" title="Ẩn câu tiếng Anh ở bảng nhẩm phản xạ" hidden>🙈 Ẩn đáp án EN</button>
+          <button class="btn" id="hideEnBtn" type="button" title="Ẩn câu trả lời EN ở Q&A và bảng nhẩm phản xạ" hidden>🙈 Ẩn đáp án EN</button>
           <button class="btn" id="favBtn" type="button" title="Đánh dấu chủ đề yêu thích" hidden>☆</button>
           <button class="btn" id="doneAllBtn" type="button" title="Đánh dấu hoàn thành cả 5 tình huống của chủ đề này" hidden>⚪ Xong chủ đề</button>
         </div>
@@ -79,7 +79,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="data.js?v=20261230-3"></script>
-  <script src="app.js?v=20261230-2"></script>
+  <script src="data.js?v=20270101-1"></script>
+  <script src="app.js?v=20270101-1"></script>
 </body>
 </html>

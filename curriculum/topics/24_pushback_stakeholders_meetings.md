@@ -283,6 +283,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Any chance we can squeeze this extra feature in before Tuesday's launch? *(Liệu tụi mình có nhét thêm tính năng này vào trước đợt ra mắt thứ Ba được không?)*
+   - **A:** **We can definitely build it—the trade-off is pushing launch out to Thursday, or dropping custom filters from this release. Which matters more right now?** *(Tụi mình hoàn toàn làm được—đánh đổi là đẩy ngày ra mắt sang thứ Năm, hoặc rút bộ lọc tùy chỉnh khỏi đợt này. Hiện tại điều nào quan trọng hơn?)*
+   - **A2:** **Love the idea, though squeezing it in now would mean cutting corners on QA. What if we lock scope for Tuesday and ship it Friday as our #1 fast follow?** *(Ý tưởng rất hay, nhưng nhét vào lúc này đồng nghĩa phải cắt xén khâu QA. Hay là mình khóa phạm vi cho thứ Ba rồi ra mắt nó ngay thứ Sáu như bản cập nhật nhanh ưu tiên số 1 nhé?)*
+2. **Q:** Are we still on track to hit Friday's deadline? *(Tụi mình vẫn đang đúng tiến độ để kịp hạn chót thứ Sáu chứ?)*
+   - **A:** **Quick heads-up—we're actually raising a yellow flag here. Due to the API snag, we're tracking about two days behind, so I'd recommend shifting to Tuesday or shipping Phase 1 without reporting.** *(Báo trước nhanh—tụi mình đang giơ cờ vàng chỗ này. Vì trục trặc API nên hiện chậm khoảng hai ngày, mình đề xuất dời sang thứ Ba hoặc ra mắt Giai đoạn 1 chưa có phần báo cáo.)*
+   - **A2:** **Still green on the core flow! The only piece at risk is the secondary settings screen, which we can easily follow up with early next week.** *(Luồng chính vẫn đang xanh nhé! Phần duy nhất có rủi ro là màn hình cài đặt phụ, cái đó mình hoàn toàn có thể bổ sung đầu tuần sau.)*
+3. **Q:** Why do we need to spend three whole weeks refactoring right now—can't it wait until Q4? *(Sao mình phải dành hẳn ba tuần tái cấu trúc code ngay lúc này—không đợi tới Q4 được à?)*
+   - **A:** **In plain English, right now we're putting Band-Aids on a leaky roof. Investing three weeks now means we can spin up custom enterprise pricing in days instead of weeks—and stop those billing glitches.** *(Nói dễ hiểu thì hiện tại tụi mình đang dán băng cá nhân lên mái nhà dột. Đầu tư ba tuần ngay bây giờ giúp sau này dựng cấu hình giá doanh nghiệp chỉ mất vài ngày thay vì vài tuần—và chấm dứt mấy lỗi sai hóa đơn đó.)*
+   - **A2:** **If we kick the can down the road, every single Q4 feature will take twice as long to ship—plus we're risking serious downtime during peak traffic.** *(Nếu mình cứ trì hoãn thì tính năng nào ở Q4 cũng sẽ tốn gấp đôi thời gian để làm—cộng thêm nguy cơ sập hệ thống lúc lưu lượng cao điểm.)*
+4. **Q:** Wait—what's the exact percentage lift from paid TikTok versus organic search? *(Khoan—tỷ lệ tăng trưởng chính xác từ quảng cáo TikTok so với tìm kiếm tự nhiên là bao nhiêu?)*
+   - **A:** **That's a sharp question—I don't have the exact channel split off the top of my head, and I'd rather not guess. Let me verify and drop it in Slack by 4 PM today.** *(Câu hỏi rất sắc bén—mình không nhớ chính xác tỷ trọng từng kênh ngay lúc này và không muốn đoán bừa. Để mình kiểm tra lại rồi gửi lên Slack trước 4 giờ chiều nay nhé.)*
+   - **A2:** **Honestly, that's a bit of a blind spot for me—Maya on Analytics would be the best person to weigh in, so I'll loop her in right after this call.** *(Thật lòng thì mảng đó hơi là điểm mù của mình—Maya bên Phân tích sẽ là người chuẩn nhất để góp ý, mình sẽ nhắn kéo bạn ấy vào ngay sau buổi gọi này.)*
+5. **Q:** We're short on time—can you just give me the TL;DR? *(Mình hơi gấp thời gian—bạn cho mình bản tóm tắt siêu gọn luôn được không?)*
+   - **A:** **Bottom line up front: we recommend Vendor B—it's 30% cheaper, integrates natively, and already clears EU privacy. All we need today is Finance's green light.** *(Chốt ý chính lên đầu luôn: tụi mình đề xuất Bên B—rẻ hơn 30%, tích hợp sẵn và đạt chuẩn bảo mật châu Âu. Hôm nay tụi mình chỉ cần bên Tài chính bật đèn xanh thôi.)*
+   - **A2:** **Sure thing! We're green on timeline, yellow on budget, and we need your call on whether to lock scope or extend by a week.** *(Chắc chắn rồi! Tiến độ đang xanh, ngân sách đang vàng, và tụi mình cần bạn quyết định xem nên khóa phạm vi hay nới thêm một tuần.)*
+6. **Q:** Hey! How's your week treating you so far? Any fun weekend plans? *(Chào bạn! Tuần này của bạn thế nào rồi? Cuối tuần có kế hoạch gì vui không?)*
+   - **A:** **Pretty solid, just surviving a meeting-heavy Wednesday! Keeping the weekend pretty low-key—maybe catching up on sleep and grabbing brunch. How about you?** *(Cũng khá ổn, chỉ đang trụ vững qua ngày thứ Tư dày đặc họp thôi! Cuối tuần mình nghỉ nhẹ nhàng—chắc ngủ bù với đi ăn brunch. Còn bạn thì sao?)*
+   - **A2:** **Can't complain! Busy week, so I'm definitely ready for Friday—planning a quick hike if the weather holds up.** *(Không có gì để phàn nàn! Tuần hơi bận nên mong tới thứ Sáu lắm rồi—tính đi leo núi nhẹ nếu trời đẹp.)*
+7. **Q:** How's your bandwidth looking if we add the Q3 deck onto your plate this week? *(Quỹ thời gian của bạn thế nào nếu tuần này tụi mình thêm bộ slide Q3 cho bạn?)*
+   - **A:** **To be transparent, my bandwidth is pretty tapped out this week with the checkout rework. Could we push the deck to Monday or have Maya take a first pass?** *(Nói thẳng thì tuần này quỹ thời gian của mình đã kịch trần với vụ làm lại trang thanh toán rồi. Mình đẩy bộ slide sang thứ Hai hoặc để Maya làm bản nháp trước được không?)*
+   - **A2:** **I'm pretty stretched thin across three streams right now—if the Q3 deck is top priority, I'll need to hand off the QA sign-off to someone else.** *(Hiện mình đang hơi dàn trải mỏng trên ba luồng việc—nếu slide Q3 là ưu tiên số một thì mình sẽ cần bàn giao phần duyệt QA cho người khác.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Help me understand—is this a hard launch blocker, or more of a nice-to-have? *(Giúp mình hiểu rõ chút—đây là điều kiện bắt buộc mới ra mắt được, hay thiên về "có thì tốt hơn"?)*
+   - **Mẹo dùng:** Dùng khi stakeholder đòi nhồi thêm tính năng phút chót; câu hỏi giúp phân loại ngay mức độ cấp bách và thường khiến họ tự thừa nhận `Okay, probably more of a nice-to-have`.
+2. **Q:** Just mindful of time—mind if we park that and take it offline after this call? *(Chỉ lưu ý nhẹ thời gian chút—mọi người thấy ổn nếu mình tạm cất mục đó sang bên rồi trao đổi riêng sau buổi gọi này không?)*
+   - **Mẹo dùng:** Vũ khí cắt nhánh lạc đề cực kỳ lịch sự khi bạn chủ trì cuộc họp; cả phòng họp thường đồng tình ngay (`Fair enough, let's stay focused`).
+3. **Q:** Let me pause there—any gut reactions before I dive into the numbers? *(Mình dừng ở đây một nhịp nhé—mọi người có phản ứng ban đầu nào trước khi mình đi sâu vào số liệu không?)*
+   - **Mẹo dùng:** Hỏi ngay sau khi đưa ra kết luận theo cấu trúc BLUF để thăm dò thái độ lãnh đạo; họ sẽ lập tức nói thẳng điểm họ lăn tăn nhất thay vì để bạn nói lan man.
+4. **Q:** Let me make sure I'm answering the right thing—are you asking about [X] or more about [Y]? *(Để mình chắc chắn trả lời đúng trọng tâm—bạn đang hỏi về [X] hay thiên về [Y] hơn?)*
+   - **Mẹo dùng:** Cực hữu hiệu khi gặp câu hỏi Q&A dài, mơ hồ hoặc khó; vừa tránh trả lời trật trọng tâm vừa mua thêm vài giây quý giá để sắp xếp ý.
+5. **Q:** What's been the most interesting project on your plate lately? *(Dạo này dự án nào trên bàn bạn làm bạn thấy thú vị nhất?)*
+   - **Mẹo dùng:** Câu mở lời an toàn và tinh tế nhất trong các buổi coffee chat hay company offsite; đồng nghiệp bản xứ rất thích chia sẻ về dự án họ tâm đắc và cuộc trò chuyện sẽ tự động cuốn đi.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 24
 
 - **Checklist tự kiểm tra:**

@@ -85,11 +85,18 @@ def split_title(raw: str):
     return raw.strip(), ""
 
 
+def parse_qa_count(md: str) -> int:
+    m = re.search(r"^##\s+Bộ Câu Hỏi[^\n]*\n(.*?)(?=^##\s+Tổng kết\b|\Z)", md, re.M | re.S)
+    if not m:
+        return 0
+    return len(re.findall(r"^\d+\.\s*\*\*Q:\*\*", m.group(1), re.M))
+
+
 def parse_situations(md: str):
     matches = list(SIT_RE.finditer(md))
     situations = []
-    # Tìm ranh giới phần Tổng kết ở cuối file
-    summary_m = re.search(r"^##\s+Tổng kết\b", md, re.M)
+    # Tìm ranh giới phần Q&A hoặc Tổng kết ở cuối file
+    summary_m = re.search(r"^##\s+(?:Bộ Câu Hỏi|Tổng kết)\b", md, re.M)
     end_limit = summary_m.start() if summary_m else len(md)
 
     for idx, m in enumerate(matches):
@@ -142,6 +149,7 @@ def main():
 
         situations = parse_situations(md)
         total_drills = sum(len(s["drills"]) for s in situations)
+        qa_count = parse_qa_count(md)
 
         topics.append({
             "id": f"topic-{num:02d}",
@@ -157,12 +165,14 @@ def main():
             "mindset": mindset,
             "situations": situations,
             "drillCount": total_drills,
+            "qaCount": qa_count,
             "md": md,
         })
 
     topics.sort(key=lambda x: x["num"])
     total_sits = sum(len(t["situations"]) for t in topics)
     total_drills = sum(t["drillCount"] for t in topics)
+    total_qa = sum(t["qaCount"] for t in topics)
 
     payload = (
         "window.CURRICULUM_PILLARS = " + json.dumps(PILLARS, ensure_ascii=False) + ";\n"
@@ -172,7 +182,7 @@ def main():
     OUT.write_text(payload, encoding="utf-8")
     print(
         f"Đã biên dịch {len(topics)} chủ đề, {total_sits} tình huống, "
-        f"{total_drills} câu phản xạ -> {OUT.name}"
+        f"{total_qa} câu hỏi Q&A, {total_drills} câu phản xạ -> {OUT.name}"
     )
 
 

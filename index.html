@@ -125,9 +125,9 @@ const GROUPS = [
 ];
 
 const ITEMS = [
-  { id: "curriculum", group: "speak", icon: "🗣️", title: "Giáo Trình Giao Tiếp Bản Xứ (24 Chủ Đề · 120 Tình Huống)", sub: "5 trụ cột · Đời sống, Ngữ dụng & Công sở toàn cầu",
-    desc: "Giáo trình thực chiến đầy đủ 24 chủ đề (120 tình huống đời sống, ngữ dụng bản xứ & công sở toàn cầu): đối chiếu câu bản xứ nói thật, cụm từ theo sắc thái, hội thoại tự nhiên, giải mã nối âm tốc độ thật, bẫy người Việt và 600 câu nhẩm phản xạ.",
-    tags: ["24 chủ đề", "120 tình huống", "5 trụ cột", "600 câu phản xạ"] },
+  { id: "curriculum", group: "speak", icon: "🗣️", title: "Giáo Trình Giao Tiếp Bản Xứ (24 Chủ Đề · 120 Tình Huống)", sub: "5 trụ cột · 288 Câu hỏi Q&A · 600 Phản xạ",
+    desc: "Giáo trình thực chiến đầy đủ 24 chủ đề (120 tình huống đời sống, ngữ dụng bản xứ & công sở toàn cầu): đối chiếu câu bản xứ nói thật, hội thoại tự nhiên, giải mã nối âm, bẫy người Việt, 288 câu hỏi thường gặp (Q&A) và 600 câu nhẩm phản xạ.",
+    tags: ["24 chủ đề", "120 tình huống", "288 Q&A", "600 phản xạ"] },
   { id: "dictation", group: "listen", icon: "🎧", title: "Dictation — DailyDictation (378 bài)", sub: "90 Conversations · 288 Short Stories · Oxford UK/US",
     desc: "90 bài hội thoại + 288 truyện ngắn DailyDictation offline (MP3 + gợi ý từng từ), kèm Full transcript, Từ vựng Oxford UK/US, Nối âm và Mẫu câu gắn nhãn CEFR.",
     tags: ["90 Conversations", "288 Short Stories", "Oxford UK/US", "CEFR A1–B2"] },
@@ -277,7 +277,7 @@ function renderHits() {
   el.innerHTML = `<div class="hits">
     ${currs.length ? `<div><h3>🗣️ Giáo trình giao tiếp bản xứ (${currs.length})</h3>${currs.slice(0, 6).map(x => `
       <div class="hit-row"><div class="m"><div class="en">${hl(x.en, q)}</div><div class="vi">${hl(x.vi, q)} · Tình huống ${esc(x.code)}</div></div>
-      ${x.isTitle ? "" : `<button data-say="${esc(x.en)}" title="Nghe">🔊</button>`}<a class="go" href="curriculum/index.html#${esc(x.tid)}">Mở bài →</a></div>`).join("")}${more(currs.length, 6)}</div>` : ""}
+      <a class="go" href="curriculum/index.html#${esc(x.tid)}">Mở bài →</a></div>`).join("")}${more(currs.length, 6)}</div>` : ""}
     ${pats.length ? `<div><h3>💬 Câu trong ${PAT_COUNT} mẫu (${pats.length})</h3>${pats.slice(0, 8).map(x => `
       <div class="hit-row"><div class="m"><div class="en">${hl(x.en, q)}</div><div class="vi">${hl(x.vi, q)} · Mẫu #${x.pid}</div></div>
       <button data-say="${esc(x.en)}" title="Nghe">🔊</button><a class="go" href="patterns/index.html#${x.pid}">Mở mẫu →</a></div>`).join("")}${more(pats.length, 8)}</div>` : ""}

@@ -288,6 +288,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Are you looking for a non-stop flight, or is a quick layover okay? *(Bạn muốn bay thẳng hay quá cảnh nhanh cũng được?)*
+   - **A:** **Definitely non-stop if possible—I'd rather not deal with a layover.** *(Chắc chắn bay thẳng nếu được — tôi ngại cảnh quá cảnh lắm.)*
+   - **A2:** **I don't mind a short layover if it saves a good chunk of money.** *(Tôi không ngại quá cảnh ngắn nếu tiết kiệm được kha khá tiền.)*
+2. **Q:** Are you checking any bags today, or just carry-on? *(Hôm nay bạn có gửi hành lý ký gửi không, hay chỉ xách tay thôi?)*
+   - **A:** **Just the one checked bag and this backpack as my carry-on.** *(Chỉ một kiện ký gửi này và chiếc ba lô này làm xách tay thôi.)*
+   - **A2:** **Just carry-on today—packing light this trip!** *(Hôm nay chỉ xách tay thôi — chuyến này tôi mang gọn nhẹ lắm!)*
+3. **Q:** Do you have a seat preference—window or aisle? *(Bạn thích ngồi ghế nào — cửa sổ hay lối đi?)*
+   - **A:** **Aisle, please, if you've got one toward the front.** *(Cho tôi ghế lối đi nhé, nếu có ghế phía trên thì càng tốt.)*
+   - **A2:** **Window, if there's one open—I'm hoping to catch some sleep.** *(Ghế cửa sổ nếu còn trống ạ — tôi định tranh thủ chợp mắt chút.)*
+4. **Q:** What's the purpose of your visit, and how long'll you be staying? *(Mục đích chuyến đi của bạn là gì, và bạn sẽ ở bao lâu?)*
+   - **A:** **Just here on vacation—doing a bit of sightseeing for about ten days.** *(Tôi sang du lịch thôi — đi tham quan chút trong khoảng mười ngày.)*
+   - **A2:** **I'm here on business for a conference, flying back next Thursday.** *(Tôi sang công tác dự hội thảo, thứ Năm tuần sau bay về.)*
+5. **Q:** Anything to declare—food, plants, or over ten thousand in cash? *(Có gì cần khai báo không — thực phẩm, thực vật, hay hơn mười ngàn đô tiền mặt?)*
+   - **A:** **Nope, nothing to declare—just personal stuff.** *(Không ạ, không có gì phải khai báo — chỉ đồ cá nhân thôi.)*
+   - **A2:** **Actually, I've got a pack of roasted coffee—just wanted to check if I should declare it.** *(Thực ra tôi có mang một gói cà phê rang — tôi muốn hỏi cho chắc xem có cần khai báo không.)*
+6. **Q:** Can I grab a credit card for incidentals? *(Cho tôi mượn một thẻ tín dụng để cọc chi phí phát sinh nhé?)*
+   - **A:** **Sure, here you go—is that just a refundable hold?** *(Vâng, của bạn đây — khoản đó chỉ tạm giữ rồi hoàn lại đúng không?)*
+   - **A2:** **Of course. Just to confirm, my room's already prepaid online, right?** *(Tất nhiên rồi. Xác nhận lại chút là tiền phòng của tôi đã thanh toán online trước rồi đúng không?)*
+7. **Q:** Would you rather wait for maintenance, or switch to another room? *(Bạn muốn đợi kỹ thuật lên sửa hay đổi sang phòng khác luôn?)*
+   - **A:** **Honestly, if you've got another room ready, switching would be amazing.** *(Thật lòng thì nếu bên bạn có sẵn phòng khác rồi, đổi phòng luôn thì tuyệt quá.)*
+   - **A2:** **I'm fine staying here as long as someone can take a quick look tonight.** *(Tôi ở phòng này cũng được miễn là tối nay có người lên kiểm tra nhanh giúp tôi.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Does that fare include checked baggage, or is it carry-on only? *(Giá vé đó đã bao gồm hành lý ký gửi chưa, hay chỉ có xách tay thôi?)*
+   - **Mẹo dùng:** Hỏi ngay trước khi chốt vé (đặc biệt với hãng giá rẻ); nhân viên thường báo luôn số kg được mang hoặc mức phí mua thêm hành lý.
+2. **Q:** Will my bag be checked all the way through to my final destination? *(Hành lý của tôi có được chuyển thẳng tới điểm đến cuối cùng không?)*
+   - **Mẹo dùng:** Hỏi tại quầy check-in khi bay nối chuyến; nhân viên sẽ xác nhận bạn có cần tự lấy vali làm thủ tục lại ở sân bay quá cảnh hay không.
+3. **Q:** Any chance I could get a late check-out—maybe around 1 or 2? *(Có cơ hội nào xin trả phòng muộn tầm 1 hay 2 giờ chiều không ạ?)*
+   - **Mẹo dùng:** Hỏi từ tối hôm trước hoặc sáng hôm trả phòng; lễ tân thường cho thêm 1–2 tiếng miễn phí nếu khách sạn chưa kín phòng hoặc báo mức phí nhẹ.
+4. **Q:** Could I leave my bags with you for a few hours after I check out? *(Sau khi trả phòng tôi có thể gửi nhờ hành lý ở đây vài tiếng không?)*
+   - **Mẹo dùng:** Hỏi khi chuyến bay tối muộn mà phải trả phòng trưa; lễ tân gần như luôn nhận giữ miễn phí và đưa bạn phiếu nhận hành lý (*claim tag*).
+5. **Q:** Since it's an overnight delay, will the airline put me up in a hotel and cover meal vouchers? *(Vì phải trễ qua đêm, hãng có bố trí khách sạn và phiếu ăn cho tôi không?)*
+   - **Mẹo dùng:** Hỏi bình tĩnh nhưng dứt khoát tại quầy chuyển tiếp (*transfer desk*) khi lỗi do hãng bay; nhân viên thường xuất phiếu khách sạn và đồ ăn ngay tại chỗ.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 07
 
 - **Checklist tự kiểm tra:**

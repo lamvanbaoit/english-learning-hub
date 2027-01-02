@@ -293,6 +293,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Oh, I love your jacket! Where'd you get it? *(Ôi, mình mê chiếc áo khoác của bạn quá! Bạn mua ở đâu thế?)*
+   - **A:** **Aw, thank you! You just made my day—I actually snagged it on sale at a little boutique downtown.** *(Ồ, cảm ơn bạn nhiều! Câu đó làm hôm nay mình vui hẳn lên—thật ra mình săn được lúc giảm giá ở một tiệm nhỏ dưới trung tâm đấy.)*
+   - **A2:** **Thanks so much! That's really sweet of you to say—I got it back in Vietnam last winter.** *(Cảm ơn nhiều nha! Bạn khen dễ thương quá—mình mua hồi về Việt Nam mùa đông năm ngoái đấy.)*
+2. **Q:** Mind if I open it right now? *(Mình mở quà luôn bây giờ bạn có phiền không?)*
+   - **A:** **Not at all—go for it! No pressure if it's not your style, I kept the gift receipt just in case.** *(Không phiền đâu—cứ mở đi! Không hợp gu cũng đừng ngại nha, mình có giữ sẵn hóa đơn đổi quà phòng hờ rồi.)*
+   - **A2:** **Please do! I saw it last week and immediately thought of you, so I really hope you like it.** *(Mở đi bạn! Tuần trước thấy nó là mình nghĩ ngay tới bạn luôn, nên hy vọng bạn thích lắm.)*
+3. **Q:** Are you gonna be able to make it to Saturday's hangout? *(Thứ Bảy này bạn có qua buổi tụ tập được không?)*
+   - **A:** **Count me in! Thanks so much for the invite—what can I bring?** *(Cho mình một slot nhé! Cảm ơn nhiều vì lời mời—mình mang gì qua góp vui được nhỉ?)*
+   - **A2:** **I'm a strong maybe right now—can I check my schedule and let you know by Thursday?** *(Hiện tại khả năng cao là đi được—để mình xem lại lịch rồi báo chắc cho bạn trước thứ Năm nhé?)*
+4. **Q:** Wait, what's the deal with Tết? Is it basically like New Year's here? *(Khoan, Tết ở Việt Nam là sao thế? Về cơ bản nó giống Tết Dương lịch bên này à?)*
+   - **A:** **Think of Tết as Christmas, Thanksgiving, and New Year's all rolled into one—the whole country basically shuts down for a week.** *(Cứ hình dung Tết như Giáng sinh, Lễ Tạ ơn và Năm mới gộp chung làm một vậy—gần như cả nước đóng cửa nghỉ trọn một tuần luôn.)*
+   - **A2:** **Way bigger than New Year's here! Everyone heads back to their hometowns, honors their ancestors, and elders hand out red envelopes with lucky money.** *(To hơn Tết bên này nhiều! Ai cũng về quê đoàn tụ, cúng tưởng nhớ tổ tiên, còn người lớn thì phát bao lì xì mừng tuổi.)*
+5. **Q:** I'm flying into Vietnam next month—if I only have three days in your hometown, what shouldn't I miss? *(Tháng sau mình bay sang Việt Nam—nếu chỉ có ba ngày ở quê bạn thì có gì mình nhất định không được bỏ lỡ?)*
+   - **A:** **Skip the super touristy markets and spend a morning wandering the local alleys for street food and iced coffee—that's where the real vibe is.** *(Bỏ qua mấy khu chợ toàn khách du lịch đi, dành một buổi sáng lang thang mấy con hẻm địa phương ăn đồ ăn đường phố với uống cà phê sữa đá—đó mới là chất thật.)*
+   - **A2:** **You've gotta check out the old quarter early before the crowds roll in, and definitely book a night food tour on the back of a motorbike.** *(Bạn nhất định phải ghé phố cổ từ sáng sớm trước khi khách kéo tới đông nghịt, và nhớ đặt một tour ẩm thực tối ngồi sau xe máy nhé.)*
+6. **Q:** What's fish sauce like—isn't it super strong and smelly? *(Nước mắm thì vị sao thế—không phải nó nồng với nặng mùi lắm à?)*
+   - **A:** **It smells pretty funky on its own, I won't lie—but once it's mixed with lime, garlic, and chili, it's pure umami magic.** *(Không nói dối đâu, để nguyên chất thì mùi hơi nồng thật—nhưng pha với chanh, tỏi, ớt lên thì đúng kiểu phép màu đậm đà luôn.)*
+   - **A2:** **Don't let the smell fool you! It tastes way milder than it smells—kind of like how Parmesan or soy sauce adds depth to a dish.** *(Đừng để cái mùi đánh lừa bạn! Ăn vào vị dịu hơn mùi nhiều—kiểu như phô mai Parmesan hay nước tương giúp món ăn có chiều sâu ấy.)*
+7. **Q:** Do you ever miss living right in the middle of the city, or are you happier out in the suburbs? *(Bạn có khi nào nhớ cảnh sống ngay giữa trung tâm thành phố không, hay ở ngoại ô vẫn thích hơn?)*
+   - **A:** **Don't get me wrong, I miss having cafés right at my doorstep, but the suburbs give me the best of both worlds—way quieter and more bang for my buck.** *(Đừng hiểu lầm, mình cũng nhớ cảnh bước ra cửa là có quán cà phê, nhưng ở ngoại ô vẹn cả đôi đường—yên tĩnh hơn hẳn mà tiền thuê nhà cũng xứng đáng hơn.)*
+   - **A2:** **I love the energy of the city for now, though I can totally see myself craving a slower pace and more green space in a few years.** *(Hiện tại mình vẫn mê năng lượng của thành phố, nhưng vài năm nữa chắc chắn mình cũng sẽ thèm nhịp sống chậm với nhiều mảng xanh hơn.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Is it a potluck or BYOB, or do you have food and drinks covered? *(Tiệc này là mỗi người góp món hay tự mang đồ uống, hay bạn lo hết đồ ăn nước uống rồi?)*
+   - **Mẹo dùng:** Hỏi ngay sau khi nhận lời mời dự tiệc tại gia; chủ tiệc sẽ nói rõ họ cần bạn mang gì (`Just bring a bottle of wine or a side dish!`) để bạn không tới tay không hay mang trùng.
+2. **Q:** Any allergies or dietary restrictions I should keep in mind? *(Có ai bị dị ứng hay kiêng ăn món gì mình cần lưu ý không?)*
+   - **Mẹo dùng:** Luôn hỏi trước khi nấu hoặc mua đồ ăn mang tới tiệc; người bản xứ cực kỳ cảm kích sự tinh tế này và sẽ báo rõ nếu có người ăn thuần chay hay dị ứng đậu phộng/gluten.
+3. **Q:** What's the dress code—pretty casual, or are people dressing up? *(Dress code buổi này sao thế—mặc thoải mái thôi hay mọi người lên đồ chỉn chu?)*
+   - **Mẹo dùng:** Hỏi trước để tránh cảnh mặc quá trang trọng (`overdressed`) hay xuề xòa (`underdressed`); chủ tiệc thường chốt rất cụ thể kiểu `Super casual, jeans and sneakers are totally fine`.
+4. **Q:** Hey, is it cool if I bring a plus-one? *(Ê, mình dẫn thêm một người đi cùng có tiện không?)*
+   - **Mẹo dùng:** Bắt buộc hỏi trước khi muốn rủ thêm người yêu/bạn đi tiệc nhà người bản xứ; họ sẽ trả lời thẳng là `Of course, the more the merrier!` hoặc khéo léo báo chỗ chật.
+5. **Q:** Are you more into food, history, or just soaking up the local vibe? *(Bạn mê đồ ăn, lịch sử, hay chỉ thích đi lang thang cảm nhận nhịp sống địa phương hơn?)*
+   - **Mẹo dùng:** Hỏi câu lọc gu này trước khi gợi ý lịch trình du lịch quê hương bạn; khi biết đúng sở thích của họ, bạn có thể giới thiệu chuẩn xác mấy chỗ `hidden gems` khiến họ mê tít.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 21
 
 - **Checklist tự kiểm tra:**

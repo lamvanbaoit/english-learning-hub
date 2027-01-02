@@ -286,6 +286,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** What are you studying, or what's your major? *(Bạn đang học ngành gì, hay chuyên ngành của bạn là gì thế?)*
+   - **A:** **I'm majoring in Computer Science — I'm in my third year right now.** *(Mình đang học chuyên ngành Khoa học Máy tính — giờ đang là sinh viên năm ba.)*
+   - **A2:** **I actually already graduated in finance, but I'm taking an evening course in UX design on the side.** *(Thực ra mình tốt nghiệp ngành tài chính rồi, nhưng đang học thêm khóa buổi tối về thiết kế UX.)*
+2. **Q:** How are you finding the course so far? *(Tới giờ bạn thấy khóa học này sao?)*
+   - **A:** **Honestly, I'm really into it — the first couple of weeks were intense, but I'm finally starting to pick it up.** *(Thật lòng là mình thích lắm — vài tuần đầu hơi căng nhưng giờ mình bắt đầu bắt nhịp được rồi.)*
+   - **A2:** **It's pretty challenging, to be honest, though the instructor makes it super practical.** *(Thú thật là khá thử thách, nhưng giảng viên dạy rất sát thực tế.)*
+3. **Q:** Did that make sense, or should I go over it again? *(Chỗ đó bạn nghe hiểu không, hay để mình giảng lại lần nữa?)*
+   - **A:** **Gotcha, that makes way more sense now — thanks for clarifying!** *(Hiểu rồi ạ, giờ thì nghe rõ ràng hơn hẳn — cảm ơn đã giải thích nhé!)*
+   - **A2:** **Actually, you lost me a little on the last step — could you give me one quick example?** *(Thực ra mình hơi bị mất dấu ngay bước cuối — bạn cho mình một ví dụ nhanh được không?)*
+4. **Q:** Anything specific you want me to look out for in your draft? *(Có chỗ nào cụ thể bạn muốn mình soi kỹ trong bản nháp của bạn không?)*
+   - **A:** **Yeah, mostly the conclusion — I'm not sure if my main argument comes across clearly.** *(Ừ, chủ yếu là phần kết bài ấy — mình không chắc lập luận chính có nổi bật rõ ràng không.)*
+   - **A2:** **Mostly the flow and grammar, honestly. Feel free to be brutally honest!** *(Chủ yếu là mạch viết với ngữ pháp ấy. Cứ góp ý thẳng thắn hết mức đi nhé!)*
+5. **Q:** Which part of the group project do you wanna take the lead on? *(Trong bài tập nhóm này bạn muốn phụ trách chính phần nào?)*
+   - **A:** **I don't mind handling the research and putting the slides together if someone else does the data.** *(Mình không ngại lo phần tìm tài liệu với làm slide nếu có ai khác xử lý phần số liệu.)*
+   - **A2:** **I'm pretty flexible — whatever's left works for me, as long as the workload's split evenly.** *(Mình khá linh hoạt — còn phần nào mình nhận cũng được, miễn là khối lượng việc chia đều.)*
+6. **Q:** Have you taken any courses in this field before, or are you starting from scratch? *(Trước đây bạn đã từng học khóa nào trong lĩnh vực này chưa, hay bắt đầu từ con số không?)*
+   - **A:** **Pretty much from scratch, honestly, so I'm looking for something super beginner-friendly.** *(Gần như từ con số không luôn ấy, nên mình đang tìm khóa nào thật dễ tiếp cận cho người mới.)*
+   - **A2:** **I know the basics from work, I'm just a bit rusty and want to brush up on it properly.** *(Mình biết căn bản từ công việc rồi, chỉ hơi bị lụt nghề nên muốn ôn lại cho bài bản.)*
+7. **Q:** Would you rather pay upfront or go with the installment plan? *(Bạn muốn đóng trọn gói một lần hay chọn gói trả góp theo đợt?)*
+   - **A:** **I'd love to do the installment plan if there's no extra interest on it.** *(Mình muốn đóng theo đợt nếu không bị tính thêm lãi suất ạ.)*
+   - **A2:** **I can just pay upfront — is there an early-bird discount by any chance?** *(Mình đóng luôn một lần cũng được — nhân tiện có ưu đãi đăng ký sớm không ạ?)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Just to make sure I'm on the same page, are you saying we need to submit the outline first? *(Để chắc chắn mình hiểu đúng ý bạn, có phải bọn mình cần nộp dàn ý trước không?)*
+   - **Mẹo dùng:** Dùng ngay sau khi giảng viên hoặc trưởng nhóm giải thích xong; bản xứ thường xác nhận nhanh bằng `"Yep, spot on!"` hoặc chỉnh lại đúng chỗ bạn hiểu nhầm.
+2. **Q:** Am I on the right track with this, or should I take a different angle? *(Mình làm theo hướng này có đúng hướng không, hay nên đổi sang góc tiếp cận khác?)*
+   - **Mẹo dùng:** Hỏi giáo viên hoặc bạn học khi mới xong dàn ý/bản nháp; họ thường khen phần ổn rồi chỉ thẳng 1–2 chỗ cần chỉnh để bạn không mất công làm lại từ đầu.
+3. **Q:** How should we split this up, and when should we shoot for an internal deadline? *(Bọn mình chia việc thế nào và nên chốt hạn nội bộ vào hôm nào nhỉ?)*
+   - **Mẹo dùng:** Hỏi ngay buổi họp nhóm đầu tiên để thể hiện sự chủ động; các thành viên thường lập tức nhận phần mạnh của mình và thống nhất lịch chạy thử slide.
+4. **Q:** What does the tuition cover — are textbooks and exam fees included? *(Học phí này đã bao gồm những gì ạ — đã tính giáo trình và lệ phí thi chưa?)*
+   - **Mẹo dùng:** Hỏi tư vấn viên trước khi đóng tiền đăng ký khóa học; họ sẽ tách bạch ngay khoản nào đã gộp và khoản nào đóng rời để bạn không bị bất ngờ về phí ẩn.
+5. **Q:** What happens if I have to miss a class — are the sessions recorded? *(Nếu mình bắt buộc phải nghỉ một buổi thì sao — các buổi học có được ghi hình lại không ạ?)*
+   - **Mẹo dùng:** Rất nên hỏi với người đi làm học thêm buổi tối; đa số trung tâm sẽ trả lời về cổng video ghi hình lại (`portal`) hoặc chính sách học bù sang lớp khác (`switch sessions`).
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 13
 
 - **Checklist tự kiểm tra:**

@@ -287,6 +287,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Are you looking to open a checking account, a savings account, or both? *(Bạn đang muốn mở tài khoản thanh toán, tài khoản tiết kiệm hay cả hai ạ?)*
+   - **A:** **Just a checking account for now, with a debit card for everyday spending.** *(Tạm thời mình chỉ mở tài khoản thanh toán thôi, kèm thẻ ghi nợ để chi tiêu hằng ngày.)*
+   - **A2:** **Actually, I'd like to set up both so I can put aside a chunk of my paycheck each month.** *(Thực ra mình muốn mở cả hai để mỗi tháng trích một phần lương cất riêng ra.)*
+2. **Q:** Do you have your photo ID and proof of address on you today? *(Hôm nay bạn có mang theo giấy tờ tùy thân có ảnh và giấy xác nhận địa chỉ không?)*
+   - **A:** **Yep, I brought my passport and my lease agreement — will those work?** *(Có chứ, mình mang hộ chiếu với hợp đồng thuê nhà đây — hai giấy này ổn chưa ạ?)*
+   - **A2:** **I've got my passport, and I have a utility bill on my phone — can I email it over?** *(Mình có hộ chiếu, với hóa đơn điện nước trong điện thoại — mình gửi qua email được không?)*
+3. **Q:** How would you like that cash — any preference on bills? *(Bạn muốn nhận tiền mặt kiểu gì — có yêu cầu mệnh giá tờ tiền nào không?)*
+   - **A:** **Mostly twenties, please, and maybe a couple of tens if you have 'em.** *(Cho mình chủ yếu tờ 20 đô nhé, với thêm vài tờ 10 đô nếu bạn có.)*
+   - **A2:** **Smaller bills would be great — nothing over a fifty, if that's okay.** *(Tiền mệnh giá nhỏ là tốt nhất — đừng tờ nào to hơn 50 đô nhé.)*
+4. **Q:** Can you verify your full name and the last four digits of your card? *(Bạn xác minh giúp mình họ tên đầy đủ và 4 số cuối của thẻ được không?)*
+   - **A:** **Sure, it's Minh Nguyen, and the last four are 4829.** *(Được chứ, tên mình là Minh Nguyễn, 4 số cuối là 4829.)*
+   - **A2:** **Yep, Minh Nguyen — that's N-G-U-Y-E-N — and the card ends in 4829.** *(Vâng, Minh Nguyễn — đánh vần là N-G-U-Y-E-N — thẻ đuôi 4829 ạ.)*
+5. **Q:** Do you recognize a $65 charge from yesterday, or should we flag it as fraud? *(Bạn có nhận ra khoản trừ 65 đô hôm qua không, hay để bên mình đánh dấu là gian lận?)*
+   - **A:** **Nope, I definitely didn't make that purchase — I'd like to dispute it and freeze the card.** *(Không hề, mình chắc chắn không mua khoản đó — mình muốn khiếu nại và khóa thẻ ngay.)*
+   - **A2:** **Oh, wait — that actually might be my gym membership auto-renewing. Let me double-check!** *(Ồ, khoan đã — thực ra có thể đó là gói gym của mình tự động gia hạn. Để mình kiểm tra lại xíu!)*
+6. **Q:** Wanna grab dinner tonight, or are you trying to save up right now? *(Tối nay đi ăn ngoài không, hay dạo này bạn đang thắt lưng buộc bụng tiết kiệm?)*
+   - **A:** **Honestly, I'm on a pretty tight budget this month, so I'm cutting back on eating out.** *(Thật lòng là tháng này ngân sách mình hơi eo hẹp nên đang cố cắt giảm ăn ngoài.)*
+   - **A2:** **I'm down if we keep it casual — I'm saving up for a trip, so nothing too pricey!** *(Mình đi liền nếu ăn quán bình dân thôi — đang gom tiền đi du lịch nên đừng đắt quá là được!)*
+7. **Q:** Would you like to set up autopay so you don't miss the due date? *(Bạn có muốn bật thanh toán tự động để khỏi lỡ hạn đóng không?)*
+   - **A:** **Yeah, that'd be awesome — can I link it directly to my checking account?** *(Ừ, thế thì tiện quá — mình liên kết thẳng với tài khoản thanh toán được không?)*
+   - **A2:** **I'd rather pay manually for now so I can review the bill each month first.** *(Tạm thời mình thích tự thanh toán thủ công hơn để mỗi tháng xem lại hóa đơn trước đã.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Is there a monthly maintenance fee, or any way to get it waived? *(Tài khoản này có phí duy trì hàng tháng không, hay có cách nào được miễn không ạ?)*
+   - **Mẹo dùng:** Luôn hỏi câu này trước khi ký mở tài khoản; nhân viên thường báo điều kiện miễn phí như nhận lương chuyển khoản (`direct deposit`) hoặc giữ số dư tối thiểu (`minimum balance`).
+2. **Q:** Do you charge a commission on top of the exchange rate? *(Bên mình có thu thêm phí hoa hồng ngoài tỷ giá niêm yết không?)*
+   - **Mẹo dùng:** Câu hỏi "cứu ví" khi đổi tiền ở sân bay hoặc tiệm ngoại tệ; nhân viên sẽ nói rõ mức phí cố định (`flat fee`) hay phần trăm đã gộp sẵn trong tỷ giá.
+3. **Q:** Did your fraud system flag my card by any chance — and how soon can you lift the block? *(Có phải hệ thống chống gian lận đánh dấu chặn thẻ của mình không — và bao lâu thì bạn gỡ khóa được ạ?)*
+   - **Mẹo dùng:** Hỏi ngay khi gọi tổng đài vì thẻ bị từ chối ở nước ngoài/khác bang; họ thường gỡ khóa trong vài phút và cập nhật ghi chú du lịch (`travel notice`) cho bạn.
+4. **Q:** Could I get a reference number for this dispute before we hang up? *(Trước khi cúp máy cho mình xin mã hồ sơ cho vụ khiếu nại này được không ạ?)*
+   - **Mẹo dùng:** Hỏi vào cuối mọi cuộc gọi xử lý lỗi trừ tiền hoặc mất thẻ; tổng đài viên sẽ đọc mã số hồ sơ và thời gian hoàn tiền dự kiến để bạn đối chiếu sau này.
+5. **Q:** Could you walk me through these deductions on my pay stub? *(Bạn giải thích giúp mình mấy khoản khấu trừ trên phiếu lương này được không?)*
+   - **Mẹo dùng:** Hỏi HR/kế toán khi nhận tháng lương đầu tiên ở công ty quốc tế; họ sẽ giải thích rõ thuế, bảo hiểm hay quỹ hưu trí và cho bạn biết khoản nào tự chỉnh được.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 14
 
 - **Checklist tự kiểm tra:**

@@ -281,6 +281,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Have you been to our clinic before, or are you a new patient? *(Bạn từng khám ở phòng khám bên tôi chưa, hay là bệnh nhân mới?)*
+   - **A:** **I'm a new patient—are you accepting new patients at the moment?** *(Tôi là bệnh nhân mới — hiện tại phòng khám có đang nhận bệnh nhân mới không ạ?)*
+   - **A2:** **I'm a current patient—my name's Nam Nguyen, date of birth October 12th, 1995.** *(Tôi là bệnh nhân cũ ở đây — tên tôi là Nam Nguyễn, ngày sinh 12 tháng 10 năm 1995.)*
+2. **Q:** So, what brings you in today? *(Thế hôm nay có chuyện gì đưa bạn đến khám vậy?)*
+   - **A:** **I've been feeling awful since Sunday—sore throat, runny nose, and a nasty dry cough.** *(Từ Chủ nhật đến giờ tôi thấy người tệ lắm — đau họng, sổ mũi và ho khan nặng.)*
+   - **A2:** **Just here for my annual check-up, plus a nagging pain in my lower back.** *(Tôi đến khám tổng quát định kỳ thôi, với lại lưng dưới dạo này cứ đau âm ỉ mãi.)*
+3. **Q:** On a scale of 1 to 10, how bad is the pain, and when did it start? *(Trên thang từ 1 đến 10 thì đau mức nào, và bắt đầu từ khi nào?)*
+   - **A:** **Probably a six or seven—it's a sharp pain that started yesterday morning.** *(Chắc khoảng 6 hoặc 7 — đau nhói lắm, bắt đầu từ sáng hôm qua.)*
+   - **A2:** **More like a three—just a dull ache that comes and goes over the past week.** *(Tầm mức 3 thôi — chỉ là cơn đau âm ỉ lúc có lúc không suốt tuần qua.)*
+4. **Q:** Do you have any drug allergies, or are you on any regular medication? *(Bạn có dị ứng thuốc gì không, hay đang uống thuốc gì thường xuyên không?)*
+   - **A:** **Just so you know, I'm allergic to penicillin—no regular meds though.** *(Báo bác sĩ biết luôn là tôi dị ứng penicillin — còn thuốc uống hằng ngày thì không.)*
+   - **A2:** **None that I know of, just mild seasonal allergies to pollen.** *(Theo tôi biết thì không có, chỉ hơi dị ứng phấn hoa theo mùa thôi.)*
+5. **Q:** Are you looking for something non-drowsy for daytime? *(Bạn đang tìm loại thuốc ban ngày không gây buồn ngủ đúng không?)*
+   - **A:** **Yes, please—I still have to work and drive later today.** *(Vâng, làm ơn — lát nữa tôi vẫn phải làm việc và lái xe.)*
+   - **A2:** **Actually, something for nighttime is fine—I just wanna sleep through this cough.** *(Thật ra loại uống ban đêm cũng được — tôi chỉ muốn ngủ yên không bị ho đánh thức thôi.)*
+6. **Q:** Oh no, sorry you're under the weather! Do we need to cover any of your meetings today? *(Ôi không, tiếc quá bạn lại mệt rồi! Hôm nay tụi mình có cần trực thay cuộc họp nào của bạn không?)*
+   - **A:** **Thanks for asking! I already handed off my 10 a.m. call to Alex, so everything's sorted.** *(Cảm ơn bạn đã hỏi! Tôi đã bàn giao cuộc gọi lúc 10 giờ cho Alex rồi nên mọi thứ ổn cả.)*
+   - **A2:** **If someone could take notes at the 2 p.m. sync, I'd really appreciate it—I'll catch up tomorrow.** *(Nếu ai đó ghi chú giúp buổi họp lúc 2 giờ chiều thì quý quá — mai tôi sẽ xem bù lại.)*
+7. **Q:** Hey, how're you holding up? Feeling any better today? *(Này, bạn cầm cự sao rồi? Hôm nay thấy đỡ hơn chút nào chưa?)*
+   - **A:** **Getting there! My fever's finally gone, just still a little wiped out.** *(Đang dần ổn rồi! Cuối cùng cũng cắt sốt, chỉ còn hơi rã rời chút thôi.)*
+   - **A2:** **Way better, thanks for checking in! Should be back on my feet by tomorrow.** *(Đỡ hơn nhiều rồi, cảm ơn bạn đã hỏi thăm! Chắc ngày mai là khỏe lại hẳn.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** If anyone happens to cancel earlier in the week, could you pop me on the waitlist? *(Nếu đầu tuần lỡ có ai hủy lịch, bạn cho tôi vào danh sách chờ nhé?)*
+   - **Mẹo dùng:** Hỏi lễ tân khi phòng khám báo kín lịch vài ngày tới; họ thường ghi chú lại và gọi ngay cho bạn nếu có suất trống đột xuất.
+2. **Q:** Am I still contagious, and when's it safe for me to go back to work? *(Tôi có còn lây không, và khi nào thì tôi đi làm lại an toàn ạ?)*
+   - **Mẹo dùng:** Hỏi bác sĩ sau khi nghe chẩn đoán cảm cúm hoặc nhiễm virus; bác sĩ thường chốt mốc rõ kiểu hết sốt đủ 24 giờ không cần thuốc.
+3. **Q:** What red flags should I watch out for to know if I need a follow-up? *(Tôi cần để ý dấu hiệu cảnh báo nào để biết khi nào cần tái khám ạ?)*
+   - **Mẹo dùng:** Hỏi trước khi rời phòng khám để yên tâm tự theo dõi ở nhà; bác sĩ sẽ dặn các mốc cụ thể như sốt trên 39 độ hoặc quá 10 ngày chưa dứt.
+4. **Q:** Should I take this with food, and do you have a generic version? *(Thuốc này tôi có cần uống sau ăn không, và bên bạn có loại thuốc gốc generic không?)*
+   - **Mẹo dùng:** Hỏi dược sĩ tại nhà thuốc ở Mỹ/Anh/Úc; bạn vừa biết cách uống êm dạ dày vừa dễ tiết kiệm 40–60% chi phí so với thuốc thương hiệu.
+5. **Q:** Is there anything I can drop off for you—soup, meds, groceries? *(Có cần mình mua gì mang qua gửi cho bạn không — súp, thuốc, hay đồ ăn?)*
+   - **Mẹo dùng:** Hỏi thăm bạn bè hoặc đồng nghiệp thân bị ốm; dù họ thường từ chối lịch sự kiểu `"That's so sweet, I'm all set!"`, câu hỏi này vẫn ghi điểm quan tâm cực lớn.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 09
 
 - **Checklist tự kiểm tra:**

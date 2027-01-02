@@ -278,6 +278,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Anything top of mind for our 1-on-1 today? *(Hôm nay có chuyện gì cần ưu tiên bàn trong buổi 1-on-1 của tụi mình không?)*
+   - **A:** **Yeah! I dropped the routine updates in our doc so we can use today to align on Q3 priorities and unblock the Payments spec.** *(Có ạ! Em đã ghi mấy cập nhật thường kỳ vào doc rồi để hôm nay tụi mình tập trung chốt ưu tiên Q3 và gỡ vướng phần spec bên Payments.)*
+   - **A2:** **Two quick things I'd love your take on: first, gut-checking my sprint order, and second, getting some early feedback on my promo doc.** *(Có hai việc nhanh em rất muốn xin góc nhìn của chị: thứ nhất là rà lại thứ tự ưu tiên sprint, thứ hai là xin góp ý sớm cho hồ sơ thăng chức của em.)*
+2. **Q:** Looking back at the last six months, what are you personally most proud of? *(Nhìn lại sáu tháng qua, cá nhân bạn tự hào nhất về điều gì?)*
+   - **A:** **Definitely the search overhaul. Obviously it was a huge team effort, and on my end I owned the backend architecture, which cut load times by 35%.** *(Chắc chắn là đợt đại tu tính năng tìm kiếm ạ. Tất nhiên là công sức rất lớn của cả team, còn về phía em thì em phụ trách kiến trúc backend, giúp giảm 35% thời gian tải trang.)*
+   - **A2:** **One quieter win I'm proud of is mentoring our two new hires—both are now shipping independently, which freed up a ton of team bandwidth.** *(Một thành tựu âm thầm hơn mà em tự hào là hướng dẫn hai bạn mới vào—giờ cả hai đều tự triển khai độc lập được rồi, giải phóng khá nhiều quỹ thời gian cho team.)*
+3. **Q:** Where do you see your biggest growth area for the next half? *(Bạn thấy mảng cần phát triển lớn nhất của mình trong nửa năm tới là gì?)*
+   - **A:** **Honestly, executive communication—sometimes I still get too into the weeds when leadership just wants the high-level ROI.** *(Thật lòng là giao tiếp với cấp lãnh đạo ạ—đôi lúc em vẫn hơi sa đà vào chi tiết kỹ thuật trong khi lãnh đạo chỉ cần thấy ROI tổng quan.)*
+   - **A2:** **Delegating earlier. I tend to jump in and fix things myself, so I'm actively working on coaching the team through blockers instead.** *(Giao việc sớm hơn ạ. Em hay có thói quen nhảy vào tự sửa luôn, nên em đang chủ động rèn cách hướng dẫn team tự gỡ vướng thay thế.)*
+4. **Q:** What kind of compensation range did you have in mind? *(Bạn đang hình dung mức đãi ngộ trong khoảng nào?)*
+   - **A:** **Given how my scope has expanded this year and the market benchmarks I've seen, I'd love to explore something closer to the $145K–$155K range.** *(Xét việc phạm vi công việc của em đã mở rộng năm nay cùng mặt bằng thị trường em tìm hiểu, em muốn trao đổi về mức gần khoảng 145K–155K đô ạ.)*
+   - **A2:** **I'm super excited about the role—if base is capped for this band, I'd be open to looking at additional equity or a sign-on bonus to bridge the gap.** *(Em rất hào hứng với vị trí này—nếu lương cứng đã chạm trần khung bậc, em sẵn sàng cân nhắc thêm cổ phiếu thưởng hoặc thưởng gia nhập để thu hẹp khoảng cách.)*
+5. **Q:** Could you walk me through your reasoning on this PR / design? *(Bạn dẫn mình đi qua lập luận đằng sau PR / bản thiết kế này chút được không?)*
+   - **A:** **Sure! I went with this approach to keep backwards compatibility intact, though I'm totally open if you see a cleaner way to handle the edge cases.** *(Được chứ! Mình chọn cách này để giữ nguyên tính tương thích ngược, nhưng mình hoàn toàn cởi mở nếu bạn thấy cách nào gọn hơn để xử lý các trường hợp biên.)*
+   - **A2:** **Good question—the short version is we optimized for speed on mobile first. Are there specific spots that feel cluttered to you?** *(Câu hỏi hay đấy—nói gọn thì tụi mình ưu tiên tốc độ trên di động trước. Có chỗ nào cụ thể bạn thấy bị rối không?)*
+6. **Q:** Can I give you some candid feedback on how that client call went? *(Mình chia sẻ vài góp ý thẳng thắn về buổi gọi khách hàng vừa rồi được không?)*
+   - **A:** **Of course—please be straight with me, I really appreciate it.** *(Tất nhiên rồi—bạn cứ nói thẳng với mình nhé, mình rất trân trọng luôn.)*
+   - **A2:** **Always! Hit me with it while it's still fresh.** *(Lúc nào cũng sẵn sàng! Bạn cứ chia sẻ luôn lúc chuyện còn mới nhé.)*
+7. **Q:** What happened with yesterday's outage—why didn't we hear about it until the client flagged it? *(Chuyện gì xảy ra với vụ sập hệ thống hôm qua thế—sao tụi mình không nghe báo gì mãi tới khi khách hàng nhắc?)*
+   - **A:** **Honestly, that's completely on me. I saw the spike early and tried to hotfix it quietly—looking back, I dropped the ball on comms. Going forward, I'll post in the incident channel right away.** *(Thật lòng thì vụ đó hoàn toàn là lỗi của em. Em thấy cảnh báo sớm và định âm thầm vá nóng—nhìn lại thì em đã sơ suất khâu truyền thông. Từ giờ em sẽ đăng lên kênh sự cố ngay lập tức.)*
+   - **A2:** **No excuses—I misjudged the severity and should've escalated within ten minutes. I'm updating our runbook today so the alert threshold is crystal clear for everyone.** *(Không biện minh gì cả—em đã đánh giá thấp mức độ nghiêm trọng và lẽ ra phải báo lên trong vòng mười phút. Hôm nay em đang cập nhật runbook để ngưỡng báo động thật rõ ràng cho cả team.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** If we pull [this task] in right now, what should we deprioritize? *(Nếu mình kéo [đầu việc này] vào làm ngay bây giờ, mình nên hạ ưu tiên việc nào xuống?)*
+   - **Mẹo dùng:** Hỏi trong buổi 1-on-1 mỗi khi sếp giao thêm việc gấp; sếp sẽ buộc phải cùng bạn chốt thứ tự ưu tiên rõ ràng thay vì để bạn tự bơi trong quá tải.
+2. **Q:** Where do you see the biggest gap between how I'm operating today and the next level? *(Anh/chị thấy khoảng cách lớn nhất giữa cách em đang làm hiện tại và cấp bậc tiếp theo nằm ở đâu?)*
+   - **Mẹo dùng:** Câu hỏi vàng khi đặt mục tiêu thăng chức trước 6 tháng; sếp thường sẽ chỉ ra đúng 1–2 năng lực cụ thể (`cross-functional influence`, `exec presence`) để bạn tập trung cày.
+3. **Q:** How does that line up with what you've observed on your end? *(Điều đó có khớp với những gì anh/chị quan sát được từ phía anh/chị không?)*
+   - **Mẹo dùng:** Hỏi sau khi bạn tự đánh giá điểm mạnh/điểm cần cải thiện trong Performance Review; câu này mở đường cho sếp xác nhận hoặc bổ sung góc nhìn cực kỳ giá trị.
+4. **Q:** Could you share a specific example so I know what to watch out for next time? *(Bạn cho mình xin một ví dụ cụ thể để lần sau mình biết đường chú ý được không?)*
+   - **Mẹo dùng:** Dùng khi nhận feedback hơi chung chung (kiểu "need to communicate better"); giữ giọng cầu thị giúp đối phương đưa dẫn chứng thực tế để bạn sửa đúng trọng tâm.
+5. **Q:** Could you give me some air cover while I focus on [the migration]? *(Anh/chị có thể chắn bớt các yêu cầu phát sinh giúp em trong lúc em tập trung làm [migration] được không?)*
+   - **Mẹo dùng:** Hỏi sếp khi các phòng ban khác liên tục nhắn nhờ việc lặt vặt làm đứt mạch dự án trọng điểm; sếp tốt sẽ vui vẻ đứng ra đỡ lời (`Sure, send them my way`).
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 23
 
 - **Checklist tự kiểm tra:**

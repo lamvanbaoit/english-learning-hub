@@ -286,6 +286,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Do you have any siblings, or are you an only child? *(Bạn có anh chị em nào không, hay là con một?)*
+   - **A:** **I've got one older sister — we're about three years apart.** *(Mình có một chị gái — hai chị em cách nhau khoảng 3 tuổi.)*
+   - **A2:** **I'm an only child, so I grew up pretty independent. What about you?** *(Mình là con một, nên lớn lên khá tự lập. Còn bạn thì sao?)*
+2. **Q:** Are you pretty close to your family? *(Bạn có thân thiết với gia đình mình không?)*
+   - **A:** **Yeah, we're super tight-knit — I talk to my mom almost every day.** *(Có chứ, nhà mình gắn bó lắm — gần như ngày nào mình cũng nói chuyện với mẹ.)*
+   - **A2:** **Pretty close, yeah! My folks still live back in my hometown, so I try to visit every couple of months.** *(Khá thân đấy! Bố mẹ mình vẫn ở quê nên cứ vài tháng mình lại cố về thăm.)*
+3. **Q:** How's life treating you lately? *(Dạo này cuộc sống của cậu sao rồi?)*
+   - **A:** **Honestly, it's been a bit hectic, but good hectic! Things are finally starting to settle down.** *(Thật ra hơi quay cuồng chút, nhưng là bận kiểu tích cực! Mọi thứ cuối cùng cũng bắt đầu ổn định lại rồi.)*
+   - **A2:** **Can't complain! Just trying to keep my head above water with work, haha.** *(Không có gì phàn nàn cả! Chỉ đang cố xoay xở cho khỏi ngập đầu với công việc thôi, haha.)*
+4. **Q:** What's your [sister / new boss] like? *([Chị gái / Sếp mới] của cậu là người thế nào?)*
+   - **A:** **She's super down-to-earth and easy to talk to — you'd really like her.** *(Chị ấy cực kỳ gần gũi và dễ nói chuyện — cậu mà gặp là thích ngay.)*
+   - **A2:** **A bit reserved at first, but once you get to know her, she's hilarious.** *(Mới đầu hơi trầm tính chút, nhưng quen rồi thì hài hước lắm.)*
+5. **Q:** Wanna grab dinner sometime this week? *(Trong tuần này đi ăn tối bữa nhé?)*
+   - **A:** **I'm totally down! How's Thursday looking for you?** *(Mình chơi luôn! Thứ Năm cậu thấy sao?)*
+   - **A2:** **I'd love to, honestly, but I'm swamped this week — can I take a rain check?** *(Thật lòng là muốn đi lắm, nhưng tuần này mình ngập việc rồi — hẹn dịp khác nhé?)*
+6. **Q:** Anything I should bring? *(Mình có cần mang gì qua không?)*
+   - **A:** **Honestly, just yourself! Maybe a drink if you feel like it, but no need to go out of your way.** *(Thật ra chỉ cần người không qua là được rồi! Thích thì mang thêm đồ uống thôi, chứ đừng bày vẽ gì nhé.)*
+   - **A2:** **If you want to grab some snacks or a bottle of wine, that'd be awesome — no pressure though!** *(Nếu tiện cậu mang ít đồ nhắm hay chai vang thì tuyệt — cơ mà không áp lực đâu nha!)*
+7. **Q:** How are you holding up? *(Cậu xoay xở/gồng gánh ổn chứ?)*
+   - **A:** **Taking it one day at a time, honestly. Really appreciate you checking in.** *(Thật ra cứ bước từng ngày một thôi. Cảm kích cậu đã hỏi thăm lắm.)*
+   - **A2:** **Hanging in there! A bit exhausted, to be honest, but I'll survive.** *(Vẫn đang cố trụ đây! Nói thật là hơi đuối, nhưng rồi cũng qua thôi.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** What's been keeping you busy lately? *(Dạo này có gì làm cậu bận rộn không?)*
+   - **Mẹo dùng:** Hỏi khi gọi điện hoặc gặp lại bạn cũ để họ tự do chia sẻ chuyện công việc, gia đình hay sở thích; họ thường đáp kiểu *"Oh, a bit of everything..."* rồi kể say sưa.
+2. **Q:** How's the family doing? *(Gia đình cậu dạo này khỏe cả chứ?)*
+   - **Mẹo dùng:** Hỏi một cách ấm áp khi đã quen biết gia đình bạn bè; người bản xứ thường cập nhật nhanh tình hình bố mẹ/con cái rồi đáp lại *"Thanks for asking!"*.
+3. **Q:** What does [he/she] look like? *(Trông anh ấy/cô ấy thế nào?)*
+   - **Mẹo dùng:** Dùng khi bạn cần nhận diện ai đó sắp gặp (nhớ có chữ `look` mới hỏi ngoại hình); họ sẽ tả 1–2 nét nổi bật như chiều cao, tóc hoặc kính.
+4. **Q:** Count me in! What can I bring? *(Cho mình một suất nhé! Mình mang theo gì qua được nhỉ?)*
+   - **Mẹo dùng:** Phản xạ lịch sự bắt buộc mỗi khi được mời qua nhà ăn uống hay dự tiệc; dù chủ nhà hay đáp *"Just bring yourself!"*, bạn vẫn nên mang một món nhỏ.
+5. **Q:** Do you feel like grabbing a drink after work? *(Tan làm xong cậu có hứng đi làm một ly không?)*
+   - **Mẹo dùng:** Rủ đồng nghiệp hoặc bạn bè một cách nhẹ nhàng không gây áp lực; nếu rảnh họ sẽ đáp *"Yeah, sounds great!"*, còn bận họ sẽ dễ dàng xin hẹn dịp khác.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 02
 
 - **Checklist tự kiểm tra:**

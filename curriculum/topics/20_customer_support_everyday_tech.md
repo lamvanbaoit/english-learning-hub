@@ -292,6 +292,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Before I cancel, can I ask what's making you leave—would 50% off for three months keep you on? *(Trước khi hủy, cho mình hỏi sao bạn muốn dừng thế—giảm 50% trong ba tháng có giữ chân bạn được không?)*
+   - **A:** **I really appreciate the offer, honestly, but I just don't use it enough. Let's go ahead and cancel.** *(Mình thật lòng cảm ơn ưu đãi nhé, nhưng mình không dùng đủ nhiều đâu. Bạn cứ tiến hành hủy giúp mình nha.)*
+   - **A2:** **Thanks for offering, though I've already made up my mind—could you also make sure auto-renewal's turned off?** *(Cảm ơn bạn đã đề xuất, nhưng mình quyết định rồi—bạn kiểm tra chắc chắn giúp mình đã tắt tự động gia hạn nhé?)*
+2. **Q:** Would you like us to send out a replacement, or would you prefer store credit? *(Bạn muốn bên mình gửi món thay thế, hay bạn thích nhận điểm/voucher mua hàng nhỉ?)*
+   - **A:** **Honestly, I needed it by tomorrow, so I'd much rather get a full refund back to my original card.** *(Thật ra mình cần dùng vào ngày mai rồi, nên mình muốn hoàn 100% tiền về lại thẻ gốc hơn.)*
+   - **A2:** **A replacement works for me, as long as it can get here by Friday—otherwise, a full refund, please.** *(Gửi đổi món mới cũng được, miễn là kịp tới trước thứ Sáu—còn không thì cho mình hoàn tiền đủ nhé.)*
+3. **Q:** Looks like it's showing "declined" on my end—wanna try tapping again or using another card? *(Bên máy mình báo "bị từ chối" rồi—bạn muốn chạm lại lần nữa hay đổi thẻ khác không?)*
+   - **A:** **Weird—my bank probably flagged it since I just flew in. Let me try inserting the chip instead.** *(Lạ nhỉ—chắc ngân hàng mình tưởng giao dịch lạ nên chặn vì mình mới bay sang. Để mình thử cắm chip xem sao.)*
+   - **A2:** **Sorry to hold up the line! Let me just approve it in my banking app—or actually, here's my backup card.** *(Xin lỗi làm kẹt hàng quá! Để mình bấm duyệt trong app ngân hàng—à thôi, mình quẹt thẻ dự phòng này cho nhanh.)*
+4. **Q:** Have you tried restarting the app or toggling Airplane Mode on and off yet? *(Bạn đã thử khởi động lại app hoặc bật tắt chế độ máy bay chưa?)*
+   - **A:** **Yeah, I tried both already, and it's still freezing up right at checkout.** *(Rồi, mình thử cả hai cách rồi mà nó vẫn treo cứng ngay bước thanh toán.)*
+   - **A2:** **Not yet—let me toggle Airplane Mode real quick and see if my eSIM picks up a signal.** *(Chưa nữa—để mình bật tắt chế độ máy bay nhanh xem eSIM có bắt được sóng không.)*
+5. **Q:** When works better for you to reschedule your appointment? *(Hôm nào thì tiện hơn để bạn đổi lịch hẹn nhỉ?)*
+   - **A:** **What's the earliest opening you have next week, ideally in the late afternoon?** *(Khung giờ trống sớm nhất tuần sau bên bạn là khi nào nhỉ, lý tưởng nhất là tầm cuối giờ chiều ấy?)*
+   - **A2:** **Pretty much any morning except Wednesday—do you have anything open around 10 AM?** *(Gần như sáng nào trừ thứ Tư cũng được—bên bạn có trống khung nào tầm 10 giờ sáng không?)*
+6. **Q:** Do you have insurance you'd like to put on file, or are you paying out of pocket? *(Bạn có bảo hiểm muốn lưu hồ sơ không, hay bạn tự thanh toán tiền túi?)*
+   - **A:** **I've got Aetna—do you guys take that, and would this visit be covered under my plan?** *(Mình có bảo hiểm Aetna—bên bạn có nhận hãng đó không, và buổi khám này có nằm trong gói chi trả không nhỉ?)*
+   - **A2:** **I'll be paying out of pocket today—could you give me a rough estimate of the total beforehand?** *(Hôm nay mình tự trả tiền túi—bạn báo giúp mình khoảng tổng chi phí trước được không?)*
+7. **Q:** Wait, I'm in Settings now—where am I supposed to tap next? *(Khoan, mình vào Cài đặt rồi—giờ bấm vào đâu tiếp nhỉ?)*
+   - **A:** **Scroll down a tiny bit until you see "Cellular," tap that, and toggle Data Roaming on—it should turn green.** *(Cuộn xuống một xíu cho tới khi thấy "Di động", chạm vào đó rồi gạt nút Chuyển vùng dữ liệu lên—nó chuyển xanh là được.)*
+   - **A2:** **See the little gear icon in the top-right corner? Tap that, then hit "Allow" when the prompt pops up.** *(Thấy biểu tượng bánh răng nhỏ ở góc trên bên phải không? Chạm vào đấy, rồi bấm "Cho phép" khi khung thông báo bật lên nhé.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Could you email me a confirmation—and a reference number—just for my records? *(Bạn gửi giùm mình email xác nhận—kèm mã hồ sơ—để mình lưu lại được không?)*
+   - **Mẹo dùng:** Luôn hỏi câu này trước khi cúp máy tổng đài hủy gói hay hoàn tiền; nhân viên sẽ đọc mã hồ sơ và gửi email xác nhận ngay lập tức để bạn có bằng chứng đối chiếu.
+2. **Q:** Since it's defective, could you send over a prepaid return label? *(Vì hàng bị lỗi, bạn gửi giúp mình nhãn hoàn hàng đã trả trước phí vận chuyển được không?)*
+   - **Mẹo dùng:** Hỏi thẳng khi khiếu nại hàng lỗi/giao sai để không phải tự trả phí ship ngược; các hãng lớn thường gửi file nhãn hoặc mã QR miễn phí qua email trong vài phút.
+3. **Q:** How long does it usually take for the refund to show up on my card? *(Thường mất bao lâu thì tiền hoàn sẽ hiện lại trên thẻ của mình nhỉ?)*
+   - **Mẹo dùng:** Hỏi để nắm đúng mốc thời gian theo dõi sao kê; nhân viên thường đáp `About three to five business days, depending on your bank`.
+4. **Q:** Will a digital copy work, or do you need the physical original? *(Bản chụp trên điện thoại có được không, hay bên bạn cần giấy tờ bản gốc?)*
+   - **Mẹo dùng:** Cực kỳ cần thiết trước khi đi làm thủ tục hành chính hay khám bệnh; câu trả lời giúp bạn khỏi mất công đi lại hai lần vì thiếu bản cứng.
+5. **Q:** Hey, could you walk me through how to set this up real quick? *(Ê, bạn chỉ từng bước giúp mình cách cài cái này nhanh chút được không?)*
+   - **Mẹo dùng:** Dùng khi nhờ bạn bè hoặc nhân viên chỉ thao tác trên điện thoại/app; người nghe thường vui vẻ hướng dẫn từng bước một (`Sure, first open Settings...`).
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 20
 
 - **Checklist tự kiểm tra:**

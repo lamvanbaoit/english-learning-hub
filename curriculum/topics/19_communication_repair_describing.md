@@ -285,6 +285,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** What does it look like—can you describe it a bit? *(Nó trông như thế nào—bạn tả qua chút được không?)*
+   - **A:** **I'm blanking on the exact word, but it's roughly palm-sized, made of stainless steel, with a little handle on top.** *(Mình tự nhiên quên phắt tên chính xác, nhưng nó to cỡ lòng bàn tay, làm bằng inox, có cái tay cầm nhỏ ở trên.)*
+   - **A2:** **It looks a bit like a mini paint roller, except it's wrapped in sticky paper for getting hair off your clothes.** *(Nó trông hơi giống con lăn sơn mini, nhưng bọc giấy keo dính để lấy lông khỏi quần áo ấy.)*
+2. **Q:** Sorry, I missed that—did you say fifteen or fifty? *(Xin lỗi, mình nghe hụt—ý bạn là 15 hay 50 thế?)*
+   - **A:** **Fifteen—one-five! Sorry, I know it's super noisy on my end.** *(Mười lăm—một-năm nhé! Xin lỗi nha, mình biết bên mình đang ồn quá.)*
+   - **A2:** **Fifty, as in five-zero. Let me text it to you real quick just to be safe.** *(Năm mươi, tức là năm-không nhé. Để mình nhắn tin luôn cho chắc ăn.)*
+3. **Q:** Wait, you're breaking up a little—can you still hear me okay? *(Khoan, bên bạn hơi chập chờn sóng—bạn vẫn nghe rõ mình nói không?)*
+   - **A:** **Yeah, I can hear you fine now, though you cut out for a sec on the address.** *(Ừ, giờ mình nghe rõ rồi, nhưng nãy bạn bị mất tiếng một giây ngay chỗ địa chỉ.)*
+   - **A2:** **Barely—the signal's awful in here. Mind if I step outside and call you right back?** *(Gần như không nghe gì—sóng trong này tệ quá. Mình bước ra ngoài rồi gọi lại ngay được không?)*
+4. **Q:** Wait, didn't you say Thursday earlier, or did you mean Friday? *(Khoan, nãy bạn bảo thứ Năm mà, hay ý bạn là thứ Sáu?)*
+   - **A:** **Oh, my bad—scratch that, I meant Friday! Got my days totally mixed up.** *(À, lỗi mình—bỏ câu vừa nãy đi, ý mình là thứ Sáu đấy! Mình bị lộn ngày mất tiêu.)*
+   - **A2:** **Actually, it's the other way around—the draft's due Thursday and the final call is Friday.** *(Thật ra ngược lại mới đúng—bản nháp nộp thứ Năm còn buổi họp chốt là thứ Sáu.)*
+5. **Q:** Just to verify it's yours, what's inside the pouch? *(Để xác minh đúng là của bạn, bên trong cái túi có những gì nhỉ?)*
+   - **A:** **There should be a MacBook charger, a couple of USB-C cables, and a tiny silver flash drive.** *(Bên trong chắc có cục sạc MacBook, vài sợi dây USB-C với một cái USB nhỏ màu bạc.)*
+   - **A2:** **Just a pair of glasses and my gym pass—plus you'll see a yellow sticker stuck to the back.** *(Chỉ có một cặp kính với thẻ tập gym của mình thôi—thêm nữa mặt sau có dán một cái sticker vàng ấy.)*
+6. **Q:** Where'd you leave the folder? I can't seem to find it anywhere. *(Bạn để tập hồ sơ ở đâu thế? Mình tìm mãi chẳng thấy đâu.)*
+   - **A:** **Check the second drawer down on the right—it's kind of tucked behind the binders.** *(Mở ngăn kéo thứ hai từ trên xuống bên phải xem—nó hơi bị khuất sau mấy bìa còng ấy.)*
+   - **A2:** **It's on the top shelf, all the way to the left, right next to the printer.** *(Nó nằm trên kệ trên cùng, tít ngoài cùng bên trái, ngay cạnh máy in đó.)*
+7. **Q:** Does that make sense, or did I go through that way too fast? *(Mình nói vậy dễ hiểu chưa, hay mình đi qua đoạn đó nhanh quá rồi?)*
+   - **A:** **Totally makes sense! Just to make sure we're on the same page, I'm handling the banners by Wednesday, right?** *(Quá dễ hiểu luôn! Chốt lại cho khớp nha, mình lo phần banner trước thứ Tư, đúng không?)*
+   - **A2:** **I caught the first part, though the last bit sounded a little fuzzy—mind running that by me one more time?** *(Mình nắm được đoạn đầu rồi, nhưng khúc cuối nghe hơi mơ hồ chút—bạn nhắc lại giùm mình một lần nữa được không?)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** What do you call that little thingy you use to... ? *(Cái món nhỏ nhỏ mà bạn dùng để... gọi là gì ấy nhỉ?)*
+   - **Mẹo dùng:** Dùng ngay khi bí tên một đồ vật đời thường; người bản xứ sẽ lập tức đoán tên món đồ (`Oh, a lint roller? / A strainer?`) rồi chỉ chỗ hoặc đưa cho bạn.
+2. **Q:** Sorry, I caught the first part, but what did you say after [Fourth Street]? *(Xin lỗi, mình nghe được đoạn đầu rồi, nhưng sau đoạn [đường số 4] bạn nói gì ấy nhỉ?)*
+   - **Mẹo dùng:** Hỏi khoanh vùng đúng chi tiết nghe hụt thay vì bắt họ đọc lại từ đầu; người bản xứ sẽ vui vẻ lặp lại ngắn gọn đúng thông tin bạn thiếu.
+3. **Q:** Could you spell that out for me, just to be safe? *(Bạn đánh vần từ đó giùm mình cho chắc ăn được không?)*
+   - **Mẹo dùng:** Rất hữu ích khi nghe tên riêng, email hoặc mã đặt chỗ qua điện thoại; họ sẽ đọc chậm từng chữ cái hoặc dùng kiểu `M as in Mary`.
+4. **Q:** Wait—just to clarify, do you mean [A] or [B]? *(Khoan—hỏi rõ lại chút, ý bạn là [A] hay [B] thế?)*
+   - **Mẹo dùng:** Dùng ngay khi thấy câu nói của đối phương có hai cách hiểu; họ thường đáp gọn `Good catch—I meant B` để tránh làm sai việc.
+5. **Q:** Any chance you could shoot that over today? No rush at all if you're swamped. *(Bạn có tiện gửi cái đó qua hôm nay không? Không gấp chút nào nếu bạn đang bận túi bụi đâu nhé.)*
+   - **Mẹo dùng:** Cách nhờ vả mềm mại, đúng sắc thái công sở phương Tây; người nghe thường thấy thoải mái và đáp `Sure thing, I'll send it over this afternoon!`.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 19
 
 - **Checklist tự kiểm tra:**

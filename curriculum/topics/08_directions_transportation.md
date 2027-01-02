@@ -286,6 +286,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Hey, ride for Minh? Heading to Terminal 2? *(Chào bạn, chuyến của Minh đúng không? Đi Ga T2 nhé?)*
+   - **A:** **Yep, that's me! Thanks for picking me up.** *(Đúng rồi, tôi đây! Cảm ơn anh đã đón nhé.)*
+   - **A2:** **Yes, Terminal 2—and I'm running a tiny bit late if you don't mind taking the highway.** *(Vâng, Ga T2 — tôi hơi trễ chút nên anh đi đường cao tốc giúp tôi nhé.)*
+2. **Q:** Where are you at? I'm right outside the hotel. *(Bạn đang đứng chỗ nào thế? Tôi đang ngay trước cửa khách sạn rồi.)*
+   - **A:** **I'm just across the street under the red awning—I'm wearing a blue jacket.** *(Tôi ở ngay bên kia đường dưới mái hiên đỏ ấy — tôi mặc áo khoác xanh.)*
+   - **A2:** **Give me one second, I'm walking out of the lobby right now!** *(Đợi tôi một giây, tôi đang bước từ sảnh ra ngay đây!)*
+3. **Q:** Do you have a preferred route, or should I just follow the GPS? *(Bạn có muốn đi đường nào quen không, hay tôi cứ chạy theo bản đồ?)*
+   - **A:** **Whatever's fastest works for me—GPS is totally fine!** *(Đường nào nhanh nhất cũng được — cứ chạy theo GPS là ổn rồi!)*
+   - **A2:** **If you don't mind avoiding the toll road, that'd be great—I'm not in a rush.** *(Nếu anh né được đường thu phí thì tốt quá — tôi không vội đâu.)*
+4. **Q:** Excuse me—am I heading the right way for the museum? *(Xin lỗi — tôi đi hướng này tới bảo tàng có đúng không?)*
+   - **A:** **Yep, just head straight down two blocks and take a left at the lights—you can't miss it.** *(Đúng rồi, cứ đi thẳng xuống hai dãy phố rồi rẽ trái ở chỗ đèn đỏ — dễ thấy lắm.)*
+   - **A2:** **Actually, you're going the wrong way—you'll need to double back toward the corner.** *(Thực ra bạn đang đi ngược hướng rồi — bạn cần quay ngược lại hướng góc phố kia.)*
+5. **Q:** Is that within walking distance, or am I better off grabbing a cab? *(Chỗ đó có đi bộ được không, hay tôi nên bắt taxi thì hơn?)*
+   - **A:** **Totally walkable—it's only about a ten-minute stroll from here.** *(Đi bộ vô tư — từ đây tản bộ tầm mười phút thôi.)*
+   - **A2:** **It's a bit of a trek on foot, honestly—I'd definitely hop on the train.** *(Thật lòng đi bộ hơi oải đấy — tôi chắc chắn sẽ nhảy lên tàu điện.)*
+6. **Q:** Excuse me, are you getting off at the next stop? *(Xin lỗi, bạn có xuống ở trạm tiếp theo không?)*
+   - **A:** **Yep, I am—let me step out with you.** *(Có nhé — để tôi bước ra cùng bạn luôn.)*
+   - **A2:** **Nope, I've got a few more stops—let me scoot out of your way!** *(Không, tôi đi vài trạm nữa — để tôi nép sang cho bạn ra nhé!)*
+7. **Q:** Hey, how far out are you? Everything okay with traffic? *(Này, bạn còn cách bao xa nữa? Đường sá có ổn không?)*
+   - **A:** **Just a heads-up—I'm stuck in bumper-to-bumper traffic, probably about 15 minutes behind.** *(Báo trước một tiếng — tôi đang kẹt cứng xe nối đuôi nhau, chắc trễ tầm 15 phút.)*
+   - **A2:** **Almost there! Just pulling up outside the building now.** *(Sắp tới rồi! Xe đang tấp vào ngay trước tòa nhà đây.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Quick question—is this a direct line, or do I need to transfer somewhere? *(Hỏi nhanh chút — tuyến này đi thẳng luôn hay tôi phải đổi tàu ở đâu không?)*
+   - **Mẹo dùng:** Hỏi nhân viên nhà ga hoặc hành khách trước khi lên metro; họ sẽ báo rõ `"It's a straight shot"` (đi thẳng) hoặc chỉ tên ga cần đổi tuyến.
+2. **Q:** Can I just tap my credit card at the gate, or do I need a transit card? *(Tôi quẹt thẳng thẻ ngân hàng ở cổng được không, hay phải mua thẻ tàu riêng?)*
+   - **Mẹo dùng:** Hỏi ngay khi vào ga tàu điện ở thành phố mới để đỡ mất công xếp hàng mua vé giấy; nhân viên thường nhắc thêm nhớ `tap out` khi ra.
+3. **Q:** Roughly how long does it take to get to the airport during rush hour? *(Giờ cao điểm đi ra sân bay thường mất khoảng bao lâu nhỉ?)*
+   - **Mẹo dùng:** Hỏi lễ tân khách sạn hoặc người địa phương từ hôm trước để canh giờ xuất phát; họ thường cho bạn biết nên đi tàu hay gọi xe cho an toàn.
+4. **Q:** Do you mind pulling over right by that corner? *(Anh tấp vào lề ngay chỗ góc kia giúp tôi được không?)*
+   - **Mẹo dùng:** Dùng khi gần tới điểm đến trên taxi/Uber để xuống chỗ thuận tiện; tài xế thường đáp gọn `"Sure thing!"` hoặc `"Right here okay?"`.
+5. **Q:** Sorry, I think I got on the train going the wrong way—what's the easiest way to turn back? *(Xin lỗi, hình như tôi lên nhầm chuyến tàu đi ngược hướng rồi — cách dễ nhất để quay lại là sao nhỉ?)*
+   - **Mẹo dùng:** Đừng ngại hỏi hành khách ngồi cạnh ngay khi thấy biển tên ga lạ; họ thường chỉ bạn xuống trạm kế và băng sang sân ga đối diện mà không tốn thêm vé.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 08
 
 - **Checklist tự kiểm tra:**

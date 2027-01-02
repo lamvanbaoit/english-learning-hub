@@ -289,6 +289,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Gorgeous day out today, isn't it? *(Hôm nay trời đẹp quá, ha?)*
+   - **A:** **I know, right? Such a nice change from all that rain last week!** *(Đúng luôn! Đỡ hơn hẳn mấy ngày mưa tuần trước!)*
+   - **A2:** **Totally—finally feels like spring! Makes me want to skip work and hit the park.** *(Chuẩn luôn — cuối cùng cũng đúng chất mùa xuân! Chỉ muốn trốn làm ra công viên ngồi.)*
+2. **Q:** Ugh, can you believe this heat / rain? *(Ôi, tin nổi cái nắng / trận mưa này không cơ chứ?)*
+   - **A:** **Tell me about it! It's super muggy out there—feels like a sauna.** *(Nói mới thấy! Ngoài kia oi ẩm kinh khủng — y như phòng xông hơi luôn.)*
+   - **A2:** **Seriously, I barely made it in without getting soaked! Hopefully it clears up later.** *(Thiệt sự, mình suýt ướt sũng dọc đường tới đây! Hy vọng lát nữa trời tạnh.)*
+3. **Q:** How's the weather holding up over there? *(Thời tiết bên chỗ bạn dạo này thế nào?)*
+   - **A:** **Pretty warm and sunny, though we've been getting quick afternoon downpours.** *(Khá ấm và có nắng, cơ mà chiều nào cũng hay dính trận mưa rào ngắn.)*
+   - **A2:** **A bit gloomy and chilly today, honestly—definitely sweater weather!** *(Thật lòng hôm nay hơi âm u và se lạnh — đúng chuẩn thời tiết mặc áo len rồi!)*
+4. **Q:** What's it like outside right now—do I need a jacket or an umbrella? *(Bên ngoài giờ sao rồi — mình có cần áo khoác hay ô không?)*
+   - **A:** **It's just drizzling, but it's supposed to pour later—definitely grab an umbrella.** *(Giờ mới mưa phùn thôi, nhưng dự báo lát mưa như trút — nhất định mang ô theo nhé.)*
+   - **A2:** **Actually, it's nice and breezy right now, though it cools down fast at night—I'd dress in layers.** *(Thật ra giờ đang mát có gió hiu hiu, nhưng tối hạ nhiệt nhanh lắm — nên mặc nhiều lớp nhé.)*
+5. **Q:** What's the weather usually like in Vietnam in November? What should I pack? *(Thời tiết Việt Nam tháng 11 thường thế nào? Mình nên mang đồ gì nhỉ?)*
+   - **A:** **Up north it's crisp and pleasant, so bring a light jacket—down south it's warm year-round, so pack breathable clothes.** *(Ngoài Bắc thì se mát dễ chịu nên mang áo khoác mỏng — còn trong Nam ấm quanh năm nên cứ mang đồ mỏng thoáng nhé.)*
+   - **A2:** **Central Vietnam can still be a bit rainy then, so toss a compact umbrella in your bag just in case!** *(Miền Trung tầm đó có thể vẫn hơi mưa, nên cứ nhét thêm cái ô gấp gọn vào túi phòng hờ nhé!)*
+6. **Q:** Looks like a storm's rolling in—should we call off the picnic or switch to Plan B? *(Có vẻ dông sắp tới rồi — tụi mình hủy buổi picnic hay chuyển sang phương án B đây?)*
+   - **A:** **What a bummer, but better safe than sorry—let's just move it indoors!** *(Tiếc ghê, nhưng cẩn tắc vô áy náy — mình chuyển vào trong nhà luôn đi!)*
+   - **A2:** **Let's push it back to next Sunday instead—forecast looks way nicer then.** *(Thôi dời sang Chủ nhật tuần sau đi — dự báo hôm đó đẹp hơn nhiều.)*
+7. **Q:** Do you need a bag for your groceries? *(Bạn có cần túi đựng đồ không?)*
+   - **A:** **No bag needed, thanks—I brought my own reusable tote!** *(Không cần túi đâu cảm ơn — mình mang túi vải riêng rồi!)*
+   - **A2:** **Just one paper bag, please—forgot my tote in the car today.** *(Cho mình một túi giấy thôi nhé — hôm nay quên mất túi vải trên xe rồi.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** What's the forecast looking like for the weekend? *(Dự báo thời tiết cuối tuần này thế nào nhỉ?)*
+   - **Mẹo dùng:** Hỏi khi đang tán gẫu chuyện thời tiết với đồng nghiệp vào thứ Năm/thứ Sáu; rất dễ dẫn tự nhiên sang chuyện kế hoạch cuối tuần.
+2. **Q:** Is it supposed to cool down tonight, or stay muggy all evening? *(Tối nay có dự báo hạ nhiệt không, hay oi bức suốt tối luôn nhỉ?)*
+   - **Mẹo dùng:** Hỏi bạn cùng nhà hoặc người bản địa trước khi ra ngoài ăn tối; giúp bạn chọn trang phục chuẩn và mở tiếp câu chuyện một cách tự nhiên.
+3. **Q:** Should we just play it by ear and see if it clears up by the afternoon? *(Tụi mình cứ tùy tình hình rồi tính xem chiều trời có tạnh không nhé?)*
+   - **Mẹo dùng:** Hỏi khi thời tiết đang lấp lửng chưa chắc mưa hay tạnh; người bản xứ rất thích kiểu linh hoạt này thay vì vội hủy kèo ngay.
+4. **Q:** Quick question—does this go in the recycling bin or general waste? *(Hỏi nhanh chút — cái này bỏ thùng tái chế hay rác thường nhỉ?)*
+   - **Mẹo dùng:** Hỏi tại nhà bạn bè, văn phòng hoặc quán cà phê nước ngoài; thể hiện sự tinh tế, tôn trọng quy định sống xanh và thường nhận được lời khen ngay.
+5. **Q:** Do you guys do a discount if I bring my own reusable cup? *(Bên mình có giảm giá nếu mình mang ly cá nhân không?)*
+   - **Mẹo dùng:** Hỏi khi gọi cà phê mang đi ở Mỹ/Anh/Úc; nhiều quán giảm ngay $0.25–$0.50 và nhân viên pha chế thường rất hào hứng đón nhận.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 11
 
 - **Checklist tự kiểm tra:**

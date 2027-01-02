@@ -299,6 +299,45 @@
 
 ---
 
+## Bộ Câu Hỏi Người Bản Xứ Thường Hỏi (Q&A Thực Chiến)
+
+### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
+1. **Q:** Uh-oh, what happened? You look like you've had a morning! *(Úi chà, chuyện gì thế? Trông bạn như vừa trải qua một buổi sáng bão táp vậy!)*
+   - **A:** **Don't even ask—it's been one of those mornings. I spilled iced coffee all over my white shirt right before my meeting!** *(Đừng hỏi luôn—sáng nay đúng kiểu sáng xui toàn tập. Mình đổ nguyên ly cà phê đá lên áo trắng ngay trước giờ họp!)*
+   - **A2:** **Just my luck—I locked myself out in my slippers and left my wallet on the kitchen counter. Crisis averted, though!** *(Đúng cái số mình—sáng nay đi dép lê ra ngoài rồi tự sập cửa khóa luôn, ví thì để quên trên bàn bếp. May mà cuối cùng cũng thoát nạn!)*
+2. **Q:** Hey, any chance you could squeeze in a quick review of these slides over the weekend? *(Ê, cuối tuần này bạn có nhét thêm lịch xem lướt giúp mình mấy slide này được không?)*
+   - **A:** **I'd love to help, honestly, I just don't have the bandwidth this weekend—I'm unplugging completely to recharge.** *(Thật lòng mình rất muốn phụ, nhưng cuối tuần này mình không đủ sức lực và thời gian—mình tắt máy nghỉ hoàn toàn để nạp pin lại.)*
+   - **A2:** **I can't take it on over the weekend, unfortunately, though I can spend thirty minutes looking at the key slides on Monday morning if that still works.** *(Tiếc là cuối tuần mình không nhận thêm được, nhưng sáng thứ Hai mình có thể dành 30 phút xem mấy slide chính nếu vẫn kịp cho bạn.)*
+3. **Q:** Wait—are you still thinking about coming tonight, or are you out? *(Khoan—tối nay bạn vẫn đang cân nhắc đi hay chốt nghỉ rồi thế?)*
+   - **A:** **Thanks for checking in! I'm gonna have to sit this one out—I'm completely wiped out this week. Catch you at the next one!** *(Cảm ơn bạn đã hỏi lại! Kèo này chắc mình xin phép vắng mặt—tuần này mình kiệt sức hoàn toàn rồi. Hẹn kèo sau nhé!)*
+   - **A2:** **I don't think I'll be able to make it tonight, so don't wait up for me—have a blast though!** *(Tối nay chắc mình không đi được rồi, nên mọi người đừng chờ mình nha—chúc cả nhà chơi thật vui!)*
+4. **Q:** Hey, where were you? I waited at the café for like twenty minutes! *(Ê, bạn đi đâu thế? Mình ngồi đợi ở quán cà phê tầm hai mươi phút rồi đấy!)*
+   - **A:** **Oh man, I'm so sorry—no excuses, that's completely on me. I completely lost track of time. Let me make it up to you—dinner's on me next week!** *(Ôi trời, mình thật sự xin lỗi—không viện cớ gì cả, hoàn toàn là lỗi của mình. Mình mải làm quên khuấy thời gian. Để tuần sau mình chuộc lỗi—bữa tối mình mời!)*
+   - **A2:** **My bad! That totally slipped my mind—you've got every right to be annoyed. Can I buy you lunch tomorrow to make up for it?** *(Lỗi mình nha! Chuyện đó trôi tuột khỏi đầu mình mất tiêu—bạn có bực cũng quá xứng đáng. Ngày mai để mình mời bữa trưa chuộc lỗi nhé?)*
+5. **Q:** No way—are you serious right now?! How did you even run into them there? *(Không thể nào—bạn nói thật luôn hả?! Sao mà bạn gặp lại họ ngay ở đó được hay vậy?)*
+   - **A:** **Swear to God! I literally heard someone speaking Vietnamese at the next table, turned around, and my jaw hit the floor.** *(Thề luôn! Mình nghe có người nói tiếng Việt ngay bàn bên cạnh, quay lại nhìn mà rớt cả hàm.)*
+   - **A2:** **Right?! You literally couldn't make this stuff up—talk about a small world!** *(Đúng không?! Chuyện này có muốn bịa cũng không bịa nổi—đúng là trái đất tròn thật sự!)*
+6. **Q:** Hey, how are you holding up? You've seemed a little stressed lately. *(Ê, dạo này bạn trụ ổn không? Mấy hôm nay trông bạn hơi căng thẳng đấy.)*
+   - **A:** **Honestly, I'm running on empty this week—we've had two deadlines back-to-back and it's starting to catch up with me.** *(Thật lòng tuần này mình cạn sạch pin rồi—dính liền hai deadline sát rạt nhau, giờ bắt đầu thấy thấm mệt.)*
+   - **A2:** **Thanks for asking—I've been spiraling a bit over the move. Mind if I just vent for five minutes?** *(Cảm ơn bạn đã hỏi thăm—mấy hôm nay mình hơi quay cuồng lo âu vì chuyện chuyển nhà. Cho mình xả nỗi lòng tầm năm phút được không?)*
+7. **Q:** Oh man, I didn't realize the dishes were bugging you—should we figure out a better routine? *(Ôi trời, mình không để ý là đống bát đĩa làm bạn khó chịu—hay hai đứa mình nghĩ cách chia lịch gọn hơn nhé?)*
+   - **A:** **Totally—appreciate you being so cool about it! Maybe we can just make a habit of running the dishwasher before bed?** *(Chuẩn luôn—cảm ơn bạn đã thoải mái tiếp nhận nha! Hay tụi mình cứ tập thói quen bấm máy rửa chén trước khi đi ngủ nhé?)*
+   - **A2:** **Yeah, that'd be awesome. I don't mean to nitpick at all, it just makes cooking dinner way less stressful for both of us.** *(Ừ, thế thì tuyệt quá. Mình hoàn toàn không có ý bắt bẻ đâu, chỉ là làm vậy cả hai đứa nấu cơm tối cũng đỡ stress hơn nhiều.)*
+
+### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
+1. **Q:** Do you just want to vent, or do you want me to help brainstorm solutions? *(Bạn chỉ muốn trút bầu tâm sự thôi, hay muốn mình cùng nghĩ cách giải quyết?)*
+   - **Mẹo dùng:** Hỏi khi bạn bè/đồng nghiệp đang chia sẻ chuyện stress hoặc burnout; họ thường rất cảm động và nói rõ `Honestly, I just need to vent for a sec` để bạn lắng nghe đúng ý.
+2. **Q:** If I take this on, I'll need to push back [Project X]—which one should we prioritize? *(Nếu mình nhận thêm việc này thì sẽ phải lùi [Dự án X]—mình nên ưu tiên cái nào hơn?)*
+   - **Mẹo dùng:** Dùng khi sếp hoặc đồng nghiệp nhờ thêm việc lúc bạn đã kín lịch; câu hỏi chuyển quyền quyết định về họ và thường giúp bạn giữ vững ranh giới mà không bị mang tiếng thiếu hợp tác.
+3. **Q:** Wait—what are the odds?! And then what happened? *(Khoan—xác suất trùng hợp cỡ nào chứ?! Rồi sau đó sao nữa?)*
+   - **Mẹo dùng:** Dùng để hưởng ứng khi người đối diện kể chuyện bất ngờ hoặc trùng hợp; phản ứng nhiệt tình này khiến họ hào hứng kể tiếp chi tiết đắt giá nhất.
+4. **Q:** Hey, got a sec to touch base on house stuff? *(Này, bạn rảnh một giây mình trao đổi nhanh chuyện sinh hoạt trong nhà xíu không?)*
+   - **Mẹo dùng:** Câu mở lời mềm mại trước khi góp ý với bạn cùng phòng về bát đĩa, tiếng ồn hay việc nhà; họ thường thoải mái đáp `Sure, what's up?` thay vì xù lông phòng thủ.
+5. **Q:** Would you mind giving me a quick heads-up before having people over late? *(Lần sau nếu có bạn qua chơi muộn, bạn nhắn báo trước mình một tiếng được không?)*
+   - **Mẹo dùng:** Cách đặt ranh giới văn minh và rõ ràng với bạn cùng phòng; người bản xứ rất tôn trọng ranh giới cụ thể và thường đáp `Oh yeah, totally fair—my bad!`.
+
+---
+
 ## Tổng kết & Thử thách thực chiến Chủ đề 22
 
 - **Checklist tự kiểm tra:**
