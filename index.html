@@ -80,14 +80,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hit-row button, .hit-row a.go { flex: none; border: 1px solid var(--border); background: var(--surface-2); border-radius: 8px; padding: 3px 9px; font-size: 12.5px; font-weight: 700; text-decoration: none; }
 mark { background: color-mix(in srgb, var(--warn) 30%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; }
 </style>
-<script src="shared/sync.js?v=20261227-6"></script>
+<script src="shared/sync.js?v=20270102-1"></script>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
     <div class="brand">
       <h1>📚 English Learning Hub</h1>
-      <p>Toàn bộ bài nghe chép, 500 mẫu câu và 160 động từ 20/80 ở một nơi.</p>
+      <p>Giao tiếp bản xứ, tiếng Anh công sở, nghe chép, 500 mẫu câu và 160 động từ 20/80 ở một nơi.</p>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
       <span id="syncSlot"></span>
@@ -119,17 +119,18 @@ const t2Cnt = DOCS.filter(d => d.tier === 2).length || 90;
 const t3Cnt = DOCS.filter(d => d.tier === 3).length || 30;
 
 const GROUPS = [
-  { key: "speak",   label: "Giáo trình giao tiếp bản xứ", color: "--c-speak" },
-  { key: "listen",  label: "Nghe chép & Video", color: "--c-listen" },
-  { key: "pattern", label: "Mẫu câu 20/80",     color: "--c-pattern" },
-  { key: "doc",     label: "Động từ 20/80",     color: "--c-doc" },
+  { key: "speak",     label: "Giáo trình giao tiếp bản xứ", color: "--c-speak" },
+  { key: "workplace", label: "Tiếng Anh công sở",           color: "--c-vocab" },
+  { key: "listen",    label: "Nghe chép & Video",           color: "--c-listen" },
+  { key: "pattern",   label: "Mẫu câu 20/80",               color: "--c-pattern" },
+  { key: "doc",       label: "Động từ 20/80",               color: "--c-doc" },
 ];
 
 const ITEMS = [
   { id: "curriculum", group: "speak", icon: "🗣️", title: "Giáo Trình Giao Tiếp Bản Xứ (24 Chủ Đề · 120 Tình Huống)", sub: "5 trụ cột · 288 Câu hỏi Q&A · 600 Phản xạ",
     desc: "Giáo trình thực chiến đầy đủ 24 chủ đề (120 tình huống đời sống, ngữ dụng bản xứ & công sở toàn cầu): đối chiếu câu bản xứ nói thật, hội thoại tự nhiên, giải mã nối âm, bẫy người Việt, 288 câu hỏi thường gặp (Q&A) và 600 câu nhẩm phản xạ.",
     tags: ["24 chủ đề", "120 tình huống", "288 Q&A", "600 phản xạ"] },
-  { id: "workplace", group: "speak", icon: "💼", title: "Bộ Tự Luyện Nói Tiếng Anh Công Sở", sub: "6 Framework · 210 Mẫu câu · 170 Cụm từ · Prompt AI",
+  { id: "workplace", group: "workplace", icon: "💼", title: "Bộ Tự Luyện Nói Tiếng Anh Công Sở", sub: "6 Framework · 210 Mẫu câu · 170 Cụm từ · Prompt AI",
     desc: "Bộ tự luyện nói công sở 30–60s (@BaoLV): 6 framework trả lời, tình huống phần mềm & thanh toán (SWE/QA/PM/BA), 210 mẫu câu 10 chủ đề, 170 collocation/phrasal verb/thành ngữ kèm Flashcard, Trình tạo Prompt AI và Phòng tập bấm giờ.",
     tags: ["6 Framework", "SWE · QA · PM · BA", "210 mẫu câu", "170 cụm từ + Flashcard"] },
   { id: "dictation", group: "listen", icon: "🎧", title: "Dictation — DailyDictation (378 bài)", sub: "90 Conversations · 288 Short Stories · Oxford UK/US",
