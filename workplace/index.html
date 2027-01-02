@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Bộ Tự Luyện Nói Tiếng Anh Công Sở — English Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20270102-1" />
+  <link rel="stylesheet" href="../shared/theme.css?v=20261227-6" />
+  <script src="../shared/sync.js?v=20270102-1"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a class="btn icon" href="../index.html" title="Về English Learning Hub">🏠</a>
+      <button class="btn icon mobile-only" id="menuBtn" type="button" title="Mở danh mục">☰</button>
+      <span class="brand-title">💼 Tiếng Anh Công Sở</span>
+      <span class="badge">6 Framework · 210 Mẫu câu · 170 Cụm từ</span>
+    </div>
+    <div class="top-actions">
+      <button class="btn" id="rateBtn" type="button" title="Tốc độ đọc tiếng Anh (TTS)">🔊 0.95x</button>
+      <span id="syncSlot"></span>
+      <button class="btn" id="themeBtn" type="button" title="Đổi giao diện sáng / tối">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <div class="search-wrap">
+          <input id="globalSearch" type="search" placeholder="🔍 Tìm nhanh toàn bộ bộ tài liệu… (phím /)" autocomplete="off" />
+          <button id="clearSearchBtn" class="clear-x" type="button" hidden title="Xóa tìm kiếm">✕</button>
+        </div>
+        <div class="progress-box">
+          <div class="progress-top">
+            <span>Tiến độ làm chủ</span>
+            <strong id="progressPct">0%</strong>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <div class="progress-sub" id="progressSub">0/410 mục đã thuộc · 0 ⭐ đã lưu</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="navList" aria-label="Danh mục học tập">
+        <button class="nav-item active" type="button" data-tab="overview">
+          <span class="nav-ico">🧭</span>
+          <span class="nav-body">
+            <span class="nav-title">Tổng quan & Hôm nay</span>
+            <span class="nav-sub">Lộ trình · Thử thách 3 cụm/ngày</span>
+          </span>
+        </button>
+        <button class="nav-item" type="button" data-tab="frameworks">
+          <span class="nav-ico">📐</span>
+          <span class="nav-body">
+            <span class="nav-title">6 Framework trả lời</span>
+            <span class="nav-sub">OREO · Main Idea · Storytelling…</span>
+          </span>
+          <span class="nav-badge">6</span>
+        </button>
+        <button class="nav-item" type="button" data-tab="domain">
+          <span class="nav-ico">💳</span>
+          <span class="nav-body">
+            <span class="nav-title">Phần mềm, Thanh toán & Vai trò</span>
+            <span class="nav-sub">Ví điện tử · 12 từ · SWE/QA/PM/BA</span>
+          </span>
+          <span class="nav-badge">4</span>
+        </button>
+        <button class="nav-item" type="button" data-tab="templates">
+          <span class="nav-ico">💬</span>
+          <span class="nav-body">
+            <span class="nav-title">Thư viện mẫu câu</span>
+            <span class="nav-sub">10 chủ đề giao tiếp công sở</span>
+          </span>
+          <span class="nav-badge" id="navTplBadge">210</span>
+        </button>
+        <button class="nav-item" type="button" data-tab="expressions">
+          <span class="nav-ico">🧩</span>
+          <span class="nav-body">
+            <span class="nav-title">Collocation · Phrasal · Thành ngữ</span>
+            <span class="nav-sub">Tra cứu + Flashcard luyện nhớ</span>
+          </span>
+          <span class="nav-badge" id="navExpBadge">170</span>
+        </button>
+        <button class="nav-item" type="button" data-tab="practice">
+          <span class="nav-ico">🤖</span>
+          <span class="nav-body">
+            <span class="nav-title">Luyện nói AI & Phòng tập 30–60s</span>
+            <span class="nav-sub">Prompt Builder · Đồng hồ bấm giờ</span>
+          </span>
+        </button>
+      </nav>
+
+      <div class="side-foot">
+        <div class="side-meta">Jan 2, 2027 · @BaoLV</div>
+        <button class="btn small" id="savedViewBtn" type="button">⭐ Kho đã lưu (<span id="savedCount">0</span>)</button>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <main class="main" id="mainScroll">
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js?v=20270102-1"></script>
+  <script src="../shared/recorder.js?v=20261201-1"></script>
+  <script src="app.js?v=20270102-1"></script>
+</body>
+</html>

@@ -104,8 +104,9 @@ mark { background: color-mix(in srgb, var(--warn) 30%, transparent); color: inhe
   <div id="sections"></div>
 </div>
 
-<script src="dashboard_data.js?v=20261230-2"></script>
+<script src="dashboard_data.js?v=20270102-1"></script>
 <script src="curriculum/data.js?v=20261230-2"></script>
+<script src="workplace/data.js?v=20270102-1"></script>
 <script src="20_80_notes/data.js?v=20261227-6"></script>
 <script src="patterns/data.js?v=20261227-6"></script>
 <script>
@@ -128,6 +129,9 @@ const ITEMS = [
   { id: "curriculum", group: "speak", icon: "🗣️", title: "Giáo Trình Giao Tiếp Bản Xứ (24 Chủ Đề · 120 Tình Huống)", sub: "5 trụ cột · 288 Câu hỏi Q&A · 600 Phản xạ",
     desc: "Giáo trình thực chiến đầy đủ 24 chủ đề (120 tình huống đời sống, ngữ dụng bản xứ & công sở toàn cầu): đối chiếu câu bản xứ nói thật, hội thoại tự nhiên, giải mã nối âm, bẫy người Việt, 288 câu hỏi thường gặp (Q&A) và 600 câu nhẩm phản xạ.",
     tags: ["24 chủ đề", "120 tình huống", "288 Q&A", "600 phản xạ"] },
+  { id: "workplace", group: "speak", icon: "💼", title: "Bộ Tự Luyện Nói Tiếng Anh Công Sở", sub: "6 Framework · 210 Mẫu câu · 170 Cụm từ · Prompt AI",
+    desc: "Bộ tự luyện nói công sở 30–60s (@BaoLV): 6 framework trả lời, tình huống phần mềm & thanh toán (SWE/QA/PM/BA), 210 mẫu câu 10 chủ đề, 170 collocation/phrasal verb/thành ngữ kèm Flashcard, Trình tạo Prompt AI và Phòng tập bấm giờ.",
+    tags: ["6 Framework", "SWE · QA · PM · BA", "210 mẫu câu", "170 cụm từ + Flashcard"] },
   { id: "dictation", group: "listen", icon: "🎧", title: "Dictation — DailyDictation (378 bài)", sub: "90 Conversations · 288 Short Stories · Oxford UK/US",
     desc: "90 bài hội thoại + 288 truyện ngắn DailyDictation offline (MP3 + gợi ý từng từ), kèm Full transcript, Từ vựng Oxford UK/US, Nối âm và Mẫu câu gắn nhãn CEFR.",
     tags: ["90 Conversations", "288 Short Stories", "Oxford UK/US", "CEFR A1–B2"] },
@@ -239,6 +243,14 @@ const CURR_INDEX = (window.CURRICULUM_TOPICS || []).flatMap(t => t.situations.fl
   }),
 ]));
 
+const WP = window.WORKPLACE_DATA || null;
+const WORKPLACE_INDEX = WP ? [
+  ...(WP.frameworks || []).map(f => ({ tab: "frameworks", en: `${f.name} — ${f.when}`, vi: f.sequence, say: f.answer, s: norm(`${f.name} ${f.when} ${f.sequence} ${f.answer}`) })),
+  ...((WP.paymentSection && WP.paymentSection.vocab) || []).map(v => ({ tab: "domain", en: v.en, vi: `${v.vi} · Thanh toán & Phần mềm`, say: v.en, s: norm(`${v.en} ${v.vi}`) })),
+  ...(WP.templates || []).flatMap(t => t.items.map(text => ({ tab: "templates", en: text, vi: `${t.icon} ${t.num}. ${t.title}`, say: text, s: norm(`${text} ${t.title}`) }))),
+  ...Object.values(WP.expressions || {}).flatMap(cat => cat.groups.flatMap(g => g.items.map(([en, vi]) => ({ tab: "expressions", en, vi: `${vi} · ${cat.label} (${g.name})`, say: en, s: norm(`${en} ${vi} ${cat.label} ${g.name}`) }))))
+] : [];
+
 const DOC_LINES = DOCS.flatMap(d => {
   const lines = d.md.replace(/\r/g, "").split("\n");
   const verbNorm = norm(d.verb || "");
@@ -267,14 +279,18 @@ function renderHits() {
   const el = document.getElementById("hits"), q = norm(query.trim());
   if (q.length < 2) { el.innerHTML = ""; return; }
   const currs = CURR_INDEX.filter(x => x.s.includes(q));
+  const wps = WORKPLACE_INDEX.filter(x => x.s.includes(q));
   const pats = PAT_INDEX.filter(x => x.s.includes(q));
   const docs = DOC_LINES.filter(x => x.s.includes(q) || x.verb === q);
   docs.sort((a, b) => (a.verb === q ? 0 : a.verb.includes(q) ? 1 : 2) - (b.verb === q ? 0 : b.verb.includes(q) ? 1 : 2));
   const missedArr = LS.get("missed", []);
   const missed = Array.isArray(missedArr) ? missedArr.filter(x => norm((x.text || "") + " " + (x.note || "")).includes(q)) : [];
-  if (!currs.length && !pats.length && !docs.length && !missed.length) { el.innerHTML = ""; return; }
+  if (!currs.length && !wps.length && !pats.length && !docs.length && !missed.length) { el.innerHTML = ""; return; }
   const more = (n, shown) => n > shown ? `<div class="hit-row"><span class="src">… và ${n - shown} kết quả khác, gõ cụ thể hơn để thu hẹp.</span></div>` : "";
   el.innerHTML = `<div class="hits">
+    ${wps.length ? `<div><h3>💼 Tiếng Anh công sở (${wps.length})</h3>${wps.slice(0, 6).map(x => `
+      <div class="hit-row"><div class="m"><div class="en">${hl(x.en, q)}</div><div class="vi">${hl(x.vi, q)}</div></div>
+      <button data-say="${esc(x.say)}" title="Nghe">🔊</button><a class="go" href="workplace/index.html#${esc(x.tab)}">Mở →</a></div>`).join("")}${more(wps.length, 6)}</div>` : ""}
     ${currs.length ? `<div><h3>🗣️ Giáo trình giao tiếp bản xứ (${currs.length})</h3>${currs.slice(0, 6).map(x => `
       <div class="hit-row"><div class="m"><div class="en">${hl(x.en, q)}</div><div class="vi">${hl(x.vi, q)} · Tình huống ${esc(x.code)}</div></div>
       <a class="go" href="curriculum/index.html#${esc(x.tid)}">Mở bài →</a></div>`).join("")}${more(currs.length, 6)}</div>` : ""}

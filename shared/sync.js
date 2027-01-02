@@ -8,7 +8,7 @@
   const GOOGLE_CLIENT_ID = "903706781466-gt4lco8s3kcm69tiktnj162nqdfnf28j.apps.googleusercontent.com";
   const DRIVE_FILE = "english_hub_progress.json";
   const DRIVE_SCOPE = "https://www.googleapis.com/auth/drive.appdata https://www.googleapis.com/auth/userinfo.email";
-  const PREFIXES = ["hub:", "mau_cau_", "btfl_", "dtfl_", "etfl_", "speak_now_", "video_int_", "curriculum_"];
+  const PREFIXES = ["hub:", "mau_cau_", "btfl_", "dtfl_", "etfl_", "speak_now_", "video_int_", "curriculum_", "workplace_"];
   const isSynced = (k) => typeof k === "string" && PREFIXES.some((p) => k.startsWith(p));
   const IS_LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
 
