@@ -292,13 +292,13 @@
    - **A2:** **Just here for my annual check-up, plus a nagging pain in my lower back.** *(Tôi đến khám tổng quát định kỳ thôi, với lại lưng dưới dạo này cứ đau âm ỉ mãi.)*
 3. **Q:** On a scale of 1 to 10, how bad is the pain, and when did it start? *(Trên thang từ 1 đến 10 thì đau mức nào, và bắt đầu từ khi nào?)*
    - **A:** **Probably a six or seven—it's a sharp pain that started yesterday morning.** *(Chắc khoảng 6 hoặc 7 — đau nhói lắm, bắt đầu từ sáng hôm qua.)*
-   - **A2:** **More like a three—just a dull ache that comes and goes over the past week.** *(Tầm mức 3 thôi — chỉ là cơn đau âm ỉ lúc có lúc không suốt tuần qua.)*
+   - **A2:** **More like a three—just a dull ache that's been coming and going over the past week.** *(Tầm mức 3 thôi — chỉ là cơn đau âm ỉ lúc có lúc không suốt tuần qua.)*
 4. **Q:** Do you have any drug allergies, or are you on any regular medication? *(Bạn có dị ứng thuốc gì không, hay đang uống thuốc gì thường xuyên không?)*
    - **A:** **Just so you know, I'm allergic to penicillin—no regular meds though.** *(Báo bác sĩ biết luôn là tôi dị ứng penicillin — còn thuốc uống hằng ngày thì không.)*
    - **A2:** **None that I know of, just mild seasonal allergies to pollen.** *(Theo tôi biết thì không có, chỉ hơi dị ứng phấn hoa theo mùa thôi.)*
 5. **Q:** Are you looking for something non-drowsy for daytime? *(Bạn đang tìm loại thuốc ban ngày không gây buồn ngủ đúng không?)*
    - **A:** **Yes, please—I still have to work and drive later today.** *(Vâng, làm ơn — lát nữa tôi vẫn phải làm việc và lái xe.)*
-   - **A2:** **Actually, something for nighttime is fine—I just wanna sleep through this cough.** *(Thật ra loại uống ban đêm cũng được — tôi chỉ muốn ngủ yên không bị ho đánh thức thôi.)*
+   - **A2:** **Actually, something for nighttime is fine—I just wanna sleep through the night without coughing.** *(Thật ra loại uống ban đêm cũng được — tôi chỉ muốn ngủ yên không bị ho đánh thức thôi.)*
 6. **Q:** Oh no, sorry you're under the weather! Do we need to cover any of your meetings today? *(Ôi không, tiếc quá bạn lại mệt rồi! Hôm nay tụi mình có cần trực thay cuộc họp nào của bạn không?)*
    - **A:** **Thanks for asking! I already handed off my 10 a.m. call to Alex, so everything's sorted.** *(Cảm ơn bạn đã hỏi! Tôi đã bàn giao cuộc gọi lúc 10 giờ cho Alex rồi nên mọi thứ ổn cả.)*
    - **A2:** **If someone could take notes at the 2 p.m. sync, I'd really appreciate it—I'll catch up tomorrow.** *(Nếu ai đó ghi chú giúp buổi họp lúc 2 giờ chiều thì quý quá — mai tôi sẽ xem bù lại.)*

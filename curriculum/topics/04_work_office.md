@@ -306,13 +306,13 @@
    - **A:** **Yep, looking solid so far — we're just running a final round of QA to catch any edge cases.** *(Dạ vâng, tới giờ khá ổn — tụi mình chỉ đang chạy vòng kiểm thử cuối để bắt các trường hợp ngoại lệ.)*
    - **A2:** **Just a heads-up, we ran into a caching issue yesterday, so it might slip to Monday morning.** *(Báo trước xíu là hôm qua tụi mình đụng lỗi bộ nhớ đệm, nên có thể sẽ trễ sang sáng thứ Hai.)*
 5. **Q:** Why are you looking to leave your current role? *(Tại sao bạn muốn rời vị trí hiện tại?)*
-   - **A:** **I've learned a ton where I am, and now I'm looking for a role with more ownership and room to grow.** *(Tôi đã học được rất nhiều ở chỗ cũ, và giờ đang tìm một vị trí có nhiều quyền chủ động và dư địa phát triển hơn.)*
+   - **A:** **I've learned a ton where I am, and now I'm looking for a role with more ownership and room to grow.** *(Tôi đã học được rất nhiều ở chỗ hiện tại, và giờ đang tìm một vị trí có nhiều quyền chủ động và dư địa phát triển hơn.)*
    - **A2:** **I'm ready for a new challenge — what really drew me to this role is the chance to build things from the ground up.** *(Tôi sẵn sàng cho thử thách mới — điều thật sự thu hút tôi ở vị trí này là cơ hội xây dựng sản phẩm từ con số không.)*
 6. **Q:** Do you have any questions for me about the team or the role? *(Bạn có câu hỏi nào cho tôi về team hay vị trí này không?)*
    - **A:** **Yeah, definitely — what does success look like in the first 90 days?** *(Dạ có chứ — trong 90 ngày đầu, kết quả thế nào sẽ được coi là thành công ạ?)*
    - **A2:** **I'd love to hear more about how the team collaborates across time zones.** *(Tôi rất muốn nghe thêm về cách team mình phối hợp làm việc giữa các múi giờ khác nhau.)*
 7. **Q:** What's the status on the production issue? Do we have an ETA? *(Tình hình sự cố trên bản chạy thật sao rồi? Có thời gian dự kiến xử lý xong không?)*
-   - **A:** **We rolled back the latest release to stop the bleeding, and we're still digging into the root cause.** *(Tụi mình đã hoàn tác bản phát hành mới nhất để chặn thiệt hại lan rộng, và vẫn đang đào sâu tìm nguyên nhân gốc.)*
+   - **A:** **We rolled back the latest release to stop the bleeding, and we're still digging into the root cause — so no solid ETA just yet.** *(Tụi mình đã hoàn tác bản phát hành mới nhất để chặn thiệt hại lan rộng, và vẫn đang đào sâu tìm nguyên nhân gốc — nên hiện chưa có thời gian dự kiến cụ thể.)*
    - **A2:** **We have a workaround in place right now, and a permanent fix should go out within the hour.** *(Tụi mình đã có giải pháp tạm thời rồi, còn bản vá dứt điểm dự kiến sẽ lên trong vòng một tiếng nữa.)*
 
 ### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)

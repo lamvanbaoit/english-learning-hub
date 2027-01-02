@@ -297,7 +297,7 @@
    - **A2:** **I need the police — there's been a car crash on Highway 101 northbound, right near Exit 14.** *(Tôi cần cảnh sát — vừa xảy ra tai nạn ô tô ở làn hướng Bắc cao tốc 101, ngay gần lối ra 14.)*
 2. **Q:** Are you in a safe place right now? *(Hiện tại bạn đang ở chỗ an toàn chứ?)*
    - **A:** **Yes, I'm safe right now — I stepped inside a café across the street.** *(Vâng, hiện tại tôi an toàn rồi — tôi đã bước vào một quán cà phê bên kia đường.)*
-   - **A2:** **Not really, there's heavy smoke in the hallway, so I'm heading down the stairs now.** *(Không hẳn, hành lang đang nhiều khói lắm nên tôi đang chạy xuống cầu thang bộ ngay đây.)*
+   - **A2:** **Not really, I can smell smoke in the hallway, so I'm taking the stairs down to the lobby now.** *(Không hẳn, hành lang bắt đầu có mùi khói nên tôi đang chạy xuống sảnh bằng cầu thang bộ đây.)*
 3. **Q:** Is he conscious? Is he breathing? *(Ông ấy còn tỉnh không? Còn thở không?)*
    - **A:** **He's breathing, yeah, but he's not responding when I talk to him.** *(Ông ấy vẫn thở, nhưng tôi gọi thì không phản hồi.)*
    - **A2:** **He's conscious and talking, just in a lot of pain and bleeding from his forehead.** *(Ông ấy vẫn tỉnh và nói chuyện được, chỉ đang rất đau và chảy máu ở trán.)*
@@ -305,14 +305,14 @@
    - **A:** **No, she stayed conscious the whole time — she landed on her right wrist and it's swelling up.** *(Không, cô ấy tỉnh táo suốt — cô ấy chống cổ tay phải xuống và chỗ đó đang sưng lên rồi.)*
    - **A2:** **Yeah, she slipped on the wet floor and hit her head pretty hard, and she seems really dizzy now.** *(Có, cô ấy trượt chân trên sàn ướt đập đầu khá mạnh, và giờ trông chóng mặt lắm.)*
 5. **Q:** Can you tell me what was inside the bag, and roughly when it went missing? *(Bạn cho tôi biết trong túi có những gì, và bị mất vào khoảng lúc nào được không?)*
-   - **A:** **My Vietnamese passport, a black wallet with two bank cards, and my phone — I think I got pickpocketed about twenty minutes ago at the station.** *(Hộ chiếu Việt Nam của tôi, một chiếc ví đen có hai thẻ ngân hàng và điện thoại — tôi nghĩ mình bị móc túi khoảng 20 phút trước ở nhà ga.)*
+   - **A:** **My Vietnamese passport, a black wallet with two bank cards, and my phone — I think my bag was stolen about twenty minutes ago at the station.** *(Hộ chiếu Việt Nam của tôi, một chiếc ví đen có hai thẻ ngân hàng và điện thoại — tôi nghĩ túi của mình bị lấy cắp khoảng 20 phút trước ở nhà ga.)*
    - **A2:** **Just my wallet with my ID and credit cards — I accidentally left it in a cab around 3 PM.** *(Chỉ có ví đựng giấy tờ tùy thân với thẻ tín dụng thôi — tôi vô tình để quên trên taxi tầm 3 giờ chiều.)*
 6. **Q:** Have you already filed a police report and canceled your cards? *(Bạn đã trình báo cảnh sát và hủy thẻ ngân hàng chưa?)*
    - **A:** **Yes, I already called my bank to freeze the cards, and I have a printed copy of the police report with the reference number.** *(Rồi ạ, tôi đã gọi ngân hàng khóa thẻ và có bản in biên bản cảnh sát kèm mã hồ sơ đây.)*
    - **A2:** **I froze my cards on the app, and I'm on my way to the police station right now to file a report.** *(Tôi đã khóa thẻ trên ứng dụng rồi, và giờ đang trên đường qua đồn cảnh sát để lập biên bản.)*
 7. **Q:** Hey, are you okay? Do you need me to call someone for you? *(Này, bạn có ổn không? Bạn có cần tôi gọi giúp ai không?)*
    - **A:** **Thank you so much — I think I just twisted my ankle. Could you help me get to that bench?** *(Cảm ơn bạn nhiều lắm — chắc tôi chỉ bị trẹo mắt cá chân thôi. Bạn dìu tôi qua băng ghế kia được không?)*
-   - **A2:** **Actually, yes — my phone's dead and I don't feel safe out here. Could I wait inside here and call a cab?** *(Thực ra là có — điện thoại tôi hết pin mà ngoài kia tôi thấy không an toàn. Tôi đứng đợi trong này gọi taxi được không?)*
+   - **A2:** **Actually, yes — my phone's dead and I don't feel safe out here. Could I wait inside here, and could you help me call a cab?** *(Thực ra là có — điện thoại tôi hết pin mà ngoài kia tôi thấy không an toàn. Tôi đứng đợi trong này và nhờ bạn gọi giúp một chiếc taxi được không?)*
 
 ### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
 1. **Q:** I'm staying on the line — how long till the paramedics get here, and is there anything I should do right now? *(Tôi vẫn giữ máy đây — bao lâu nữa đội cấp cứu tới, và ngay lúc này tôi cần làm gì không?)*

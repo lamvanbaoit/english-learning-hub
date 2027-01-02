@@ -296,7 +296,7 @@
 ### Câu hỏi bạn hay bị hỏi (kèm gợi ý trả lời bản xứ)
 1. **Q:** Hey there! Finding everything okay so far? *(Chào bạn! Nãy giờ bạn tìm đồ ổn cả chứ?)*
    - **A:** **I'm just browsing for now, thanks — I'll let you know if I need a hand!** *(Mình mới chỉ xem qua thôi, cảm ơn nhé — cần gì mình sẽ gọi bạn!)*
-   - **A2:** **Actually, yeah — do you happen to carry this jacket in black?** *(Thật ra có chút việc — bên bạn có mẫu áo khoác này màu đen không?)*
+   - **A2:** **Actually, I could use a hand — do you happen to carry this jacket in black?** *(Thật ra nhờ bạn chút nhé — bên bạn có mẫu áo khoác này màu đen không?)*
 2. **Q:** How's that fit working out for you? Need another size? *(Chiếc đó mặc lên thấy sao bạn? Có cần đổi size khác không?)*
    - **A:** **It fits like a glove — I'll definitely take this one!** *(Vừa như in luôn — mình chốt lấy chiếc này nhé!)*
    - **A2:** **It's a bit snug around the shoulders — could you grab me a size up?** *(Hơi kích phần vai một chút — bạn lấy giúp mình lớn hơn một size được không?)*

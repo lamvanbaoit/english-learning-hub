@@ -300,13 +300,13 @@
    - **A2:** **First time, actually! A coworker swore by this spot, so I figured I'd check it out.** *(Lần đầu luôn ấy! Đồng nghiệp khen quán này nức nở nên mình ghé thử xem sao.)*
 3. **Q:** What do you usually get up to outside of work? *(Ngoài giờ làm bạn thường hay làm gì giải trí thế?)*
    - **A:** **I'm pretty big on getting outdoors — hiking, grabbing coffee in new neighborhoods, that kind of thing.** *(Mình mê ra ngoài lắm — leo núi, tìm quán cà phê ở mấy khu mới, đại khái kiểu vậy.)*
-   - **A2:** **Honestly, I'm a bit of a foodie, so I spend most weekends hunting down good ramen spots.** *(Thật lòng mình hơi ham ăn một chút, nên cuối tuần toàn đi săn mấy quán ramen ngon.)*
+   - **A2:** **Honestly, I'm a bit of a foodie, so I spend most weekends hunting down good ramen spots.** *(Thật lòng mình khá mê ẩm thực, nên cuối tuần toàn đi săn mấy quán ramen ngon.)*
 4. **Q:** Love your jacket! Where'd you get it? *(Mê cái áo khoác của bạn quá! Bạn mua ở đâu thế?)*
    - **A:** **Aw, thank you! That's so sweet of you to say — I actually found it at a vintage shop downtown.** *(Ôi cảm ơn nha! Bạn nói vậy dễ thương quá — thực ra mình săn được ở một tiệm đồ vintage dưới trung tâm đấy.)*
    - **A2:** **Thanks! I got it on sale last winter — best impulse buy ever.** *(Cảm ơn bạn! Mình mua hồi giảm giá mùa đông năm ngoái — pha mua bốc đồng đỉnh nhất luôn.)*
 5. **Q:** What does your week look like — wanna grab coffee or a drink sometime? *(Tuần này lịch bạn sao — hôm nào đi làm ly cà phê hay uống gì đó nhé?)*
    - **A:** **I'd love to! Friday evening works great for me if you're free.** *(Mình thích lắm! Tối thứ Sáu cực ổn với mình nếu bạn rảnh.)*
-   - **A2:** **That's super sweet of you to ask, honestly, I'm just swamped this week — can I take a rain check for next week?** *(Bạn rủ vậy dễ thương quá, thật lòng là tuần này mình bận ngập đầu — để mình khất sang tuần sau nhé?)*
+   - **A2:** **That's super sweet of you to ask, but honestly, I'm just swamped this week — can I take a rain check for next week?** *(Bạn rủ vậy dễ thương quá, nhưng thật lòng là tuần này mình bận ngập đầu — để mình khất sang tuần sau nhé?)*
 6. **Q:** Are you more of a planner, or do you just go with the flow? *(Bạn là kiểu hay lên kế hoạch sẵn hay kiểu tùy cơ ứng biến?)*
    - **A:** **Definitely go-with-the-flow — if I schedule every hour, it starts feeling like a job.** *(Chắc chắn là tùy hứng rồi — lên lịch từng tiếng một thì thấy y như đi làm ấy.)*
    - **A2:** **A bit of both, honestly! I plan the big stuff like flights, then totally wing the rest.** *(Thực ra nửa nọ nửa kia! Mấy thứ lớn như vé máy bay thì mình lên lịch kỹ, còn lại tới đâu hay tới đó.)*

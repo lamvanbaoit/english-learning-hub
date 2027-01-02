@@ -302,7 +302,7 @@
    - **A:** **Honestly, I needed it by tomorrow, so I'd much rather get a full refund back to my original card.** *(Thật ra mình cần dùng vào ngày mai rồi, nên mình muốn hoàn 100% tiền về lại thẻ gốc hơn.)*
    - **A2:** **A replacement works for me, as long as it can get here by Friday—otherwise, a full refund, please.** *(Gửi đổi món mới cũng được, miễn là kịp tới trước thứ Sáu—còn không thì cho mình hoàn tiền đủ nhé.)*
 3. **Q:** Looks like it's showing "declined" on my end—wanna try tapping again or using another card? *(Bên máy mình báo "bị từ chối" rồi—bạn muốn chạm lại lần nữa hay đổi thẻ khác không?)*
-   - **A:** **Weird—my bank probably flagged it since I just flew in. Let me try inserting the chip instead.** *(Lạ nhỉ—chắc ngân hàng mình tưởng giao dịch lạ nên chặn vì mình mới bay sang. Để mình thử cắm chip xem sao.)*
+   - **A:** **Weird—my bank probably flagged it since I just flew in. Let me try another card instead.** *(Lạ nhỉ—chắc ngân hàng mình tưởng giao dịch lạ nên chặn vì mình mới bay sang. Để mình thử một thẻ khác xem sao.)*
    - **A2:** **Sorry to hold up the line! Let me just approve it in my banking app—or actually, here's my backup card.** *(Xin lỗi làm kẹt hàng quá! Để mình bấm duyệt trong app ngân hàng—à thôi, mình quẹt thẻ dự phòng này cho nhanh.)*
 4. **Q:** Have you tried restarting the app or toggling Airplane Mode on and off yet? *(Bạn đã thử khởi động lại app hoặc bật tắt chế độ máy bay chưa?)*
    - **A:** **Yeah, I tried both already, and it's still freezing up right at checkout.** *(Rồi, mình thử cả hai cách rồi mà nó vẫn treo cứng ngay bước thanh toán.)*
@@ -314,8 +314,8 @@
    - **A:** **I've got Aetna—do you guys take that, and would this visit be covered under my plan?** *(Mình có bảo hiểm Aetna—bên bạn có nhận hãng đó không, và buổi khám này có nằm trong gói chi trả không nhỉ?)*
    - **A2:** **I'll be paying out of pocket today—could you give me a rough estimate of the total beforehand?** *(Hôm nay mình tự trả tiền túi—bạn báo giúp mình khoảng tổng chi phí trước được không?)*
 7. **Q:** Wait, I'm in Settings now—where am I supposed to tap next? *(Khoan, mình vào Cài đặt rồi—giờ bấm vào đâu tiếp nhỉ?)*
-   - **A:** **Scroll down a tiny bit until you see "Cellular," tap that, and toggle Data Roaming on—it should turn green.** *(Cuộn xuống một xíu cho tới khi thấy "Di động", chạm vào đó rồi gạt nút Chuyển vùng dữ liệu lên—nó chuyển xanh là được.)*
-   - **A2:** **See the little gear icon in the top-right corner? Tap that, then hit "Allow" when the prompt pops up.** *(Thấy biểu tượng bánh răng nhỏ ở góc trên bên phải không? Chạm vào đấy, rồi bấm "Cho phép" khi khung thông báo bật lên nhé.)*
+   - **A:** **Scroll down a tiny bit until you see "Cellular," tap your SIM line (or "Cellular Data Options"), and toggle Data Roaming on—it should turn green.** *(Cuộn xuống một xíu cho tới khi thấy "Di động", chạm vào dòng SIM (hoặc "Tùy chọn dữ liệu di động") rồi gạt nút Chuyển vùng dữ liệu lên—nó chuyển xanh là được.)*
+   - **A2:** **See where it says "Notifications"? Tap that, then hit "Allow" when the prompt pops up.** *(Thấy chỗ ghi "Thông báo" không? Chạm vào đấy, rồi bấm "Cho phép" khi khung thông báo bật lên nhé.)*
 
 ### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
 1. **Q:** Could you email me a confirmation—and a reference number—just for my records? *(Bạn gửi giùm mình email xác nhận—kèm mã hồ sơ—để mình lưu lại được không?)*

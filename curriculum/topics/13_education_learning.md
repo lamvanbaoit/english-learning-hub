@@ -296,7 +296,7 @@
    - **A:** **Honestly, I'm really into it — the first couple of weeks were intense, but I'm finally starting to pick it up.** *(Thật lòng là mình thích lắm — vài tuần đầu hơi căng nhưng giờ mình bắt đầu bắt nhịp được rồi.)*
    - **A2:** **It's pretty challenging, to be honest, though the instructor makes it super practical.** *(Thú thật là khá thử thách, nhưng giảng viên dạy rất sát thực tế.)*
 3. **Q:** Did that make sense, or should I go over it again? *(Chỗ đó bạn nghe hiểu không, hay để mình giảng lại lần nữa?)*
-   - **A:** **Gotcha, that makes way more sense now — thanks for clarifying!** *(Hiểu rồi ạ, giờ thì nghe rõ ràng hơn hẳn — cảm ơn đã giải thích nhé!)*
+   - **A:** **Gotcha, that makes way more sense now — thanks for clarifying!** *(Hiểu rồi, giờ thì nghe rõ ràng hơn hẳn — cảm ơn đã giải thích nhé!)*
    - **A2:** **Actually, you lost me a little on the last step — could you give me one quick example?** *(Thực ra mình hơi bị mất dấu ngay bước cuối — bạn cho mình một ví dụ nhanh được không?)*
 4. **Q:** Anything specific you want me to look out for in your draft? *(Có chỗ nào cụ thể bạn muốn mình soi kỹ trong bản nháp của bạn không?)*
    - **A:** **Yeah, mostly the conclusion — I'm not sure if my main argument comes across clearly.** *(Ừ, chủ yếu là phần kết bài ấy — mình không chắc lập luận chính có nổi bật rõ ràng không.)*
@@ -309,7 +309,7 @@
    - **A2:** **I know the basics from work, I'm just a bit rusty and want to brush up on it properly.** *(Mình biết căn bản từ công việc rồi, chỉ hơi bị lụt nghề nên muốn ôn lại cho bài bản.)*
 7. **Q:** Would you rather pay upfront or go with the installment plan? *(Bạn muốn đóng trọn gói một lần hay chọn gói trả góp theo đợt?)*
    - **A:** **I'd love to do the installment plan if there's no extra interest on it.** *(Mình muốn đóng theo đợt nếu không bị tính thêm lãi suất ạ.)*
-   - **A2:** **I can just pay upfront — is there an early-bird discount by any chance?** *(Mình đóng luôn một lần cũng được — nhân tiện có ưu đãi đăng ký sớm không ạ?)*
+   - **A2:** **I can just pay upfront — is there a discount for paying in full by any chance?** *(Mình đóng luôn một lần cũng được — nhân tiện đóng trọn gói một lần có được giảm giá không ạ?)*
 
 ### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
 1. **Q:** Just to make sure I'm on the same page, are you saying we need to submit the outline first? *(Để chắc chắn mình hiểu đúng ý bạn, có phải bọn mình cần nộp dàn ý trước không?)*

@@ -305,10 +305,10 @@
    - **A:** **Totally walkable—it's only about a ten-minute stroll from here.** *(Đi bộ vô tư — từ đây tản bộ tầm mười phút thôi.)*
    - **A2:** **It's a bit of a trek on foot, honestly—I'd definitely hop on the train.** *(Thật lòng đi bộ hơi oải đấy — tôi chắc chắn sẽ nhảy lên tàu điện.)*
 6. **Q:** Excuse me, are you getting off at the next stop? *(Xin lỗi, bạn có xuống ở trạm tiếp theo không?)*
-   - **A:** **Yep, I am—let me step out with you.** *(Có nhé — để tôi bước ra cùng bạn luôn.)*
+   - **A:** **Yep, I'm getting off too!** *(Có nhé — tôi cũng xuống trạm này luôn!)*
    - **A2:** **Nope, I've got a few more stops—let me scoot out of your way!** *(Không, tôi đi vài trạm nữa — để tôi nép sang cho bạn ra nhé!)*
 7. **Q:** Hey, how far out are you? Everything okay with traffic? *(Này, bạn còn cách bao xa nữa? Đường sá có ổn không?)*
-   - **A:** **Just a heads-up—I'm stuck in bumper-to-bumper traffic, probably about 15 minutes behind.** *(Báo trước một tiếng — tôi đang kẹt cứng xe nối đuôi nhau, chắc trễ tầm 15 phút.)*
+   - **A:** **Not great, unfortunately—I'm stuck in bumper-to-bumper traffic, probably about 15 minutes behind.** *(Không ổn lắm — tôi đang kẹt cứng xe nối đuôi nhau, chắc trễ tầm 15 phút.)*
    - **A2:** **Almost there! Just pulling up outside the building now.** *(Sắp tới rồi! Xe đang tấp vào ngay trước tòa nhà đây.)*
 
 ### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)

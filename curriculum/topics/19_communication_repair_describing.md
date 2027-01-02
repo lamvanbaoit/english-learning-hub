@@ -299,7 +299,7 @@
    - **A2:** **Barely—the signal's awful in here. Mind if I step outside and call you right back?** *(Gần như không nghe gì—sóng trong này tệ quá. Mình bước ra ngoài rồi gọi lại ngay được không?)*
 4. **Q:** Wait, didn't you say Thursday earlier, or did you mean Friday? *(Khoan, nãy bạn bảo thứ Năm mà, hay ý bạn là thứ Sáu?)*
    - **A:** **Oh, my bad—scratch that, I meant Friday! Got my days totally mixed up.** *(À, lỗi mình—bỏ câu vừa nãy đi, ý mình là thứ Sáu đấy! Mình bị lộn ngày mất tiêu.)*
-   - **A2:** **Actually, it's the other way around—the draft's due Thursday and the final call is Friday.** *(Thật ra ngược lại mới đúng—bản nháp nộp thứ Năm còn buổi họp chốt là thứ Sáu.)*
+   - **A2:** **Actually, it's both—the draft's due Thursday and the final call is Friday.** *(Thật ra là cả hai đấy—bản nháp nộp thứ Năm còn buổi họp chốt là thứ Sáu.)*
 5. **Q:** Just to verify it's yours, what's inside the pouch? *(Để xác minh đúng là của bạn, bên trong cái túi có những gì nhỉ?)*
    - **A:** **There should be a MacBook charger, a couple of USB-C cables, and a tiny silver flash drive.** *(Bên trong chắc có cục sạc MacBook, vài sợi dây USB-C với một cái USB nhỏ màu bạc.)*
    - **A2:** **Just a pair of glasses and my gym pass—plus you'll see a yellow sticker stuck to the back.** *(Chỉ có một cặp kính với thẻ tập gym của mình thôi—thêm nữa mặt sau có dán một cái sticker vàng ấy.)*
@@ -308,7 +308,7 @@
    - **A2:** **It's on the top shelf, all the way to the left, right next to the printer.** *(Nó nằm trên kệ trên cùng, tít ngoài cùng bên trái, ngay cạnh máy in đó.)*
 7. **Q:** Does that make sense, or did I go through that way too fast? *(Mình nói vậy dễ hiểu chưa, hay mình đi qua đoạn đó nhanh quá rồi?)*
    - **A:** **Totally makes sense! Just to make sure we're on the same page, I'm handling the banners by Wednesday, right?** *(Quá dễ hiểu luôn! Chốt lại cho khớp nha, mình lo phần banner trước thứ Tư, đúng không?)*
-   - **A2:** **I caught the first part, though the last bit sounded a little fuzzy—mind running that by me one more time?** *(Mình nắm được đoạn đầu rồi, nhưng khúc cuối nghe hơi mơ hồ chút—bạn nhắc lại giùm mình một lần nữa được không?)*
+   - **A2:** **I caught the first part, though the last bit was a little fuzzy—mind running that by me one more time?** *(Mình nắm được đoạn đầu rồi, nhưng khúc cuối hơi mơ hồ chút—bạn nhắc lại giùm mình một lần nữa được không?)*
 
 ### Câu hỏi bạn nên hỏi lại (để giữ mạch & chủ động)
 1. **Q:** What do you call that little thingy you use to... ? *(Cái món nhỏ nhỏ mà bạn dùng để... gọi là gì ấy nhỉ?)*

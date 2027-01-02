@@ -304,7 +304,7 @@
    - **A2:** **My colleague dragged me along, honestly — glad she did, though!** *(Nói thật là đồng nghiệp rủ rê mình đi cùng — cơ mà mừng là đã đi đấy!)*
 6. **Q:** How was your weekend? Get up to anything fun? *(Cuối tuần vừa rồi của bạn thế nào? Có làm gì vui không?)*
    - **A:** **Pretty chill, honestly — just caught up with some friends and got some rest. How about yours?** *(Khá thư thả thôi — mình chỉ gặp gỡ mấy đứa bạn rồi nghỉ ngơi. Còn cuối tuần của bạn?)*
-   - **A2:** **Nothing major, just catching up on sleep and binging a new show. You?** *(Không có gì lớn đâu, chỉ ngủ bù với cày một bộ phim mới. Còn cậu?)*
+   - **A2:** **Nothing major, just caught up on sleep and binged a new show. You?** *(Không có gì lớn đâu, chỉ ngủ bù với cày một bộ phim mới. Còn cậu?)*
 7. **Q:** Got any plans for the weekend? *(Cuối tuần này có kế hoạch gì chưa?)*
    - **A:** **Thinking about doing a quick day trip if the weather holds up. What about you?** *(Đang tính đi chơi trong ngày nếu trời đẹp. Còn bạn thì sao?)*
    - **A2:** **Honestly, zero plans — and I'm weirdly excited about it!** *(Thật lòng là chưa có kế hoạch gì cả — mà lại thấy háo hức lạ thường!)*

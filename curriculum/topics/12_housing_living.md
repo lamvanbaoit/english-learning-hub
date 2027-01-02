@@ -307,7 +307,7 @@
    - **A:** **Yep, I'm Minh! Still surrounded by boxes, honestly, but loving the building so far.** *(Đúng rồi, mình là Minh! Thật ra vẫn đang ngập trong đống thùng đồ, nhưng rất thích tòa nhà này.)*
    - **A2:** **Pretty well, thanks! Everyone here's been super friendly—let me know if you ever need anything!** *(Khá ổn, cảm ơn bạn! Mọi người ở đây thân thiện ghê — lúc nào cần gì cứ ới mình nhé!)*
 5. **Q:** Hey, would you mind holding onto a package for me if it shows up today? *(Này, hôm nay có đơn hàng giao — bạn giữ hộ mình một lát được không?)*
-   - **A:** **Not at all! I'm home all afternoon, so I'll text you as soon as it arrives.** *(Không sao đâu! Cả chiều mình ở nhà, hàng tới phát mình nhắn bạn liền.)*
+   - **A:** **Not at all! I'm home all afternoon, so I'll text you as soon as it arrives.** *(Không phiền chút nào! Cả chiều mình ở nhà, hàng tới phát mình nhắn bạn liền.)*
    - **A2:** **Sure thing—just shoot me a message when you're back and you can swing by to grab it.** *(Được thôi — lúc nào về cứ nhắn mình rồi ghé qua lấy nhé.)*
 6. **Q:** Welcome in! What are we doing with your hair today? *(Mời vào! Hôm nay tụi mình làm kiểu gì cho tóc bạn đây?)*
    - **A:** **Just looking for a quick trim—nothing too drastic, maybe take half an inch off the top.** *(Mình chỉ muốn tỉa gọn chút thôi — đừng cắt thay đổi mạnh quá, phần trên cắt bớt tầm nửa inch nhé.)*
@@ -321,7 +321,7 @@
    - **Mẹo dùng:** Luôn hỏi khi đi xem nhà để tránh chi phí ẩn; chủ nhà hoặc môi giới thường tách rõ phần nào đã bao (như nước, rác) và ước lượng tiền điện theo mùa.
 2. **Q:** How much is the security deposit, and how much notice do I need to give before moving out? *(Tiền cọc bao nhiêu, và mình cần báo trước bao lâu khi muốn chuyển đi?)*
    - **Mẹo dùng:** Hỏi trước khi ký hợp đồng thuê (*lease*) để nắm rõ quyền hoàn cọc; thông thường mức cọc là 1 tháng tiền nhà và thời hạn báo trước là 30 hoặc 60 ngày.
-3. **Q:** Could you send a plumber / technician over to take a look—it's kind of urgent since water's pooling? *(Bạn cử thợ sửa ống nước / kỹ thuật qua kiểm tra giúp mình được không — hơi gấp vì nước đang đọng trên sàn rồi?)*
+3. **Q:** Could you send a plumber / technician over to take a look? It's kind of urgent since water's pooling on the floor. *(Bạn cử thợ sửa ống nước / kỹ thuật qua kiểm tra giúp mình được không? Hơi gấp vì nước đang đọng trên sàn rồi.)*
    - **Mẹo dùng:** Dùng khi báo sự cố nghiêm trọng cho chủ nhà hoặc ban quản lý; việc nêu rõ mức độ gấp giúp họ ưu tiên xếp thợ ngay thay vì để sang tuần sau.
 4. **Q:** Hey, hate to be that neighbor, but any chance you could turn the music down a notch? *(Này, ngại làm hàng xóm khó tính lắm, nhưng bạn vặn nhỏ nhạc xuống chút xíu được không?)*
    - **Mẹo dùng:** Dùng khi cần nhắc tiếng ồn ban đêm; cách mở lời mềm kèm lý do cá nhân (`early morning tomorrow` / `walls are thin`) thường khiến hàng xóm xin lỗi và vặn nhỏ ngay lập tức.

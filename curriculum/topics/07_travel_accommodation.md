@@ -300,7 +300,7 @@
 3. **Q:** Do you have a seat preference—window or aisle? *(Bạn thích ngồi ghế nào — cửa sổ hay lối đi?)*
    - **A:** **Aisle, please, if you've got one toward the front.** *(Cho tôi ghế lối đi nhé, nếu có ghế phía trên thì càng tốt.)*
    - **A2:** **Window, if there's one open—I'm hoping to catch some sleep.** *(Ghế cửa sổ nếu còn trống ạ — tôi định tranh thủ chợp mắt chút.)*
-4. **Q:** What's the purpose of your visit, and how long'll you be staying? *(Mục đích chuyến đi của bạn là gì, và bạn sẽ ở bao lâu?)*
+4. **Q:** What's the purpose of your visit, and how long will you be staying? *(Mục đích chuyến đi của bạn là gì, và bạn sẽ ở bao lâu?)*
    - **A:** **Just here on vacation—doing a bit of sightseeing for about ten days.** *(Tôi sang du lịch thôi — đi tham quan chút trong khoảng mười ngày.)*
    - **A2:** **I'm here on business for a conference, flying back next Thursday.** *(Tôi sang công tác dự hội thảo, thứ Năm tuần sau bay về.)*
 5. **Q:** Anything to declare—food, plants, or over ten thousand in cash? *(Có gì cần khai báo không — thực phẩm, thực vật, hay hơn mười ngàn đô tiền mặt?)*
@@ -322,7 +322,7 @@
    - **Mẹo dùng:** Hỏi từ tối hôm trước hoặc sáng hôm trả phòng; lễ tân thường cho thêm 1–2 tiếng miễn phí nếu khách sạn chưa kín phòng hoặc báo mức phí nhẹ.
 4. **Q:** Could I leave my bags with you for a few hours after I check out? *(Sau khi trả phòng tôi có thể gửi nhờ hành lý ở đây vài tiếng không?)*
    - **Mẹo dùng:** Hỏi khi chuyến bay tối muộn mà phải trả phòng trưa; lễ tân gần như luôn nhận giữ miễn phí và đưa bạn phiếu nhận hành lý (*claim tag*).
-5. **Q:** Since it's an overnight delay, will the airline put me up in a hotel and cover meal vouchers? *(Vì phải trễ qua đêm, hãng có bố trí khách sạn và phiếu ăn cho tôi không?)*
+5. **Q:** Since it's an overnight delay, will the airline put me up in a hotel and provide meal vouchers? *(Vì phải trễ qua đêm, hãng có bố trí khách sạn và phiếu ăn cho tôi không?)*
    - **Mẹo dùng:** Hỏi bình tĩnh nhưng dứt khoát tại quầy chuyển tiếp (*transfer desk*) khi lỗi do hãng bay; nhân viên thường xuất phiếu khách sạn và đồ ăn ngay tại chỗ.
 
 ---

@@ -305,7 +305,7 @@
    - **A:** **I'm totally down! How's Thursday looking for you?** *(Mình chơi luôn! Thứ Năm cậu thấy sao?)*
    - **A2:** **I'd love to, honestly, but I'm swamped this week — can I take a rain check?** *(Thật lòng là muốn đi lắm, nhưng tuần này mình ngập việc rồi — hẹn dịp khác nhé?)*
 6. **Q:** Anything I should bring? *(Mình có cần mang gì qua không?)*
-   - **A:** **Honestly, just yourself! Maybe a drink if you feel like it, but no need to go out of your way.** *(Thật ra chỉ cần người không qua là được rồi! Thích thì mang thêm đồ uống thôi, chứ đừng bày vẽ gì nhé.)*
+   - **A:** **Honestly, just yourself! Maybe some drinks if you feel like it, but no need to go out of your way.** *(Thật ra chỉ cần người không qua là được rồi! Thích thì mang thêm đồ uống thôi, chứ đừng bày vẽ gì nhé.)*
    - **A2:** **If you want to grab some snacks or a bottle of wine, that'd be awesome — no pressure though!** *(Nếu tiện cậu mang ít đồ nhắm hay chai vang thì tuyệt — cơ mà không áp lực đâu nha!)*
 7. **Q:** How are you holding up? *(Cậu xoay xở/gồng gánh ổn chứ?)*
    - **A:** **Taking it one day at a time, honestly. Really appreciate you checking in.** *(Thật ra cứ bước từng ngày một thôi. Cảm kích cậu đã hỏi thăm lắm.)*

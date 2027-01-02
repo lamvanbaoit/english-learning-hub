@@ -298,7 +298,7 @@
    - **A:** **I'm completely booked up until Wednesday, but Thursday afternoon's wide open.** *(Mình kín lịch tới hết thứ Tư, nhưng chiều thứ Năm thì trống hoàn toàn.)*
    - **A2:** **Anytime after 2 p.m. tomorrow works on my end.** *(Ngày mai lúc nào sau 2 giờ chiều bên mình cũng ổn hết.)*
 5. **Q:** Just checking in — are we still on for tomorrow? *(Nhắn hỏi lại chút — ngày mai tụi mình vẫn giữ lịch bình thường chứ?)*
-   - **A:** **Yep, still on! See you at seven-ish.** *(Ừ, vẫn giữ lịch nhé! Gặp nhau tầm khoảng 7 giờ.)*
+   - **A:** **Yep, still on! See you around seven-ish.** *(Ừ, vẫn giữ lịch nhé! Gặp nhau tầm khoảng 7 giờ.)*
    - **A2:** **Actually, something just came up — any chance we could push it back by an hour?** *(Thật ra tự dưng có việc đột xuất — tụi mình lùi lại một tiếng có được không?)*
 6. **Q:** Would you mind keeping an eye on my stuff for a sec? *(Bạn để mắt trông đồ giúp mình một giây được không?)*
    - **A:** **Not at all! Go right ahead.** *(Không phiền chút nào! Bạn cứ tự nhiên đi nhé.)*

@@ -306,7 +306,7 @@
    - **A2:** **I'd love to, but I'm swamped this week—can I take a rain check for next Friday?** *(Mình rất muốn đi, nhưng tuần này bận tối mắt rồi — cho mình khất sang thứ Sáu tuần sau nhé?)*
 4. **Q:** Did you end up watching that show I recommended? Worth the watch? *(Cuối cùng bạn có xem bộ phim mình giới thiệu không? Đáng xem chứ?)*
    - **A:** **Totally! The first episode was a bit of a slow burn, then I was completely hooked.** *(Quá đáng luôn! Tập đầu nhịp hơi chậm chút, xong là mình dính chặt màn hình luôn.)*
-   - **A2:** **I gave it a shot, though honestly it wasn't really my cup of tea—I can see why people like it, though.** *(Mình có xem thử rồi, cơ mà thật lòng không hợp gu mình lắm — dù vẫn hiểu sao mọi người thích.)*
+   - **A2:** **I gave it a shot, but honestly it wasn't really my cup of tea—I can see why people like it, though.** *(Mình có xem thử rồi, cơ mà thật lòng không hợp gu mình lắm — dù vẫn hiểu sao mọi người thích.)*
 5. **Q:** Are you into sports at all, or do you work out much? *(Bạn có thích thể thao chút nào không, hay có hay tập luyện không?)*
    - **A:** **I try to hit the gym three times a week, mostly strength training, and play badminton on Sundays.** *(Mình cố đi gym 3 buổi một tuần, chủ yếu tập tạ, còn Chủ nhật thì đánh cầu lông.)*
    - **A2:** **I've been slacking off big time lately—really need to get back in shape!** *(Dạo này mình lười chảy thây ra — phải lấy lại vóc dáng gấp thôi!)*

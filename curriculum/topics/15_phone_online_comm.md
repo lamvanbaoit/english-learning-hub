@@ -304,7 +304,7 @@
    - **A:** **Yes, please! Could you just let her know I called and ask her to ring me back when she's free?** *(Có nhé! Bạn chỉ cần báo cô ấy là mình có gọi và rảnh thì gọi lại giúp mình nhé.)*
    - **A2:** **No worries, I'll just shoot her a quick email instead. Thanks anyway!** *(Không sao đâu, để mình gửi nhanh cho cô ấy cái email vậy. Cảm ơn bạn nhé!)*
 4. **Q:** Sorry, you're breaking up a bit — could you spell that email out for me? *(Xin lỗi, tiếng bạn hơi bị giật — bạn đánh vần lại địa chỉ email đó giúp mình được không?)*
-   - **A:** **Sure, all lowercase: `minh` dot `le` underscore `92` at `gmail` dot `com` — that's M as in Mary.** *(Được chứ, viết thường hết nhé: `minh` chấm `le` gạch dưới `92` a-còng `gmail` chấm `com` — chữ M như Mary ấy.)*
+   - **A:** **Sure, all lowercase: M as in Mary, I, N as in Nancy, H, dot, L-E, underscore, 9-2, at gmail dot com.** *(Được chứ, viết thường hết nhé: M như Mary, I, N như Nancy, H, chấm, L-E, gạch dưới, 9-2, a-còng gmail chấm com.)*
    - **A2:** **My bad, I've got awful reception here! Let me text it over to you right after we hang up.** *(Lỗi mình, sóng ở đây tệ quá! Để cúp máy xong mình nhắn tin gửi qua cho bạn ngay cho chắc.)*
 5. **Q:** Can everyone hear me okay and see my screen? *(Mọi người nghe mình rõ và thấy màn hình mình chia sẻ chưa?)*
    - **A:** **Yep, loud and clear — and your screen looks great!** *(Rõ mồn một luôn — màn hình thấy nét lắm!)*
@@ -323,7 +323,7 @@
    - **Mẹo dùng:** Dùng khi đối phương báo đang bận không nghe máy được; họ thường chốt một khung giờ cụ thể để cả hai không bị chơi trò gọi nhỡ qua lại (`phone tag`).
 3. **Q:** Is that an "M" as in Mary, or an "N" as in Nancy? *(Chữ đó là "M" như Mary hay "N" như Nancy ạ?)*
    - **Mẹo dùng:** Hỏi ngay khi nghe đánh vần tên, mã đặt chỗ hoặc email qua đường dây rè; đối phương sẽ xác nhận cực nhanh và đọc lại chuẩn xác từng ký tự.
-4. **Q:** Sorry to jump in — could I quickly chime in on that point? *(Xin lỗi đã xen ngang — mình có thể góp nhanh một ý vào chỗ đó được không?)*
+4. **Q:** Sorry to jump in — could I add a quick thought on that point? *(Xin lỗi đã xen ngang — mình có thể góp nhanh một ý vào chỗ đó được không?)*
    - **Mẹo dùng:** Cứu cánh khi họp Zoom/Teams mà cuộc thảo luận đang trôi rất nhanh; người đang nói thường dừng lại thân thiện `"Oh, yeah, go for it!"` mà không hề thấy bị cắt lời vô duyên.
 5. **Q:** Does Friday afternoon work for you, or do you need more time on your end? *(Chiều thứ Sáu bạn có kịp không, hay bên bạn cần thêm thời gian?)*
    - **Mẹo dùng:** Dùng trong tin nhắn Slack/email thay cho từ `ASAP` dễ gây áp lực; đồng nghiệp thường phản hồi rất thiện chí và chốt đúng thời điểm họ giao được việc.
